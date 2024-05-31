@@ -12,9 +12,9 @@
   --site-alt-rgb-color: 255, 255, 255;
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 1.8rem;
-  --site-font-size-medium: 2.2rem;
-  --site-font-size-big: 2.6rem;
-  --site-font-size-large: 3rem;
+  --site-font-size-medium: 3rem;
+  --site-font-size-big: 4rem;
+  --site-font-size-large: 5rem;
   --swiper-navigation-size: var(--site-font-size-normal) !important;
   --site-font-family-general: "Inter", sans-serif;
   --site-font-family-heading: "Overpass", sans-serif;
@@ -253,10 +253,10 @@ input,
 select,
 optgroup,
 textarea {
-    color: var(--theme-text-color);
-    font-family: var(--theme-font-family-general);
-    font-size: var(--theme-font-size-normal);
-    line-height: var(--theme-line-height-normal);
+    color: var(--site-text-color);
+    font-family: var(--site-font-family-general);
+    font-size: var(--site-font-size-normal);
+    line-height: var(--site-line-height-normal);
 }
 
 h1,
@@ -265,7 +265,7 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: var(--theme-font-family-heading);
+    font-family: var(--site-font-family-heading);
     font-weight: 700;
     clear: both;
     margin-top: 0;
@@ -330,25 +330,25 @@ big {
 }
 
 .site-title-large {
-    font-size: var(--theme-font-size-large);
+    font-size: var(--site-font-size-large);
 }
 
 .site-title-big {
-    font-size: var(--theme-font-size-big);
+    font-size: var(--site-font-size-big);
     margin-bottom: 0;
 }
 
 .site-title-medium {
-    font-size: var(--theme-font-size-medium);
+    font-size: var(--site-font-size-medium);
 }
 
 .site-title-small {
-    font-size: var(--theme-font-size-small);
+    font-size: var(--site-font-size-small);
 }
 
 @media (max-width: 767px) {
     .site-title-large {
-        font-size: var(--theme-font-size-big);
+        font-size: var(--site-font-size-big);
     }
 }
 
@@ -363,14 +363,14 @@ big {
 }
 
 .site-title > a:focus-visible {
-    border: 1px solid var(--theme-secondary-color);
+    border: 1px solid var(--site-secondary-color);
     outline: none;
 }
 
 /* Elements
 --------------------------------------------- */
 body {
-    background-color: var(--theme-bg-color);
+    background-color: var(--site-bg-color);
 }
 
 hr {
@@ -461,13 +461,13 @@ table {
     .cursor-dot {
         width: 8px;
         height: 8px;
-        background-color: var(--theme-primary-color);
+        background-color: var(--site-primary-color);
     }
 
     .cursor-dot-outline {
         width: 30px;
         height: 30px;
-        background-color: var(--theme-primary-color);
+        background-color: var(--site-primary-color);
         opacity: 0.4 !important;
     }
 }
@@ -497,14 +497,14 @@ table {
 /* Links
 --------------------------------------------- */
 a {
-    color: var(--theme-link-color);
+    color: var(--site-link-color);
     text-decoration: none;
 }
 
 a:hover,
 a:focus,
 a:active {
-    color: var(--theme-secondary-color);
+    color: var(--site-secondary-color);
     outline: 0;
 }
 
@@ -585,7 +585,7 @@ button,
 
 input,
 textarea {
-    color: var(--theme-text-color);
+    color: var(--site-text-color);
 }
 
 code,
@@ -612,7 +612,7 @@ input[type="color"],
 textarea {
     -webkit-appearance: none;
     -moz-appearance: none;
-    background: var(--theme-bg-color);
+    background: var(--site-bg-color);
     border-radius: 0.3rem;
     border-style: solid;
     border-width: 0.1rem;
@@ -686,13 +686,13 @@ input[type="submit"] {
     border-radius: 0.3rem;
     border-style: solid;
     border-width: 0.1rem;
-    background: var(--theme-primary-color);
-    border-color: var(--theme-primary-color);
-    color: var(--theme-alt-text-color);
+    background: var(--site-primary-color);
+    border-color: var(--site-primary-color);
+    color: var(--site-alt-text-color);
     cursor: pointer;
     display: inline-block;
     font-weight: 700;
-    font-size: var(--theme-font-size-normal);
+    font-size: var(--site-font-size-normal);
     line-height: 1;
     margin: 0;
     opacity: 1;
@@ -713,9 +713,9 @@ input[type="reset"]:focus,
 input[type="reset"]:hover,
 input[type="submit"]:focus,
 input[type="submit"]:hover {
-    background: var(--theme-secondary-color);
-    border-color: var(--theme-secondary-color);
-    color: var(--theme-alt-text-color);
+    background: var(--site-secondary-color);
+    border-color: var(--site-secondary-color);
+    color: var(--site-alt-text-color);
 }
 
 /* Base
@@ -1030,6 +1030,6 @@ input[type="submit"]:hover {
 
 @media only screen and (min-width: 992px) {
   .wrapper {
-    max-width: min(calc(100vw - 10rem), 143rem);
+    max-width: min(calc(100vw - 10rem), 130rem);
   }
 }
