@@ -1,9 +1,8 @@
 import * as React from "react"
+import Agency from "./agency"
 
 const IndexPage = () => {
-  return <div>
-    Hello World
-  </div>
+  return <Agency/>
 }
 
 
