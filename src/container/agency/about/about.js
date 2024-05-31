@@ -1,11 +1,12 @@
 import React from 'react'
+import aboutImage from "../../../common/assets/images/image.png"
 
 function About() {
   return (
     <div className="site-section site-about-section">
       <div className="wrapper">
         <div className="column-row">
-          <div className="column column-7">
+          <div className="column column-6">
             <span>What is our story</span>
             <h2 className="site-title site-title-large">Meet Dash & Andri</h2>
             <p>
@@ -18,7 +19,9 @@ function About() {
             <button>Read Our Story</button>
           </div>
 
-          <div className="column column-5"></div>
+          <div className="column column-6">
+            <img src={aboutImage}></img>
+          </div>
         </div>
       </div>
     </div>
