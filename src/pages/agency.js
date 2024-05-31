@@ -1,8 +1,11 @@
 import React from 'react'
+import Header from '../container/agency/header/header'
 
 function Agency() {
   return (
-    <div>Agency</div>
+    <div id='agency-theme'>
+      <Header/>
+    </div>
   )
 }
 
