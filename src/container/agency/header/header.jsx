@@ -7,27 +7,27 @@ function Header(props) {
       <HeaderWrapper>
         <div className="header-content">
           <div className="top-header-area">
-            <div className="container-fluid">
-                <div className="row align-items-center">
-                        <div className="col-lg-6">
-<div className="political-header-left-content">
-    <ul>
-        <li>
-            <a href="#">
-                <i className="flaticon-phone-call-i"></i>
-                Call for help: (+09)555 234-8765
-            </a>
-        </li>
-        <li>
-            <a href="#">
-                <i className="flaticon-phone-call-i"></i>
-                Call for help: (+09)555 234-8765
-            </a>
-        </li>
-    </ul>
-</div>
-                        </div>
+            <div className="container">
+              <div className="row align-items-center">
+                <div className="col-lg-6">
+                  <div className="political-header-left-content">
+                    <ul>
+                      <li>
+                        <a href="#">
+                          <i className="flaticon-phone-call-i"></i>
+                          Call for help: (+09)555 234-8765
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <i className="flaticon-phone-call-i"></i>
+                          Call for help: (+09)555 234-8765
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
+              </div>
             </div>
           </div>
           <nav
@@ -47,38 +47,48 @@ function Header(props) {
                 <span className="icon-bar middle-bar"></span>
                 <span className="icon-bar bottom-bar"></span>
               </button>
-              <div
-                class="collapse navbar-collapse"
-                id="navbarSupportedContent"
-              >
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul className="navbar-nav ms-auto">
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        <li className="nav-item">
-                            <a className="nav-link" href="#">Home</a>
-                        </li>
-                        
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">
+                      Home
+                    </a>
+                  </li>
                 </ul>
               </div>
               <div className="others-options d-flex align-items-center style7">
                 <div className="option-item">
-                        <a href="#">Contact Us</a>
+                  <a href="#">Contact Us</a>
                 </div>
               </div>
             </div>
