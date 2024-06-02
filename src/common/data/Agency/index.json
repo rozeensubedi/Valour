@@ -1,0 +1,27 @@
+{
+    "testimonial": [
+{
+    "id": 1,
+    "content": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
+    "name": "ALEX REGELMAN",
+    "designation": "CO-FOUNDER, COLABRIO",
+    "img":"../../assets/images/port-1.jpg"
+
+},
+{
+    "id": 2,
+    "content": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
+    "name": "ALEX REGELMAN",
+    "designation": "CO-FOUNDER, COLABRIO",
+    "img":"../../assets/images/port-2.jpg"
+
+},
+{
+    "id": 3,
+    "content": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
+    "name": "ALEX REGELMAN",
+    "designation": "CO-FOUNDER, COLABRIO",
+    "img":"../../assets/images/port-3.jpg"
+}
+    ]
+}
