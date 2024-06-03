@@ -51,7 +51,6 @@ const GlobalStyle = createGlobalStyle`
 .row{
   display: flex;
   flex-wrap: no-wrap;
-  margin-left: -15px;
 }
 
   @media (min-width: 1200px){
