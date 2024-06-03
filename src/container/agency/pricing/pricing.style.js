@@ -20,9 +20,13 @@ export const PricingStyleWrapper = styled.div`
   .pricing-card-with-border{
     border: 2px solid #2da397;
     margin: 20px;
+    position: relative;
   }
   .pricing-card{
     background-color: white;
+    position: absolute;
+    top: 0;
+    right: 0;
   }
   
   .pricing-card .pricing-card-price {
