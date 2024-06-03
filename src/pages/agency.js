@@ -7,6 +7,7 @@ import { PricingStyleWrapper } from '../container/agency/pricing/pricing.style'
 import Pricing from '../container/agency/pricing/pricing'
 import GlobalStyle from '../container/agency/agency.style'
 import Service from '../container/agency/service/service'
+import WhyUs from '../container/agency/why-us/why-us'
 
 function Agency() {
   return (
@@ -18,6 +19,7 @@ function Agency() {
       {/* <Clients/> */}
       <Pricing/>
       <Service/>
+      <WhyUs/>
     </div>
   )
 }

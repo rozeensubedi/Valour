@@ -122,10 +122,10 @@ export const PricingStyleWrapper = styled.div`
     line-height: 1em;
     margin: 0;
   }
-  .pricing-card-tag-line-medium{
+  .pricing-card-tag-line-medium, .pricing-card-price-medium{
     color: #f16101 !important;
   }
-  .pricing-card-tag-line-premium{
+  .pricing-card-tag-line-premium, .pricing-card-price-premium{
     color: #7c4bc0 !important;
   }
 
