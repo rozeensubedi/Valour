@@ -1,13 +1,22 @@
 import React from 'react'
 import Header from '../container/agency/header/header'
 import About from '../container/agency/about/about'
+import Testimonial from '../container/agency/testimonial/testimonial'
+import Clients from '../container/agency/testimonial/clients'
+import { PricingStyleWrapper } from '../container/agency/pricing/pricing.style'
+import Pricing from '../container/agency/pricing/pricing'
+import GlobalStyle from '../container/agency/agency.style'
 import Service from '../container/agency/service/service'
 
 function Agency() {
   return (
     <div id='agency-theme'>
+      <GlobalStyle/>
       <Header/>
       <About/>
+      <Testimonial/>
+      {/* <Clients/> */}
+      <Pricing/>
       <Service/>
     </div>
   )
