@@ -10,18 +10,7 @@ export const PricingStyleWrapper = styled.div`
   ul {
     list-style-type: none;
   }
-
-  .block-title {
-    text-align: center;
-    margin-bottom: 60px;
-    color: #012237;
-    font-size: 60px;
-    font-weight: 700;
-    margin: -15px 0;
-  }
   .pricing-card-with-border {
-    max-width: 30%;
-    width: 100%;
     position: relative;
     color: black;
     z-index: 11;
@@ -29,11 +18,11 @@ export const PricingStyleWrapper = styled.div`
     margin-bottom: 30px;
 
   }
-  .pricing-card-with-border::before {
+  .pricing-card-with-border:before {
     content: "";
     background-color: #fff;
     position: absolute;
-    width: 100%;
+    width: 95%;
     height: 100%;
     top: 0;
     left: 20px;

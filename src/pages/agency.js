@@ -8,15 +8,18 @@ import Pricing from '../container/agency/pricing/pricing'
 import GlobalStyle from '../container/agency/agency.style'
 import Service from '../container/agency/service/service'
 import WhyUs from '../container/agency/why-us/why-us'
+import Banner from '../container/agency/banner/banner'
 
 function Agency() {
   return (
     <div id='agency-theme'>
       <GlobalStyle/>
       <Header/>
+      <Banner/>
       <About/>
       <Testimonial/>
       {/* <Clients/> */}
+      <Service/>
       <Pricing/>
       <Service/>
       <WhyUs/>

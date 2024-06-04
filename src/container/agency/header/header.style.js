@@ -8,8 +8,7 @@ export const HeaderWrapper = styled.div`
 }
   width: 100%;
   .top-header-area {
-    max-width: 1690px;
-    padding: 10px 30px;
+    padding: 15px 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -35,7 +34,7 @@ export const HeaderWrapper = styled.div`
     transition: all .5s ease;
     width: 40px;
  }
- nav{display: flex; background-color: white; box-shadow: 0 0 20px 3px rgba(0,0,0,.05); padding: 15px 30px; max-width: 1690px; align-items: center; justify-content: space-between;}
+ nav{display: flex; background-color: white; box-shadow: 0 0 20px 3px rgba(0,0,0,.05); padding: 15px 30px; align-items: center; justify-content: space-between;}
  .navbar-brand{
     color: black;
     font-size: 25px;
@@ -81,5 +80,9 @@ export const HeaderWrapper = styled.div`
  nav img{
     width: 100%;
     vertical-alignment: middle;
+ }
+ #header-wrapper .wrapper-fluid{
+   padding-left: 7rem;
+   padding-right: 7rem;
  }
 `
