@@ -21,7 +21,7 @@ function WhyUs() {
       <div className="why-choose-us-image-area">
 
         <figure className="image">
-        <img src={WhyUsImg}/>
+        <img src={WhyUsImg} alt="alt text"/>
         </figure>
         <span>Why Choose Us</span>
       </div>

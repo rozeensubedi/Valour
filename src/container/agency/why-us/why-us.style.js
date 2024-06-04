@@ -1,4 +1,5 @@
 import styled from "styled-components"
+import Pattern from '../../../common/assets/images/pattern-1.png';
 
 export const WhyUsStyledWrapper = styled.div`
 #why-choose-us{
@@ -8,7 +9,7 @@ export const WhyUsStyledWrapper = styled.div`
     align-items: center;
 }
 #why-choose-us > div{
-    width: 50%;
+    // width: 50%;
 }
 #why-choose-us h2{
 margin-bottom: 50px;
@@ -106,5 +107,46 @@ color:#ff6809;
     align-items:center;
     background-color: #fff;
     color: #333;
+}
+.why-choose-us-image-area{
+    position: relative;
+}
+.why-choose-us-image-area span{
+    position: absolute;
+    top: 50%;
+    left: -150px;
+    transform: rotate(-90deg);
+    font-size: 16px;
+    letter-spacing: 0.15em;
+    text-align: center;
+    color: #000;
+    line-height: 25px;
+    padding: 15px 40px;
+    background-color: #fff;
+    text-transform: uppercase;
+    width: 295px;
+    z-index: 4;
+}
+
+.why-choose-us-image-area figure::before{
+    position: absolute;
+    left: -35px;
+    top: 25px;
+    bottom: 25px;
+    width: 36px;
+    background-image: url(${Pattern});
+    content: "";
+    z-index: 1;
+}
+figure{
+        width: 135%;
+}
+
+figure img{
+    width: 100%;
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+    z-indexx:2;
 }
 `;
