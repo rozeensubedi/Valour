@@ -14,7 +14,7 @@ function BlockSelection() {
         slidesToScroll: 1,
       }
   return (
-    <div className="block-section ">
+    <div className="site-section block-section ">
     <div className="container">
       <div className="vid-area">
         <span className="text">Watch Video</span>
