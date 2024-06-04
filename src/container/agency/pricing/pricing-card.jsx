@@ -21,7 +21,6 @@ function PricingCard({price, pricingType, features}) {
           </p>
           <ul className={"pricing-card-list"}>
             {features.map((feature, idx) => {
-              console.log(feature)
               return <li key={idx}>{feature}</li>
             })}
           </ul>
