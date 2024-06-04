@@ -34,7 +34,15 @@ export const HeaderWrapper = styled.div`
     transition: all .5s ease;
     width: 40px;
  }
- nav{display: flex; background-color: white; box-shadow: 0 0 20px 3px rgba(0,0,0,.05); padding: 15px 30px; align-items: center; justify-content: space-between;}
+ nav{
+   display: flex; 
+   background-color: white; 
+   // box-shadow: 0 0 20px 3px rgba(0,0,0,.05);
+    padding: 15px 0; 
+    border-top: 0.1rem solid rgba(0,0,0,.07);
+    align-items: center; 
+    justify-content: space-between;
+   }
  .navbar-brand{
     color: black;
     font-size: 25px;

@@ -13,9 +13,9 @@
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 1.8rem;
   --site-font-size-medium: 3rem;
-  --site-font-size-big: 4rem;
-  --site-font-size-large: 5rem;
-  --swiper-navigation-size: var(--site-font-size-normal) !important;
+  --site-font-size-big: 5rem;
+  --site-font-size-large: 8rem;
+  --swiper-navigation-size: 2rem !important;
   --site-font-family-general: "Inter", sans-serif;
   --site-font-family-heading: "Overpass", sans-serif;
   --site-line-height-normal: 1.6;
@@ -1042,7 +1042,7 @@ input[type="submit"]:hover {
 
 /* -------------------------- Additional Css-------------------------- */
 .site-section{
-  margin-bottom: 7rem;
-  padding-bottom: 7rem;
+  margin-bottom: 5rem;
+  padding-bottom: 5rem;
 }
 
