@@ -1,9 +1,15 @@
 import styled from "styled-components"
+import IconsImage from "../../../common/assets/images/pattern.png"
 
 export const BannerStyle = styled.div`
   width: 100%;
   .slider-image {
     position: relative;
+  }
+  .slider-image img {
+    width: 100%;
+    height: 80rem;
+    object-fit: cover;
   }
   .slider-image:before {
     content: "";
@@ -35,5 +41,93 @@ export const BannerStyle = styled.div`
     width: 100%;
     color: #fff;
     z-index: 12;
+  }
+  .banner-button {
+    padding: 2rem 4rem;
+  }
+  .slider-details .site-title {
+    position: relative;
+    padding-left: 4.5rem;
+  }
+  .slider-details .site-title:before {
+    background-color: #fff;
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: calc(100% - 35px);
+    left: 0;
+    top: 18px;
+  }
+  .slider-details span {
+    color: var(--site-primary-color);
+  }
+  .slider-details .sub-title:before {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    margin-top: -1px;
+    height: 2px;
+    width: 40px;
+    background-color: var(--site-primary-color);
+    content: "";
+  }
+  .slider-details .sub-title {
+    position: relative;
+    display: inline-block;
+    line-height: 30px;
+    padding: 7px 30px;
+    padding-left: 80px;
+    font-size: 14px;
+    color: #ffffff;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+  .site-banner-section .swiper-button-prev,
+  .site-banner-section .swiper-button-next {
+    width: 6rem;
+    height: 6rem;
+    border: 0.3rem solid #fff;
+    border-radius: 50%;
+    z-index: 20;
+    opacity: 0;
+    transition: all 400ms ease-in-out;
+  }
+  .site-banner-section:hover .swiper-button-prev,
+  .site-banner-section:hover .swiper-button-next {
+    opacity: 1;
+  }
+  .swiper-button-prev:after,
+  .swiper-button-next:after {
+    color: #fff;
+    font-weight: 800;
+  }
+  .site-banner-section .swiper:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 591px;
+    height: 645px;
+    background-image: url(${IconsImage});
+    opacity: 0.4;
+    z-index: 1;
+    -webkit-animation: bounce-x 10s infinite linear;
+    animation: bounce-x 10s infinite linear;
+  }
+  @keyframes bounce-x {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+    50% {
+      -webkit-transform: translateX(30px);
+      transform: translateX(30px);
+    }
+    100% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
   }
 `

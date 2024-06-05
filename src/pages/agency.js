@@ -17,11 +17,10 @@ function Agency() {
       <Header/>
       <Banner/>
       <About/>
+      <Service/>
       <Testimonial/>
       {/* <Clients/> */}
-      <Service/>
       <Pricing/>
-      <Service/>
       <WhyUs/>
     </div>
   )

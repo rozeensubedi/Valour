@@ -2,6 +2,8 @@ import React from 'react'
 import { BannerStyle } from "./banner.style"
 import { Navigation, Pagination, A11y } from "swiper/modules"
 import SliderImage from "../../../common/assets/images/slider-image-one.jpg"
+import SliderImageTwo from "../../../common/assets/images/slider-image-two.jpg"
+import SliderImageThree from "../../../common/assets/images/slider-image-three.jpg"
 import { Swiper, SwiperSlide } from "swiper/react"
 
 // Import Swiper styles
@@ -19,7 +21,7 @@ function Banner() {
               <Swiper
                 // install Swiper modules
                 modules={[Navigation, Pagination, A11y]}
-                spaceBetween={50}
+                spaceBetween={0}
                 loop={true}
                 slidesPerView={1}
                 navigation
@@ -30,31 +32,88 @@ function Banner() {
               >
                 <SwiperSlide>
                   <div className="slider-image">
+                    <img src={SliderImageTwo} alt="Slider Image"></img>
+                  </div>
+                  <div className="slider-details">
+                    <div className="wrapper">
+                      <div className="column-row">
+                        <div className="column column-12">
+                          <span className="sub-title mb-30">
+                            Solutions for your businesses
+                          </span>
+                          <h2 className="site-title site-title-large mb-30">
+                            IT Solutions <br></br>
+                            <span>& </span>Technology
+                          </h2>
+                          <p>
+                            There are many of passages of lorem Ipsum, but the
+                            majori have<br></br> suffered alteration in some
+                            form.
+                          </p>
+                          <button className="banner-button">
+                            Discover more
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                  <div className="slider-image">
+                    <img src={SliderImageThree} alt="Slider Image"></img>
+                  </div>
+                  <div className="slider-details">
+                    <div className="wrapper">
+                      <div className="column-row">
+                        <div className="column column-12">
+                          <span className="sub-title mb-30">
+                            Solutions for your businesses
+                          </span>
+                          <h2 className="site-title site-title-large mb-30">
+                            IT Solutions <br></br>
+                            <span>& </span>Technology
+                          </h2>
+                          <p>
+                            There are many of passages of lorem Ipsum, but the
+                            majori have<br></br> suffered alteration in some
+                            form.
+                          </p>
+                          <button className="banner-button">
+                            Discover more
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                  <div className="slider-image">
                     <img src={SliderImage} alt="Slider Image"></img>
                   </div>
                   <div className="slider-details">
                     <div className="wrapper">
                       <div className="column-row">
                         <div className="column column-12">
-                          <span className="">
+                          <span className="sub-title mb-30">
                             Solutions for your businesses
                           </span>
-                          <h2 className="site-title site-title-large">
-                            IT Solutions & Technology
+                          <h2 className="site-title site-title-large mb-30">
+                            IT Solutions <br></br>
+                            <span>& </span>Technology
                           </h2>
                           <p>
                             There are many of passages of lorem Ipsum, but the
-                            majori have suffered alteration in some form.
+                            majori have<br></br> suffered alteration in some
+                            form.
                           </p>
-                          <button>Discover more</button>
+                          <button className="banner-button">
+                            Discover more
+                          </button>
                         </div>
                       </div>
                     </div>
                   </div>
                 </SwiperSlide>
-                <SwiperSlide>Slide 2</SwiperSlide>
-                <SwiperSlide>Slide 3</SwiperSlide>
-                <SwiperSlide>Slide 4</SwiperSlide>
               </Swiper>
             </div>
           </div>
