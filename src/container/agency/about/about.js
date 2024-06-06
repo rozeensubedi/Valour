@@ -8,7 +8,7 @@ function About() {
       <AboutStyle>
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12 mb-20">
               <span>What is our story</span>
               <h2 className="site-title site-title-large mb-20">Meet Dash & Andri</h2>
               <p className='mb-20'>
@@ -21,7 +21,7 @@ function About() {
               <button>Read Our Story</button>
             </div>
 
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <img src={aboutImage}></img>
             </div>
           </div>
