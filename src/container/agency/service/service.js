@@ -16,7 +16,7 @@ function Service() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-4 mb-30">
+            <div className="column column-4 column-md-6 column-sm-6 mb-30">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">Website Pro</h3>
                 <p>
@@ -28,7 +28,7 @@ function Service() {
                 </div>
               </div>
             </div>
-            <div className="column column-4">
+            <div className="column column-4 column-md-6 column-sm-6">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">Website Pro</h3>
                 <p>
@@ -40,7 +40,7 @@ function Service() {
                 </div>
               </div>
             </div>
-            <div className="column column-4">
+            <div className="column column-4 column-md-6 column-sm-6">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">Website Pro</h3>
                 <p>
@@ -52,7 +52,7 @@ function Service() {
                 </div>
               </div>
             </div>
-            <div className="column column-4">
+            <div className="column column-4 column-md-6 column-sm-6">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">Website Pro</h3>
                 <p>
@@ -64,7 +64,7 @@ function Service() {
                 </div>
               </div>
             </div>
-            <div className="column column-4">
+            <div className="column column-4 column-md-6 column-sm-6">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">Website Pro</h3>
                 <p>
@@ -76,7 +76,7 @@ function Service() {
                 </div>
               </div>
             </div>
-            <div className="column column-4">
+            <div className="column column-4 column-md-6 column-sm-6">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">Website Pro</h3>
                 <p>

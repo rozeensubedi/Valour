@@ -72,7 +72,7 @@ export const WhyUsStyledWrapper = styled.div`
   }
   #why-choose-us .accordian-title {
     background-color: #f7f7f7 !important;
-    max-height: 58px !important;
+    max-height: 73px !important;
   }
   #why-choose-us .accordian-title > div {
     background-color: #f7f7f7 !important;

@@ -22,6 +22,7 @@ function WhyUs() {
             <ul className="accordian-list">
              {data.faqs.map((item, idx)=>{
               return <AccordianItem
+              key={idx}
               title={item.title}
               content={item.content}
               expanded={expanded}

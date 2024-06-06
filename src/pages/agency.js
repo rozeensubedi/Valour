@@ -9,6 +9,9 @@ import GlobalStyle from '../container/agency/agency.style'
 import Service from '../container/agency/service/service'
 import WhyUs from '../container/agency/why-us/why-us'
 import Banner from '../container/agency/banner/banner'
+import AgencyServices from '../container/agency/agency-services/agency-services'
+import Contact from '../container/agency/contact-us/contact'
+import Footer from '../container/agency/footer/footer'
 import Featured from '../container/agency/featured/featured'
 
 function Agency() {
@@ -24,6 +27,9 @@ function Agency() {
       <Service/>
       <Pricing/>
       <WhyUs/>
+      <AgencyServices/>
+      <Contact/>
+      <Footer/>
     </div>
   )
 }
