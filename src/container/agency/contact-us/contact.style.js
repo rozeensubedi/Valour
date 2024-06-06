@@ -85,6 +85,7 @@ export const ContactUsStylingWrapper = styled.div`
         border: 1px solid orange;
         padding:60px;
 max-height: 750px;
+margin-bottom: 50px;
     }
     .contact-us-infos h4{
         margin-bottom: 8px;
@@ -162,7 +163,9 @@ max-height: 750px;
         .contact-us-infos{
             flex: 0 0 95% !important;
             max-width: 95.66%;
-            margin: 0 15px;
+            margin: 0 15px  20px 15px;
+            min-height: 750px;
+            max-height: 1000px;
         }
     }
 `

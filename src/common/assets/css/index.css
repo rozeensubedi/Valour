@@ -46,7 +46,10 @@ h1 {
 h2{
   font-size: 40px;
 }
-
+a{
+  text-decoration: none;
+  color: #000;
+}
 hr {
   box-sizing: content-box;
   height: 0;
@@ -1059,3 +1062,9 @@ input[type="submit"]:hover {
   padding-bottom: 5rem;
 }
 
+.icon-text-wrapper{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+}
