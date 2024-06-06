@@ -9,6 +9,7 @@ import GlobalStyle from '../container/agency/agency.style'
 import Service from '../container/agency/service/service'
 import WhyUs from '../container/agency/why-us/why-us'
 import Banner from '../container/agency/banner/banner'
+import Featured from '../container/agency/featured/featured'
 
 function Agency() {
   return (
@@ -17,9 +18,10 @@ function Agency() {
       <Header/>
       <Banner/>
       <About/>
-      <Service/>
+      <Featured/>
       <Testimonial/>
       {/* <Clients/> */}
+      <Service/>
       <Pricing/>
       <WhyUs/>
     </div>

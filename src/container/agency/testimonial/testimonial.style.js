@@ -2,17 +2,17 @@ import styled from "styled-components"
 import bgImage from '../../../common/assets/images/bg-vid.jpg';
 
 export const TestimonialWrapper = styled.div`
-.block-section{
+  .block-section {
     background-image: url(${bgImage});
-    position:relative;
+    position: relative;
     padding-top: 100px !important;
     background-size: cover;
     background-repeat: no-repeat;
     width: 100%;
-    height:500px;
+    height: 500px;
     color: #fff;
-}
-.block-section::before{
+  }
+  .block-section::before {
     opacity: 0.5;
     background: #121319;
     content: "";
@@ -22,8 +22,11 @@ export const TestimonialWrapper = styled.div`
     top: 0;
     left: 0;
     z-index: 1;
-}
-.container{
+  }
+  #testimonial {
+     margin-bottom:20rem;
+  }
+  .container {
     max-width: 1200px;
     width: 100%;
     padding-right: 15px;
@@ -32,9 +35,9 @@ export const TestimonialWrapper = styled.div`
     margin-left: auto;
     height: 250px;
     z-index: -10;
-}
-.vid-area{
-    padding: 30px 15px ;
+  }
+  .vid-area {
+    padding: 30px 15px;
     background-color: #fff;
     text-align: center;
     z-index: 2;
@@ -46,11 +49,11 @@ export const TestimonialWrapper = styled.div`
     line-height: 1.5;
     font-weight: 400;
     display: flex;
-    align-items:center;
+    align-items: center;
     gap: 10px;
     flex-direction: row-reverse;
-}
-.vid-area:after{
+  }
+  .vid-area:after {
     content: "";
     position: absolute;
     top: -10px;
@@ -60,20 +63,20 @@ export const TestimonialWrapper = styled.div`
     background: #fff;
     opacity: 0.2;
     z-index: -1;
-}
-.vid-area .text{
+  }
+  .vid-area .text {
     color: #000;
     font-size: 12px;
     font-weight: 600;
     text-transform: uppercase;
     text-align: center;
-}
-.vid-area .vid-icon{
+  }
+  .vid-area .vid-icon {
     margin-top: 50px;
     text-align: center;
     line-height: 40px;
-}
-.testimonial-box{
+  }
+  .testimonial-box {
     position: absolute;
     width: 33%;
     padding: 80px 40px;
@@ -81,8 +84,8 @@ export const TestimonialWrapper = styled.div`
     z-index: 2;
     right: 80px;
     bottom: 30px;
-}
-.testimonial-box::before{
+  }
+  .testimonial-box::before {
     content: "";
     position: absolute;
     left: 0px;
@@ -91,39 +94,39 @@ export const TestimonialWrapper = styled.div`
     bottom: 0px;
     background: #111215;
     z-index: -1;
-}
-.testimonial-box .semi-title{
-    color: #FF6809;
+  }
+  .testimonial-box .semi-title {
+    color: #ff6809;
     font-size: 12px;
     font-weight: 300;
     text-transform: uppercase;
     letter-spacing: 4px;
     margin-bottom: 10px;
     line-height: 1.4;
-}
+  }
 
-.testimonial-box .testimonial-title{
-   font-size: 30px;
-   color: #fff;
-   margin-bottom: 40px;
-   line-height: 1.4;
-   font-weight: 500;
-}
-.testimonial-box .testimonial-content{
+  .testimonial-box .testimonial-title {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 40px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+  .testimonial-box .testimonial-content {
     font-size: 17px;
     margin-bottom: 30px;
     padding-bottom: 30px;
-    border-bottom: 1px solid rgba(0,0,0,0.5);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
     color: #dad6d6;
     font-weight: 300;
     line-height: 2;
     margin: 0;
-}
-.slick-dots {
+  }
+  .slick-dots {
     bottom: -25px;
     position: absolute;
-}
-.slick-dots li{
+  }
+  .slick-dots li {
     width: 7px !important;
     height: 7px;
     border-radius: 50% !important;
@@ -132,68 +135,74 @@ export const TestimonialWrapper = styled.div`
     margin: 0 5px;
     padding: 0;
     position: relative;
-
-}
-.slick-dots .slick-active{
+  }
+  .slick-dots .slick-active {
     background: red;
-}
+  }
 
-.testimonial-box::after{
+  .testimonial-box::after {
     content: "";
     position: absolute;
     left: -10px;
     top: -10px;
     right: -10px;
     bottom: -10px;
-    background: -webkit-gradient(linear, left top, right top, from(#FF6809), color-stop(50%, #FFC709), to(#FFE709));
-  background: -webkit-linear-gradient(left, #FF6809, #FFC709, #FFE709);
-  background: -o-linear-gradient(left, #FF6809, #FFC709, #FFE709);
-  background: linear-gradient(to right, #FF6809, #FFC709, #FFE709);
+    background: -webkit-gradient(
+      linear,
+      left top,
+      right top,
+      from(#ff6809),
+      color-stop(50%, #ffc709),
+      to(#ffe709)
+    );
+    background: -webkit-linear-gradient(left, #ff6809, #ffc709, #ffe709);
+    background: -o-linear-gradient(left, #ff6809, #ffc709, #ffe709);
+    background: linear-gradient(to right, #ff6809, #ffc709, #ffe709);
     z-index: -4;
-}
+  }
 
-@media(min-width: 1200px){
-   .container{
-    max-width: 1000px;
-   }
-}
-@media(min-width: 992px){
-    .container{
-        max-width: 960px;
+  @media (min-width: 1200px) {
+    .container {
+      max-width: 1000px;
     }
-}
-@media(min-width: 768px){
-    .container{
-        max-width: 720px;
+  }
+  @media (min-width: 992px) {
+    .container {
+      max-width: 960px;
     }
-}
-@media(min-width: 576px){
-    .container{
-        max-width: 540px;
+  }
+  @media (min-width: 768px) {
+    .container {
+      max-width: 720px;
     }
-}
-.info{
+  }
+  @media (min-width: 576px) {
+    .container {
+      max-width: 540px;
+    }
+  }
+  .info {
     display: flex;
-    gap: 20px;    
+    gap: 20px;
     align-items: center;
-}
-.info img{
+  }
+  .info img {
     height: 80px;
     width: 80px;
     border-radius: 100%;
     object-fit: cover;
-}
-.info-content h3{
+  }
+  .info-content h3 {
     font-size: 16px;
     margin-bottom: 5px;
     letter-spacing: 2px;
     text-transform: uppercase;
     line-height: 1.4;
     font-weight: 500;
-}
-.info-content p{
+  }
+  .info-content p {
     font-size: 13px;
     font-weight: 300;
     text-transform: uppercase;
-}
+  }
 `
