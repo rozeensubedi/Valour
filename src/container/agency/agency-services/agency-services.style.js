@@ -145,17 +145,21 @@ export const AgencyServiceStyleWrapper = styled.div`
     margin-bottom: 20px;
     position: absolute;
     bottom:-70px;
-    opacity: 0.1;
+    opacity: 0;
   }
 .social-links-selected{
   bottom: 0;
   opacity: 1;
 }
 
-  .social-links svg{
+  .social-links span{
     background-color: #ff6809 !important;
     padding: 15px;
     border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor:pointer;
   }
   .expandable-image-content-social-links {
     align-items: center;
@@ -163,6 +167,7 @@ export const AgencyServiceStyleWrapper = styled.div`
     width: 50px;
     position: relative;
     height: 200px;
+    transition: all 1s ease;
   }
   .expandable-image-social-link-btn{
     position: absolute;
@@ -170,6 +175,7 @@ export const AgencyServiceStyleWrapper = styled.div`
   }
   .social-links-active{
     bottom: 70px !important;
+    opacity: 1 !important;
   }
   
 `

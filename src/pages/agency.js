@@ -10,6 +10,7 @@ import Service from '../container/agency/service/service'
 import WhyUs from '../container/agency/why-us/why-us'
 import Banner from '../container/agency/banner/banner'
 import AgencyServices from '../container/agency/agency-services/agency-services'
+import Contact from '../container/agency/contact-us/contact'
 
 function Agency() {
   return (
@@ -24,6 +25,7 @@ function Agency() {
       <Pricing/>
       <WhyUs/>
       <AgencyServices/>
+      <Contact/>
     </div>
   )
 }
