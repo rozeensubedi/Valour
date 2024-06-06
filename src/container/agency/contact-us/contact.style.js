@@ -24,6 +24,22 @@ export const ContactUsStylingWrapper = styled.div`
     margin: 0 5px;
     flex-wrap: wrap;
 }
+.contact-us-header-circle{
+    animation: zoom-style 0.7s infinite linear alternate;
+}
+
+@keyframes zoom-style
+{
+0% {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+100% {
+    -webkit-transform: scale(1.5);
+    transform: scale(1.5);
+}
+}
 .header-text{
     margin-left: 20px;
     position: relative;
@@ -140,6 +156,7 @@ max-height: 750px;
         margin: 0 !important;
         color: #d01313;
     }
+    
 
     @media (max-width: 991px) {
         .contact-us-infos{

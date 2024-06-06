@@ -1,6 +1,6 @@
 import React from "react"
 import ContactUsImg from "../../../common/assets/images/contact-us-img.jpg"
-import { FaFacebookF, FaTwitter, FaLinkedinIn, FaLink } from "react-icons/fa"
+import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
 function ContactUsInfo() {
   return (

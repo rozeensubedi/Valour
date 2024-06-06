@@ -6,7 +6,6 @@ import { MdOutlineError } from "react-icons/md"
 function ContactUsForm() {
   const [error, ShowError] = useState(false)
 
-  const validateForm = () => {}
 
   return (
     <div className="contact-us-form column column-7 column-md-12 column-sm-12">
@@ -15,7 +14,7 @@ function ContactUsForm() {
         <FaCircle
           className="contact-us-header-circle"
           color="orange"
-          size={20}
+          size={15}
         />
 
         <span className="header-text">Get In touch</span>
@@ -28,17 +27,17 @@ function ContactUsForm() {
             {error && <span>Please fill out this field</span>}
           </div>
           <div className="column column-6 column-md-6 column-sm-6 form-group">
-            <input type="text" placeholder="last Name" />
+            <input type="text" placeholder="Last Name" />
             {error && <span>Please fill out this field</span>}
           </div>
         </div>
         <div className="column-row">
           <div className="column column-6 column-md-6 column-sm-6 form-group">
-            <input type="text" placeholder="First Name" />
+            <input type="text" placeholder="Your Number" />
             {error && <span>Please fill out this field</span>}
           </div>
           <div className="column column-6 column-md-6 column-sm-6 form-group">
-            <input type="text" placeholder="last Name" />
+            <input type="text" placeholder="Your Email" />
             {error && <span>Please fill out this field</span>}
           </div>
         </div>
