@@ -152,6 +152,7 @@ margin-bottom: 50px;
         background-color: #ffcccc;
     border: 1px solid #ff9999;
     color: #d01313;
+    margin-bottom: 30px;
     }
     .error-message-container p{
         margin: 0 !important;
