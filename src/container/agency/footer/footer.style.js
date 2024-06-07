@@ -38,5 +38,19 @@ margin-bottom: 25px;
 font-weight: 700;
 }
 .footer-area li > a{
-font-size: 15px;}
+font-size: 15px;
+}
+.social-links {
+display: flex;
+gap: 10px;
+justify-content: flex-start;
+}
+.social-links a{
+border: 1px solid #333;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 50%;
+padding: 8px;
+}
 `
