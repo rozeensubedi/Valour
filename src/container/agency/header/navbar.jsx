@@ -1,5 +1,6 @@
 import React from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
+import './navbar.css';
 
 function Navbar() {
   return (
@@ -49,44 +50,43 @@ function Navbar() {
       </div>
 
       <SwipeableTemporaryDrawer>
-        
-          <ul className="drawer-list">
-            <li>
-              <a className="nav-item" href="#">
-                Home
-              </a>
-            </li>
-            <li>
-              <a className="nav-item" href="#">
-                Movement
-              </a>
-            </li>
-            <li>
-              <a className="nav-item" href="#">
-                About
-              </a>
-            </li>
-            <li>
-              <a className="nav-item" href="#">
-                Projects
-              </a>
-            </li>
-            <li>
-              <a className="nav-item" href="#">
-                Volunteer
-              </a>
-            </li>
-            <li>
-              <a className="nav-item" href="#">
-                Testimonials
-              </a>
-            </li>
-            <li>
-              <a className="nav-item" href="#">
-                News
-              </a>
-            </li>
-          </ul>
+        <ul className="drawer-list">
+          <li>
+            <a className="nav-item" href="#">
+              Home
+            </a>
+          </li>
+          <li>
+            <a className="nav-item" href="#">
+              Movement
+            </a>
+          </li>
+          <li>
+            <a className="nav-item" href="#">
+              About
+            </a>
+          </li>
+          <li>
+            <a className="nav-item" href="#">
+              Projects
+            </a>
+          </li>
+          <li>
+            <a className="nav-item" href="#">
+              Volunteer
+            </a>
+          </li>
+          <li>
+            <a className="nav-item" href="#">
+              Testimonials
+            </a>
+          </li>
+          <li>
+            <a className="nav-item" href="#">
+              News
+            </a>
+          </li>
+        </ul>
       </SwipeableTemporaryDrawer>
     </nav>
   )
