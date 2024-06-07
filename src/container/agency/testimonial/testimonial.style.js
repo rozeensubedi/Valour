@@ -205,4 +205,48 @@ export const TestimonialWrapper = styled.div`
     font-weight: 300;
     text-transform: uppercase;
   }
+    .modal-video{
+    background-color: red;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,.5);
+    z-index: 1000000;
+    }
+    .modal-video-inner{
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    width: 100%;
+    padding: 0 10px;
+    }
+    .modal-video-wrapper{
+    width: 1139px;
+    box-sizing: border-box;
+    padding: 10px 60px;
+    align-items: center;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    padding-bottom: 56.25%:
+    background-color: #333;
+    position: relative;
+    }
+    .modal-video-wrapper > iframe{
+    height: 90%;
+    left: 30px;
+    position: absolute;
+    top: 0;
+    width: 90%;
+    }
+    .close-video{
+    position: absolute;
+    top: 20px;
+    right: 0;
+    background: none;
+    }
 `
