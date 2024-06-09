@@ -39,61 +39,54 @@ function ContactUsForm() {
   };
 
   return (
-    <div className="contact-us-form column column-7 column-md-12 column-sm-12">
-      <div className="contact-us-section-header">
-        <IoRemoveOutline size={60} />
+    <div className="column column-7 column-sm-12">
+      <div className="contact-section-header">
+        <IoRemoveOutline size={45} />
         <FaCircle
           className="contact-us-header-circle"
           color="orange"
-          size={15}
+          size={10}
         />
-
         <span className="header-text">Get In touch</span>
       </div>
-      <h1>Reach Out To Us</h1>
+      <h2 className="site-title site-title-big mb-40">Reach Out To Us</h2>
       <form onSubmit={submitForm} className="form-section">
         <div className="column-row">
-          <div className="column column-6 column-md-6 column-sm-6 form-group">
+          <div className="column column-6">
             <input type="text" placeholder="First Name" name="firstName" />
             {errors.firstName && <span>Please fill out this field</span>}
           </div>
-          <div className="column column-6 column-md-6 column-sm-6 form-group">
+          <div className="column column-6">
             <input type="text" placeholder="Last Name" name="secondName" />
             {errors.lastName && <span>Please fill out this field</span>}
           </div>
-        </div>
-        <div className="column-row">
-          <div className="column column-6 column-md-6 column-sm-6 form-group">
+          <div className="column column-6">
             <input type="text" placeholder="Your Number" name="phoneNumber" />
             {errors.phoneNumber && <span>Please fill out this field</span>}
           </div>
-          <div className="column column-6 column-md-6 column-sm-6 form-group">
+          <div className="column column-6">
             <input type="text" placeholder="Your Email" name="email" />
             {errors.email && <span>Please fill out this field</span>}
           </div>
-        </div>
-        <div className="column-row">
-          <div className="column column-12 column-md-12 column-sm-12 form-group">
+          <div className="column column-12">
             <input type="text" placeholder="Company Name" name="companyName" />
             {errors.companyName && <span>Please fill out this field</span>}
           </div>
-        </div>
-        <div className="column-row">
-          <div className="column column-12 column-md-12 column-sm-12 form-group">
+          <div className="column column-12">
             <textarea placeholder="Additional Message" name="message" />
             {errors.message && <span>Please fill out this field</span>}
           </div>
         </div>
-        <div className="form-group submit-btn">
-          <input
-            type="submit"
-            onClick={() => {
-            }}
-            value={"submit"}
-          />
+        <div className="submit-button">
+          <input type="submit" onClick={() => {}} value={"Submit"} />
         </div>
       </form>
-      {(errors.firstName || errors.lastName || errors.phoneNumber || errors.companyName || errors.email || errors.message) && (
+      {(errors.firstName ||
+        errors.lastName ||
+        errors.phoneNumber ||
+        errors.companyName ||
+        errors.email ||
+        errors.message) && (
         <div className="error-message-container">
           <MdOutlineError size={20} color="red" />
           <p>One or more fields have an error. Please check and try again.</p>

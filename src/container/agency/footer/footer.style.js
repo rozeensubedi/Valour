@@ -1,42 +1,32 @@
 import styled from "styled-components"
 
 export const FooterStylingWrapper = styled.div`
-background-color: #000;
-color: #fff;
-a{
-color: white;
-text-decoration: none;
-}
-ul{
-margin-bottom: 0;
-padding-left: 0;
-list-style-type: none;
-margin-left: 0 !important;
+  .site-footer-section {
+    padding: 15rem 0 10rem 0;
+    background-color: #000;
+    color: var(--site-alt-text-color);
+  }
+  .site-footer-section .site-title-medium {
+    word-spacing: 0.8rem;
+    margin-bottom: 2rem;
+  }
+  .site-footer-section p {
+    padding-right: 2rem;
+  }
+  .footer-list {
+    margin-bottom: 0;
+    padding-left: 0;
+    list-style-type: none;
+    margin-left: 0 !important;
+  }
+  .footer-list li {
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
 
-}
-ul li{
-color: #eee;
-margin-bottom: 13px;
-}
-ul li >a{
-color: #eee;
-display: inline-block;
-outline: 0 !important;
-
-}
-.footer-wrapper{
-width: 95%;
-margin: auto;
-padding: 100px 0 75px 0;
-}
-.footer-wrapper .footer-title{
-font-size: 33px;
-}   
-.footer-list-title{
-font-size : 22px !important;
-margin-bottom: 25px;
-font-weight: 700;
-}
-.footer-area li > a{
-font-size: 15px;}
+  .footer-list a {
+    color: var(--site-alt-text-color);
+    display: inline-block;
+    outline: 0 !important;
+  }
 `

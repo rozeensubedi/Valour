@@ -4,25 +4,35 @@ import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
 function ContactUsInfo() {
   return (
-    <div className="contact-us-infos column column-4 column-md-10 column-sm-11">
-      <h2>Say Hello!</h2>
-      <p className="paragraph">
-        Duis convallis convallis pretium nibh ipsumtellus id interdum velit
-        laoreet.
-      </p>
-      <img alt="contact-us-img" loading="lazy" src={ContactUsImg} />
-      <div className="enquries">
-        <h4>Enquries</h4>
-        <div className="links-wrapper">
-          <a href="#">info@example.com</a>
-          <a href="#">contact@example.com</a>
+    <div className="column column-5 column-sm-12">
+      <div className="contact-right-content">
+        <h3 className="site-title site-title-big">Say Hello!</h3>
+        <p>
+          Duis convallis convallis pretium nibh ipsumtellus id interdum velit
+          laoreet.
+        </p>
+        <img alt="contact-us-img" loading="lazy" src={ContactUsImg} />
+        <div className="contact-detail-info">
+          <h4 className="site-title site-title-medium">Enquries</h4>
+          <div className="contact-info-group">
+            <a href="#">info@example.com</a>
+            <a href="#">contact@example.com</a>
+          </div>
+          <div className="contact-social-links">
+            <div className="social-links">
+              <a href="#">
+                <FaFacebookF />
+              </a>
+              <a href="#">
+                <FaTwitter />
+              </a>
+              <a href="#">
+                <FaLinkedinIn />
+              </a>
+            </div>
+            <p>Working Hours: 8hrs</p>
+          </div>
         </div>
-      <div className="social-links">
-        <a href="#"><FaFacebookF/></a>
-        <a href="#"><FaTwitter/></a>
-        <a href="#"><FaLinkedinIn/></a>
-      </div>
-        <p>Working Hours: 8hrs</p>
       </div>
     </div>
   )

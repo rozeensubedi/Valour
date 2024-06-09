@@ -6,8 +6,8 @@ import { ContactUsStylingWrapper } from "./contact.style"
 function Contact() {
   return (
    <ContactUsStylingWrapper>
-     <div id="contact-us" className="contact-us-section">
-      <div className="contact-us-wrapper">
+     <div className="site-section site-contact-section">
+      <div className="wrapper">
         <div className="column-row">
             <ContactUsForm/>
             <ContactUsInfo/>

@@ -1,7 +1,7 @@
 import React, { useState } from "react"
 
 import { IoAddCircleOutline } from "react-icons/io5"
-import { IoMdRemoveCircleOutline } from "react-icons/io"
+import { PiShareNetworkFill } from "react-icons/pi"
 
 import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
@@ -26,57 +26,49 @@ function ExpandableImage({ image, isExpanded = false }) {
     }
   }
 
-  const addHoverElements = element => {
-    let childElement = element.querySelector(".social-links")
-    childElement.classList.add("social-links-active")
-  }
-  const removeHoverElements = element => {
-    let childElement = element.querySelector(".social-links")
-    childElement.classList.remove("social-links-active")
-  }
   return (
     <div
       onMouseEnter={e => {
         e.preventDefault()
         changeExpandSetting(e.currentTarget)
       }}
-      className={`column column-2 expandable-image ${
-        isExpanded && "expanded-image"
-      }`}
+      className={`expandable-image ${isExpanded && "expanded-image"}`}
       style={{ backgroundImage: `url(${image})` }}
     >
       <div
-        className={`expandable-image-content-wrapper  expandable-image-content ${
+        className={`team-content-detail  expandable-image-content ${
           isExpanded && "expanded-image"
         }`}
       >
-        <p className="expandable-image-content-text">
+        <p>
           Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim
           ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros
           in cursus turpis massa tincidunt dui.
         </p>
-        <div
-          onMouseEnter={e => {
-            addHoverElements(e.currentTarget)
-          }}
-          onMouseLeave={e => {
-            removeHoverElements(e.currentTarget)
-          }}
-          className="expandable-image-content-social-links"
-        >
-          <div className="social-links">
-            <span><FaFacebookF size={30} /></span>
-            <span><FaTwitter size={30} /></span>
-            <span><FaLinkedinIn size={30} /></span>
+        <div className="team-social-links">
+          <div className="social-links-icons twp-social-share">
+            <span className="twp-social-share-icon">
+              <FaFacebookF size={30} />
+            </span>
+            <span className="twp-social-share-icon">
+              <FaTwitter size={30} />
+            </span>
+            <span className="twp-social-share-icon">
+              <FaLinkedinIn size={30} />
+            </span>
           </div>
-          <div className="expandable-image-social-link-btn">
-           
-              <IoAddCircleOutline size={60} />
+          <div className="team-social-share">
+            <a className="team-social-share-icon">
+              <FaFacebookF size={30} />
+            </a>
+          </div>
+          <div className="expandable-social-link">
+            <PiShareNetworkFill size={40} />
           </div>
         </div>
       </div>
-      <div className="expandable-image-sidebar">
-        Name
+      <div className="team-person-name">
+        <h3 className="site-title site-title-medium">Mitchek Johnson</h3>
         <div></div>
       </div>
     </div>

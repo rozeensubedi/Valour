@@ -2,45 +2,6 @@
 import { createGlobalStyle } from "styled-components"
 
 const GlobalStyle = createGlobalStyle`
-  *, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  body {
-    font-family: Poppins;
-    color: #81868a;
-    font-size: 16px;
-    line-height: 34px;
-    letter-spacing: -.02em;
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    margin: 0 0 1rem 0;
-    font-weight: 600;
-  }
-
-  p {
-    margin: 0 0 1rem 0;
-  }
-
-  a {
-    color: #007bff;
-    text-decoration: none;
-    background-color: transparent;
-  }
-
-  ul, ol {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-  }
-
-  button {
-    cursor: pointer;
-  }
-  
   .container{
     width: 100%;
     padding-right: 15px;
