@@ -77,6 +77,23 @@ export const ContactUsStylingWrapper = styled.div`
     background-color: #ffcccc;
     border: 1px solid #ff9999;
     color: #d01313;
+    margin-bottom: 30px;
+    }
+    .error-message-container p{
+        margin: 0 !important;
+        color: #d01313;
+    }
+    
+
+    @media (max-width: 991px) {
+        .contact-us-infos{
+            flex: 0 0 95% !important;
+            max-width: 95.66%;
+            margin: 0 15px  20px 15px;
+            min-height: 750px;
+            max-height: 1000px;
+        }
+    }
   }
   .error-message-container p {
     margin: 0 !important;
