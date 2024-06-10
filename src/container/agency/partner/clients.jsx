@@ -1,8 +1,8 @@
 import React, { useEffect } from "react"
-import ClientOne from "../../../common/assets/images/01.png"
-import ClientTwo from "../../../common/assets/images/02.png"
-import ClientThree from "../../../common/assets/images/03.png"
-import ClientFour from "../../../common/assets/images/04.png"
+import ClientOne from "../../../common/assets/images/agency/clients/01.png"
+import ClientTwo from "../../../common/assets/images/agency/clients/02.png"
+import ClientThree from "../../../common/assets/images/agency/clients/03.png"
+import ClientFour from "../../../common/assets/images/agency/clients/04.png"
 
 import Splitting from "splitting"
 import "splitting/dist/splitting.css"

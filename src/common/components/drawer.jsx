@@ -1,47 +1,42 @@
-import * as React from "react"
-import Box from "@mui/material/Box"
-import SwipeableDrawer from "@mui/material/SwipeableDrawer"
-import { GiHamburgerMenu } from "react-icons/gi"
+import React, { useState, useCallback } from "react";
+import SwipeableDrawer from "@mui/material/SwipeableDrawer";
+import { GiHamburgerMenu } from "react-icons/gi";
 
-export default function SwipeableTemporaryDrawer(props) {
-  const [state, setState] = React.useState({
-    right: false,
-  })
+export default function SwipeableTemporaryDrawer({ children }) {
+  const [isDrawerOpen, setDrawerOpen] = useState(false);
 
-  const toggleDrawer = (anchor, open) => event => {
-    if (
-      event &&
-      event.type === "keydown" &&
-      (event.key === "Tab" || event.key === "Shift")
-    ) {
-      return
-    }
-
-    setState({ ...state, [anchor]: open })
-  }
+  const toggleDrawer = useCallback(
+    (open) => (event) => {
+      if (
+        event?.type === "keydown" &&
+        (event.key === "Tab" || event.key === "Shift")
+      ) {
+        return;
+      }
+      setDrawerOpen(open);
+    },
+    []
+  );
 
   return (
     <div>
-        <React.Fragment key={"right"}>
-          <span
-            onClick={toggleDrawer("right", !state["right"])}
-            className="hamburger-menu"
-          >
-            <GiHamburgerMenu size={30} />
-          </span>
-          <SwipeableDrawer
-            anchor={"right"}
-            open={state["right"]}
-            onClose={toggleDrawer("right", false)}
-            onOpen={toggleDrawer("right", true)}
-          >
-            <div className="drawer-wrapper">
-              <button onClick={toggleDrawer("right", false)}>X</button>
-
-              {props.children}
-            </div>
-          </SwipeableDrawer>
-        </React.Fragment>
+      <span
+        onClick={toggleDrawer(!isDrawerOpen)}
+        className="hamburger-menu"
+      >
+        <GiHamburgerMenu size={30} />
+      </span>
+      <SwipeableDrawer
+        anchor="right"
+        open={isDrawerOpen}
+        onClose={toggleDrawer(false)}
+        onOpen={toggleDrawer(true)}
+      >
+        <div className="drawer-wrapper">
+          <button onClick={toggleDrawer(false)}>X</button>
+          {children}
+        </div>
+      </SwipeableDrawer>
     </div>
-  )
+  );
 }

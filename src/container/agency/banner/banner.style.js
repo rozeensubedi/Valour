@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import IconsImage from "../../../common/assets/images/pattern.png"
+import IconsImage from "../../../common/assets/images/agency/pattern/pattern.png"
 
 export const BannerStyle = styled.div`
   width: 100%;

@@ -1,5 +1,5 @@
 import React, { useState } from "react"
-import WhyUsImg from "../../../common/assets/images/why-us-img.jpg"
+import FaqImage from "../../../common/assets/images/agency/faq/faq.jpg"
 import { FaqStyle } from "./faq.style.js"
 import AccordianItem from "./accordian-item"
 import data from "../../../common/data/Agency/index.json"
@@ -45,7 +45,7 @@ function Faq() {
             <div className="column column-6 column-sm-12">
               <div className="faq-right-content">
                 <div className="faq-section-image">
-                  <img src={WhyUsImg} alt="" />
+                  <img src={FaqImage} alt="" />
                 </div>
                 <span>Why Choose Us</span>
               </div>

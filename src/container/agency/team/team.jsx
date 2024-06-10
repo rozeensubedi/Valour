@@ -2,10 +2,10 @@ import React, { useState } from "react"
 import { TeamStyle } from "./team.style"
 
 import ExpandableImage from "./expandable-image"
-import ServiceOne from "../../../common/assets/images/Service-1.jpg"
-import ServiceTwo from "../../../common/assets/images/Service-2.jpg"
-import ServiceThree from "../../../common/assets/images/Service-3.jpg"
-import ServiceFour from "../../../common/assets/images/Service-4.jpg"
+import ServiceOne from "../../../common/assets/images/agency/expandable/Service-1.jpg"
+import ServiceTwo from "../../../common/assets/images/agency/expandable/Service-2.jpg"
+import ServiceThree from "../../../common/assets/images/agency/expandable/Service-3.jpg"
+import ServiceFour from "../../../common/assets/images/agency/expandable/Service-4.jpg"
 function Team() {
   return (
     <TeamStyle>

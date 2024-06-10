@@ -1,9 +1,9 @@
 import React from 'react'
 import { BannerStyle } from "./banner.style"
 import { Navigation, Pagination, A11y } from "swiper/modules"
-import SliderImage from "../../../common/assets/images/slider-image-one.jpg"
-import SliderImageTwo from "../../../common/assets/images/slider-image-two.jpg"
-import SliderImageThree from "../../../common/assets/images/slider-image-three.jpg"
+import SliderImage from "../../../common/assets/images/agency/slider/slider-image-one.jpg"
+import SliderImageTwo from "../../../common/assets/images/agency/slider/slider-image-two.jpg"
+import SliderImageThree from "../../../common/assets/images/agency/slider/slider-image-three.jpg"
 import { Swiper, SwiperSlide } from "swiper/react"
 
 // Import Swiper styles
