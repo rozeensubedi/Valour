@@ -1,11 +1,18 @@
-import React, { useState } from "react"
-
-import { IoAddCircleOutline } from "react-icons/io5"
-import { PiShareNetworkFill } from "react-icons/pi"
-
-import { FaFacebookF, FaTwitter, FaLinkedinIn, FaPinterestP, FaWhatsapp } from "react-icons/fa"
-
+import React, { useEffect } from "react"
+import {
+  FaFacebookF,
+  FaTwitter,
+  FaLinkedinIn,
+  FaPinterestP,
+  FaWhatsapp,
+} from "react-icons/fa"
 function ExpandableImage({ image, isExpanded = false }) {
+  useEffect(() => {
+    if (isExpanded == true) {
+
+    }
+  }, [])
+
   const changeExpandSetting = div => {
     const preSelected = document.querySelector(".expanded-image")
     if (preSelected) {
@@ -25,7 +32,6 @@ function ExpandableImage({ image, isExpanded = false }) {
       }
     }
   }
-
   return (
     <div
       onMouseEnter={e => {
@@ -37,7 +43,7 @@ function ExpandableImage({ image, isExpanded = false }) {
     >
       <div
         className={`team-content-detail  expandable-image-content ${
-          isExpanded && "expanded-image"
+          isExpanded && "expanded-image-content"
         }`}
       >
         <p>
@@ -82,5 +88,4 @@ function ExpandableImage({ image, isExpanded = false }) {
     </div>
   )
 }
-
 export default ExpandableImage

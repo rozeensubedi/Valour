@@ -5,7 +5,7 @@ import ShareIcons from "../../../common/assets/images/agency/icon/share.png"
 export const TeamStyle = styled.div`
   .site-section.site-team-section {
     padding: 10rem 0;
-    background-color: #f6f6f6;
+    background-color: #F6F6F6;
   }
   .site-team-section .column-row:last-child {
     flex-wrap: nowrap;
@@ -54,7 +54,7 @@ export const TeamStyle = styled.div`
     bottom: 10rem;
     left: -14.2rem;
     padding: 0 4rem 1rem 4rem;
-    background-color: #f6f6f6;
+    background-color: #F6F6F6;
     transform: rotate(-90deg);
     z-index: 2;
   }
@@ -232,6 +232,32 @@ export const TeamStyle = styled.div`
     -ms-transform: translate(210px);
     -o-transform: translate(210px);
     transform: translate(210px);
+<<<<<<< HEAD
+  }
+  .team-social-share:hover .team-social-share-icon:nth-child(5) {
+    -webkit-transition-delay: 0.4s;
+    transition-delay: 0.4s;
+    -webkit-transform: translate(260px);
+    -moz-transform: translate(260px);
+    -ms-transform: translate(260px);
+    -o-transform: translate(260px);
+    transform: translate(260px);
+  }
+  .team-social-share .team-share-icon-facebook span {
+    background-color: #4267B2;
+  }
+  .team-social-share .team-share-icon-twitter span {
+    background-color: #1DA1F2;
+  }
+  .team-social-share .team-share-icon-linkedin span {
+    background-color: #0E76A8;
+  }
+  .team-social-share .team-share-icon-pinterest span {
+    background-color: #E60023;
+  }
+  .team-social-share .team-share-icon-reddit span {
+    background-color: #FF4500;
+=======
   }
   .team-social-share:hover .team-social-share-icon:nth-child(5) {
     -webkit-transition-delay: 0.4s;
@@ -262,5 +288,12 @@ export const TeamStyle = styled.div`
   }
   .team-social-share .team-share-icon-whatsapp span {
     background-color: #25d366;
+>>>>>>> eb9e27fa221aeeafe387fcb5480a8874fef05ace
+  }
+  .team-social-share .team-share-icon-telegram span {
+    background-color: #0088CC;
+  }
+  .team-social-share .team-share-icon-whatsapp span {
+    background-color: #25D366;
   }
 `
