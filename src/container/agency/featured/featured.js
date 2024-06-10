@@ -1,7 +1,7 @@
 import React from "react"
 import { FeaturedStyle } from "./featured.style"
-import featuredImage from "../../../common/assets/images/icons.png"
-import featuredImageTwo from "../../../common/assets/images/featured.jpg"
+import featuredImage from "../../../common/assets/images/agency/icon/icons.png"
+import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.jpg"
 
 function Featured() {
   return (

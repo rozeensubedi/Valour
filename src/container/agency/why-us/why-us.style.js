@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import Pattern from "../../../common/assets/images/pattern-1.png"
+import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.png"
 
 export const WhyUsStyledWrapper = styled.div`
   #why-choose-us {

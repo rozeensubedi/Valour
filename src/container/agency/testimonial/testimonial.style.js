@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import bgImage from '../../../common/assets/images/bg-vid.jpg';
+import bgImage from '../../../common/assets/images/agency/testimonial/bg-vid.jpg';
 
 export const TestimonialWrapper = styled.div`
   .block-section {

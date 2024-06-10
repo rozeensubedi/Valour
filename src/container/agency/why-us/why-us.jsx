@@ -1,5 +1,5 @@
 import React, { useState } from "react"
-import WhyUsImg from "../../../common/assets/images/why-us-img.jpg"
+import WhyUsImg from "../../../common/assets/images/agency/why-us/why-us-img.jpg"
 import { WhyUsStyledWrapper } from "./why-us.style"
 import AccordianItem from './accordian-item';
 import data from '../../../common/data/Agency/index.json';

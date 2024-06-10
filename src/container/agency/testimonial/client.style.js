@@ -1,5 +1,4 @@
 import styled from "styled-components"
-import bgImage from '../../../common/assets/images/bg-vid.jpg';
 
 export const ClientWrapper = styled.div`
 #our-clients span{

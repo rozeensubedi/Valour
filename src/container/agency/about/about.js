@@ -1,5 +1,5 @@
 import React from 'react'
-import aboutImage from "../../../common/assets/images/image.png"
+import aboutImage from "../../../common/assets/images/agency/about-us/image.png"
 import { AboutStyle } from "./about.style"
 
 function About() {
@@ -18,11 +18,11 @@ function About() {
                 well-crafted sites. We want to inspire and support you in the
                 process of creating your own unique website projects.
               </p>
-              <button>Read Our Story</button>
+              <button type='button'>Read Our Story</button>
             </div>
 
             <div className="column column-6 column-sm-12">
-              <img src={aboutImage}></img>
+              <img src={aboutImage} alt='about-us-img' loading='lazy'></img>
             </div>
           </div>
         </div>
