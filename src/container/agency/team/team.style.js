@@ -1,4 +1,6 @@
 import styled from "styled-components"
+import ShareIcons from "../../../common/assets/images/agency/icon/share.png"
+
 
 export const TeamStyle = styled.div`
   .site-section.site-team-section {
@@ -56,7 +58,7 @@ export const TeamStyle = styled.div`
     transform: rotate(-90deg);
     z-index: 2;
   }
-  .expandable-image::before {
+  .expandable-image:before {
     content: "";
     position: absolute;
     top: 0;
@@ -104,6 +106,10 @@ export const TeamStyle = styled.div`
     display: flex;
     align-items: center;
     justify-content: center;
+    background-image: url(${ShareIcons});
+    background-size: 2.4rem 2.4rem;
+    background-repeat: no-repeat;
+    background-position: center;
     padding: 1rem;
     content: "";
     -webkit-transition: all 0.3s linear;

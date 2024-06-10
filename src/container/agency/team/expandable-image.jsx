@@ -73,9 +73,6 @@ function ExpandableImage({ image, isExpanded = false }) {
               </span>
             </a>
           </div>
-          {/* <div className="expandable-social-link">
-            <PiShareNetworkFill size={40} />
-          </div> */}
         </div>
       </div>
       <div className="team-person-name">
