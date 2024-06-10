@@ -3,7 +3,7 @@ import React, { useState } from "react"
 import { IoAddCircleOutline } from "react-icons/io5"
 import { PiShareNetworkFill } from "react-icons/pi"
 
-import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
+import { FaFacebookF, FaTwitter, FaLinkedinIn, FaPinterestP, FaWhatsapp } from "react-icons/fa"
 
 function ExpandableImage({ image, isExpanded = false }) {
   const changeExpandSetting = div => {
@@ -46,25 +46,36 @@ function ExpandableImage({ image, isExpanded = false }) {
           in cursus turpis massa tincidunt dui.
         </p>
         <div className="team-social-links">
-          <div className="social-links-icons twp-social-share">
-            <span className="twp-social-share-icon">
-              <FaFacebookF size={30} />
-            </span>
-            <span className="twp-social-share-icon">
-              <FaTwitter size={30} />
-            </span>
-            <span className="twp-social-share-icon">
-              <FaLinkedinIn size={30} />
-            </span>
-          </div>
           <div className="team-social-share">
-            <a className="team-social-share-icon">
-              <FaFacebookF size={30} />
+            <a className="team-social-share-icon team-share-icon-facebook">
+              <span>
+                <FaFacebookF size={30} />
+              </span>
+            </a>
+            <a className="team-social-share-icon team-share-icon-twitter">
+              <span>
+                <FaTwitter size={30} />
+              </span>
+            </a>
+            <a className="team-social-share-icon team-share-icon-pinterest">
+              <span>
+                <FaPinterestP size={30} />
+              </span>
+            </a>
+            <a className="team-social-share-icon team-share-icon-whatsapp span">
+              <span>
+                <FaWhatsapp size={30} />
+              </span>
+            </a>
+            <a className="team-social-share-icon team-share-icon-linkedin">
+              <span>
+                <FaLinkedinIn size={30} />
+              </span>
             </a>
           </div>
-          <div className="expandable-social-link">
+          {/* <div className="expandable-social-link">
             <PiShareNetworkFill size={40} />
-          </div>
+          </div> */}
         </div>
       </div>
       <div className="team-person-name">
