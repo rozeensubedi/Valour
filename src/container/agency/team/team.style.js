@@ -225,6 +225,7 @@ export const TeamStyle = styled.div`
     -ms-transform: translate(210px);
     -o-transform: translate(210px);
     transform: translate(210px);
+<<<<<<< HEAD
   }
   .team-social-share:hover .team-social-share-icon:nth-child(5) {
     -webkit-transition-delay: 0.4s;
@@ -249,6 +250,38 @@ export const TeamStyle = styled.div`
   }
   .team-social-share .team-share-icon-reddit span {
     background-color: #FF4500;
+=======
+  }
+  .team-social-share:hover .team-social-share-icon:nth-child(5) {
+    -webkit-transition-delay: 0.4s;
+    transition-delay: 0.4s;
+    -webkit-transform: translate(260px);
+    -moz-transform: translate(260px);
+    -ms-transform: translate(260px);
+    -o-transform: translate(260px);
+    transform: translate(260px);
+  }
+  .team-social-share .team-share-icon-facebook span {
+    background-color: #4267b2;
+  }
+  .team-social-share .team-share-icon-twitter span {
+    background-color: #1da1f2;
+  }
+  .team-social-share .team-share-icon-linkedin span {
+    background-color: #0e76a8;
+  }
+  .team-social-share .team-share-icon-pinterest span {
+    background-color: #e60023;
+  }
+  .team-social-share .team-share-icon-reddit span {
+    background-color: #ff4500;
+  }
+  .team-social-share .team-share-icon-telegram span {
+    background-color: #0088cc;
+  }
+  .team-social-share .team-share-icon-whatsapp span {
+    background-color: #25d366;
+>>>>>>> eb9e27fa221aeeafe387fcb5480a8874fef05ace
   }
   .team-social-share .team-share-icon-telegram span {
     background-color: #0088CC;
