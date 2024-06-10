@@ -1,8 +1,8 @@
-import React from 'react'
+import React, { memo } from 'react'
 import aboutImage from "../../../common/assets/images/agency/about-us/image.png"
 import { AboutStyle } from "./about.style"
 
-function About() {
+const About = memo(() => {
   return (
     <div className="site-section site-about-section">
       <AboutStyle>
@@ -29,6 +29,6 @@ function About() {
       </AboutStyle>
     </div>
   )
-}
+})
 
 export default About

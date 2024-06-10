@@ -3,19 +3,9 @@ import ClientOne from "../../../common/assets/images/agency/clients/01.png"
 import ClientTwo from "../../../common/assets/images/agency/clients/02.png"
 import ClientThree from "../../../common/assets/images/agency/clients/03.png"
 import ClientFour from "../../../common/assets/images/agency/clients/04.png"
-
-import Splitting from "splitting"
-import "splitting/dist/splitting.css"
-import "splitting/dist/splitting-cells.css"
 import { ClientWrapper } from "./client.style"
 
 function Clients() {
-  useEffect(() => {
-    setTimeout(() => {
-      Splitting()
-    }, 3000)
-  }, [])
-
   return (
     <ClientWrapper>
       <div id="our-clients" className="site-section">

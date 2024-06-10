@@ -83,7 +83,7 @@ function Featured() {
                   <span>Satisfied Clients</span>
                 </div>
                 <div className="featured-button">
-                <button>View All Service</button>
+                  <button>View All Service</button>
                 </div>
               </div>
             </div>

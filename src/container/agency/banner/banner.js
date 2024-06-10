@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { memo } from 'react'
 import { BannerStyle } from "./banner.style"
 import { Navigation, Pagination, A11y } from "swiper/modules"
 import SliderImage from "../../../common/assets/images/agency/slider/slider-image-one.jpg"
@@ -11,7 +11,7 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 
-function Banner() {
+const Banner = memo(() => {
   return (
     <BannerStyle>
       <div className="site-section site-banner-section">
@@ -121,6 +121,6 @@ function Banner() {
       </div>
     </BannerStyle>
   )
-}
+})
 
 export default Banner

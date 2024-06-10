@@ -51,6 +51,7 @@ function BlockSelection() {
                   allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                   tabIndex="-1"
+                  loading="lazy"
                 ></iframe>{" "}
               </div>
             </div>
@@ -65,7 +66,7 @@ function BlockSelection() {
                 <div key={item.id} className="item">
                   <p className="testimonial-content">{item.content}</p>
                   <div className="info">
-                    <img src={item.img} alt="user-image" />
+                    <img src={item.img} alt="user-image" loading="lazy"/>
                     <div className="info-content">
                       <h3>{item.name}</h3>
                       <p>{item.designation}</p>

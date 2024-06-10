@@ -1,4 +1,4 @@
-import React from "react"
+import React, { memo } from "react"
 import ContactUsImg from "../../../common/assets/images/agency/contact-us/contact-us-img.jpg"
 import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
@@ -38,4 +38,4 @@ function ContactUsInfo() {
   )
 }
 
-export default ContactUsInfo
+export default memo(ContactUsInfo)

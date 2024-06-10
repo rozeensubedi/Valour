@@ -1,18 +1,19 @@
-import React from 'react'
-import Header from '../container/agency/header/header'
-import About from '../container/agency/about/about'
-import Testimonial from '../container/agency/testimonial/testimonial'
-import Clients from '../container/agency/partner/clients'
-import { PricingStyleWrapper } from '../container/agency/pricing/pricing.style'
-import Pricing from '../container/agency/pricing/pricing'
-import GlobalStyle from '../container/agency/agency.style'
-import Service from '../container/agency/service/service'
-import Faq from '../container/agency/faq/faq'
-import Banner from '../container/agency/banner/banner'
-import Team from '../container/agency/team/team'
-import Contact from '../container/agency/contact-us/contact'
-import Footer from '../container/agency/footer/footer'
-import Featured from '../container/agency/featured/featured'
+import React, { lazy, Suspense } from 'react';
+import Header from '../container/agency/header/header';
+import GlobalStyle from '../container/agency/agency.style';
+import Banner from '../container/agency/banner/banner';
+
+// Lazy-loaded components
+const About = lazy(() => import('../container/agency/about/about'));
+const Featured = lazy(() => import('../container/agency/featured/featured'));
+const Clients = lazy(() => import('../container/agency/partner/clients'));
+const Testimonial = lazy(() => import('../container/agency/testimonial/testimonial'));
+const Service = lazy(() => import('../container/agency/service/service'));
+const Pricing = lazy(() => import('../container/agency/pricing/pricing'));
+const Faq = lazy(() => import('../container/agency/faq/faq'));
+const Team = lazy(() => import('../container/agency/team/team'));
+const Contact = lazy(() => import('../container/agency/contact-us/contact'));
+const Footer = lazy(() => import('../container/agency/footer/footer'));
 
 function Agency() {
   return (
@@ -20,18 +21,20 @@ function Agency() {
       <GlobalStyle/>
       <Header/>
       <Banner/>
-      <About/>
-      <Featured/>
-      <Clients/>
-      <Testimonial/>
-      <Service/>
-      <Pricing/>
-      <Faq/>
-      <Team/>
-      <Contact/>
-      <Footer/>
+      <Suspense fallback={<></>}>
+        <About/>
+        <Featured/>
+        <Clients/>
+        <Testimonial/>
+        <Service/>
+        <Pricing/>
+        <Faq/>
+        <Team/>
+        <Contact/>
+        <Footer/>
+      </Suspense>
     </div>
-  )
+  );
 }
 
-export default Agency
+export default Agency;

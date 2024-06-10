@@ -1,4 +1,4 @@
-import React from "react"
+import React, { memo } from "react"
 
 function ListItem({ listClass, link, text, linkClass }) {
   return (
@@ -10,4 +10,4 @@ function ListItem({ listClass, link, text, linkClass }) {
   )
 }
 
-export default ListItem
+export default memo(ListItem)
