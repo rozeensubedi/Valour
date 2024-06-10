@@ -3,22 +3,13 @@ import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
 function FooterInfo() {
   return (
-    <div className="footer-content-and-social column column-3 column-md-6 column-sm-12">
-      <h1 className="footer-title">Doji</h1>
+    <div className="column column-3 column-sm-6 column-xs-12 mb-30">
+      <h1 className="site-title site-title-big">Doji</h1>
       <p>
-        Lorem ipsum dolor sit amet consectetur. Sed amet eget gravida nec totor.
+        Lorem ipsum dolor sit amet consectetur. Sed amet eget gravida nec totor
+        sit amet consectetur. Sed amet eget gravida nec totor.
       </p>
-      <div className="social-links">
-        <a href="https://www.facebook.com">
-          <FaFacebookF />
-        </a>
-        <a href="https://www.twitter.com">
-          <FaTwitter />
-        </a>
-        <a href="https://www.linkedin.com">
-          <FaLinkedinIn />
-        </a>
-      </div>
+      <div className="social-links">Social Links</div>
     </div>
   )
 }
