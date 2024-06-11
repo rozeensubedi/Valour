@@ -11,7 +11,7 @@ function ContactUsInfo() {
           Duis convallis convallis pretium nibh ipsumtellus id interdum velit
           laoreet.
         </p>
-        <img alt="contact-us-img" loading="lazy" src={ContactUsImg} />
+        <img alt="contact-us-img" src={ContactUsImg} />
         <div className="contact-detail-info">
           <h4 className="site-title site-title-medium">Enquries</h4>
           <div className="contact-info-group">
