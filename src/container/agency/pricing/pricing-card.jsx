@@ -1,4 +1,4 @@
-import React from "react"
+import React, { memo } from "react"
 
 function PricingCard({price, pricingType, features}) {
   return (
@@ -38,4 +38,4 @@ function PricingCard({price, pricingType, features}) {
   )
 }
 
-export default PricingCard
+export default memo(PricingCard)

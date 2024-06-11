@@ -1,4 +1,4 @@
-import React from "react"
+import React, { memo } from "react"
 import { styled } from "@mui/material/styles"
 import ArrowForwardIosSharpIcon from "@mui/icons-material/ArrowForwardIosSharp"
 import MuiAccordion from "@mui/material/Accordion"
@@ -73,4 +73,4 @@ function AccordianItem({expanded, handleChange, panel, title, content}) {
   )
 }
 
-export default AccordianItem
+export default memo(AccordianItem)

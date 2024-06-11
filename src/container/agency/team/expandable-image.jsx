@@ -1,4 +1,4 @@
-import React, { useEffect } from "react"
+import React, { useEffect, memo } from "react"
 import {
   FaFacebookF,
   FaTwitter,
@@ -88,4 +88,4 @@ function ExpandableImage({ image, isExpanded = false }) {
     </div>
   )
 }
-export default ExpandableImage
+export default memo(ExpandableImage)
