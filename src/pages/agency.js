@@ -38,7 +38,10 @@ function Agency() {
         <Faq faqs={data.faqs}/>
         <Team/>
         <Contact/>
-        <Footer/>
+        <Footer
+        quickLinks={data.navbar[1].navItems}
+        importantLinks={data.importantLinks}
+        />
       </Suspense>
     </div>
   );

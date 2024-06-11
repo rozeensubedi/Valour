@@ -188,4 +188,10 @@ export const data = {
         "Sed rhoncus facilisis purus, at accumsan purus sagittis vitae. Nullam acelit at eros imperdiet. Pellentesque sit.",
     },
   ],
+  importantLinks:[
+    {text: 'Privacy Policy', link: '#'},
+    {text: 'Pricing', link: '#'},
+    {text: 'Terms & Conditions', link: '#'},
+    {text: 'Services', link: '#'},
+  ],
 }
