@@ -9,7 +9,7 @@ function About() {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-20">
-              <span>What is our story</span>
+              <span className='sub-title'>What is our story</span>
               <h2 className="site-title site-title-large mb-20">Meet Dash & Andri</h2>
               <p className='mb-20'>
                 Our core members created this place for Designers, Developers,

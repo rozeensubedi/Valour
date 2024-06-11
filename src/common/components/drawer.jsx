@@ -19,7 +19,7 @@ export default function SwipeableTemporaryDrawer({ children }) {
   );
 
   return (
-    <div>
+    <div className="site-offcanvas">
       <span
         onClick={toggleDrawer(!isDrawerOpen)}
         className="hamburger-menu"
@@ -33,7 +33,7 @@ export default function SwipeableTemporaryDrawer({ children }) {
         onOpen={toggleDrawer(true)}
       >
         <div className="drawer-wrapper">
-          <button onClick={toggleDrawer(false)}>X</button>
+          <button onClick={toggleDrawer(false)}>x</button>
           {children}
         </div>
       </SwipeableDrawer>

@@ -7,7 +7,7 @@ import { GrGooglePlus } from "react-icons/gr"
 
 function TopHeader() {
   return (
-    <div className="top-header-area">
+    <div className="header-area top-header-area">
       <div className="top-header-area-section-one">
         <div className="call-for-help">
           <IoMdCall size={25} color="#dd131a" />

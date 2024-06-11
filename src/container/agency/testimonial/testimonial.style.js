@@ -1,42 +1,30 @@
 import styled from "styled-components"
-import bgImage from '../../../common/assets/images/agency/testimonial/bg-vid.jpg';
+import bgImage from "../../../common/assets/images/agency/testimonial/bg-vid.jpg"
 
 export const TestimonialWrapper = styled.div`
-  .block-section {
-    background-image: url(${bgImage});
-    position: relative;
-    padding-top: 100px !important;
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100%;
-    height: 500px;
-    color: #fff;
-  }
-  .block-section::before {
-    opacity: 0.5;
-    background: #121319;
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    z-index: 1;
-  }
-  #testimonial {
+  .site-testimonial-section {
      margin-bottom:20rem;
   }
-  .container {
-    max-width: 1200px;
+  .block-section-image {
+    position: relative;
     width: 100%;
-    padding-right: 15px;
-    padding-left: 15px;
-    margin-right: auto;
-    margin-left: auto;
-    height: 250px;
-    z-index: -10;
+    height: 60rem;
+    background-image: url(${bgImage});
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: var(--site-alt-text-color);
   }
-  .vid-area {
+  .block-section-image:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(18 19 25 / 48%);
+    z-index: 1;
+  }
+  .video-content-area {
     padding: 30px 15px;
     background-color: #fff;
     text-align: center;
@@ -53,25 +41,25 @@ export const TestimonialWrapper = styled.div`
     gap: 10px;
     flex-direction: row-reverse;
   }
-  .vid-area:after {
+  .video-content-area:after {
     content: "";
     position: absolute;
-    top: -10px;
-    left: -10px;
-    right: -10px;
-    bottom: -10px;
-    background: #fff;
+    top: -1rem;
+    left: -1rem;
+    right: -1rem;
+    bottom: -1rem;
+    background: var(--site-bg-color);
     opacity: 0.2;
     z-index: -1;
   }
-  .vid-area .text {
-    color: #000;
-    font-size: 12px;
-    font-weight: 600;
+  .video-content-area .video-area-text {
+    color: var(--site-text-color);
+    font-size: var(--site-font-size-normal);
+    font-weight: 700;
     text-transform: uppercase;
     text-align: center;
   }
-  .vid-area .vid-icon {
+  .video-content-area .vid-icon {
     margin-top: 50px;
     text-align: center;
     line-height: 40px;
