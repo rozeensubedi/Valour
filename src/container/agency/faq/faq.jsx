@@ -10,7 +10,6 @@ function Faq() {
   const handleChange = panel => {
     setExpanded(panel)
   }
-  console.log(data)
   return (
     <FaqStyle>
       <section className="site-section site-faq-section">
