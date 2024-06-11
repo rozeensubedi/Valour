@@ -19,7 +19,7 @@ function BlockSelection() {
     <div className="block-section-image">
       <div className="wrapper">
         <div className="column-row">
-          <div className="column column-12">
+          <div className="column column-5">
             <div className="video-content-area">
               <span className="video-area-text">Watch Video</span>
               <FaRegCirclePlay
@@ -58,17 +58,21 @@ function BlockSelection() {
                 </div>
               </div>
             )}
-            <div className="testimonial-box">
-              <span className="semi-title">Our clients</span>
-              <h2 className="testimonial-title">What Client's Say?</h2>
+          </div>
+          <div className="column column-7 column-sm-12">
+            <div className="testimonial-content-area">
+              <span className="sub-title">Our clients</span>
+              <h2 className="site-title site-title-mebium mb-30">
+                What Client's Say?
+              </h2>
               <Slider {...settings}>
                 {data.testimonial.map(item => {
                   return (
                     <div key={item.id} className="item">
                       <p className="testimonial-content">{item.content}</p>
-                      <div className="info">
+                      <div className="client-info">
                         <img src={item.img} alt="user-image" />
-                        <div className="info-content">
+                        <div className="client-info-content">
                           <h3>{item.name}</h3>
                           <p>{item.designation}</p>
                         </div>

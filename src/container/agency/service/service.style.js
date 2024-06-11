@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 export const ServiceStyle = styled.div`
-  width: 100%;
   .service-section-detail {
     padding: 7rem 6rem;
     background-color: #fff;

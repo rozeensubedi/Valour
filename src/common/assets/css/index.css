@@ -1,5 +1,6 @@
 :root {
   --site-bg-color: #fff;
+  --site-seconadary-bg-color: #000;
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
@@ -968,6 +969,26 @@ input[type="submit"]:hover {
     flex: 0 0 25%;
     max-width: 25%;
   }
+  .mb-sm-50 {
+    margin-bottom: 50px;
+  }
+  .mb-sm-40 {
+    margin-bottom: 40px;
+  }
+  .mb-sm-30 {
+    margin-bottom: 30px;
+  }
+  .mb-sm-20 {
+    margin-bottom: 20px;
+  }
+
+  .mb-sm-15 {
+    margin-bottom: 15px;
+  }
+
+  .mb-sm-10 {
+    margin-bottom: 10px;
+  }
 }
 
 @media (max-width: 767px) {
@@ -999,6 +1020,26 @@ input[type="submit"]:hover {
     display: none;
     visibility: hidden;
     opacity: 0;
+  }
+  .mb-xs-50 {
+    margin-bottom: 50px;
+  }
+  .mb-xs-40 {
+    margin-bottom: 40px;
+  }
+  .mb-xs-30 {
+    margin-bottom: 30px;
+  }
+  .mb-xs-20 {
+    margin-bottom: 20px;
+  }
+
+  .mb-xs-15 {
+    margin-bottom: 15px;
+  }
+
+  .mb-xs-10 {
+    margin-bottom: 10px;
   }
 }
 

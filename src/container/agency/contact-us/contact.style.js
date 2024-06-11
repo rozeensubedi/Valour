@@ -50,9 +50,9 @@ export const ContactUsStylingWrapper = styled.div`
     gap: 4rem;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 1rem
+    margin-bottom: 1rem;
   }
-  .contact-social-links p{
+  .contact-social-links p {
     margin: 0;
   }
   .contact-detail-info .social-links {
@@ -78,33 +78,40 @@ export const ContactUsStylingWrapper = styled.div`
     border: 1px solid #ff9999;
     color: #d01313;
     margin-bottom: 30px;
-    }
-    .error-message-container p{
-        margin: 0 !important;
-        color: #d01313;
-    }
-    
-
-    @media (max-width: 991px) {
-        .contact-us-infos{
-            flex: 0 0 95% !important;
-            max-width: 95.66%;
-            margin: 0 15px  20px 15px;
-            min-height: 750px;
-            max-height: 1000px;
-        }
-    }
   }
   .error-message-container p {
     margin: 0 !important;
     color: #d01313;
+  }
+  .error-message-container p {
+    margin: 0 !important;
+    color: #d01313;
+  }
+  @media only screen and (max-width: 991px) {
+    .site-contact-section .column.column-5{
+      padding-left: 1.5rem;
+      margin-top: 4rem
+    }
+    .site-contact-section .column.column-7{
+      padding-right: 1.5rem;
+    }
+  }
+  @media only screen and (min-width: 992px) and (max-width: 1300px ) {
+    .site-contact-section .column.column-5{
+      padding-left: 2rem;
+    }
+    .site-contact-section .column.column-7{
+      padding-right: 2rem;
+    }
+    .site-contact-section .contact-right-content{
+      padding: 4rem;
+    }
   }
   @keyframes zoom-style {
     0% {
       -webkit-transform: scale(1.1);
       transform: scale(1.1);
     }
-
     100% {
       -webkit-transform: scale(1.5);
       transform: scale(1.5);

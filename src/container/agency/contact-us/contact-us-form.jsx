@@ -52,19 +52,19 @@ function ContactUsForm() {
       <h2 className="site-title site-title-big mb-40">Reach Out To Us</h2>
       <form onSubmit={submitForm} className="form-section">
         <div className="column-row">
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <input type="text" placeholder="First Name" name="firstName" />
             {errors.firstName && <span>Please fill out this field</span>}
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <input type="text" placeholder="Last Name" name="secondName" />
             {errors.lastName && <span>Please fill out this field</span>}
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <input type="text" placeholder="Your Number" name="phoneNumber" />
             {errors.phoneNumber && <span>Please fill out this field</span>}
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <input type="text" placeholder="Your Email" name="email" />
             {errors.email && <span>Please fill out this field</span>}
           </div>

@@ -3,12 +3,12 @@ import bgImage from "../../../common/assets/images/agency/testimonial/bg-vid.jpg
 
 export const TestimonialWrapper = styled.div`
   .site-testimonial-section {
-     margin-bottom:20rem;
+     margin-bottom: 15rem;
   }
   .block-section-image {
     position: relative;
     width: 100%;
-    height: 60rem;
+    height: 55rem;
     background-image: url(${bgImage});
     background-size: cover;
     background-repeat: no-repeat;
@@ -25,21 +25,19 @@ export const TestimonialWrapper = styled.div`
     z-index: 1;
   }
   .video-content-area {
-    padding: 30px 15px;
-    background-color: #fff;
-    text-align: center;
-    z-index: 2;
-    max-width: 50%;
     position: absolute;
-    top: 25px;
-    left: 100px;
+    top: 4rem;
+    left: 0;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-direction: row-reverse;
+    padding: 3rem 1rem;
+    background-color: var(--site-bg-color);
+    text-align: center;
     transform: rotate(-90deg);
     line-height: 1.5;
-    font-weight: 400;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-direction: row-reverse;
+    z-index: 2;
   }
   .video-content-area:after {
     content: "";
@@ -59,82 +57,62 @@ export const TestimonialWrapper = styled.div`
     text-transform: uppercase;
     text-align: center;
   }
-  .video-content-area .vid-icon {
-    margin-top: 50px;
+  .video-content-area .video-icon {
     text-align: center;
-    line-height: 40px;
+    line-height: 4rem;
+    cursor: pointer;
   }
-  .testimonial-box {
-    position: absolute;
-    width: 33%;
-    padding: 80px 40px;
-    margin-bottom: -120px;
+  .testimonial-content-area {
+    position: relative;
+    width: 65%;
+    margin-left: auto;
+    margin-right: 1rem;
+    padding: 8rem 4rem;
+    margin-top: 15rem;
     z-index: 2;
-    right: 80px;
-    bottom: 30px;
   }
-  .testimonial-box::before {
+  .testimonial-content-area:before {
     content: "";
     position: absolute;
-    left: 0px;
-    top: 0px;
-    right: 0px;
-    bottom: 0px;
-    background: #111215;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: var( --site-seconadary-bg-color);
     z-index: -1;
   }
-  .testimonial-box .semi-title {
-    color: #ff6809;
-    font-size: 12px;
-    font-weight: 300;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    margin-bottom: 10px;
-    line-height: 1.4;
-  }
-
-  .testimonial-box .testimonial-title {
-    font-size: 30px;
-    color: #fff;
-    margin-bottom: 40px;
-    line-height: 1.4;
-    font-weight: 500;
-  }
-  .testimonial-box .testimonial-content {
-    font-size: 17px;
-    margin-bottom: 30px;
-    padding-bottom: 30px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+  .testimonial-content-area .testimonial-content {
+    font-size: var(--site-font-size-small);
+    margin-bottom: 3rem;
+    padding-bottom: 1.5rem;
     color: #dad6d6;
     font-weight: 300;
-    line-height: 2;
-    margin: 0;
+    line-height: 1.8;
   }
   .slick-dots {
-    bottom: -25px;
+    bottom: -2.5rem;
     position: absolute;
   }
   .slick-dots li {
-    width: 7px !important;
-    height: 7px;
-    border-radius: 50% !important;
-    border: 1px solid red;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    border: 0.1rem solid var(--site-primary-color);
     display: inline-block;
-    margin: 0 5px;
+    margin: 0 0.5rem;
     padding: 0;
     position: relative;
   }
   .slick-dots .slick-active {
-    background: red;
+    background: var(--site-primary-color);
   }
-
-  .testimonial-box::after {
+  .testimonial-content-area::after {
     content: "";
     position: absolute;
-    left: -10px;
-    top: -10px;
-    right: -10px;
-    bottom: -10px;
+    left: -1rem;
+    top: -1rem;
+    right: -1rem;
+    bottom: -1rem;
     background: -webkit-gradient(
       linear,
       left top,
@@ -148,93 +126,91 @@ export const TestimonialWrapper = styled.div`
     background: linear-gradient(to right, #ff6809, #ffc709, #ffe709);
     z-index: -4;
   }
-
-  @media (min-width: 1200px) {
-    .container {
-      max-width: 1000px;
-    }
-  }
-  @media (min-width: 992px) {
-    .container {
-      max-width: 960px;
-    }
-  }
-  @media (min-width: 768px) {
-    .container {
-      max-width: 720px;
-    }
-  }
-  @media (min-width: 576px) {
-    .container {
-      max-width: 540px;
-    }
-  }
-  .info {
+  .client-info{
     display: flex;
-    gap: 20px;
+    gap: 2rem;
     align-items: center;
   }
-  .info img {
-    height: 80px;
-    width: 80px;
+  .client-info img {
+    height: 8rem;
+    width: 8rem;
     border-radius: 100%;
     object-fit: cover;
   }
-  .info-content h3 {
-    font-size: 16px;
-    margin-bottom: 5px;
-    letter-spacing: 2px;
+  .client-info-content h3 {
+    font-size: var(--site-font-size-normal);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.2rem;
     text-transform: uppercase;
     line-height: 1.4;
     font-weight: 500;
   }
-  .info-content p {
-    font-size: 13px;
+  .client-info-content p {
+    font-size: 1.3rem;
     font-weight: 300;
     text-transform: uppercase;
   }
-    .modal-video{
-    background-color: red;
+  .modal-video{
     position: fixed;
     top: 0;
     right: 0;
     height: 100%;
     width: 100%;
-    background-color: rgba(0,0,0,.5);
-    z-index: 1000000;
-    }
-    .modal-video-inner{
-    max-width: 960px;
-    margin: 0 auto;
+    background-color: rgba(0,0,0,.8);
+    z-index: 1000;
+  }
+  .modal-video-inner{
     display: flex;
-    height: 100%;
-    justify-content: center;
+    max-width: 96rem;
     width: 100%;
-    padding: 0 10px;
-    }
-    .modal-video-wrapper{
-    width: 1139px;
-    box-sizing: border-box;
-    padding: 10px 60px;
-    align-items: center;
-    display: flex;
     height: 100%;
+    margin: 0 auto;
+    justify-content: center;
+  }
+  .modal-video-wrapper{
+    position: relative;
+    display: flex;
+    width: 1139px;
+    height: 100%;
+    box-sizing: border-box;
+    align-items: center;
     justify-content: center;
     padding-bottom: 56.25%:
-    background-color: #333;
-    position: relative;
-    }
-    .modal-video-wrapper > iframe{
-    height: 90%;
-    left: 30px;
+  }
+  .modal-video-wrapper > iframe{
     position: absolute;
-    top: 0;
     width: 90%;
-    }
-    .close-video{
+    height: 90%;
+    left: 3rem;
+    top: 0;
+  }
+  .close-video{
     position: absolute;
-    top: 20px;
+    top: 2rem;
     right: 0;
     background: none;
+  }
+  @media only screen and (max-width: 991px) {
+    .site-testimonial-section .column.column-5 {
+      display: none;
     }
+    .block-section-image{
+      height: 100%;
+      padding-top: 10rem;
+      padding-bottom: 10rem;
+    }
+    .testimonial-content-area{
+      margin-top: 0;
+      width: 100%;
+      margin-right: auto;
+    }
+    .site-testimonial-section{
+     margin-bottom: 0;
+    }
+  } 
+  @media only screen and (min-width: 992px) and (max-width: 1400px){
+    .testimonial-content-area{
+      width: 90%;
+    }
+  }
 `
