@@ -2,9 +2,8 @@ import React, { useState } from "react"
 import FaqImage from "../../../common/assets/images/agency/faq/faq.jpg"
 import { FaqStyle } from "./faq.style.js"
 import AccordianItem from "./accordian-item"
-import data from "../../../common/data/Agency/index.json"
 
-function Faq() {
+function Faq({faqs}) {
   const [expanded, setExpanded] = useState("panel0")
 
   const handleChange = panel => {
@@ -23,7 +22,7 @@ function Faq() {
                 </h2>
                 <div className="faq-content-detail">
                   <ul className="accordian-list">
-                    {data.faqs.map((item, idx) => {
+                    {faqs.map((item, idx) => {
                       return (
                         <AccordianItem
                           key={idx}

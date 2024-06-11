@@ -1,6 +1,5 @@
 import React from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
-import Logo from "../../../common/assets/images/agency/icon/logo.png"
 import "./navbar.css"
 
 function Navbar({ navbarItems }) {

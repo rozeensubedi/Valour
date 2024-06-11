@@ -2,7 +2,7 @@ import React from "react"
 import { ServiceStyle } from "./service.style"
 import { FaRegArrowAltCircleRight } from "react-icons/fa"
 
-function Service() {
+function Service({services}) {
   return (
     <ServiceStyle>
       <div className="site-section site-service-section">
@@ -16,78 +16,20 @@ function Service() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-md-6 column-sm-6 mb-30">
+            {services.map(({title, content}, index)=>{
+              return <div key={`${title}-index`} className="column column-4 column-md-6 column-sm-6 mb-30">
               <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">Website Pro</h3>
+                <h3 className="site-title site-title-medium">{title}</h3>
                 <p>
-                  We build professional responsive websites optimized for the
-                  most popular search engines.
+                  {content}
                 </p>
                 <div className="icons-button">
                   <FaRegArrowAltCircleRight />
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-md-6 column-sm-6">
-              <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">Website Pro</h3>
-                <p>
-                  We build professional responsive websites optimized for the
-                  most popular search engines.
-                </p>
-                <div className="icons-button">
-                  <FaRegArrowAltCircleRight />
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-md-6 column-sm-6">
-              <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">Website Pro</h3>
-                <p>
-                  We build professional responsive websites optimized for the
-                  most popular search engines.
-                </p>
-                <div className="icons-button">
-                  <FaRegArrowAltCircleRight />
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-md-6 column-sm-6">
-              <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">Website Pro</h3>
-                <p>
-                  We build professional responsive websites optimized for the
-                  most popular search engines.
-                </p>
-                <div className="icons-button">
-                  <FaRegArrowAltCircleRight />
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-md-6 column-sm-6">
-              <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">Website Pro</h3>
-                <p>
-                  We build professional responsive websites optimized for the
-                  most popular search engines.
-                </p>
-                <div className="icons-button">
-                  <FaRegArrowAltCircleRight />
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-md-6 column-sm-6">
-              <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">Website Pro</h3>
-                <p>
-                  We build professional responsive websites optimized for the
-                  most popular search engines.
-                </p>
-                <div className="icons-button">
-                  <FaRegArrowAltCircleRight />
-                </div>
-              </div>
-            </div>
+            })}
+           
           </div>
         </div>
       </div>

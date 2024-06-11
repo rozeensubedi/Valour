@@ -28,12 +28,14 @@ function Agency() {
       <Banner/>
       <Suspense fallback={<></>}>
         <About/>
-        <Featured/>
+        <Featured
+        featureList={data.bestFeatured}
+        />
         <Clients/>
         <Testimonial/>
-        <Service/>
-        <Pricing/>
-        <Faq/>
+        <Service services = {data.ourServices}/>
+        <Pricing pricingList = {data.pricing}/>
+        <Faq faqs={data.faqs}/>
         <Team/>
         <Contact/>
         <Footer/>
