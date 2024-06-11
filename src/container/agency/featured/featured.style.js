@@ -30,8 +30,8 @@ export const FeaturedStyle = styled.div`
     height: 100%;
     background: #ffdfd3;
     position: absolute;
-    top: 5px;
-    left: 5px;
+    top: 0.5rem;
+    left: 0.5rem;
     border-radius: 50%;
     z-index: -2;
     transition: 400ms ease-in-out;
@@ -40,38 +40,46 @@ export const FeaturedStyle = styled.div`
     padding: 4rem;
     position: relative;
     z-index: 1;
-    background-color: #fff;
-    border-radius: 1.5rem;
+    background-color: var(--site-bg-color);
     margin-bottom: 3rem;
     box-shadow: 0 0 2rem rgba(0, 0, 0, 0.1);
   }
+  .featured-content-info:hover {
+    background-color: var(--site-primary-color);
+    color: var(--site-alt-text-color);
+  }
+
   .featured-right-content {
     position: relative;
-    width:100%
+    width: 100%;
   }
-  .featured-right-content img {
-    height: 81.5rem;
-    border-radius: 1.5rem;
+  .featured-right-content .client-section-image {
+    height: 78.6rem;
     position: relative;
   }
-  .featured-button{
-  display: inline-block;
-  position: absolute;
-  bottom: 0;
-  left: 25%;
-  padding: 10px 10px 0px 10px;
-  background: #e3ebff;
-  border-radius: 12px 12px 0 0;}
-}
-.site-section.site-featured-section{
-  background-color: #e3ebff;
-  padding-top: 10rem;
-}
-.client-info{
-  position: absolute;
-  top: 0;
-  left: 0;
-  padding: 50px 40px;
-  color: #fff;
-}
+  .client-section-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .featured-button {
+    display: inline-block;
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+    padding: 1rem 1rem 0px 1rem;
+    background: #e3ebff;
+  }
+  .site-section.site-featured-section {
+    background-color: #e3ebff;
+    padding-top: 10rem;
+  }
+  .client-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 5rem 4rem;
+    color: var(--site-alt-text-color);
+  }
 `

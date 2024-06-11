@@ -6,7 +6,7 @@ function Testimonial() {
 
   return (
     <TestimonialWrapper>
-      <section id="testimonial">
+      <section className="site-section site-testimonial-section">
        <BlockSelection/>
       </section>
     </TestimonialWrapper>
