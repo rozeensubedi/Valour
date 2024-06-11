@@ -1,11 +1,10 @@
-import React, { useEffect } from "react"
-import ClientOne from "../../../common/assets/images/agency/clients/01.png"
+import React from "react"
 import ClientTwo from "../../../common/assets/images/agency/clients/02.png"
 import ClientThree from "../../../common/assets/images/agency/clients/03.png"
 import ClientFour from "../../../common/assets/images/agency/clients/04.png"
 import { ClientWrapper } from "./client.style"
 
-function Clients() {
+function Clients({ clients }) {
   return (
     <ClientWrapper>
       <div id="our-clients" className="site-section">
@@ -16,34 +15,16 @@ function Clients() {
               <h3 className="site-title site-title-big">
                 Modern Experience With Brands
               </h3>
-
             </div>
             <div className="column column-8 column-sm-12">
               <div className="column-row column-row-small">
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img className="tt" src={ClientOne} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientTwo} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientThree} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientFour} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientFour} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientFour} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientFour} alt="Hello" />
-                </div>
-                <div className="column column-3 column-xs-6 mb-10">
-                  <img src={ClientFour} alt="Hello" />
-                </div>
+                {clients.map((client, idx) => {
+                  return (
+                    <div key={idx} className="column column-3 column-xs-6 mb-10">
+                      <img className="tt" src={client.img} alt="our Client" />
+                    </div>
+                  )
+                })}
               </div>
             </div>
           </div>

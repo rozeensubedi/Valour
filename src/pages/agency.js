@@ -31,7 +31,7 @@ function Agency() {
         <Featured
         featureList={data.bestFeatured}
         />
-        <Clients/>
+        <Clients clients={data.ourClient}/>
         <Testimonial/>
         <Service services = {data.ourServices}/>
         <Pricing pricingList = {data.pricing}/>
