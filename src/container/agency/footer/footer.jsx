@@ -7,7 +7,7 @@ import { BiPhoneCall } from "react-icons/bi"
 import { IoLocationOutline } from "react-icons/io5"
 import FooterInfo from "./footer-info"
 
-function Footer() {
+function Footer({quickLinks, importantLinks}) {
   return (
     <FooterStylingWrapper>
       <footer className="site-footer-section">
@@ -19,10 +19,10 @@ function Footer() {
               childElement={
                 <>
                   <ul className="footer-list">
-                    <ListItem text={"Home"} link={"#"} />
-                    <ListItem text={"Projects"} link={"#"} />
-                    <ListItem text={"Blog"} link={"#"} />
-                    <ListItem text={"Contact"} link={"#"} />
+                    {quickLinks.map(({title, link})=>{
+                     return <ListItem text={title} link={link} />
+                      
+                    })}
                   </ul>
                 </>
               }
@@ -32,10 +32,10 @@ function Footer() {
               childElement={
                 <>
                   <ul className="footer-list">
-                    <ListItem text={"Privacy Policy"} link={"#"} />
-                    <ListItem text={"Pricing"} link={"#"} />
-                    <ListItem text={"Terms & Conditions"} link={"#"} />
-                    <ListItem text={"Services"} link={"#"} />
+                    {importantLinks.map(({text, link})=>{
+                     return <ListItem text={text} link={link} />
+                     
+                    })}
                   </ul>
                 </>
               }

@@ -2,6 +2,7 @@ import React, { lazy, Suspense } from 'react';
 import Header from '../container/agency/header/header';
 import GlobalStyle from '../container/agency/agency.style';
 import Banner from '../container/agency/banner/banner';
+import { data } from '../common/data/Agency/index';
 
 // Lazy-loaded components
 const About = lazy(() => import('../container/agency/about/about'));
@@ -16,22 +17,31 @@ const Contact = lazy(() => import('../container/agency/contact-us/contact'));
 const Footer = lazy(() => import('../container/agency/footer/footer'));
 
 function Agency() {
+  console.log(data);
   return (
     <div id='agency-theme'>
       <GlobalStyle/>
-      <Header/>
+      <Header
+      icons={data.icons[0]}
+      navbarItems={data.navbar}
+      />
       <Banner/>
       <Suspense fallback={<></>}>
         <About/>
-        <Featured/>
-        <Clients/>
+        <Featured
+        featureList={data.bestFeatured}
+        />
+        <Clients clients={data.ourClient}/>
         <Testimonial/>
-        <Service/>
-        <Pricing/>
-        <Faq/>
+        <Service services = {data.ourServices}/>
+        <Pricing pricingList = {data.pricing}/>
+        <Faq faqs={data.faqs}/>
         <Team/>
         <Contact/>
-        <Footer/>
+        <Footer
+        quickLinks={data.navbar[1].navItems}
+        importantLinks={data.importantLinks}
+        />
       </Suspense>
     </div>
   );

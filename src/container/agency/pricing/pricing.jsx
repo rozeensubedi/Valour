@@ -1,9 +1,8 @@
 import React from "react"
 import { PricingStyleWrapper } from "./pricing.style"
 import PricingCard from "./pricing-card"
-import data from "../../../common/data/Agency/index.json"
 
-function Pricing() {
+function Pricing({pricingList}) {
   return (
     <PricingStyleWrapper>
       <section id="pricing" className="site-section">
@@ -12,8 +11,7 @@ function Pricing() {
             Choose the right <br /> plan for you
           </h2>
           <div className="column-row">
-            {data.pricing.map(item => {
-              if (item.features != undefined) {
+            {pricingList.map(item => {
                 return (
                   <PricingCard
                     key={item.id}
@@ -23,7 +21,7 @@ function Pricing() {
                     features={item.features}
                   />
                 )
-              }
+              
             })}
           </div>
         </div>

@@ -21,7 +21,6 @@ function ContactUsForm() {
     e.preventDefault();
     const formData = new FormData(e.target);
     const payload = Object.fromEntries(formData);
-    console.log(payload);
 
     if (validateForm(payload)) {
       // Add logic to submit form data

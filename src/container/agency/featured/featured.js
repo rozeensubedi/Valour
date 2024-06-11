@@ -3,7 +3,7 @@ import { FeaturedStyle } from "./featured.style"
 import featuredImage from "../../../common/assets/images/agency/icon/icons.png"
 import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.jpg"
 
-function Featured() {
+function Featured({ featureList }) {
   return (
     <FeaturedStyle>
       <div className="site-section site-featured-section">
@@ -16,66 +16,21 @@ function Featured() {
             <div className="column column-8 column-md-12 column-sm-12">
               <div className="featured-left-content">
                 <div className="column-row">
-                  <div className="column column-6 column-xs-12">
-                    <div className="featured-content-info">
-                      <div className="featured-icons  mb-30">
-                        <img src={featuredImage}></img>
+                  {featureList.map(({ img, title, content }, index) => {
+                    return (
+                      <div key={`${title}-${index}`} className="column column-6 column-xs-12">
+                        <div className="featured-content-info">
+                          <div className="featured-icons  mb-30">
+                            <img src={img} alt={title}/>
+                          </div>
+                          <h3 className="site-title site-title-medium">
+                            {title}
+                          </h3>
+                          <p>{content}</p>
+                        </div>
                       </div>
-                      <h3 className="site-title site-title-medium">
-                        Digital Strategy
-                      </h3>
-                      <p>
-                        Bibendum libero enim donec elementum inc eptos feugiat
-                        praesent parturient pote susp endisse. Dapibus eros
-                        sapien blandit nibher scelerisque ullamcorper
-                      </p>
-                    </div>
-                  </div>
-                  <div className="column column-6 column-xs-12">
-                    <div className="featured-content-info">
-                      <div className="featured-icons  mb-30">
-                        <img src={featuredImage}></img>
-                      </div>
-                      <h3 className="site-title site-title-medium">
-                        Digital Strategy
-                      </h3>
-                      <p>
-                        Bibendum libero enim donec elementum inc eptos feugiat
-                        praesent parturient pote susp endisse. Dapibus eros
-                        sapien blandit nibher scelerisque ullamcorper
-                      </p>
-                    </div>
-                  </div>
-                  <div className="column column-6 column-xs-12">
-                    <div className="featured-content-info">
-                      <div className="featured-icons  mb-30">
-                        <img src={featuredImage}></img>
-                      </div>
-                      <h3 className="site-title site-title-medium">
-                        Digital Strategy
-                      </h3>
-                      <p>
-                        Bibendum libero enim donec elementum inc eptos feugiat
-                        praesent parturient pote susp endisse. Dapibus eros
-                        sapien blandit nibher scelerisque ullamcorper
-                      </p>
-                    </div>
-                  </div>
-                  <div className="column column-6 column-xs-12">
-                    <div className="featured-content-info">
-                      <div className="featured-icons  mb-30">
-                        <img src={featuredImage}></img>
-                      </div>
-                      <h3 className="site-title site-title-medium">
-                        Digital Strategy
-                      </h3>
-                      <p>
-                        Bibendum libero enim donec elementum inc eptos feugiat
-                        praesent parturient pote susp endisse. Dapibus eros
-                        sapien blandit nibher scelerisque ullamcorper
-                      </p>
-                    </div>
-                  </div>
+                    )
+                  })}
                 </div>
               </div>
             </div>

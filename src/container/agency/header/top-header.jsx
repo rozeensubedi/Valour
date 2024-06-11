@@ -1,11 +1,9 @@
 import React from "react"
 import { IoMdCall } from "react-icons/io"
 import { SiMinutemailer } from "react-icons/si"
-import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
-import { GrGooglePlus } from "react-icons/gr"
 
-
-function TopHeader() {
+function TopHeader({ icons }) {
+  let keys = ["facebook", "twitter", "gplus"]
   return (
     <div className="header-area top-header-area">
       <div className="top-header-area-section-one">
@@ -19,18 +17,14 @@ function TopHeader() {
         </div>
       </div>
       <div className="top-header-area-section-two">
-        <span className="header-icon-wrapper">
-          <FaFacebookF />
-        </span>
-        <span className="header-icon-wrapper">
-          <FaTwitter />
-        </span>
-        <span className="header-icon-wrapper">
-          <GrGooglePlus />
-        </span>
-        <span className="header-icon-wrapper">
-          <FaLinkedinIn />
-        </span>
+        {keys.map((key, index) => {
+          let IconComponent = icons[key]
+          return (
+            <span key={key} className="header-icon-wrapper" arial-label={key+'-icon'}>
+              {IconComponent}
+            </span>
+          )
+        })}
       </div>
     </div>
   )
