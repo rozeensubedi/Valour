@@ -3,8 +3,7 @@ import { FaRegCirclePlay } from "react-icons/fa6"
 import "../../../common/assets/css/slick-theme.min.css"
 import "../../../common/assets/css/slick.min.css"
 import Slider from "react-slick"
-import data from "../../../common/data/Agency/index.json"
-function BlockSelection() {
+function BlockSelection({testimonials}) {
   const [showVideo, setShowVideo] = useState(false)
 
   var settings = {
@@ -66,7 +65,7 @@ function BlockSelection() {
                 What Client's Say?
               </h2>
               <Slider {...settings}>
-                {data.testimonial.map(item => {
+                {testimonials.map(item => {
                   return (
                     <div key={item.id} className="item">
                       <p className="testimonial-content">{item.content}</p>

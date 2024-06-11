@@ -1,17 +1,7 @@
-import React, { useEffect, memo } from "react"
-import {
-  FaFacebookF,
-  FaTwitter,
-  FaLinkedinIn,
-  FaPinterestP,
-  FaWhatsapp,
-} from "react-icons/fa"
-function ExpandableImage({ image, isExpanded = false }) {
-  useEffect(() => {
-    if (isExpanded == true) {
+import React, { memo } from "react"
 
-    }
-  }, [])
+function ExpandableImage({ image, isExpanded, content, links, name }) {
+  console.log(name)
 
   const changeExpandSetting = div => {
     const preSelected = document.querySelector(".expanded-image")
@@ -46,43 +36,25 @@ function ExpandableImage({ image, isExpanded = false }) {
           isExpanded && "expanded-image-content"
         }`}
       >
-        <p>
-          Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim
-          ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros
-          in cursus turpis massa tincidunt dui.
-        </p>
+        <p>{content}</p>
         <div className="team-social-links">
           <div className="team-social-share">
-            <a className="team-social-share-icon team-share-icon-facebook">
-              <span>
-                <FaFacebookF size={30} />
-              </span>
-            </a>
-            <a className="team-social-share-icon team-share-icon-twitter">
-              <span>
-                <FaTwitter size={30} />
-              </span>
-            </a>
-            <a className="team-social-share-icon team-share-icon-pinterest">
-              <span>
-                <FaPinterestP size={30} />
-              </span>
-            </a>
-            <a className="team-social-share-icon team-share-icon-whatsapp span">
-              <span>
-                <FaWhatsapp size={30} />
-              </span>
-            </a>
-            <a className="team-social-share-icon team-share-icon-linkedin">
-              <span>
-                <FaLinkedinIn size={30} />
-              </span>
-            </a>
+            {links.map(({ link, icon, title }, idx) => {
+              return (
+                <a
+                  key={idx}
+                  href={link}
+                  className={`team-social-share-icon team-share-icon-${title}`}
+                >
+                  <span>{icon}</span>
+                </a>
+              )
+            })}
           </div>
         </div>
       </div>
       <div className="team-person-name">
-        <h3 className="site-title site-title-medium">Mitchek Johnson</h3>
+        <h3 className="site-title site-title-medium">{name}</h3>
         <div></div>
       </div>
     </div>

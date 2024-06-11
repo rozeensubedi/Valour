@@ -17,7 +17,6 @@ const Contact = lazy(() => import('../container/agency/contact-us/contact'));
 const Footer = lazy(() => import('../container/agency/footer/footer'));
 
 function Agency() {
-  console.log(data);
   return (
     <div id='agency-theme'>
       <GlobalStyle/>
@@ -32,11 +31,15 @@ function Agency() {
         featureList={data.bestFeatured}
         />
         <Clients clients={data.ourClient}/>
-        <Testimonial/>
+        <Testimonial
+        testimonials={data.testimonial}
+        />
         <Service services = {data.ourServices}/>
         <Pricing pricingList = {data.pricing}/>
         <Faq faqs={data.faqs}/>
-        <Team/>
+        <Team
+        expandableImages={data.expandableImages}
+        />
         <Contact/>
         <Footer
         quickLinks={data.navbar[1].navItems}

@@ -3,7 +3,6 @@ import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
 
 function Navbar({ navbarItems }) {
-  console.log(navbarItems)
   const navbarImage = navbarItems[0].image
   const navbarContent = navbarItems[1].navItems
   const navbarButton = navbarItems[2].navbarButton
