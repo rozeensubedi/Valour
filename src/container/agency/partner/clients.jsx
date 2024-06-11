@@ -1,13 +1,10 @@
 import React from "react"
-import ClientTwo from "../../../common/assets/images/agency/clients/02.png"
-import ClientThree from "../../../common/assets/images/agency/clients/03.png"
-import ClientFour from "../../../common/assets/images/agency/clients/04.png"
 import { ClientWrapper } from "./client.style"
 
 function Clients({ clients }) {
   return (
     <ClientWrapper>
-      <div id="our-clients" className="site-section">
+      <div id="testimonial" className="site-section">
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-4 column-sm-12 mb-50">

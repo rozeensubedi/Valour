@@ -6,7 +6,7 @@ import featuredImageTwo from "../../../common/assets/images/agency/featured/feat
 function Featured({ featureList }) {
   return (
     <FeaturedStyle>
-      <div className="site-section site-featured-section">
+      <div id="features" className="site-section site-featured-section">
         <div className="wrapper">
           <header className="text-center mb-50">
             <span className="sub-title">BEST Featured</span>

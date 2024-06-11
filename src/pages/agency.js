@@ -24,7 +24,9 @@ function Agency() {
       icons={data.icons[0]}
       navbarItems={data.navbar}
       />
-      <Banner/>
+      <Banner
+      headerBanner={data.headerBanner}
+      />
       <Suspense fallback={<></>}>
         <About/>
         <Featured

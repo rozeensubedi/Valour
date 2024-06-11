@@ -22,6 +22,9 @@ import ServiceOne from "../../assets/images/agency/expandable/Service-1.jpg"
 import ServiceTwo from "../../assets/images/agency/expandable/Service-2.jpg"
 import ServiceThree from "../../assets/images/agency/expandable/Service-3.jpg"
 import ServiceFour from "../../assets/images/agency/expandable/Service-4.jpg"
+import SliderImage from "../../assets/images/agency/slider/slider-image-one.jpg"
+import SliderImageTwo from "../../assets/images/agency/slider/slider-image-two.jpg"
+import SliderImageThree from "../../assets/images/agency/slider/slider-image-three.jpg"
 
 export const data = {
   icons: [
@@ -36,12 +39,12 @@ export const data = {
     { image: LogoImage },
     {
       navItems: [
-        { title: "Home", link: "#" },
-        { title: "About", link: "#" },
-        { title: "Features", link: "#" },
+        { title: "Home", link: "#home" },
+        { title: "About", link: "#about" },
+        { title: "Features", link: "#features" },
 
-        { title: "Testimonial", link: "#" },
-        { title: "Contact", link: "#" },
+        { title: "Testimonial", link: "#testimonial" },
+        { title: "Contact", link: "#contact" },
       ],
     },
     { navbarButton: "Contact Us" },
@@ -343,8 +346,30 @@ export const data = {
           link: "https://www.linkedin.com",
           title: "linkedin",
         },
-     
       ],
+    },
+  ],
+  headerBanner: [
+    {
+      semiTitle: "Solutions for your businesses",
+      title: "IT Solutions <br/><span>& </span>Technology",
+      content:
+        "There are many of passages of lorem Ipsum, but the majori have<br></br> suffered alteration in some form.",
+      image: SliderImage,
+    },
+    {
+      semiTitle: "Expert Business Guidance",
+      title: "Business Consulting <br/><span>& </span>Strategy",
+      content:
+        "Expert guidance for business growth, with customized strategies<br></br> to maximize efficiency and profitability.",
+      image: SliderImageTwo,
+    },
+    {
+      semiTitle: "Boost Your Online Presence",
+      title: "Digital Marketing <br/><span>& </span>SEO",
+      content:
+        "Increase your online presence with tailored digital marketing<br></br> campaigns and effective SEO techniques.",
+      image: SliderImageThree,
     },
   ],
 }
