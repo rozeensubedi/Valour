@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
+import { IoIosArrowDown } from "react-icons/io";
 
 function Navbar({ navbarItems }) {
   const [navName, setNavName] = useState([])
@@ -14,30 +15,47 @@ function Navbar({ navbarItems }) {
       navbarName.push(name.title.toLowerCase())
     })
     setNavName(navbarName)
+    return () => {}
   }, [])
+
   return (
     <div className="header-area bottom-header-area">
       <a href="#" className="navbar-brand">
         <img src={navbarImage} />
       </a>
       <div className="navbar-list-and-button">
-        <ul>
-            {navbarContent.map((item, index) => {
-              return (
-                <li key={item.title}>
-                  <a className="nav-item" href={item.link}>
-                    {item.title}
-                  </a>
-                </li>
-              )
-            })}
+        <ul className="navbar-list">
+          {navbarContent.map((item, index) => {
+            return (
+              <li className="nav-item" key={item.title}>
+                <a className="nav-item-a" href={item.link}>
+                  {item.title}
+                  {item.dropdownList && <IoIosArrowDown />}
+                  
+                </a>
+
+                {item.dropdownList && (
+                  <div className="drop-down">
+                    <ul>
+                      {item.dropdownList.map((dropdownItem)=>{
+                        return <li><a
+                        href={dropdownItem.link}
+                        >{dropdownItem.title}</a></li>
+                      
+                      })}
+                    </ul>
+                  </div>
+                )}
+              </li>
+            )
+          })}
         </ul>
         <button>{navbarButton}</button>
       </div>
 
       <SwipeableTemporaryDrawer>
         <ul className="drawer-list">
-          {navbarContent.map(({title, link}, index) => {
+          {navbarContent.map(({ title, link }, index) => {
             return (
               <li key={title}>
                 <a className="nav-item" href={link}>

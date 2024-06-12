@@ -39,12 +39,22 @@ export const data = {
     { image: LogoImage },
     {
       navItems: [
-        { title: "Home", link: "#home" },
+        { title: "Home", link: "#home", dropdownList: [
+          {title: 'First Post', link: '#'},
+          {title: 'Second Post', link: '#'},
+          {title: 'Third Post', link: '#'},
+        ] },
         { title: "About", link: "#about" },
         { title: "Features", link: "#features" },
 
         { title: "Testimonial", link: "#testimonial" },
-        { title: "Contact", link: "#contact" },
+        { title: "Contact", link: "#contact",
+          dropdownList: [
+            {title: 'First Contact', link: '#'},
+            {title: 'Second Contact', link: '#'},
+            {title: 'Third Contact', link: '#'},
+          ] 
+         },
       ],
     },
     { navbarButton: "Contact Us" },

@@ -22,6 +22,40 @@ export const HeaderWrapper = styled.div`
     gap: 0.5rem;
     align-items: flex-start;
   }
+    .drop-down{
+  background-color: #333;
+  color: #fff;
+  padding: 10px 0;
+  position: absolute;
+  display: none;
+  z-index: 100;
+}
+.navbar-list{
+  position: relative;
+}
+.drop-down ul{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+width: 100%;;
+}
+.drop-down ul > li > a{
+  display: block;
+  min-width: 100px;
+}
+.nav-item-a{
+  display: flex;
+  align-items: center;
+}
+.drop-down li{
+  min-width: 100%;
+  border-bottom: 1px solid #fff;
+  padding: 10px 20px;
+
+}
+.nav-item:hover .drop-down{
+  display: block;
+}
 
   .header-icon-wrapper {
     display: inline-block;
