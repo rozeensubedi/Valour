@@ -1,6 +1,12 @@
 import React from "react"
 //Icons
-import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
+import {
+  FaFacebookF,
+  FaTwitter,
+  FaLinkedinIn,
+  FaPinterestP,
+  FaWhatsapp,
+} from "react-icons/fa"
 import { GrGooglePlus } from "react-icons/gr"
 //Image
 import LogoImage from "../../assets/images/agency/icon/logo.png"
@@ -9,6 +15,16 @@ import ClientOne from "../../assets/images/agency/clients/01.png"
 import ClientTwo from "../../assets/images/agency/clients/02.png"
 import ClientThree from "../../assets/images/agency/clients/03.png"
 import ClientFour from "../../assets/images/agency/clients/04.png"
+import Port1 from "../../assets/images/agency/what-clients-say/port-1.jpg"
+import Port2 from "../../assets/images/agency/what-clients-say/port-2.jpg"
+import Port3 from "../../assets/images/agency/what-clients-say/port-3.jpg"
+import ServiceOne from "../../assets/images/agency/expandable/Service-1.jpg"
+import ServiceTwo from "../../assets/images/agency/expandable/Service-2.jpg"
+import ServiceThree from "../../assets/images/agency/expandable/Service-3.jpg"
+import ServiceFour from "../../assets/images/agency/expandable/Service-4.jpg"
+import SliderImage from "../../assets/images/agency/slider/slider-image-one.jpg"
+import SliderImageTwo from "../../assets/images/agency/slider/slider-image-two.jpg"
+import SliderImageThree from "../../assets/images/agency/slider/slider-image-three.jpg"
 
 export const data = {
   icons: [
@@ -23,12 +39,12 @@ export const data = {
     { image: LogoImage },
     {
       navItems: [
-        { title: "Home", link: "#" },
-        { title: "About", link: "#" },
-        { title: "Features", link: "#" },
+        { title: "Home", link: "#home" },
+        { title: "About", link: "#about" },
+        { title: "Features", link: "#features" },
 
-        { title: "Testimonial", link: "#" },
-        { title: "Contact", link: "#" },
+        { title: "Testimonial", link: "#testimonial" },
+        { title: "Contact", link: "#contact" },
       ],
     },
     { navbarButton: "Contact Us" },
@@ -112,7 +128,7 @@ export const data = {
         "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
       name: "ALEX REGELMAN",
       designation: "CO-FOUNDER, COLABRIO",
-      img: "../../assets/images/port-1.jpg",
+      img: Port1,
     },
     {
       id: 2,
@@ -120,7 +136,7 @@ export const data = {
         "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
       name: "ALEX REGELMAN",
       designation: "CO-FOUNDER, COLABRIO",
-      img: "../../assets/images/port-2.jpg",
+      img: Port2,
     },
     {
       id: 3,
@@ -128,7 +144,7 @@ export const data = {
         "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
       name: "ALEX REGELMAN",
       designation: "CO-FOUNDER, COLABRIO",
-      img: "../../assets/images/port-3.jpg",
+      img: Port3,
     },
   ],
   pricing: [
@@ -188,10 +204,172 @@ export const data = {
         "Sed rhoncus facilisis purus, at accumsan purus sagittis vitae. Nullam acelit at eros imperdiet. Pellentesque sit.",
     },
   ],
-  importantLinks:[
-    {text: 'Privacy Policy', link: '#'},
-    {text: 'Pricing', link: '#'},
-    {text: 'Terms & Conditions', link: '#'},
-    {text: 'Services', link: '#'},
+  importantLinks: [
+    { text: "Privacy Policy", link: "#" },
+    { text: "Pricing", link: "#" },
+    { text: "Terms & Conditions", link: "#" },
+    { text: "Services", link: "#" },
+  ],
+  expandableImages: [
+    {
+      name: "Mitchek Johnson",
+      image: ServiceOne,
+      isExpanded: true,
+      content:
+        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+      links: [
+        {
+          icon: <FaFacebookF />,
+          link: "https://www.facebook.com",
+          title: "facebook",
+        },
+        {
+          icon: <FaTwitter />,
+          link: "https://www.twitter.com",
+          title: "twitter",
+        },
+        {
+          icon: <FaPinterestP />,
+          link: "https://www.Pinterest.com",
+          title: "pinterest",
+        },
+        {
+          icon: <FaWhatsapp />,
+          link: "https://www.whatsapp.com",
+          title: "whatsapp",
+        },
+        {
+          icon: <FaLinkedinIn />,
+          link: "https://www.linkedin.com",
+          title: "linkedin",
+        },
+      ],
+    },
+    {
+      image: ServiceTwo,
+      isExpanded: false,
+      name: "Mitchell Jackson",
+
+      content:
+        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+      links: [
+        {
+          icon: <FaFacebookF />,
+          link: "https://www.facebook.com",
+          title: "facebook",
+        },
+        {
+          icon: <FaTwitter />,
+          link: "https://www.twitter.com",
+          title: "twitter",
+        },
+        {
+          icon: <FaPinterestP />,
+          link: "https://www.Pinterest.com",
+          title: "pinterest",
+        },
+        {
+          icon: <FaWhatsapp />,
+          link: "https://www.whatsapp.com",
+          title: "whatsapp",
+        },
+        {
+          icon: <FaLinkedinIn />,
+          link: "https://www.linkedin.com",
+          title: "linkedin",
+        },
+      ],
+    },
+    {
+      image: ServiceThree,
+      isExpanded: false,
+      name: "Matthew Johnson",
+      content:
+        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+      links: [
+        {
+          icon: <FaFacebookF />,
+          link: "https://www.facebook.com",
+          title: "facebook",
+        },
+        {
+          icon: <FaTwitter />,
+          link: "https://www.twitter.com",
+          title: "twitter",
+        },
+        {
+          icon: <FaPinterestP />,
+          link: "https://www.Pinterest.com",
+          title: "pinterest",
+        },
+        {
+          icon: <FaWhatsapp />,
+          link: "https://www.whatsapp.com",
+          title: "whatsapp",
+        },
+        {
+          icon: <FaLinkedinIn />,
+          link: "https://www.linkedin.com",
+          title: "linkedin",
+        },
+      ],
+    },
+    {
+      image: ServiceFour,
+      isExpanded: false,
+      name: "Michael Jackson",
+      content:
+        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+      links: [
+        {
+          icon: <FaFacebookF />,
+          link: "https://www.facebook.com",
+          title: "facebook",
+        },
+        {
+          icon: <FaTwitter />,
+          link: "https://www.twitter.com",
+          title: "twitter",
+        },
+        {
+          icon: <FaPinterestP />,
+          link: "https://www.Pinterest.com",
+          title: "pinterest",
+        },
+        {
+          icon: <FaWhatsapp />,
+          link: "https://www.whatsapp.com",
+          title: "whatsapp",
+        },
+        {
+          icon: <FaLinkedinIn />,
+          link: "https://www.linkedin.com",
+          title: "linkedin",
+        },
+      ],
+    },
+  ],
+  headerBanner: [
+    {
+      semiTitle: "Solutions for your businesses",
+      title: "IT Solutions <br/><span>& </span>Technology",
+      content:
+        "There are many of passages of lorem Ipsum, but the majori have<br></br> suffered alteration in some form.",
+      image: SliderImage,
+    },
+    {
+      semiTitle: "Expert Business Guidance",
+      title: "Business Consulting <br/><span>& </span>Strategy",
+      content:
+        "Expert guidance for business growth, with customized strategies<br></br> to maximize efficiency and profitability.",
+      image: SliderImageTwo,
+    },
+    {
+      semiTitle: "Boost Your Online Presence",
+      title: "Digital Marketing <br/><span>& </span>SEO",
+      content:
+        "Increase your online presence with tailored digital marketing<br></br> campaigns and effective SEO techniques.",
+      image: SliderImageThree,
+    },
   ],
 }

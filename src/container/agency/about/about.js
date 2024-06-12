@@ -4,7 +4,7 @@ import { AboutStyle } from "./about.style"
 
 const About = memo(() => {
   return (
-    <div className="site-section site-about-section">
+    <div id='about' className="site-section site-about-section">
       <AboutStyle>
         <div className="wrapper">
           <div className="column-row">

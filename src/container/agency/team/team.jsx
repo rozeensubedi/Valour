@@ -1,12 +1,9 @@
-import React, { useState } from "react"
+import React from "react"
 import { TeamStyle } from "./team.style"
 
 import ExpandableImage from "./expandable-image"
-import ServiceOne from "../../../common/assets/images/agency/expandable/Service-1.jpg"
-import ServiceTwo from "../../../common/assets/images/agency/expandable/Service-2.jpg"
-import ServiceThree from "../../../common/assets/images/agency/expandable/Service-3.jpg"
-import ServiceFour from "../../../common/assets/images/agency/expandable/Service-4.jpg"
-function Team() {
+
+function Team({expandableImages}) {
   return (
     <TeamStyle>
       <div className="site-section site-team-section">
@@ -23,18 +20,17 @@ function Team() {
                 Senectus egestas dui penatibus fames euismod tincidunt laoreet
                 magnis molestie montes Suscipit imperdiet cras, eros magna netus
                 rutrum taciti. Adipiscing nostra. Tellus mattis hac mattis
-                condimentum torquent metus. Adipiscing auctor nisi mattis augue
-                congue montes lorem habitasse augue arcu tortor.
+                condimentum torquent metus. Adipiscing isEauctor nisi mattis
+                augue congue montes lorem habitasse augue arcu tortor.
               </p>
               <span className="icon-shape"></span>
             </div>
           </div>
           <div className="column-row">
-            <ExpandableImage image={ServiceOne} isExpanded={true} />
-
-            <ExpandableImage image={ServiceTwo} />
-            <ExpandableImage image={ServiceThree} />
-            <ExpandableImage image={ServiceFour} />
+            {expandableImages.map(({image, isExpanded, content, links,name}, index) => {
+              return <ExpandableImage key={index} name={name} image={image} isExpanded={isExpanded} content={content} links={links}  />
+            })}
+           
           </div>
         </div>
       </div>

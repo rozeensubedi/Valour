@@ -2,12 +2,12 @@ import React from "react"
 import { TestimonialWrapper } from "./testimonial.style"
 import BlockSelection from "./block-selection"
 
-function Testimonial() {
+function Testimonial({testimonials}) {
 
   return (
     <TestimonialWrapper>
       <section className="site-section site-testimonial-section">
-       <BlockSelection/>
+       <BlockSelection testimonials={testimonials}/>
       </section>
     </TestimonialWrapper>
   )
