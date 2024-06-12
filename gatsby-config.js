@@ -25,6 +25,15 @@ module.exports = {
     },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
+    {
+      resolve: `gatsby-plugin-google-fonts`,
+      options: {
+        fonts: [
+          `Roboto\:300,400,500,600,700,800`, // Add Roboto font with specified weights
+          `Poppins\:300,400,500,600,700,800,900,`, // Add Poppins font with specified weights
+        ],
+        display: "swap",
+      },
+    },
   ],
 }
-
