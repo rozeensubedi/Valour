@@ -1,6 +1,4 @@
 import styled from "styled-components"
-import ShareIcons from "../../../common/assets/images/agency/icon/share.png"
-
 
 export const TeamStyle = styled.div`
   .site-section.site-team-section {
@@ -88,6 +86,10 @@ export const TeamStyle = styled.div`
     padding: 0 clamp(0.625rem, 0.1923rem + 1.9231vw, 2.5rem);
     margin: 0 0 10px;
   }
+  .expanded-image-content p {
+    max-width: 35rem;
+    width: 100%;
+  }
   .expanded-image-content {
     bottom: 3rem;
     left: 5rem;
@@ -103,20 +105,16 @@ export const TeamStyle = styled.div`
     height: 32px;
     cursor: pointer;
   }
-  .team-social-share:before {
+  .share-icons {
     position: absolute;
-    left: 10px;
-    bottom: -10px;
+    left: 1rem;
+    bottom: -1rem;
     background-color: var(--site-primary-color);
     width: 4rem;
     height: 4rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-image: url(${ShareIcons});
-    background-size: 2.4rem 2.4rem;
-    background-repeat: no-repeat;
-    background-position: center;
     padding: 1rem;
     content: "";
     -webkit-transition: all 0.3s linear;
@@ -297,6 +295,9 @@ export const TeamStyle = styled.div`
       .site-team-section .column-6 p {
         padding: 0;
       }
+      .expanded-image-content p{
+        max-width: 30rem;
+      }
       .site-team-section .expandable-image {
         flex: 0 0 50%;
       }
@@ -304,6 +305,11 @@ export const TeamStyle = styled.div`
     @media only screen and (max-width: 767px) {
       .site-team-section .expandable-image {
         flex: 0 0 80%;
+      }
+    }
+    @media only screen and (max-width: 530px) {
+      .site-team-section .expandable-image {
+        flex: 0 0 100%;
       }
     }
   }

@@ -1,6 +1,6 @@
 import React from "react"
 import { ServiceStyle } from "./service.style"
-import { FaRegArrowAltCircleRight } from "react-icons/fa"
+import { IoIosArrowRoundForward } from "react-icons/io"
 
 function Service({services}) {
   return (
@@ -24,7 +24,7 @@ function Service({services}) {
                   {content}
                 </p>
                 <div className="icons-button">
-                  <FaRegArrowAltCircleRight />
+                  <IoIosArrowRoundForward size={30}/>
                 </div>
               </div>
             </div>

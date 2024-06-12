@@ -1,8 +1,9 @@
 import React, { useState } from "react"
-import { FaRegCirclePlay } from "react-icons/fa6"
+import { IoPlayCircleOutline } from "react-icons/io5"
 import "../../../common/assets/css/slick-theme.min.css"
 import "../../../common/assets/css/slick.min.css"
 import Slider from "react-slick"
+import { RxCross1 } from "react-icons/rx"
 function BlockSelection({testimonials}) {
   const [showVideo, setShowVideo] = useState(false)
 
@@ -21,12 +22,12 @@ function BlockSelection({testimonials}) {
           <div className="column column-5">
             <div className="video-content-area">
               <span className="video-area-text">Watch Video</span>
-              <FaRegCirclePlay
+              <IoPlayCircleOutline
                 onClick={() => {
                   setShowVideo(true)
                 }}
                 style={{ cursor: "pointer" }}
-                size={40}
+                size={35}
                 color="black"
                 className="video-icon"
               />
@@ -42,7 +43,7 @@ function BlockSelection({testimonials}) {
                       }}
                       className="close-video"
                     >
-                      X
+                      <RxCross1 size={20} />
                     </button>
                     <iframe
                       width="460"

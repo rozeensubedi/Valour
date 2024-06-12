@@ -2,7 +2,6 @@ import styled from "styled-components"
 import IconsImage from "../../../common/assets/images/agency/pattern/pattern.png"
 
 export const BannerStyle = styled.div`
-  width: 100%;
   .slider-image {
     position: relative;
   }
@@ -71,6 +70,10 @@ export const BannerStyle = styled.div`
     background-color: var(--site-primary-color);
     content: "";
   }
+  .slider-details p {
+    line-height: 2;
+  }
+
   .slider-details .sub-title {
     position: relative;
     display: inline-block;
@@ -106,15 +109,28 @@ export const BannerStyle = styled.div`
   .site-banner-section .swiper:after {
     content: "";
     position: absolute;
-    top: 0;
+    top: -6rem;
     right: 0;
-    width: 591px;
-    height: 645px;
+    width: 50rem;
+    height: 68rem;
     background-image: url(${IconsImage});
-    opacity: 0.4;
+    background-size: cover;
+    background-position: top right;
+    background-repeat: no-repeat;
+    opacity: 0.5;
     z-index: 1;
     -webkit-animation: bounce-x 10s infinite linear;
     animation: bounce-x 10s infinite linear;
+  }
+  @media only screen and (max-width: 600px) {
+    .slider-image img {
+      height: 70rem;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .site-banner-section .swiper:after {
+      background-image: none;
+    }
   }
   @keyframes bounce-x {
     0% {

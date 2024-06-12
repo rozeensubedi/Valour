@@ -1,4 +1,5 @@
 import React, { memo } from "react"
+import { IoShareSocialSharp } from "react-icons/io5"
 
 function ExpandableImage({ image, isExpanded, content, links, name }) {
   console.log(name)
@@ -50,6 +51,9 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
                 </a>
               )
             })}
+            <div className="share-icons">
+              <IoShareSocialSharp size={30} />
+            </div>
           </div>
         </div>
       </div>

@@ -1,6 +1,7 @@
 import React, { useState, useCallback } from "react";
 import SwipeableDrawer from "@mui/material/SwipeableDrawer";
-import { GiHamburgerMenu } from "react-icons/gi";
+import { RxHamburgerMenu } from "react-icons/rx";
+import { RxCross1 } from "react-icons/rx";
 
 export default function SwipeableTemporaryDrawer({ children }) {
   const [isDrawerOpen, setDrawerOpen] = useState(false);
@@ -20,11 +21,8 @@ export default function SwipeableTemporaryDrawer({ children }) {
 
   return (
     <div className="site-offcanvas">
-      <span
-        onClick={toggleDrawer(!isDrawerOpen)}
-        className="hamburger-menu"
-      >
-        <GiHamburgerMenu size={30} />
+      <span onClick={toggleDrawer(!isDrawerOpen)} className="hamburger-menu">
+        <RxHamburgerMenu size={25} />
       </span>
       <SwipeableDrawer
         anchor="right"
@@ -33,10 +31,12 @@ export default function SwipeableTemporaryDrawer({ children }) {
         onOpen={toggleDrawer(true)}
       >
         <div className="drawer-wrapper">
-          <button onClick={toggleDrawer(false)}>x</button>
+          <button onClick={toggleDrawer(false)}>
+            <RxCross1 size={20} />
+          </button>
           {children}
         </div>
       </SwipeableDrawer>
     </div>
-  );
+  )
 }

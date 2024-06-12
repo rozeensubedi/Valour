@@ -30,7 +30,7 @@ export const HeaderWrapper = styled.div`
     background-color: var(--site-bg-color);
     border: 0.1rem solid #eee;
     border-radius: 100%;
-    box-shadow: 0 0 20px 3px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 0 0.2rem 0.3rem rgba(0, 0, 0, 0.05);
     line-height: 4.3rem;
     text-align: center;
     transition: all 0.5s ease;
@@ -96,6 +96,10 @@ export const HeaderWrapper = styled.div`
   @media (max-width: 991px) {
     .top-header-area {
       display: none !important;
+    }
+    #header-wrapper .wrapper-fluid {
+      padding-left: 4rem;
+      padding-right: 4rem;
     }
     .site-offcanvas {
       display: flex;

@@ -354,21 +354,21 @@ export const data = {
       semiTitle: "Solutions for your businesses",
       title: "IT Solutions <br/><span>& </span>Technology",
       content:
-        "There are many of passages of lorem Ipsum, but the majori have<br></br> suffered alteration in some form.",
+        "There are many of passages of lorem Ipsum, but the majori have</br> suffered alteration in some form.",
       image: SliderImage,
     },
     {
       semiTitle: "Expert Business Guidance",
       title: "Business Consulting <br/><span>& </span>Strategy",
       content:
-        "Expert guidance for business growth, with customized strategies<br></br> to maximize efficiency and profitability.",
+        "Expert guidance for business growth, with customized strategies</br> to maximize efficiency and profitability.",
       image: SliderImageTwo,
     },
     {
       semiTitle: "Boost Your Online Presence",
       title: "Digital Marketing <br/><span>& </span>SEO",
       content:
-        "Increase your online presence with tailored digital marketing<br></br> campaigns and effective SEO techniques.",
+        "Increase your online presence with tailored digital marketing</br> campaigns and effective SEO techniques.",
       image: SliderImageThree,
     },
   ],

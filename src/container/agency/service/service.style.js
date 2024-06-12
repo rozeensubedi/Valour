@@ -2,9 +2,11 @@ import styled from "styled-components"
 
 export const ServiceStyle = styled.div`
   .service-section-detail {
-    padding: 7rem 6rem;
+    padding:4rem;
     background-color: #fff;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    min-height: 35rem;
+    align-content: center;
   }
   .service-section-detail:hover {
     background: -webkit-gradient(
