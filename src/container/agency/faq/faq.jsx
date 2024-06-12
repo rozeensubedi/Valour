@@ -14,7 +14,7 @@ function Faq({faqs}) {
       <section className="site-section site-faq-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-left-content">
                 <span className="sub-title">why choose us</span>
                 <h2 className="site-title site-title-big mb-50">
@@ -40,7 +40,7 @@ function Faq({faqs}) {
                 </div>
               </div>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-right-content">
                 <div className="faq-section-image">
                   <img src={FaqImage} alt="" />

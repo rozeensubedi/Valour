@@ -1,61 +1,56 @@
 import styled from "styled-components"
 
 export const PricingStyleWrapper = styled.div`
-  #pricing {
+  .site-pricing-section {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
     background-color: #f1f1f1;
-    padding-top: 120px;
-    padding-bottom: 90px;
-    display: block;
   }
   ul {
     list-style-type: none;
   }
   .pricing-card-with-border {
     position: relative;
-    color: black;
+    padding: 8rem;
+    margin-bottom: 3rem;
     z-index: 11;
-    padding: 60px 80px;
-    margin-bottom: 30px;
-
   }
   .pricing-card-with-border:before {
     content: "";
-    background-color: #fff;
     position: absolute;
     width: 95%;
     height: 100%;
     top: 0;
-    left: 20px;
+    left: 2rem;
+    background-color: var(--site-bg-color);
     transition: 0.4s all;
-
     z-index: 10;
   }
   .pricing-card {
-    z-index: 12;
     position: relative;
+    z-index: 12;
   }
   .pricing-card-with-border:hover::before {
-    left: 0px;
+    left: 0;
   }
   .pricing-card-with-border::after {
     content: "";
-    max-width: 30%;
-    width: 90%;
-    height: 100%;
     position: absolute;
     top: 0;
     left: 0;
+    width: 90%;
+    height: 100%;
+    max-width: 30%;
   }
   .pricing-card-with-border-basic::after{
-    border: 2px solid #2da397;
+    border: 0.2rem solid #2da397;
   }
   .pricing-card-with-border-medium::after{
-    border: 2px solid #f16101;
+    border: 0.2rem solid #f16101;
   }
   .pricing-card-with-border-premium::after{
-    border: 2px solid #7c4bc0;
+    border: 0.2rem solid #7c4bc0;
   }
-
   .pricing-cards-wrapper {
     justify-content: space-between;
     margin: auto;
@@ -63,37 +58,37 @@ export const PricingStyleWrapper = styled.div`
   }
   .pricing-card .pricing-card-price{
     color: #2da397;
-    font-size: 60px;
+    font-size: 6rem;
     font-weight: 400;
     line-height: 1em;
-    margin: 0 0 -15px;
+    margin: 0 0 -1.5rem;
   }
   .pricing-card .pricing-card-name {
-    font-size: 14px;
+    font-size: var( --site-font-size-normal);
     font-weight: 600;
     color: #012237;
     text-transform: uppercase;
     letter-spacing: 0.2em;
     line-height: 1em;
-    margin: 30px 0 40px;
+    margin: 30px 0 4rem;
   }
   .pricing-card .pricing-card-list {
-    border-top: 1px solid #f1f1f1;
-    padding-top: 40px;
-    margin: 0 0 35px;
+    border-top: 0.1rem solid #f1f1f1;
+    padding-top: 4rem;
+    margin: 0 0 3.5rem;
   }
   .pricing-card li{
     color: #81868a;
-    font-size: 16px;
-    line-height: 34px;
+    font-size: var( --site-font-size-normal);
+    line-height: 3.4rem;
 }
   }
   .pricing-card .pricing-card-btn {
     background-color: #f1f1f1;
     color: #81868a;
-    font-size: 16px;
-    padding: 16.5px 48px;
-    margin-bottom: 40px;
+    font-size: var( --site-font-size-normal);
+    padding: 1.65rem 4.8rem;
+    margin-bottom: 4rem;
     display: inline-block;
     vertical-align: middle;
     border: none;
@@ -103,7 +98,7 @@ export const PricingStyleWrapper = styled.div`
   }
 
   .pricing-card .pricing-card-tag-line {
-    font-size: 12px;
+    font-size: 1.2rem;
     text-transform: uppercase;
     color: #2da397;
     font-weight: 600;
@@ -117,7 +112,6 @@ export const PricingStyleWrapper = styled.div`
   .pricing-card-tag-line-premium, .pricing-card-price-premium{
     color: #7c4bc0 !important;
   }
-
   @media (max-width: 992px) {
       .pricing-cards-wrapper{
         flex-wrap: wrap;

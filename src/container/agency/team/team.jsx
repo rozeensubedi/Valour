@@ -12,13 +12,13 @@ function Team() {
       <div className="site-section site-team-section">
         <div className="wrapper">
           <div className="column-row mb-50">
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <span className="sub-title">OUR BEST TEAM</span>
               <h2 className="site-title site-title-big">
                 Our Awesome Creative Best Team Members
               </h2>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <p>
                 Senectus egestas dui penatibus fames euismod tincidunt laoreet
                 magnis molestie montes Suscipit imperdiet cras, eros magna netus

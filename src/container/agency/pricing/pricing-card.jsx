@@ -2,18 +2,18 @@ import React, { memo } from "react"
 
 function PricingCard({price, pricingType, features}) {
   return (
-    <div className="column column-4 column-sm-12">
+    <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
       <div
         className={`pricing-card-with-border pricing-card-with-border-${pricingType.toLowerCase()}`}
       >
         <div
           className={`pricing-card pricing-card-${pricingType.toLowerCase()}`}
         >
-          <h2
+          <h3
             className={`pricing-card-price pricing-card-price-${pricingType.toLowerCase()}`}
           >
             {price}
-          </h2>
+          </h3>
           <p
             className={`pricing-card-name pricing-card-name-${pricingType.toLowerCase()}`}
           >

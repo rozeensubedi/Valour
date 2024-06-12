@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 export const FeaturedStyle = styled.div`
-  width: 100%;
   .featured-icons img {
     width: 9rem;
     height: 9rem;
@@ -37,9 +36,10 @@ export const FeaturedStyle = styled.div`
     transition: 400ms ease-in-out;
   }
   .featured-content-info {
-    padding: 4rem;
+    padding: 4rem 3rem;
     position: relative;
     z-index: 1;
+    min-height: 42rem;
     background-color: var(--site-bg-color);
     margin-bottom: 3rem;
     box-shadow: 0 0 2rem rgba(0, 0, 0, 0.1);
@@ -54,7 +54,7 @@ export const FeaturedStyle = styled.div`
     width: 100%;
   }
   .featured-right-content .client-section-image {
-    height: 78.6rem;
+    height: 87rem;
     position: relative;
   }
   .client-section-image img {
@@ -62,7 +62,6 @@ export const FeaturedStyle = styled.div`
     height: 100%;
     object-fit: cover;
   }
-
   .featured-button {
     display: inline-block;
     position: absolute;
@@ -74,7 +73,8 @@ export const FeaturedStyle = styled.div`
   .site-section.site-featured-section {
     background-color: #e3ebff;
     padding-top: 10rem;
-  }
+    padding-bottom: 10rem;
+    }
   .client-info {
     position: absolute;
     top: 0;

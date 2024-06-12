@@ -5,7 +5,7 @@ import ShareIcons from "../../../common/assets/images/agency/icon/share.png"
 export const TeamStyle = styled.div`
   .site-section.site-team-section {
     padding: 10rem 0;
-    background-color: #F6F6F6;
+    background-color: #f6f6f6;
   }
   .site-team-section .column-row:last-child {
     flex-wrap: nowrap;
@@ -51,13 +51,20 @@ export const TeamStyle = styled.div`
   }
   .team-person-name {
     position: absolute;
-    bottom: 10rem;
-    left: -14.2rem;
-    padding: 0 4rem 1rem 4rem;
-    background-color: #F6F6F6;
-    transform: rotate(-90deg);
+    bottom: 0;
+    padding: 1rem 0 3rem 2rem;
+    background-color: #f6f6f6;
+    transform: rotate(180deg) translateY(-1px);
+    writing-mode: vertical-rl;
+    text-align: start;
+    display: flex;
+    align-items: center;
     z-index: 2;
   }
+  .team-person-name h3 {
+    margin: 0;
+  }
+
   .expandable-image:before {
     content: "";
     position: absolute;
@@ -83,7 +90,7 @@ export const TeamStyle = styled.div`
   }
   .expanded-image-content {
     bottom: 3rem;
-    left: 7rem;
+    left: 5rem;
   }
   .social-links-selected {
     bottom: 0;
@@ -232,32 +239,6 @@ export const TeamStyle = styled.div`
     -ms-transform: translate(210px);
     -o-transform: translate(210px);
     transform: translate(210px);
-<<<<<<< HEAD
-  }
-  .team-social-share:hover .team-social-share-icon:nth-child(5) {
-    -webkit-transition-delay: 0.4s;
-    transition-delay: 0.4s;
-    -webkit-transform: translate(260px);
-    -moz-transform: translate(260px);
-    -ms-transform: translate(260px);
-    -o-transform: translate(260px);
-    transform: translate(260px);
-  }
-  .team-social-share .team-share-icon-facebook span {
-    background-color: #4267B2;
-  }
-  .team-social-share .team-share-icon-twitter span {
-    background-color: #1DA1F2;
-  }
-  .team-social-share .team-share-icon-linkedin span {
-    background-color: #0E76A8;
-  }
-  .team-social-share .team-share-icon-pinterest span {
-    background-color: #E60023;
-  }
-  .team-social-share .team-share-icon-reddit span {
-    background-color: #FF4500;
-=======
   }
   .team-social-share:hover .team-social-share-icon:nth-child(5) {
     -webkit-transition-delay: 0.4s;
@@ -288,12 +269,42 @@ export const TeamStyle = styled.div`
   }
   .team-social-share .team-share-icon-whatsapp span {
     background-color: #25d366;
->>>>>>> eb9e27fa221aeeafe387fcb5480a8874fef05ace
   }
   .team-social-share .team-share-icon-telegram span {
-    background-color: #0088CC;
+    background-color: #0088cc;
   }
   .team-social-share .team-share-icon-whatsapp span {
-    background-color: #25D366;
+    background-color: #25d366;
+  }
+
+  @media only screen and (max-width: 1150px) {
+    .site-team-section .expandable-image {
+      display: inherit;
+      height: 50rem;
+      flex: 0 0 40%;
+      width: auto !important;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+    .site-team-section .column-row:last-child {
+      scroll-behavior: smooth;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    @media only screen and (max-width: 991px) {
+      .site-team-section .column-6 p {
+        padding: 0;
+      }
+      .site-team-section .expandable-image {
+        flex: 0 0 50%;
+      }
+    }
+    @media only screen and (max-width: 767px) {
+      .site-team-section .expandable-image {
+        flex: 0 0 80%;
+      }
+    }
   }
 `

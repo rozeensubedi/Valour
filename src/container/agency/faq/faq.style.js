@@ -2,9 +2,9 @@ import styled from "styled-components"
 import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.png"
 
 export const FaqStyle = styled.div`
-  .site-section.site-faq-section{
+  .site-section.site-faq-section {
     padding-top: 5rem;
-  } 
+  }
   .accordian-list {
     margin: 0;
     padding: 0;
@@ -116,8 +116,12 @@ export const FaqStyle = styled.div`
     content: "";
     z-index: -1;
   }
-
-  @media (max-width: 992px) {
+  @media only screen and (max-width: 1200px) {
+    .faq-right-content {
+      margin-right: 0;
+    }
+  }
+  @media (max-width: 991px) {
     .site-faq-section {
       flex-wrap: wrap;
     }
