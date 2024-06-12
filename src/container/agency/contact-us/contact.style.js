@@ -71,40 +71,50 @@ export const ContactUsStylingWrapper = styled.div`
   }
   .error-message-container {
     display: flex;
-    padding: 20px;
+    padding: 2rem;
     align-items: center;
-    gap: 20px;
+    gap: 2rem;
     background-color: #ffcccc;
-    border: 1px solid #ff9999;
+    border: 0.1rem solid #ff9999;
     color: #d01313;
-    margin-bottom: 30px;
+    margin-bottom: 3rem;
   }
   .error-message-container p {
     margin: 0 !important;
     color: #d01313;
   }
-  .error-message-container p {
-    margin: 0 !important;
-    color: #d01313;
+  @media only screen and (max-width: 600px) {
+    .contact-detail-info .contact-info-group,
+    .contact-detail-info .contact-social-links {
+      gap: 1rem;
+      align-items: start;
+      flex-direction: column;
+    }
   }
   @media only screen and (max-width: 991px) {
-    .site-contact-section .column.column-5{
+    .site-contact-section .column.column-5 {
       padding-left: 1.5rem;
-      margin-top: 4rem
+      margin-top: 4rem;
     }
-    .site-contact-section .column.column-7{
+    .site-contact-section .column.column-7 {
       padding-right: 1.5rem;
     }
   }
-  @media only screen and (min-width: 992px) and (max-width: 1300px ) {
-    .site-contact-section .column.column-5{
+  @media only screen and (min-width: 992px) and (max-width: 1300px) {
+    .site-contact-section .column.column-5 {
       padding-left: 2rem;
     }
-    .site-contact-section .column.column-7{
+    .site-contact-section .column.column-7 {
       padding-right: 2rem;
     }
-    .site-contact-section .contact-right-content{
+    .site-contact-section .contact-right-content {
       padding: 4rem;
+    }
+    .contact-detail-info .contact-info-group,
+    .contact-detail-info .contact-social-links {
+      gap: 1rem;
+      align-items: start;
+      flex-direction: column;
     }
   }
   @keyframes zoom-style {
