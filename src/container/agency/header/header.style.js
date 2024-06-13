@@ -59,6 +59,7 @@ export const HeaderWrapper = styled.div`
     min-width: 100%;
     padding: 0.5rem 2rem;
   }
+
   .nav-item:hover .drop-down {
     opacity: 1;
   }
@@ -144,5 +145,6 @@ export const HeaderWrapper = styled.div`
     .navbar-list-and-button {
       display: none !important;
     }
+  
   }
 `

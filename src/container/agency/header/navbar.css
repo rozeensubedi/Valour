@@ -51,4 +51,18 @@
   .hamburger-menu {
     display: flex;
   }
+ .responsive-sub-menu > ul{
+  margin: 0;
+  padding: 0;
+ }
+ .responsive-sub-menu {
+  display: none;
+ }
+ .nav-item{
+  display: flex !important;
+  align-items: center;
+ }
+ .nav-item svg{
+  height: 100%;
+ }
 }

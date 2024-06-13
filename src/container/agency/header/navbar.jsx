@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
-import { IoIosArrowDown } from "react-icons/io";
+import { IoIosArrowDown } from "react-icons/io"
 
 function Navbar({ navbarItems }) {
   const [navName, setNavName] = useState([])
@@ -18,6 +18,14 @@ function Navbar({ navbarItems }) {
     return () => {}
   }, [])
 
+  const toggleResponsiveNavbar = e => {
+    if (e.currentTarget.nextElementSibling) {
+      e.currentTarget.nextElementSibling.style.display == "block"
+        ? (e.currentTarget.nextElementSibling.style.display = "none")
+        : (e.currentTarget.nextElementSibling.style.display = "block")
+    }
+  }
+
   return (
     <div className="header-area bottom-header-area">
       <a href="#" className="navbar-brand">
@@ -30,18 +38,18 @@ function Navbar({ navbarItems }) {
               <li className="nav-item" key={item.title}>
                 <a className="nav-item-a" href={item.link}>
                   {item.title}
-                  {item.dropdownList && <IoIosArrowDown size={16}/>}
-                  
+                  {item.dropdownList && <IoIosArrowDown size={16} />}
                 </a>
 
                 {item.dropdownList && (
                   <div className="drop-down">
                     <ul>
-                      {item.dropdownList.map((dropdownItem)=>{
-                        return <li><a
-                        href={dropdownItem.link}
-                        >{dropdownItem.title}</a></li>
-                      
+                      {item.dropdownList.map(dropdownItem => {
+                        return (
+                          <li>
+                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                          </li>
+                        )
                       })}
                     </ul>
                   </div>
@@ -55,12 +63,31 @@ function Navbar({ navbarItems }) {
 
       <SwipeableTemporaryDrawer>
         <ul className="drawer-list">
-          {navbarContent.map(({ title, link }, index) => {
+          {navbarContent.map(({ title, link, dropdownList }, index) => {
             return (
               <li key={title}>
-                <a className="nav-item" href={link}>
+                <a
+                  onClick={toggleResponsiveNavbar}
+                  className="nav-item"
+                  href={link}
+                >
                   {title}
+                  {dropdownList && <IoIosArrowDown size={16} />}
                 </a>
+                {/*  */}
+                {dropdownList && (
+                  <div className="responsive-sub-menu">
+                    <ul>
+                      {dropdownList.map(dropdownItem => {
+                        return (
+                          <li>
+                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                          </li>
+                        )
+                      })}
+                    </ul>
+                  </div>
+                )}
               </li>
             )
           })}
