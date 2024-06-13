@@ -30,7 +30,7 @@ function Navbar({ navbarItems }) {
               <li className="nav-item" key={item.title}>
                 <a className="nav-item-a" href={item.link}>
                   {item.title}
-                  {item.dropdownList && <IoIosArrowDown />}
+                  {item.dropdownList && <IoIosArrowDown size={16}/>}
                   
                 </a>
 
