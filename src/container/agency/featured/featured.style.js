@@ -62,7 +62,7 @@ export const FeaturedStyle = styled.div`
     height: 100%;
     object-fit: cover;
   }
-  featured-button-area {
+  .featured-button-area {
     position: relative;
     text-align: center;
     margin-top: -6.8rem;
