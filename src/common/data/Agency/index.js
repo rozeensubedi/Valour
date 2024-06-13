@@ -10,18 +10,25 @@ import {
 import { GrGooglePlus } from "react-icons/gr"
 //Image
 import LogoImage from "../../assets/images/agency/icon/logo.png"
-import digitalStrategyImg from "../../assets/images/agency/icon/icons.png"
-import ClientOne from "../../assets/images/agency/clients/01.png"
-import ClientTwo from "../../assets/images/agency/clients/02.png"
-import ClientThree from "../../assets/images/agency/clients/03.png"
-import ClientFour from "../../assets/images/agency/clients/04.png"
+import featuredImgOne from "../../assets/images/agency/icon/icons-one.png"
+import featuredImgTwo from "../../assets/images/agency/icon/icons-two.png"
+import featuredImgThree from "../../assets/images/agency/icon/icons-three.png"
+import featuredImgFour from "../../assets/images/agency/icon/icons-four.png"
+import ClientOne from "../../assets/images/agency/clients/partner-one.png"
+import ClientTwo from "../../assets/images/agency/clients/partner-two.png"
+import ClientThree from "../../assets/images/agency/clients/partner-three.png"
+import ClientFour from "../../assets/images/agency/clients/partner-four.png"
+import ClientFive from "../../assets/images/agency/clients/partner-five.png"
+import ClientSix from "../../assets/images/agency/clients/partner-six.png"
+import ClientSeven from "../../assets/images/agency/clients/partner-seven.png"
+import ClientEight from "../../assets/images/agency/clients/partner-eight.png"
 import Port1 from "../../assets/images/agency/what-clients-say/port-1.jpg"
 import Port2 from "../../assets/images/agency/what-clients-say/port-2.jpg"
 import Port3 from "../../assets/images/agency/what-clients-say/port-3.jpg"
-import ServiceOne from "../../assets/images/agency/expandable/Service-1.jpg"
-import ServiceTwo from "../../assets/images/agency/expandable/Service-2.jpg"
-import ServiceThree from "../../assets/images/agency/expandable/Service-3.jpg"
-import ServiceFour from "../../assets/images/agency/expandable/Service-4.jpg"
+import teamImgOne from "../../assets/images/agency/expandable/team-one.jpg"
+import teamImgTwo from "../../assets/images/agency/expandable/team-two.jpg"
+import teamImgThree from "../../assets/images/agency/expandable/team-three.jpg"
+import teamImgFour from "../../assets/images/agency/expandable/team-four.jpg"
 import SliderImage from "../../assets/images/agency/slider/slider-image-one.jpg"
 import SliderImageTwo from "../../assets/images/agency/slider/slider-image-two.jpg"
 import SliderImageThree from "../../assets/images/agency/slider/slider-image-three.jpg"
@@ -39,49 +46,55 @@ export const data = {
     { image: LogoImage },
     {
       navItems: [
-        { title: "Home", link: "#home", dropdownList: [
-          {title: 'First Post', link: '#'},
-          {title: 'Second Post', link: '#'},
-          {title: 'Third Post', link: '#'},
-        ] },
+        {
+          title: "Home",
+          link: "#home",
+          dropdownList: [
+            { title: "First Post", link: "#" },
+            { title: "Second Post", link: "#" },
+            { title: "Third Post", link: "#" },
+          ],
+        },
         { title: "About", link: "#about" },
         { title: "Features", link: "#features" },
 
         { title: "Testimonial", link: "#testimonial" },
-        { title: "Contact", link: "#contact",
+        {
+          title: "Contact",
+          link: "#contact",
           dropdownList: [
-            {title: 'First Contact', link: '#'},
-            {title: 'Second Contact', link: '#'},
-            {title: 'Third Contact', link: '#'},
-          ] 
-         },
+            { title: "First Contact", link: "#" },
+            { title: "Second Contact", link: "#" },
+            { title: "Third Contact", link: "#" },
+          ],
+        },
       ],
     },
     { navbarButton: "Contact Us" },
   ],
   bestFeatured: [
     {
-      img: digitalStrategyImg,
+      img: featuredImgOne,
       title: "Digital Strategy",
       content:
         "Bibendum libero enim donec elementum inc eptos feugiat praesent parturient pote susp endisse. Dapibus eros sapien blandit nibher scelerisque ullamcorper",
     },
     {
-      img: digitalStrategyImg,
+      img: featuredImgTwo,
 
       title: "Audience Analysis",
       content:
         "Aliquam euismod, nisi quis bibendum suscipit, risus nulla dapibus nisl, et dictum lorem arcu a turpis. Morbi consectetur urna libero, et fermentum massa gravida nec.",
     },
     {
-      img: digitalStrategyImg,
+      img: featuredImgThree,
 
       title: "Content Strategy",
       content:
         "Vivamus luctus magna quis bibendum. Ut convallis, nulla a lobortis condimentum, risus ante suscipit massa. Quisque cursus, metus vitae pharetra auctor.",
     },
     {
-      img: digitalStrategyImg,
+      img: featuredImgFour,
 
       title: "Social Media Engagement",
       content:
@@ -93,10 +106,10 @@ export const data = {
     { img: ClientTwo, alt: "ClientImage" },
     { img: ClientThree, alt: "ClientImage" },
     { img: ClientFour, alt: "ClientImage" },
-    { img: ClientFour, alt: "ClientImage" },
-    { img: ClientFour, alt: "ClientImage" },
-    { img: ClientFour, alt: "ClientImage" },
-    { img: ClientFour, alt: "ClientImage" },
+    { img: ClientFive, alt: "ClientImage" },
+    { img: ClientSix, alt: "ClientImage" },
+    { img: ClientSeven, alt: "ClientImage" },
+    { img: ClientEight, alt: "ClientImage" },
   ],
   ourServices: [
     {
@@ -223,7 +236,7 @@ export const data = {
   expandableImages: [
     {
       name: "Mitchek Johnson",
-      image: ServiceOne,
+      image: teamImgOne,
       isExpanded: true,
       content:
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
@@ -256,9 +269,9 @@ export const data = {
       ],
     },
     {
-      image: ServiceTwo,
+      image: teamImgTwo,
       isExpanded: false,
-      name: "Mitchell Jackson",
+      name: "Elida Miles",
 
       content:
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
@@ -291,9 +304,9 @@ export const data = {
       ],
     },
     {
-      image: ServiceThree,
+      image: teamImgThree,
       isExpanded: false,
-      name: "Matthew Johnson",
+      name: "Thomas Davis",
       content:
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
       links: [
@@ -325,9 +338,9 @@ export const data = {
       ],
     },
     {
-      image: ServiceFour,
+      image: teamImgFour,
       isExpanded: false,
-      name: "Michael Jackson",
+      name: "Billie Watson",
       content:
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
       links: [

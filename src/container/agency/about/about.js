@@ -9,7 +9,7 @@ const About = memo(() => {
       <AboutStyle>
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-20">
+            <div className="column column-6 column-sm-12 mb-sm-50">
               <span className='sub-title'>What is our story</span>
               <h2 className="site-title site-title-large mb-20">Meet Dash & Andri</h2>
               <p className='mb-20'>
@@ -24,10 +24,10 @@ const About = memo(() => {
 
             <div className="column column-6 column-sm-12">
               <div className='about-section-image'>
-              <div className='about-image-one'>
+              <div className='about-image about-image-one'>
               <img src={aboutImageOne} alt='about-us-img' loading='lazy'></img>
               </div>
-              <div className='about-image-two'>
+              <div className='about-image about-image-two'>
               <img src={aboutImageTwo} alt='about-us-img' loading='lazy'></img>
               </div>
               </div>

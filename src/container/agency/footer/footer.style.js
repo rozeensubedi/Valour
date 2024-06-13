@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 export const FooterStylingWrapper = styled.div`
   .site-footer-section {
-    padding: 15rem 0 10rem 0;
+    padding: 10rem 0;
     background-color: #000;
     color: var(--site-alt-text-color);
   }

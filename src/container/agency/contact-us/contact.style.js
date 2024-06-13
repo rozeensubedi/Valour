@@ -1,6 +1,9 @@
 import styled from "styled-components"
 
 export const ContactUsStylingWrapper = styled.div`
+  .site-section.site-contact-section{
+    padding-top:5rem;
+  }
   .header-text {
     position: relative;
     display: inline-block;
