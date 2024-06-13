@@ -18,6 +18,12 @@ function Navbar({ navbarItems }) {
     return () => {}
   }, [])
 
+  const toggleResponsiveNavbar = (e) =>{
+      if(e.currentTarget.nextElementSibling){
+        e.currentTarget.nextElementSibling.style.display == 'block' ?  e.currentTarget.nextElementSibling.style.display = 'none': e.currentTarget.nextElementSibling.style.display = 'block';
+      }
+  }
+
   return (
     <div className="header-area bottom-header-area">
       <a href="#" className="navbar-brand">
@@ -56,17 +62,21 @@ function Navbar({ navbarItems }) {
 
       <SwipeableTemporaryDrawer>
         <ul className="drawer-list">
-          {navbarContent.map(({ title, link }, index) => {
+          {navbarContent.map(({ title, link, dropdownList }, index) => {
             return (
               <li key={title}>
-                <a className="nav-item" href={link}>
+                <a
+                onClick={toggleResponsiveNavbar}
+                className="nav-item" href={link}>
                   {title}
+                  {dropdownList && <IoIosArrowDown size={16}/>}
+
                 </a>
                 {/*  */}
-                {item.dropdownList && (
+                {dropdownList && (
                   <div className="responsive-sub-menu">
                     <ul>
-                      {item.dropdownList.map(dropdownItem => {
+                      {dropdownList.map(dropdownItem => {
                         return (
                           <li>
                             <a href={dropdownItem.link}>{dropdownItem.title}</a>
@@ -76,7 +86,6 @@ function Navbar({ navbarItems }) {
                     </ul>
                   </div>
                 )}
-                {/*  */}
               </li>
             )
           })}
