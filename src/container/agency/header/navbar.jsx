@@ -18,10 +18,12 @@ function Navbar({ navbarItems }) {
     return () => {}
   }, [])
 
-  const toggleResponsiveNavbar = (e) =>{
-      if(e.currentTarget.nextElementSibling){
-        e.currentTarget.nextElementSibling.style.display == 'block' ?  e.currentTarget.nextElementSibling.style.display = 'none': e.currentTarget.nextElementSibling.style.display = 'block';
-      }
+  const toggleResponsiveNavbar = e => {
+    if (e.currentTarget.nextElementSibling) {
+      e.currentTarget.nextElementSibling.style.display == "block"
+        ? (e.currentTarget.nextElementSibling.style.display = "none")
+        : (e.currentTarget.nextElementSibling.style.display = "block")
+    }
   }
 
   return (
@@ -36,8 +38,7 @@ function Navbar({ navbarItems }) {
               <li className="nav-item" key={item.title}>
                 <a className="nav-item-a" href={item.link}>
                   {item.title}
-                  {item.dropdownList && <IoIosArrowDown size={16}/>}
-                  
+                  {item.dropdownList && <IoIosArrowDown size={16} />}
                 </a>
 
                 {item.dropdownList && (
@@ -66,11 +67,12 @@ function Navbar({ navbarItems }) {
             return (
               <li key={title}>
                 <a
-                onClick={toggleResponsiveNavbar}
-                className="nav-item" href={link}>
+                  onClick={toggleResponsiveNavbar}
+                  className="nav-item"
+                  href={link}
+                >
                   {title}
-                  {dropdownList && <IoIosArrowDown size={16}/>}
-
+                  {dropdownList && <IoIosArrowDown size={16} />}
                 </a>
                 {/*  */}
                 {dropdownList && (
