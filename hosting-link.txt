@@ -1,0 +1,50 @@
+-banner: https://wedesignthemes.com/html/multihost/index-v2.html
+https://html.xpeedstudio.com/hostinza/index-v2.html
+https://html.xpeedstudio.com/hostinza/index-v10.html
+
+-our-services: https://preview.themeforest.net/item/hostingard-web-hosting-html-template-with-whmcs/full_screen_preview/52556369
+    https://kohost.themetags.com/index.html
+    https://html.themexriver.com/hostraptor/index-two.html
+    https://html.xpeedstudio.com/hostinza/index-v9.html
+
+wanna-get-new-domain: https://wedesignthemes.com/html/multihost/index.html
+
+-search-for-domain: https://wedesignthemes.com/html/multihost/index.html?domainsearch=nepal&domains=.com+%28From+%243+%2F+Year%29&button=Sear
+    https://kohost.themetags.com/index.html
+
+
+-our-team: https://wedesignthemes.com/html/multihost/index-v2.html
+    https://html.themexriver.com/hostraptor/about.html
+
+
+-our-client: https://kohost.themetags.com/index.html
+https://spet-gatsby.envytheme.com/hosting/
+https://html.xpeedstudio.com/hostinza/index-v10.html
+https://www.madebydesignesia.com/themes/uhost/index-2.html
+
+
+-Blog: https://spet-gatsby.envytheme.com/hosting/
+- https://www.madebydesignesia.com/themes/uhost/index-4.html
+
+
+-hosting-package:  https://wedesignthemes.com/html/multihost/index-v2.html
+    https://kohost.themetags.com/cloud-hosting.html
+    https://spet-gatsby.envytheme.com/hosting/
+    https://html.xpeedstudio.com/hostinza/affiliate.html
+
+-search result
+    https://www.designesia.com/themes/uhost/search-results.html
+
+-maintenanace
+    https://www.designesia.com/themes/uhost/maintenance.html
+
+-faq
+
+-coming-soon: https://marveltheme.com/tf/html/slake/slake/coming-soon.html
+
+
+
+-contact-form
+    https://inebur.com/antler/template/homevideo#
+    https://marveltheme.com/tf/html/slake/slake/contact.html
+
