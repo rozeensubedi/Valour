@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import bgImage from "../../../common/assets/images/agency/testimonial/bg-vid.jpg"
+import bgImage from "../../../common/assets/images/agency/testimonial/testimonial-bg-image.jpg"
 
 export const TestimonialWrapper = styled.div`
   .site-testimonial-section {
@@ -8,9 +8,10 @@ export const TestimonialWrapper = styled.div`
   .block-section-image {
     position: relative;
     width: 100%;
-    height: 55rem;
+    height: 60rem;
     background-image: url(${bgImage});
     background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
     color: var(--site-alt-text-color);
   }
@@ -26,7 +27,7 @@ export const TestimonialWrapper = styled.div`
   }
   .video-content-area {
     position: absolute;
-    top: 4rem;
+    top: 3rem;
     left: 0;
     display: flex;
     gap: 1rem;

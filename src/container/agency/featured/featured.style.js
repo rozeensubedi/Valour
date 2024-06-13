@@ -4,7 +4,7 @@ export const FeaturedStyle = styled.div`
   .featured-icons img {
     width: 9rem;
     height: 9rem;
-    padding: 1rem;
+    padding: 1.4rem;
     object-fit: cover;
   }
   .featured-icons {
@@ -62,11 +62,13 @@ export const FeaturedStyle = styled.div`
     height: 100%;
     object-fit: cover;
   }
+  .featured-button-area {
+    position: relative;
+    text-align: center;
+    margin-top: -6.8rem;
+  }
   .featured-button {
     display: inline-block;
-    position: absolute;
-    bottom: 0;
-    left: 25%;
     padding: 1rem 1rem 0px 1rem;
     background: #e3ebff;
   }
@@ -74,7 +76,7 @@ export const FeaturedStyle = styled.div`
     background-color: #e3ebff;
     padding-top: 10rem;
     padding-bottom: 10rem;
-    }
+  }
   .client-info {
     position: absolute;
     top: 0;

@@ -1,6 +1,10 @@
 import styled from "styled-components"
 
 export const ClientWrapper = styled.div`
+
+  .site-section.site-partner-section{
+     padding-top: 5rem;
+  }
   .column-row-small .column-3:nth-child(odd) img {
     background: #4fa1e4;
   }

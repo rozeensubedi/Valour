@@ -71,7 +71,7 @@ export const TeamStyle = styled.div`
     left: 0;
     bottom: 0;
     display: block;
-    background-color: rgba(0, 0, 0, 0.55);
+    background-color: rgba(0, 0, 0, 0.3);
   }
   .team-content-detail {
     position: absolute;
