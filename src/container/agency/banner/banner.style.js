@@ -29,7 +29,7 @@ export const BannerStyle = styled.div`
       rgba(1, 20, 37, 0.9490196078) 60%,
       rgba(1, 20, 37, 0.6117647059) 100%
     );
-    opacity: 0.9;
+    opacity: 0.8;
     z-index: 1;
   }
   .slider-details {
@@ -117,7 +117,7 @@ export const BannerStyle = styled.div`
     background-size: cover;
     background-position: top right;
     background-repeat: no-repeat;
-    opacity: 0.5;
+    opacity: 0.4;
     z-index: 1;
     -webkit-animation: bounce-x 10s infinite linear;
     animation: bounce-x 10s infinite linear;

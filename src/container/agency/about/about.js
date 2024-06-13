@@ -1,5 +1,6 @@
 import React, { memo } from 'react'
-import aboutImage from "../../../common/assets/images/agency/about-us/image.png"
+import aboutImageOne from "../../../common/assets/images/agency/about-us/about-image-one.jpg"
+import aboutImageTwo from "../../../common/assets/images/agency/about-us/about-image-two.jpg"
 import { AboutStyle } from "./about.style"
 
 const About = memo(() => {
@@ -22,7 +23,14 @@ const About = memo(() => {
             </div>
 
             <div className="column column-6 column-sm-12">
-              <img src={aboutImage} alt='about-us-img' loading='lazy'></img>
+              <div className='about-section-image'>
+              <div className='about-image-one'>
+              <img src={aboutImageOne} alt='about-us-img' loading='lazy'></img>
+              </div>
+              <div className='about-image-two'>
+              <img src={aboutImageTwo} alt='about-us-img' loading='lazy'></img>
+              </div>
+              </div>
             </div>
           </div>
         </div>

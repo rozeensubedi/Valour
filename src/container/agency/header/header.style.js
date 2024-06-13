@@ -22,41 +22,46 @@ export const HeaderWrapper = styled.div`
     gap: 0.5rem;
     align-items: flex-start;
   }
-    .drop-down{
-  background-color: #333;
-  color: #fff;
-  padding: 10px 0;
-  position: absolute;
-  display: none;
-  z-index: 100;
-}
-.navbar-list{
-  position: relative;
-}
-.drop-down ul{
-  display: flex;
-  flex-direction: column;
-  text-align: left;
-width: 100%;;
-}
-.drop-down ul > li > a{
-  display: block;
-  min-width: 100px;
-}
-.nav-item-a{
-  display: flex;
-  align-items: center;
-}
-.drop-down li{
-  min-width: 100%;
-  border-bottom: 1px solid #fff;
-  padding: 10px 20px;
-
-}
-.nav-item:hover .drop-down{
-  display: block;
-}
-
+  .drop-down {
+    color: var(--site-text-color);
+    position: absolute;
+    top: calc(100% + 1.1rem);
+    background-color: var(--site-bg-color);
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding: 1rem 0;
+    width: 25rem;
+    opacity: 0;
+    z-index: 10;
+    transition: opacity 0.15s linear, transform 0.15s linear, right 0s 0.15s;
+    transform: translateY(0.6rem);
+    box-shadow: 0 15px 45px 15px rgba(0, 0, 0, 0.07);
+  }
+  .navbar-list {
+    position: relative;
+  }
+  .drop-down ul {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 100%;
+  }
+  .drop-down ul > li > a {
+    display: block;
+    min-width: 10rem;
+  }
+  .nav-item-a {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .drop-down li {
+    min-width: 100%;
+    padding: 0.5rem 2rem;
+  }
+  .nav-item:hover .drop-down {
+    opacity: 1;
+  }
   .header-icon-wrapper {
     display: inline-block;
     width: 4rem;
@@ -74,7 +79,6 @@ width: 100%;;
     gap: 2rem;
     align-items: baseline;
   }
-
   .navbar-list-and-button ul {
     display: flex;
     list-style-type: none;
@@ -85,7 +89,6 @@ width: 100%;;
     padding-left: 0;
     align-items: center;
   }
-
   .navbar-list-and-button > button {
     background-color: #dd131a;
     color: var(--site-alt-text-color);
@@ -108,7 +111,7 @@ width: 100%;;
   .navbar-list-and-button > ul > li > a {
     position: relative;
     font-size: var(--site-font-size-normal);
-    font-weight: 600;
+    font-weight: 500;
     color: var(--site-text-color);
     padding: 0;
   }
