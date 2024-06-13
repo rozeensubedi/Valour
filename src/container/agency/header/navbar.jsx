@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
-import { IoIosArrowDown } from "react-icons/io";
+import { IoIosArrowDown } from "react-icons/io"
 
 function Navbar({ navbarItems }) {
   const [navName, setNavName] = useState([])
@@ -31,17 +31,17 @@ function Navbar({ navbarItems }) {
                 <a className="nav-item-a" href={item.link}>
                   {item.title}
                   {item.dropdownList && <IoIosArrowDown />}
-                  
                 </a>
 
                 {item.dropdownList && (
                   <div className="drop-down">
                     <ul>
-                      {item.dropdownList.map((dropdownItem)=>{
-                        return <li><a
-                        href={dropdownItem.link}
-                        >{dropdownItem.title}</a></li>
-                      
+                      {item.dropdownList.map(dropdownItem => {
+                        return (
+                          <li>
+                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                          </li>
+                        )
                       })}
                     </ul>
                   </div>
@@ -61,6 +61,21 @@ function Navbar({ navbarItems }) {
                 <a className="nav-item" href={link}>
                   {title}
                 </a>
+                {/*  */}
+                {item.dropdownList && (
+                  <div className="responsive-sub-menu">
+                    <ul>
+                      {item.dropdownList.map(dropdownItem => {
+                        return (
+                          <li>
+                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                          </li>
+                        )
+                      })}
+                    </ul>
+                  </div>
+                )}
+                {/*  */}
               </li>
             )
           })}

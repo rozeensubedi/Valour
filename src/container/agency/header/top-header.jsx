@@ -20,9 +20,9 @@ function TopHeader({ icons }) {
         {keys.map((key, index) => {
           let IconComponent = icons[key]
           return (
-            <span key={key} className="header-icon-wrapper" arial-label={key+'-icon'}>
+            <a key={key} href="#" className="header-icon-wrapper" arial-label={key+'-icon'}>
               {IconComponent}
-            </span>
+            </a>
           )
         })}
       </div>
