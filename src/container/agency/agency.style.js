@@ -2,46 +2,28 @@
 import { createGlobalStyle } from "styled-components"
 
 const GlobalStyle = createGlobalStyle`
-  .container{
-    width: 100%;
-    padding-right: 15px;
-    padding-left: 15px;
-    margin-right: auto;
-    margin-left: auto;
-}
-.row{
-  display: flex;
-  flex-wrap: no-wrap;
-}
-
-  @media (min-width: 1200px){
-    .container{
-      max-width: 1200px;
-    }
-  }
-  @media(min-width: 992px){
-        max-width: 960px;
-        .col-lg-4 {
-          flex: 0 0 33.333333%;
-          max-width: 33.333333%;
-      }
-  }
-  @media (min-width: 768px) {
-    .container{
-        max-width: 720px;
-    }
-    @media (min-width: 576px) {
-        .container, .container-sm {
-            max-width: 540px;
-        }
-    }
-    .col, .col-1, .col-2, .col-3, .col-4, .col-5, .col-6, .col-7, .col-8, .col-9, .col-10, .col-11, .col-12, .col-auto, .col-lg, .col-lg-1, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-auto, .col-md, .col-md-1, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, .col-md-12, .col-md-auto, .col-sm, .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-auto, .col-xl, .col-xl-1, .col-xl-2, .col-xl-3, .col-xl-4, .col-xl-5, .col-xl-6, .col-xl-7, .col-xl-8, .col-xl-9, .col-xl-10, .col-xl-11, .col-xl-12, .col-xl-auto {
-      position: relative;
-      width: 100%;
-      padding-right: 15px;
-      padding-left: 15px;
-  }
-  
+  :root {
+  --site-bg-color: #fff;
+  --site-seconadary-bg-color: #000;
+  --site-text-color: #212529;
+  --site-alt-text-color: #fff;
+  --site-link-color: #020617;
+  --site-primary-color: #ff5d22;
+  --site-secondary-color: #221638;
+  --swiper-site-color: var(--site-primary-color) !important;
+  --swiper-navigation-sides-offset: 30px;
+  --preloader-throbber-bg: var(--site-text-color);
+  --site-rgb-color: 0, 0, 0;
+  --site-alt-rgb-color: 255, 255, 255;
+  --site-font-size-normal: 1.6rem;
+  --site-font-size-small: 1.8rem;
+  --site-font-size-medium: 3rem;
+  --site-font-size-big: 5rem;
+  --site-font-size-large: 7rem;
+  --swiper-navigation-size: 2rem !important;
+  --site-font-family-general: "Roboto", sans-serif;
+  --site-font-family-heading: "Poppins", sans-serif;
+  --site-line-height-normal: 1.6;
 }
 `
 
