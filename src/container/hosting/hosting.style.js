@@ -7,7 +7,7 @@ const HostingStyle = createGlobalStyle`
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
-  --site-primary-color: #ff5d22;
+  --site-primary-color: #4e4feb;
   --site-secondary-color: #221638;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
@@ -15,7 +15,7 @@ const HostingStyle = createGlobalStyle`
   --site-rgb-color: 0, 0, 0;
   --site-alt-rgb-color: 255, 255, 255;
   --site-font-size-normal: 1.6rem;
-  --site-font-size-small: 1.8rem;
+  --site-font-size-small: 2rem;
   --site-font-size-medium: 3rem;
   --site-font-size-big: 5rem;
   --site-font-size-large: 7rem;
@@ -23,6 +23,10 @@ const HostingStyle = createGlobalStyle`
   --site-font-family-general: "Roboto", sans-serif;
   --site-font-family-heading: "Poppins", sans-serif;
   --site-line-height-normal: 1.6;
+}
+
+button{
+ border-radius: 0.4rem;
 }
 `
 
