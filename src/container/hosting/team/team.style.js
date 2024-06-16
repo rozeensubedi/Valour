@@ -35,6 +35,7 @@ const TeamSectionWrapper = styled.section`
   }
   .card-containers {
     margin-top: 50px;
+    row-gap: 30px;
   }
   .card-container-image {
     object-fit: cover;

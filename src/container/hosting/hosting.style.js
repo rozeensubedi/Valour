@@ -24,7 +24,12 @@ const HostingStyle = createGlobalStyle`
   --site-font-family-heading: "Poppins", sans-serif;
   --site-line-height-normal: 1.6;
 }
-
+ul {
+list-style-type: none;
+}
+a{
+text-decoration: none; 
+}
 button{
  border-radius: 0.4rem;
 }

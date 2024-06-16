@@ -4,7 +4,7 @@ import { IoShareSocialSharp } from "react-icons/io5"
 
 function TeamCard() {
   return (
-    <div className="column column-3">
+    <div className="column column-3 column-md-6 column-sm-12">
       <div className="card-container">
         <img
           className="card-container-image"
