@@ -3,14 +3,15 @@ import shapeImg from "../../../common/assets/images/hosting/banner/shapes.png"
 
 export const BannerStyle = styled.div`
   .site-section.site-banner-section {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
+    padding-top: 12rem;
+    padding-bottom: 12rem;
     min-height: 70rem;
     background-image: url(${shapeImg});
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
     margin-bottom: 0;
+    background-color: rgb(200 174 255 / 12%);
   }
   .site-banner-section .column-6:first-child {
     align-self: center;
