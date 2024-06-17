@@ -1,0 +1,36 @@
+.swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: #000;
+    opacity: 1;
+    margin: 0 5px;
+  }
+  
+  .swiper-pagination-bullet-active {
+    background-color: #ff0000;
+  }
+  
+  .custom-pagination {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .custom-bullet {
+    cursor: pointer;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    border-radius: 50%;
+    background-color: #ddd;
+    margin: 0 5px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  .swiper-pagination-bullet-active.custom-bullet {
+    background-color: #007aff;
+    color: #fff;
+  }
+  

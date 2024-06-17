@@ -9,6 +9,10 @@ import SearchDomain from '../container/hosting/search-domain/search-domain'
 import ContactUs from '../container/hosting/contact-us/contact-us'
 import Testimonial from '../container/hosting/testimonial/testimonial'
 import About from '../container/hosting/about/about'
+import Faq from '../container/hosting/faq/faq'
+import Pricing from '../container/hosting/pricing/pricing'
+import BlogSection from '../container/hosting/blog-section/blog-section'
+
 function Hosting() {
   return (
     <div id="hosting-theme">
@@ -22,6 +26,9 @@ function Hosting() {
       <Testimonial/>
       <SearchDomain/>
       <ContactUs/>
+      <Faq/>
+      <Pricing/>
+      <BlogSection/>
     </div>
   )
 }

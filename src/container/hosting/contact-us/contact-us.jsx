@@ -11,12 +11,12 @@ function ContactUs() {
       <div className="wrapper">
         <h2>Feel Free to Connect With Us</h2>
         <div className="column-row">
-          <ContactCard/>
-          <ContactCard/>
-          <ContactCard/>
-          </div>
+          <ContactCard />
+          <ContactCard />
+          <ContactCard />
+        </div>
 
-        <ContactFormArea/>
+        <ContactFormArea />
       </div>
     </ContactUsStyleWrapper>
   )
