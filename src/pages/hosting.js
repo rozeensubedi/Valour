@@ -7,6 +7,8 @@ import Cta from '../container/hosting/cta/cta'
 import TeamSection from '../container/hosting/team/team'
 import SearchDomain from '../container/hosting/search-domain/search-domain'
 import ContactUs from '../container/hosting/contact-us/contact-us'
+import Faq from '../container/hosting/faq/faq'
+
 function Hosting() {
   return (
     <div id="hosting-theme">
@@ -18,6 +20,7 @@ function Hosting() {
       <TeamSection/>
       <SearchDomain/>
       <ContactUs/>
+      <Faq/>
     </div>
   )
 }
