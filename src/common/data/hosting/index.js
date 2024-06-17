@@ -90,5 +90,48 @@ export const data = {
             name: '.app',
             link: '#'
     },
-  ]
+  ],
+  ourServices: [
+    {
+        title: 'Wordpress Hosting',
+        image: '',
+        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+    },
+    {
+        title: 'Shared Hosting',
+        image: '',
+        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+    },
+    {
+        title: 'Cloud Servers',
+        image: '',
+        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+    },
+    {
+        title: 'Free 24/7 Support',
+        image: '',
+        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+    },
+    {
+        title: 'Virtual Private Service',
+        image: '',
+        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+    },
+  ],
+  connectWithUs: [
+    {logo: '', 
+        itemList: ['+14587565', '+135987565'],
+        
+    },
+    {logo: '', 
+        itemList: ["1234 Elm St, Springfield"],
+        
+    },
+    {
+        logo: '',
+        itemList: ['a@gmail.com', 'a@gmail.com']
+    }
+
+  ],
+
 }
