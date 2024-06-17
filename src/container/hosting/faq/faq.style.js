@@ -8,11 +8,15 @@ const FaqStyleWrapper = styled.section`
     margin-bottom: 10px;
   }
   .accordian-title {
-    border-bottom: 1px solid #333;
+    border-bottom: 1px solid #d9d9d9;
     padding: 0;
     min-height: 100%;
     background: none;
+    cursor: pointer;
   }
+    .accordian-title:hover, .Mui-expanded.accordian-title{
+      border-bottom: 1px solid #333;
+    }
   .accordian-title .MuiAccordionSummary-content {
     display: flex;
     justify-content: space-between;
