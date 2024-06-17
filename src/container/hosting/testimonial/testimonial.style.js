@@ -1,0 +1,81 @@
+import styled from "styled-components"
+import TestimonialShape from "../../../common/assets/images/hosting/testimonials/testimonial-shape.jpg"
+
+export const TestimonialStyle = styled.section`
+  .site-section.site-testimonial-section {
+    background-color: rgb(59 43 82 / 3%);
+  }
+  .testimonial-section-content {
+    display: grid;
+    grid-template-columns: 1.12fr 2fr;
+    gap: 4rem;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+  .testimonial-image {
+    border-radius: 1rem;
+    height: 62rem;
+    overflow: hidden;
+    display: flex;
+    align-items: end;
+    background: gray;
+  }
+  .testimonial-header {
+    position: relative;
+    display: inline-block;
+    translate: none;
+    rotate: none;
+    scale: none;
+    transform: translate(0px, 0px);
+    color: inherit;
+    opacity: 1;
+    -webkit-text-stroke: 0px white;
+  }
+  .testimonial-image img {
+    transform: translateY(100%);
+    transition: 1000ms cubic-bezier(0.08, 0.28, 0.37, 0.9);
+  }
+  .swiper-slide-active .testimonial-image img {
+    transform: translateY(0%);
+  }
+  .testimonial-image {
+    background-image: url(${TestimonialShape});
+    background-size: cover;
+    background-position: 50%;
+    background-repeat: no-repeat;
+  }
+  .testimonial-info {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 5rem 8rem;
+    margin-left: 5rem;
+    position: relative;
+    transform: translateX(106%);
+    transition: 1000ms cubic-bezier(0.08, 0.28, 0.37, 0.99);
+  }
+  .testimonial-info p {
+    font-size: 2rem;
+  }
+  .swiper-slide-active .testimonial-info {
+    transform: translateX(0%);
+  }
+  .testimonial-info svg:first-child {
+    position: absolute;
+    top: 9rem;
+    left: -6rem;
+    width: 10rem;
+    height: 10rem;
+    color: #fff;
+  }
+  .testimonial-info svg:nth-child(2) {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.8;
+    width: 16rem;
+    height: 16rem;
+    color: #d7c5eb;
+    z-index: -1;
+  }
+`

@@ -7,15 +7,19 @@ import Cta from '../container/hosting/cta/cta'
 import TeamSection from '../container/hosting/team/team'
 import SearchDomain from '../container/hosting/search-domain/search-domain'
 import ContactUs from '../container/hosting/contact-us/contact-us'
+import Testimonial from '../container/hosting/testimonial/testimonial'
+import About from '../container/hosting/about/about'
 function Hosting() {
   return (
     <div id="hosting-theme">
       <HostingStyle/>
       <Banner/>
+      <About/>
       <Services/>
       <RegisterNewDomain/>
       <Cta/>
       <TeamSection/>
+      <Testimonial/>
       <SearchDomain/>
       <ContactUs/>
     </div>
