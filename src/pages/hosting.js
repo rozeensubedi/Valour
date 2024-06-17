@@ -11,6 +11,7 @@ import Testimonial from '../container/hosting/testimonial/testimonial'
 import About from '../container/hosting/about/about'
 import Faq from '../container/hosting/faq/faq'
 import Pricing from '../container/hosting/pricing/pricing'
+import BlogSection from '../container/hosting/blog-section/blog-section'
 
 function Hosting() {
   return (
@@ -27,6 +28,7 @@ function Hosting() {
       <ContactUs/>
       <Faq/>
       <Pricing/>
+      <BlogSection/>
     </div>
   )
 }
