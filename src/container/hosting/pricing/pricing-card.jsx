@@ -58,8 +58,8 @@ function PricingCard({ type, isPopular }) {
           </div>
           <a className="pricing-package-button">Get Started Now</a>
         </div>
-{isPopular &&        <div className="pricing-feature">Popular</div>
-}      </div>
+        {isPopular && <div className="pricing-feature">Popular</div>}{" "}
+      </div>
     </div>
   )
 }
