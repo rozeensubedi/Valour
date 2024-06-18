@@ -12,11 +12,13 @@ import About from '../container/hosting/about/about'
 import Faq from '../container/hosting/faq/faq'
 import Pricing from '../container/hosting/pricing/pricing'
 import BlogSection from '../container/hosting/blog-section/blog-section'
+import Header from '../container/hosting/header/header'
 
 function Hosting() {
   return (
     <div id="hosting-theme">
       <HostingStyle/>
+      <Header/>
       <Banner/>
       <About/>
       <Services/>
