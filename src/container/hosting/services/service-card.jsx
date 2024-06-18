@@ -14,31 +14,33 @@ function ServiceCard({
 }) {
   return (
     <div className={classes}>
-      <div className="site-wrapper site-card">
-        {title && <h6 className="card-title">{title}</h6>}
-        <div className="column-row site-card-content-wrapper">
-          {img && <div className="column column-2">{img}</div>}
-
-          <div className="column-9">
-            <div className="site-card-content">
-              {contentTitle && (
-                <h6 className="content-title">{contentTitle}</h6>
-              )}
-              {paragraphContent && <p className="">{paragraphContent}</p>}
+      <div className="service-section-content">
+        {title && <h3 className="site-title site-title-medium">{title}</h3>}
+        <div className="service-content-details">
+          {img && (
+            <div className="service-content-image">
+              <img src={img} />
             </div>
+          )}
+
+          <div className="service-content-info">
+            {contentTitle && (
+              <h3 className="site-title site-title-medium">{contentTitle}</h3>
+            )}
+            {paragraphContent && <p>{paragraphContent}</p>}
+            {footerTitle && (
+              <span className="service-pricing">
+                Starting at: <span>$20.00/mo</span>
+              </span>
+            )}
+            {buttonText && (
+              <a className="service-button" href={buttonLink}>
+                <span>{buttonText}</span>
+                <IoIosArrowRoundForward size={25} />
+              </a>
+            )}
           </div>
         </div>
-        {footerTitle && (
-          <h6 className="footer-title">
-            Starting at: <span>$20.00/mo</span>
-          </h6>
-        )}
-        {buttonText && (
-          <a className="site-card-button" href={buttonLink}>
-            <span>{buttonText}</span>
-            <IoIosArrowRoundForward size={25}/>
-          </a>
-        )}
       </div>
     </div>
   )

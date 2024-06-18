@@ -2,11 +2,11 @@ import React from "react"
 
 function DomainListWrapper({ domainList }) {
   return (
-    <div className="column-wrapper domain-list-wrapper">
+    <div className="domain-section-content">
       <h3>
         New domains <span>available</span>
       </h3>
-      <ul>
+      <ul className="domain-list">
         {domainList.map(item => {
           return (
             <li>

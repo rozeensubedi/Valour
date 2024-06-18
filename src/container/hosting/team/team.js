@@ -5,14 +5,20 @@ import TeamCard from "./team-card"
 function TeamSection() {
   return (
     <TeamSectionWrapper>
-      <div className="wrapper">
-        <h5 className="team-semi-title">OUR PROFESSIONAL TEAM</h5>
-        <h2 className="team-title">Meet the team behind the <br/> agency success</h2>
-        <div className="column-row card-containers">
-         <TeamCard/>
-         <TeamCard/>
-         <TeamCard/>
-         <TeamCard/>
+      <div className="site-section site-team-section">
+        <div className="wrapper">
+          <header className="section-header text-center mb-50">
+            <span className="sub-title">OUR PROFESSIONAL TEAM</span>
+            <h2 className="site-title site-title-big">
+              Meet the team behind the <br /> agency success
+            </h2>
+          </header>
+          <div className="column-row">
+            <TeamCard />
+            <TeamCard />
+            <TeamCard />
+            <TeamCard />
+          </div>
         </div>
       </div>
     </TeamSectionWrapper>

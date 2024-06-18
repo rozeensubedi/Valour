@@ -3,65 +3,43 @@ import styled from "styled-components"
 const HostingServicesStyle = styled.div`
   .site-section {
     background-color: rgb(241, 245, 249);
-    padding-top: 60px;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
   }
-
-  .site-card {
-    background: #fff;
+  .service-section-content {
+    position: relative;
     border-radius: 0.5rem;
+    padding: 3rem 2rem;
+    background-color: var(--site-bg-color);
     box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
     transition: all 0.5s;
-    position: relative;
   }
-  .service-section-heading {
-    padding-bottom: 40px;
-  }
-  .site-cards {
-    justify-content: space-between;
-  }
-  .site-card:hover {
+  .service-section-content:hover {
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
   }
-  .site-wrapper {
-    padding: 40px 30px;
-  }
-  .site-card .card-title,
-  .content-title {
-    font-size: 25px;
-    margin-top: 0;
-    margin-bottom: 0.5rem;
-    font-weight: 900;
-    line-height: 1.2;
-    color: #080f2c;
-  }
-  .site-card-content-wrapper {
-    margin-top: 1.5rem;
-    gap: 2px;
+  .service-content-details {
+    display: flex;
+    gap: 3rem;
     justify-content: space-between;
     align-items: center;
   }
-  .site-card-content-wrapper p {
-    margin-bottom: 1rem;
-    margint-top: 0rem;
+  .service-content-image img {
+    width: 20rem;
+    height: 8rem;
+    object-fit: contain;
   }
-  .site-wrapper .footer-title {
-    font-size: 16px;
-    font-weight: 400 !important;
-    // margin-bottom: 0 !important;
-    line-height: 1.2;
-    color: #080f2c;
-    text-align: center;
+  .service-content-info p {
+    margin: 1.5rem 0;
   }
-  .site-wrapper .footer-title > span {
-    color: rgba(16, 98, 254);
+  .service-pricing span {
+    color: var(--site-primary-color);
+    font-size: var(--site-font-size-small);
     font-weight: 700;
-    font-size: 16px;
-    line-height: 1.2;
   }
-  .site-card::after {
+  .service-section-content:after {
     position: absolute;
     content: "";
-    width: 4px;
+    width: 0.4rem;
     height: 0;
     background-color: #1062fe;
     top: 0;
@@ -69,44 +47,38 @@ const HostingServicesStyle = styled.div`
     -webkit-transition: 0.5s;
     transition: 0.5s;
   }
-  .site-card:hover::after {
+  .service-section-content:hover:after {
     height: 100%;
   }
-  .site-card-button {
-    background: #1062fe;
-    padding: 13px 25px;
+  .service-button {
     position: relative;
-    border-radius: 5px;
-    color: white;
-    font-weight: 600;
-    font-size: 15px;
-    border-color: #0c4abf;
     display: flex;
-    max-width: 140px;
     align-items: center;
-    position: relative;
+    background-color: var(--site-primary-color);
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    color: var(--site-alt-text-color);
+    font-weight: 600;
+    border-color: var(--site-primary-color);
+    max-width: 14rem;
   }
-  .site-card-button:hover.site-card-button svg {
+  .service-button:hover.service-button svg {
     transform: translateX(250%);
     z-index: 1;
   }
-  .site-card-button:hover.site-card-button span {
+  .service-button:hover.service-button span {
     transform: translateX(0px);
     z-index: 1;
   }
-  .site-card-button span {
+  .service-button span {
     transform: translateX(10px);
     transition: all 0.3s ease-in-out;
   }
-  .site-card-button svg {
+  .service-button svg {
     position: absolute;
     transform: translateY(0%);
     z-index: -1;
-
     transition: all 0.3s ease-in-out;
-  }
-  img {
-    border-radius: 100%;
   }
 `
 
