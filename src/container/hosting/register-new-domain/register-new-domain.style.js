@@ -1,71 +1,62 @@
 import styled from "styled-components"
 
 const RegisterNewDomainWrapper = styled.div`
-padding-bottom: 50px;
- h2{
- text-align:center;
- font-size: 30px;
- font-weight: 700;
- color: #121212;
- line-height: normal;
- margin-bottom: 15px;
- }
- .subtitle-text{
- text-align: center;
- font-size: 16px;
- font-weight: 300;
- line-height: 30px;
- color: #757575;
- margin-bottom: 10px;
- }
- .domain-list-wrapper h3{
-    border-bottom: 1px solid #ededed;
-    color: gray;
+  .site-section.site-domain-section {
+    padding-top: 5rem;
+  }
+  .site-domain-section .section-header {
+    padding: 0 20rem;
+  }
+
+  .domain-section-content h3 {
+    border-bottom: 0.1rem solid rgb(237 237 237);
+    color: #808080;
+    font-size: 2.3rem;
     font-weight: 300;
-    padding-bottom: 10px;
-    font-size: 20px;
+    padding-bottom: 2rem;
     line-height: normal;
- }  
-    .domain-list-wrapper h3 > span{
+  }
+  .domain-section-content h3 > span {
     color: #121212;
-    font-weight: 400;
-    }
-    ul{
-    margin: 0 0 20px 0;
+    font-weight: 600;
+  }
+  .domain-list {
+    margin: 0 0 2rem 0;
     padding: 0;
-    }
-    ul > li{
-    border-bottom: 1px solid #ededed;
-    padding: 10px 0;
+  }
+  .domain-list li {
+    border-bottom: 0.1rem solid rgb(237 237 237);
+    padding: 2rem 0;
     width: 100%;
     display: flex;
     justify-content: space-between;
-    }
-    ul li > span{
-    color: #121212;
-    display: block;
-    font-size: 22px;
-    line-height: 32px;
+  }
+  .domain-list span {
+    font-size: var(--site-font-size-small);
     font-weight: 500;
-    }
-    ul li >a{
-    margin: 0;
-    text-align: right;
-    padding: 11px 20px;
-    line-height: 16px;
-    color: #fff;
-    background: #2a99d8;
-    cursor: pointer;
+    line-height: 3.2rem;
+  }
+  .domain-list a {
     display: inline-block;
-    font-size: 15px;
+    padding: 1.2rem 2rem;
+    line-height: 16px;
+    color: var(--site-alt-text-color);
+    background-color: var(--site-primary-color);
+    cursor: pointer;
     zoom: 1;
-    border-radius: 3px;
-    -webkit-border-radius: 3px;
-        transition: all 300ms linear;
-
-    }
-        ul li > a:hover{
-            background: #248ac5;}
+    border-radius: 0.3rem;
+    -webkit-border-radius: 0.3rem;
+    transition: all 300ms linear;
+  }
+  .domain-list a:hover {
+    background-color: var(--site-secondary-color);
+  }
+  .site-domain-section .column-6: first-child .domain-section-content {
+    padding-right: 3rem;
+  }
+  .site-domain-section .column-6: last-child .domain-section-content {
+    padding-left: 3rem;
+  }
 `
 
 export default RegisterNewDomainWrapper

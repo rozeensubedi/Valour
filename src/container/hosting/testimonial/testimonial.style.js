@@ -4,6 +4,8 @@ import TestimonialShape from "../../../common/assets/images/hosting/testimonials
 export const TestimonialStyle = styled.section`
   .site-section.site-testimonial-section {
     background-color: rgb(59 43 82 / 3%);
+    padding-top: 10rem;
+    padding-bottom: 10rem;
   }
   .testimonial-section-content {
     display: grid;
@@ -18,7 +20,6 @@ export const TestimonialStyle = styled.section`
     overflow: hidden;
     display: flex;
     align-items: end;
-    background: gray;
   }
   .testimonial-header {
     position: relative;
@@ -77,5 +78,11 @@ export const TestimonialStyle = styled.section`
     height: 16rem;
     color: #d7c5eb;
     z-index: -1;
+  }
+  .swiper-pagination-bullet img{
+    width: 10rem;
+    height: 10rem;
+    object-fit: contain;
+    padding:1rem;
   }
 `

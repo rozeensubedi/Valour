@@ -8,7 +8,7 @@ const HostingStyle = createGlobalStyle`
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
   --site-primary-color: #4e4feb;
-  --site-secondary-color: #221638;
+  --site-secondary-color: #248ac5;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);
@@ -16,10 +16,10 @@ const HostingStyle = createGlobalStyle`
   --site-alt-rgb-color: 255, 255, 255;
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 2rem;
-  --site-font-size-medium: 3rem;
+  --site-font-size-medium: 2.5rem;
   --site-font-size-big: 5rem;
   --site-font-size-large: 7rem;
-  --swiper-navigation-size: 2rem !important;
+  --swiper-navigation-size: 1rem !important;
   --site-font-family-general: "Roboto", sans-serif;
   --site-font-family-heading: "Poppins", sans-serif;
   --site-line-height-normal: 1.6;
