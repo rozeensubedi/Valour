@@ -4,50 +4,52 @@ import SearchDomainStylingWrapper from "./search-domain.style"
 function SearchDomain() {
   return (
     <SearchDomainStylingWrapper>
-      <div className="wrapper">
-        <div className="search-domain-wrapper">
-          <h2>Find Your Best Domain Name</h2>
-          <div className="search-bar">
-            <form>
-              <input type="text" placeholder="Search domain name here" />
-              <div className="domain-select">
-                <select>
-                  <option>.com</option>
-                  <option>.com</option>
-                  <option>.com</option>
-                  <option>.com</option>
-                  <option>.com</option>
-                  <option>.com</option>
-                </select>
-              </div>
-              <button>Search</button>
-            </form>
-            <ul className="domain-list-pricing">
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-              <li className="domain-item-pricing">
-                .com <br /> $9.88
-              </li>
-            </ul>
+      <div className="site-section site-serach-section">
+        <div className="wrapper">
+          <div className="search-domain-wrapper">
+            <h2 className="site-title site-title-big mb-50">Find Your Best Domain Name</h2>
+            <div className="search-bar">
+              <form>
+                <input type="text" placeholder="Search domain name here" />
+                <div className="domain-select">
+                  <select>
+                    <option>.com</option>
+                    <option>.com</option>
+                    <option>.com</option>
+                    <option>.com</option>
+                    <option>.com</option>
+                    <option>.com</option>
+                  </select>
+                </div>
+                <button>Search</button>
+              </form>
+              <ul className="domain-list-pricing">
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+                <li className="domain-item-pricing">
+                  .com <br /> $9.88
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>

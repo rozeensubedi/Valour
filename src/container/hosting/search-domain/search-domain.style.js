@@ -1,9 +1,9 @@
 import styled from "styled-components"
 
 const SearchDomainStylingWrapper = styled.section`
-  padding-top: 80px;
-  padding-bottom: 80px;
-  text-align: center;
+  .site-section.site-serach-section{
+    padding-top: 5rem;
+  }
   .search-domain-wrapper {
     max-width: 750px;
     text-align: center;
@@ -14,18 +14,11 @@ const SearchDomainStylingWrapper = styled.section`
     flex-wrap: wrap;
     background: #fff;
   }
-  h2 {
-    font-size: 24px;
-    font-weight: 600;
-    margin-bottom: 30px;
-    text-transform: capitalize;
-  }
   form {
     border-radius: 30px;
     box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
     overflow: hidden;
     margin-bottom: 20px;
-
   }
   form > input {
     background-color: #fff;
@@ -90,22 +83,20 @@ const SearchDomainStylingWrapper = styled.section`
     display: block;
     font-weight: 500;
   }
-    .domain-list-pricing li:last-child{
+  .domain-list-pricing li:last-child {
     border-right: none;
+  }
+  @media (max-width: 991px) {
+    form > input {
+      width: 70%;
     }
-    @media (max-width: 991px) {
-
-  form > input{
-  width: 70%;
-  
+    .domain-select {
+      width: 30%;
+    }
+    form button {
+      width: 100%;
+    }
   }
- .domain-select {
-  width: 30%;
-  }
-  form button{
-  width: 100%;
-  }
-}
 `
 
 export default SearchDomainStylingWrapper
