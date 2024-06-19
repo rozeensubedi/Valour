@@ -1,6 +1,7 @@
-import React from 'react'
-import { BannerStyle } from './banner.style'
+import React from "react"
+import { BannerStyle } from "./banner.style"
 import bannerImage from "../../../common/assets/images/hosting/banner/banner-image.png"
+import BannerFeatureItem from "./banner-feature-item"
 
 function Banner() {
   return (
@@ -23,22 +24,25 @@ function Banner() {
                 <button>Get More Power</button>
               </div>
               <div className="banner-featured">
-                <div className="banner-featured-one">
-                  <span>1M+</span>
-                  <h3 className="site-title site-title-normal">
-                    Active Website
-                  </h3>
-                </div>
-                <div className="banner-featured-two">
-                  <span>500K</span>
-                  <h3 className="site-title site-title-normal">
-                    Worldwide Server
-                  </h3>
-                </div>
-                <div className="banner-featured-three">
-                  <span>48+</span>
-                  <h3 className="site-title site-title-normal">Web Apps</h3>
-                </div>
+                <BannerFeatureItem
+                itemClass="banner-featured-one"
+                bannerSpan="1M+"
+                bannerTitleClass="site-title site-title-normal"
+                bannerTitle="Active Website"
+                />
+                <BannerFeatureItem
+                itemClass="banner-featured-two"
+                bannerSpan="500K"
+                bannerTitleClass="site-title site-title-normal"
+                bannerTitle="Worldwide Website"
+                />
+                <BannerFeatureItem
+                itemClass="banner-featured-three"
+                bannerSpan="48+"
+                bannerTitleClass="site-title site-title-normal"
+                bannerTitle="Web Apps"
+                />
+               
               </div>
             </div>
             <div className="column column-6 column-sm-12">

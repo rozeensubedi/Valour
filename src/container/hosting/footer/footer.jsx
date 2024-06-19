@@ -46,7 +46,7 @@ function Footer() {
             titleClass="footer-semi-title"
             title={"Hosting"}
             childElement={
-              <ul>
+              <ul className="footer-list-items">
                 <li>
                   <a href="#">Shared Hosting</a>
                 </li>
@@ -73,7 +73,7 @@ function Footer() {
             titleClass="footer-semi-title"
             title={"Company"}
             childElement={
-              <ul>
+              <ul className="footer-list-items">
                 <li>
                   <a href="#">About</a>
                 </li>

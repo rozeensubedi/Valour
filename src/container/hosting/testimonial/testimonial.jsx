@@ -1,7 +1,5 @@
 import React from "react"
 import { TestimonialStyle } from "./testimonial.style"
-import { PiQuotesBold } from "react-icons/pi"
-import { BiSolidLeftArrow } from "react-icons/bi"
 import { EffectFade, Navigation, Pagination } from "swiper/modules"
 import clientImgOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
 import clientImgTwo from "../../../common/assets/images/hosting/testimonials/client-two.png"
@@ -12,6 +10,7 @@ import "./style.css"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
+import TestimonialItem from "./testimonial-item"
 
 function Testimonial() {
   const images = [clientImgOne, clientImgTwo, clientImgThree]
@@ -43,75 +42,63 @@ function Testimonial() {
                 onSwiper={swiper => console.log(swiper)}
                 onSlideChange={() => console.log("slide change")}
               >
-                <SwiperSlide>
-                  <div className="testimonial-section-content">
-                    <div className="testimonial-image">
-                      <img src={clientImgOne} alt="Client Image" />
-                    </div>
-                    <div className="testimonial-info">
-                      <BiSolidLeftArrow />
-                      <PiQuotesBold />
-                      <p>
-                        Vitae per elit pretium placerat convallis dolor neque
+              <SwiperSlide>
+              <TestimonialItem
+                itemClass="testimonial-section-content"
+                imageWrapperClass="testimonial-image"
+                image={clientImgOne}
+                altImage="Client Image"
+                infoClass="testimonial-info"
+                infoContent=" Vitae per elit pretium placerat convallis dolor neque
                         mas dignissim nisl est hac ullamcorper ac curabitur
                         integer eti am magna maximus nec luctus consequat
                         euismod tellus morbi gravida maecenas tristique blandit
                         magnis laoreet viverra lorem eros nibh letius
-                        suspendisse.
-                      </p>
-                      <h3 className="site-title site-title-medium">
-                        Mitchel Johnson
-                      </h3>
-                      <span className="testimonial-sub-title">Developer</span>
-                    </div>
-                  </div>
-                </SwiperSlide>
-                <SwiperSlide>
-                  <div className="testimonial-section-content">
-                    <div className="testimonial-image">
-                      <img src={clientImgTwo} alt="Client Image" />
-                    </div>
-                    <div className="testimonial-info">
-                      <BiSolidLeftArrow />
-                      <PiQuotesBold />
-                      <p>
-                        Vitae per elit pretium placerat convallis dolor neque
+                        suspendisse."
+                        titleClass="site-title site-title-medium"
+                        title="Mitchel Johnson"
+                        semiTitleClass="testimonial-sub-title"
+                        semiTitle="Developer"
+                />
+              </SwiperSlide>
+               <SwiperSlide>
+               <TestimonialItem
+                itemClass="testimonial-section-content"
+                imageWrapperClass="testimonial-image"
+                image={clientImgTwo}
+                altImage="Client Image"
+                infoClass="testimonial-info"
+                infoContent=" Vitae per elit pretium placerat convallis dolor neque
                         mas dignissim nisl est hac ullamcorper ac curabitur
                         integer eti am magna maximus nec luctus consequat
                         euismod tellus morbi gravida maecenas tristique blandit
                         magnis laoreet viverra lorem eros nibh letius
-                        suspendisse.
-                      </p>
-                      <h3 className="site-title site-title-medium">
-                        Cheryl S. Aguilar
-                      </h3>
-                      <span className="testimonial-sub-title">Designer</span>
-                    </div>
-                  </div>
-                </SwiperSlide>
-                <SwiperSlide>
-                  <div className="testimonial-section-content">
-                    <div className="testimonial-image">
-                      <img src={clientImgThree} alt="Client Image" />
-                    </div>
-                    <div className="testimonial-info">
-                      <BiSolidLeftArrow />
-                      <PiQuotesBold />
-                      <p>
-                        Vitae per elit pretium placerat convallis dolor neque
+                        suspendisse."
+                        titleClass="site-title site-title-medium"
+                        title="Cheryl S. Aguilar"
+                        semiTitleClass="testimonial-sub-title"
+                        semiTitle="Designer"
+                />
+               </SwiperSlide>
+               <SwiperSlide>
+               <TestimonialItem
+                itemClass="testimonial-section-content"
+                imageWrapperClass="testimonial-image"
+                image={clientImgThree}
+                altImage="Client Image"
+                infoClass="testimonial-info"
+                infoContent=" Vitae per elit pretium placerat convallis dolor neque
                         mas dignissim nisl est hac ullamcorper ac curabitur
                         integer eti am magna maximus nec luctus consequat
                         euismod tellus morbi gravida maecenas tristique blandit
                         magnis laoreet viverra lorem eros nibh letius
-                        suspendisse.
-                      </p>
-                      <h3 className="site-title site-title-medium">
-                        Rhys Cameron
-                      </h3>
-                      <span className="testimonial-sub-title">Developer</span>
-                    </div>
-                  </div>
-                </SwiperSlide>
+                        suspendisse."
+                        titleClass="site-title site-title-medium"
+                        title=" Rhys Cameron"
+                        semiTitleClass="testimonial-sub-title"
+                        semiTitle="Developer"
+                />
+               </SwiperSlide>
                 <div className="custom-pagination"></div>
               </Swiper>
             </div>

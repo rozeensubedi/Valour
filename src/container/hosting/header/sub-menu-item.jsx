@@ -1,11 +1,11 @@
 import React from 'react'
 
-function SubMenuItem({img, title, description}) {
+function SubMenuItem({subMenuClass,img, title, description, subMenuTitleWrapperClass}) {
   return (
-    <div className="sub-menu-item">
+    <div className={subMenuClass}>
           <a href="#">
             <img src={img}/>
-            <div className="sub-menu-title-wrapper">
+            <div className={subMenuTitleWrapperClass}>
               <h3>{title}</h3>
               <p>{description}</p>
             </div>

@@ -5,6 +5,7 @@ import aboutImgThree from "../../../common/assets/images/hosting/about/guarantee
 import aboutImgFour from "../../../common/assets/images/hosting/about/service-icon.png"
 import aboutImgFive from "../../../common/assets/images/hosting/about/support-icon.png"
 import AboutStyle from "./about.style"
+import AboutFeatureItem from "./about-feature-item"
 
 function About() {
   return (
@@ -34,48 +35,39 @@ function About() {
                   because you've seen it. Here are real numbers
                 </p>
                 <div className="about-feature-list">
-                  <div className="about-feature-details">
-                    <div className="featured-icons">
-                      <img src={aboutImgThree} alt="About Section Image"></img>
-                    </div>
-                    <div className="featured-info">
-                      <h4 className="site-title site-title-small">
-                        Guaranteed Results
-                      </h4>
-                      <p>
-                        Si massa morbi primis volutpat elementum potenti sapien
-                        egestas porttitor hendrerit nec torquent
-                      </p>
-                    </div>
-                  </div>
-                  <div className="about-feature-details">
-                    <div className="featured-icons">
-                      <img src={aboutImgFour} alt="About Section Image"></img>
-                    </div>
-                    <div className="featured-info">
-                      <h4 className="site-title site-title-small">
-                        Quality Services
-                      </h4>
-                      <p>
-                        Si massa morbi primis volutpat elementum potenti sapien
-                        egestas porttitor hendrerit nec torquent
-                      </p>
-                    </div>
-                  </div>
-                  <div className="about-feature-details">
-                    <div className="featured-icons">
-                      <img src={aboutImgFive} alt="About Section Image"></img>
-                    </div>
-                    <div className="featured-info">
-                      <h4 className="site-title site-title-small">
-                        Full Support
-                      </h4>
-                      <p>
-                        Si massa morbi primis volutpat elementum potenti sapien
-                        egestas porttitor hendrerit nec torquent
-                      </p>
-                    </div>
-                  </div>
+                  <AboutFeatureItem
+                    itemClass="about-feature-details"
+                    iconWrapperClass="featured-icons"
+                    iconImage={aboutImgThree}
+                    imageAlt="About Section Image"
+                    infoWrapperClass="featured-info"
+                    infoTitleClass="site-title site-title-small"
+                    infoTitle="Guaranteed Results"
+                    infoContent="Si massa morbi primis volutpat elementum potenti sapien
+                        egestas porttitor hendrerit nec torquent"
+                  />
+                  <AboutFeatureItem
+                    itemClass="about-feature-details"
+                    iconWrapperClass="featured-icons"
+                    iconImage={aboutImgFour}
+                    imageAlt="About Section Image"
+                    infoWrapperClass="featured-info"
+                    infoTitleClass="site-title site-title-small"
+                    infoTitle="Quality Services"
+                    infoContent="Si massa morbi primis volutpat elementum potenti sapien
+                        egestas porttitor hendrerit nec torquent"
+                  />
+                  <AboutFeatureItem
+                    itemClass="about-feature-details"
+                    iconWrapperClass="featured-icons"
+                    iconImage={aboutImgFour}
+                    imageAlt="About Section Image"
+                    infoWrapperClass="featured-info"
+                    infoTitleClass="site-title site-title-small"
+                    infoTitle="Full Support"
+                    infoContent="Si massa morbi primis volutpat elementum potenti sapien
+                        egestas porttitor hendrerit nec torquent"
+                  />
                 </div>
               </div>
             </div>

@@ -21,18 +21,21 @@ const FooterStyleWrapper = styled.footer`
     font-size: 18px;
     text-transform: none;
   }
-  ul {
+  .footer-list-items{
     margin: 0;
     padding: 0;
     list-style-type: none;
   }
-  ul li {
+  .footer-list-items li {
     margin: 3px 0;
   }
-  ul li a {
+  .footer-list-items a {
     color: #5d6371;
     text-decoration: none !important;
   }
+    .footer-list-items a:hover{
+    color: var(--site-primary-color);
+    }
   .form-email-wrapper {
     background-size: 100%;
     text-align: center;
@@ -88,6 +91,13 @@ const FooterStyleWrapper = styled.footer`
   .social-links a > svg {
     fill: #fff;
   }
+    .social-links a:hover{
+    background: #fff;
+    border: 1px solid #6d7c90;
+    }
+    .social-links a:hover svg{
+    fill: var(--site-primary-color);
+    }
 `
 
 export default FooterStyleWrapper
