@@ -60,7 +60,7 @@ function About() {
                   <AboutFeatureItem
                     itemClass="about-feature-details"
                     iconWrapperClass="featured-icons"
-                    iconImage={aboutImgFour}
+                    iconImage={aboutImgFive}
                     imageAlt="About Section Image"
                     infoWrapperClass="featured-info"
                     infoTitleClass="site-title site-title-small"

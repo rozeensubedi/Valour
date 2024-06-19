@@ -46,7 +46,7 @@ function SubMenu() {
               subMenuClass="sub-menu-item"
               subMenuTitleWrapperClass="sub-menu-title-wrapper"
               title="Vps Hosting"
-              img={SharedHosting}
+              img={VpnHosting}
             />{" "}
           </div>
         </div>
