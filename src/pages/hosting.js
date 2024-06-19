@@ -13,6 +13,7 @@ import Faq from '../container/hosting/faq/faq'
 import Pricing from '../container/hosting/pricing/pricing'
 import BlogSection from '../container/hosting/blog-section/blog-section'
 import Header from '../container/hosting/header/header'
+import Footer from '../container/hosting/footer/footer'
 
 function Hosting() {
   return (
@@ -31,6 +32,7 @@ function Hosting() {
       <Faq/>
       <Pricing/>
       <BlogSection/>
+      <Footer/>
     </div>
   )
 }
