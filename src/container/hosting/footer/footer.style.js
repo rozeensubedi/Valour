@@ -1,75 +1,58 @@
 import styled from "styled-components"
 
 const FooterStyleWrapper = styled.footer`
-  padding-top: 80px;
-  .footer-semi-title {
-    font-size: 20px;
-  }
-  p {
-    font-size: 14px;
-    line-height: 1.8em;
-    margin-bottom: 20px;
+  padding-top: 5rem;
+  .site-footer-section p {
+    font-size: var(--site-font-size-normal);
+    margin-bottom: 2rem;
     color: #6d7c90;
-    letter-spacing: -0.2px;
   }
-  h5,
-  .footer-semi-title,
-  h2 {
-    margin-bottom: 20px;
-    font-weight: bold;
-    color: #161c2d;
-    font-size: 18px;
-    text-transform: none;
+  .site-footer-section .column-4:first-child {
+    padding-right: 4rem;
   }
-  .footer-list-items{
+  .site-footer-section .column-4 .column-3 img {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    width: 10rem;
+    height: 6rem;
+    object-fit: contain;
+    margin-top: 1rem;
+  }
+  .footer-list-items {
     margin: 0;
     padding: 0;
     list-style-type: none;
   }
   .footer-list-items li {
-    margin: 3px 0;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
   }
   .footer-list-items a {
-    color: #5d6371;
-    text-decoration: none !important;
+    color: #6d7c90;
   }
-    .footer-list-items a:hover{
+  .footer-list-items a:hover {
     color: var(--site-primary-color);
-    }
-  .form-email-wrapper {
-    background-size: 100%;
-    text-align: center;
   }
   .form-email-wrapper input {
+    width: 80%;
+    height: 4.5rem;
     border: none;
     border-right: none;
-    padding: 6px 12px;
+    padding: 0.3rem 1rem;
     background: #eee;
-    width: 80%;
-    font-size: 21px;
-    border-radius: 30px 0 0 30px;
+    font-size: var(--site-font-size-normal);
     box-shadow: 2px 2px 20px 0px rgba(20, 20, 20, 0.05);
-    height: 50px;
     outline: none;
-  }
-  .form-email-wrapper input:focus,
-  .form-email-wrapper input:hover {
-    background-color: #fff;
   }
   .form-email-wrapper {
     display: flex;
   }
   .button-subscribe {
-    color: #5d6371;
-    text-decoration: none;
-    background: var(--site-primary-color);
-    text-align: center;
-    font-size: 21px;
     width: 20%;
-    color: #fff;
-    padding: 5px 0px;
-    border-radius: 0 30px 30px 0;
-    height: 50px;
+    height: 4.5rem;
+    color: var(--site-alt-text-color);
+    background: var(--site-primary-color);
+    font-size: var(--site-font-size-normal);
+    padding: 0.5rem 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -77,27 +60,28 @@ const FooterStyleWrapper = styled.footer`
   .social-links {
     display: flex;
     justify-content: flex-start;
-    gap: 20px;
+    gap: 2rem;
   }
   .social-links a {
-    background: var(--site-primary-color);
-    height: 35px;
-    width: 35px;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    background: var(--site-primary-color);
     border-radius: 50%;
+    margin-top: 0.5rem;
   }
-  .social-links a > svg {
+  .social-links svg {
     fill: #fff;
   }
-    .social-links a:hover{
+  .social-links a:hover {
     background: #fff;
-    border: 1px solid #6d7c90;
-    }
-    .social-links a:hover svg{
+    border: 0.1rem solid #6d7c90;
+  }
+  .social-links a:hover svg {
     fill: var(--site-primary-color);
-    }
+  }
 `
 
 export default FooterStyleWrapper
