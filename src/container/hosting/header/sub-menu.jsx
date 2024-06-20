@@ -14,6 +14,8 @@ function SubMenu() {
         <div className="column-row">
           <div className="column column-6">
             <SubMenuItem
+              subMenuClass="sub-menu-item"
+              subMenuTitleWrapperClass="sub-menu-title-wrapper"
               img={CloudHosting}
               title="Shared Hosting"
               description="Manage Shared Hosting"
@@ -21,6 +23,8 @@ function SubMenu() {
           </div>
           <div className="column column-6">
             <SubMenuItem
+              subMenuClass="sub-menu-item"
+              subMenuTitleWrapperClass="sub-menu-title-wrapper"
               img={DedicatedHosting}
               title="Dedicated Hosting"
               description="Hosting that gives you tools"
@@ -30,27 +34,39 @@ function SubMenu() {
         <div className="column-row">
           <div className="column column-6">
             <SubMenuItem
+              subMenuClass="sub-menu-item"
+              subMenuTitleWrapperClass="sub-menu-title-wrapper"
               img={ResellerHosting}
               title="Reseller Hosting"
               description="Earn additional revenue"
             />{" "}
           </div>
           <div className="column column-6">
-            <SubMenuItem title="Vps Hosting" img={SharedHosting} />{" "}
+            <SubMenuItem
+              subMenuClass="sub-menu-item"
+              subMenuTitleWrapperClass="sub-menu-title-wrapper"
+              title="Vps Hosting"
+              img={VpnHosting}
+            />{" "}
           </div>
         </div>
         <div className="column-row">
           <div className="column column-6">
             <SubMenuItem
+              subMenuClass="sub-menu-item"
+              subMenuTitleWrapperClass="sub-menu-title-wrapper"
               img={WordpressHosting}
               title="Wordpress Hosting"
               description="WordPress Hosting speed"
             />{" "}
           </div>
           <div className="column column-6">
-            <SubMenuItem title="Cloud Hosting" img={CloudHosting}
-            description="Manage Cloud Hosting"
-
+            <SubMenuItem
+              subMenuClass="sub-menu-item"
+              subMenuTitleWrapperClass="sub-menu-title-wrapper"
+              title="Cloud Hosting"
+              img={CloudHosting}
+              description="Manage Cloud Hosting"
             />{" "}
           </div>
         </div>

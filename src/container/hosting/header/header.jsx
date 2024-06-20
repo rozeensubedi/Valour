@@ -2,6 +2,12 @@ import React from "react"
 import HeaderStyleWrapper from "./header.style"
 import { MdOutlineKeyboardArrowDown } from "react-icons/md"
 import SubMenu from "./sub-menu"
+import NavItem from "../../../common/components/nav-item"
+import ButtonWrapper from "../../../common/components/button-wrapper"
+import { RxHamburgerMenu } from "react-icons/rx"
+import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
+import { data } from "../../../common/data/hosting/index.js"
+import "./navbar.css"
 
 function Header() {
   return (
@@ -11,72 +17,82 @@ function Header() {
           <h2 className="column column-3">Hostie</h2>
           <div className="column column-6">
             <ul className="nav-list">
-              <div className="nav-item">
-                <li>
-                  <a className="" href="#">
-                    Home
-                    <MdOutlineKeyboardArrowDown />
-                  </a>
-                </li>
-            
-              </div>
-              <div className="nav-item">
-                <li>
-                  <a className="" href="#">
-                    Pages
-                    <MdOutlineKeyboardArrowDown />
-                  </a>
-                </li>
+              <NavItem
+                itemClass="nav-item"
+                linkClass=""
+                link="#"
+                itemName="Home"
+                itemIcon={<MdOutlineKeyboardArrowDown />}
+              />
+              <NavItem
+                itemClass="nav-item"
+                linkClass=""
+                link="#"
+                itemName="Pages"
+                itemIcon={<MdOutlineKeyboardArrowDown />}
+              />
+              <NavItem
+                itemClass="nav-item"
+                linkClass=""
+                link="#"
+                itemName="Hosting"
+                itemIcon={<MdOutlineKeyboardArrowDown />}
+              >
+                <SubMenu />
+              </NavItem>
 
-              </div>
-              <div className="nav-item">
-                <li>
-                  <a className="" href="#">
-                    Hosting
-                    <MdOutlineKeyboardArrowDown />
-                  </a>
-                </li>
-           <SubMenu/>
-              </div>
-              <div className="nav-item">
-                <li>
-                  <a className="" href="#">
-                    Domain
-                    <MdOutlineKeyboardArrowDown />
-                  </a>
-                </li>
-                {/* <div className="sub-menu">
-                  <div className="sub-menu-wrapper"></div>
-                </div> */}
-              </div>
-              <div className="nav-item">
-                <li>
-                  <a className="" href="#">
-                    Technology
-                    <MdOutlineKeyboardArrowDown />
-                  </a>
-                </li>
-                {/* <div className="sub-menu">
-                  <div className="sub-menu-wrapper"></div>
-                </div> */}
-              </div>
-              <div className="nav-item">
-                <li>
-                  <a className="" href="#">
-                    Help Center
-                    <MdOutlineKeyboardArrowDown />
-                  </a>
-                </li>
-              
-              </div>
+              <NavItem
+                itemClass="nav-item"
+                linkClass=""
+                link="#"
+                itemName="Domain"
+                itemIcon={<MdOutlineKeyboardArrowDown />}
+              />
+              <NavItem
+                itemClass="nav-item"
+                linkClass=""
+                link="#"
+                itemName="Help Center"
+                itemIcon={<MdOutlineKeyboardArrowDown />}
+              />
             </ul>
           </div>
-          <div className="column column-3">
-            <div className="navbar-button-wrapper">
-              <button>Client Area</button>
-            </div>
+          <div className="column column-3 column-md-3">
+            <ButtonWrapper
+              wrapperClass="navbar-button-wrapper"
+              text="Client Area"
+            />
           </div>
         </nav>
+        <SwipeableTemporaryDrawer>
+          <ul className="drawer-list">
+            {data.navItems.map((item, index) => {
+              return (
+                <div className="">
+                  <li key={index}>
+                    <a href={item.link}>{item.text}</a>
+                    {item.subMenu && <MdOutlineKeyboardArrowDown />}
+                  </li>
+                  {item.subMenu && (
+                    <ul>
+                      {item.subMenu.map(subMenuItem => {
+                        return (
+                          <li className="submenu-item">
+                            <img src={subMenuItem.image} />
+                            <div className="submenu-content">
+                              <p>{subMenuItem.title}</p>
+                              <p>{subMenuItem.description}</p>
+                            </div>
+                          </li>
+                        )
+                      })}
+                    </ul>
+                  )}
+                </div>
+              )
+            })}
+          </ul>
+        </SwipeableTemporaryDrawer>
       </div>
     </HeaderStyleWrapper>
   )

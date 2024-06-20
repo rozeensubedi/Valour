@@ -1,7 +1,8 @@
-import React from 'react'
-import { CtaStyle } from './cta.style'
+import React from "react"
+import { CtaStyle } from "./cta.style"
 import ctaImg from "../../../common/assets/images/hosting/cta/cta-image.png"
 import ctaImgTwo from "../../../common/assets/images/hosting/cta/cta-image-two.png"
+import CtaItem from "./cta-item"
 
 function Cta() {
   return (
@@ -14,42 +15,34 @@ function Cta() {
           <div className="wrapper">
             <div className="column-row">
               <div className="column column-6">
-                <div className="cta-section-info">
-                  <div className="cta-image">
-                    <img src={ctaImg} alt="CTA image"></img>
-                  </div>
-                  <div className="cta-details">
-                    <h3 className="site-title site-title-small">
-                      Days money back guarantee
-                    </h3>
-                    <p>
-                      Share processes an data secure lona need to know basis
-                      without the need.
-                    </p>
-                    <div className="cta-button">
-                      <button>Know More</button>
-                    </div>
-                  </div>
-                </div>
+                <CtaItem
+                  itemClass={"cta-section-info"}
+                  imageWrapperClass={"cta-image"}
+                  image={ctaImg}
+                  imageAlt="CTA image"
+                  ctaDetailClass="cta-detail"
+                  titleClass="site-title site-title-small"
+                  title="Days money back guarantee"
+                  content="Share processes an data secure lona need to know basis without the
+          need."
+                  buttonClass="cta-button"
+                  buttonText="Know More"
+                />
               </div>
               <div className="column column-6">
-                <div className="cta-section-info">
-                  <div className="cta-image">
-                    <img src={ctaImgTwo} alt="CTA image"></img>
-                  </div>
-                  <div className="cta-details">
-                    <h3 className="site-title site-title-small">
-                      Build and protect your brand
-                    </h3>
-                    <p>
-                      Share processes an data secure lona need to know basis
-                      without the need.
-                    </p>
-                    <div className="cta-button">
-                      <button>Know More</button>
-                    </div>
-                  </div>
-                </div>
+                <CtaItem
+                  itemClass={"cta-section-info"}
+                  imageWrapperClass={"cta-image"}
+                  image={ctaImgTwo}
+                  imageAlt="CTA image"
+                  ctaDetailClass="cta-detail"
+                  titleClass="site-title site-title-small"
+                  title="Build and protect your brand"
+                  content=" Share processes an data secure lona need to know basis
+                      without the need."
+                  buttonClass="cta-button"
+                  buttonText="Know More"
+                />
               </div>
             </div>
           </div>
