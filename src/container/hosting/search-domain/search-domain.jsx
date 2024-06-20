@@ -1,7 +1,16 @@
-import React from "react"
+import React, { useEffect, useState } from "react"
 import SearchDomainStylingWrapper from "./search-domain.style"
 
-function SearchDomain() {
+function SearchDomain({ domainList }) {
+  const [domainName, setDomainName] = useState([])
+  useEffect(() => {
+    let newName = []
+    domainList.forEach(element => {
+      newName.push(element.name)
+    })
+    setDomainName(newName)
+  }, [])
+
   return (
     <SearchDomainStylingWrapper>
       <div className="site-section site-search-section">
@@ -17,36 +26,23 @@ function SearchDomain() {
                     <input type="text" placeholder="Search domain name here" />
                     <div className="domain-select">
                       <select>
-                        <option>.com</option>
+                        {domainName.map(name => {
+                          return <option>{name}</option>
+                        })}
                       </select>
                     </div>
                     <button>Search</button>
                   </form>
                   <ul className="domain-list-pricing">
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
-                    <li className="domain-item-pricing">
-                      .com <br /> $9.88
-                    </li>
+                    {domainList.length > 0 &&
+                      domainList.map(({name, price}, index) => {
+                        return (
+                          <li className="domain-item-pricing">
+                            {name} <br /> {price}
+                          </li>
+                        )
+                      })}
+
                   </ul>
                 </div>
               </div>

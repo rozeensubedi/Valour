@@ -3,7 +3,7 @@ import { BannerStyle } from "./banner.style"
 import bannerImage from "../../../common/assets/images/hosting/banner/banner-image.png"
 import BannerFeatureItem from "./banner-feature-item"
 
-function Banner() {
+function Banner({bannerFeatureItems}) {
   return (
     <BannerStyle>
       <div className="site-section site-banner-section">
@@ -24,25 +24,15 @@ function Banner() {
                 <button>Get More Power</button>
               </div>
               <div className="banner-featured">
-                <BannerFeatureItem
+                {bannerFeatureItems.map(({bannerSpan, bannerTitle}, index)=>{
+                 return <BannerFeatureItem
+                 key={index}
                 itemClass="banner-featured-one"
-                bannerSpan="1M+"
+                bannerSpan={bannerSpan}
                 bannerTitleClass="site-title site-title-normal"
-                bannerTitle="Active Website"
+                bannerTitle={bannerTitle}
                 />
-                <BannerFeatureItem
-                itemClass="banner-featured-two"
-                bannerSpan="500K"
-                bannerTitleClass="site-title site-title-normal"
-                bannerTitle="Worldwide Website"
-                />
-                <BannerFeatureItem
-                itemClass="banner-featured-three"
-                bannerSpan="48+"
-                bannerTitleClass="site-title site-title-normal"
-                bannerTitle="Web Apps"
-                />
-               
+                })} 
               </div>
             </div>
             <div className="column column-6 column-sm-12">

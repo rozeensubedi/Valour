@@ -1,27 +1,26 @@
 import React from "react"
-import BlogImg from "../../../common/assets/images/hosting/contact-us/contact-us.jpg"
 
-function BlogItem() {
+function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonText}) {
   return (
     <div className="column column-4 column-sm-6 column-xs-12">
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
-          <a href="#">
-            <img src={BlogImg} />
+          <a href={link}>
+            <img src={image} />
           </a>
         </div>
         <h3 className="site-title site-title-small">
-          <a href="">First Post Title</a>
+          <a href={link}>{title}</a>
         </h3>
         <p className="blog-meta">
-          <span className="published-at">June 16, 2024</span>
+          <span className="published-at">{publisdedAt}</span>
           in
-          <a href="#">Wordpress</a>|
+          <a href="#">{cat}</a>|
           <span className="comments-number">
-            <a href="#">0 comments</a>
+            <a href="#">{commentsCount} {parseInt(commentsCount) > 1 ? 'comments': 'comment'}</a>
           </span>
         </p>
-        <a className="view-post">View Full Post</a>
+        <a className="view-post" href={link}>{buttonText}</a>
       </div>
     </div>
   )

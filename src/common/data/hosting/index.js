@@ -41,6 +41,12 @@ import ClientImageOne from "../../../common/assets/images/hosting/testimonials/c
 import ClientImageTwo from "../../../common/assets/images/hosting/testimonials/client-two.png"
 import ClientImageThree from "../../../common/assets/images/hosting/testimonials/client-three.png"
 
+
+import serviceImgOne from "../../../common/assets/images/hosting/service/service-icon-one.png"
+import serviceImgTwo from "../../../common/assets/images/hosting/service/service-icon-two.png"
+import serviceImgThree from "../../../common/assets/images/hosting/service/service-icon-three.png"
+import serviceImgFour from "../../../common/assets/images/hosting/service/service-icon-four.png"
+import serviceImgFive from "../../../common/assets/images/hosting/service/service-img.png"
 export const data = {
   team: [
     {
@@ -88,7 +94,7 @@ export const data = {
       ],
     },
   ],
-  domainList: [
+  domainListOne: [
     {
       name: ".ninja",
       link: "#",
@@ -105,6 +111,9 @@ export const data = {
       name: ".rentals",
       link: "#",
     },
+    
+  ],
+  domainListTwo: [
     {
       name: ".nyx",
       link: "#",
@@ -125,43 +134,36 @@ export const data = {
   ourServices: [
     {
       title: "Wordpress Hosting",
-      image: "",
+      image: serviceImgOne,
       content:
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
       title: "Shared Hosting",
-      image: "",
+      image: serviceImgTwo,
       content:
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
       title: "Cloud Servers",
-      image: "",
+      image: serviceImgThree,
       content:
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
       title: "Free 24/7 Support",
-      image: "",
+      image: serviceImgFour,
       content:
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
       title: "Virtual Private Service",
-      image: "",
+      image: serviceImgFive,
       content:
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
   ],
-  connectWithUs: [
-    { logo: "", itemList: ["+14587565", "+135987565"] },
-    { logo: "", itemList: ["1234 Elm St, Springfield"] },
-    {
-      logo: "",
-      itemList: ["a@gmail.com", "a@gmail.com"],
-    },
-  ],
+ 
   navItems: [
     { link: "#", text: "Home" },
     { link: "#", text: "Pages" },
@@ -242,19 +244,19 @@ export const data = {
     {
       image: BlogImg,
       link: "#",
-      title: "First Post Title",
-      publishedAt: "June 16, 2024",
+      title: "Second Post Title",
+      publishedAt: "June 18, 2024",
       cat: "Wordpress",
-      commentsCount: 0,
+      commentsCount: 1,
       buttonText: "View Full Post",
     },
     {
       image: BlogImg,
       link: "#",
-      title: "First Post Title",
-      publishedAt: "June 16, 2024",
+      title: "Third Post Title",
+      publishedAt: "June 20, 2024",
       cat: "Wordpress",
-      commentsCount: 0,
+      commentsCount: 2,
       buttonText: "View Full Post",
     },
   ],
@@ -342,7 +344,7 @@ export const data = {
   pricing: [
     {
       type: "lite",
-      price: "15",
+      price: "10",
       description: "Lite Plan, Powerful Value, Unbeatable",
       features: [
         {
@@ -388,11 +390,14 @@ export const data = {
       ]
       ,
       link: '#',
+      isPopular: false,
+
     },
     {
+      isPopular: true,
       type: "premium",
-      price: "15",
-      description: "Lite Plan, Powerful Value, Unbeatable",
+      price: "25",
+      description: "Premium Plan, Optimal Balance, Enhanced Features",
       features:[
         {
           "icon": <FaCheck size={14} />,
@@ -438,9 +443,11 @@ export const data = {
       link: '#',
     },
     {
+      isPopular: false,
+
       type: "enterprise",
-      price: "15",
-      description: "Lite Plan, Powerful Value, Unbeatable",
+      price: "100",
+      description: "Enterprise Plan, Maximum Resources, Ultimate Performance",
       features:[
         {
           "icon": <FaCheck size={14} />,

@@ -14,25 +14,42 @@ import Pricing from '../container/hosting/pricing/pricing'
 import BlogSection from '../container/hosting/blog-section/blog-section'
 import Header from '../container/hosting/header/header'
 import Footer from '../container/hosting/footer/footer'
+import {data} from '../common/data/hosting/index.js'
 
 function Hosting() {
   return (
     <div id="hosting-theme">
       <HostingStyle/>
       <Header/>
-      <Banner/>
-      <About/>
-      <Services/>
-      <RegisterNewDomain/>
-      <Cta/>
-      <TeamSection/>
-      <Testimonial/>
-      <Pricing/>
-      <Faq/>
-      <SearchDomain/>
+      <Banner bannerFeatureItems={data.bannerFeatureItems}/>
+      <About aboutFeatureItems={data.aboutFeatureItems}/>
+      <Services
+      ourServices={data.ourServices}
+      />
+      <RegisterNewDomain 
+      domainListOne={data.domainListOne}
+      domainListTwo={data.domainListTwo}
+      />
+      <Cta
+     ctaItems={data.ctaItems} 
+      />
+      <TeamSection
+      teamList={data.teamList}
+      />
+      <Testimonial
+      testimonialItems={data.testimonialItems}
+      />
+      <Pricing
+      pricing={data.pricing}
+      />
+      <Faq faq={data.faq}/>
+      <SearchDomain domainList={data.domainList}/>
       <ContactUs/>
-      <BlogSection/>
-      <Footer/>
+      <BlogSection blogItems={data.blogItems}/>
+      <Footer navItems={data.navItems}
+      footerAcceptedPayments={data.footerAcceptedPayments}
+      
+      />
     </div>
   )
 }

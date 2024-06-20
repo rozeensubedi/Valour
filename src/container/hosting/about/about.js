@@ -7,7 +7,7 @@ import aboutImgFive from "../../../common/assets/images/hosting/about/support-ic
 import AboutStyle from "./about.style"
 import AboutFeatureItem from "./about-feature-item"
 
-function About() {
+function About({aboutFeatureItems}) {
   return (
     <AboutStyle>
       <div className="site-section site-about-section">
@@ -35,39 +35,19 @@ function About() {
                   because you've seen it. Here are real numbers
                 </p>
                 <div className="about-feature-list">
-                  <AboutFeatureItem
-                    itemClass="about-feature-details"
-                    iconWrapperClass="featured-icons"
-                    iconImage={aboutImgThree}
-                    imageAlt="About Section Image"
-                    infoWrapperClass="featured-info"
-                    infoTitleClass="site-title site-title-small"
-                    infoTitle="Guaranteed Results"
-                    infoContent="Si massa morbi primis volutpat elementum potenti sapien
-                        egestas porttitor hendrerit nec torquent"
-                  />
-                  <AboutFeatureItem
-                    itemClass="about-feature-details"
-                    iconWrapperClass="featured-icons"
-                    iconImage={aboutImgFour}
-                    imageAlt="About Section Image"
-                    infoWrapperClass="featured-info"
-                    infoTitleClass="site-title site-title-small"
-                    infoTitle="Quality Services"
-                    infoContent="Si massa morbi primis volutpat elementum potenti sapien
-                        egestas porttitor hendrerit nec torquent"
-                  />
-                  <AboutFeatureItem
-                    itemClass="about-feature-details"
-                    iconWrapperClass="featured-icons"
-                    iconImage={aboutImgFive}
-                    imageAlt="About Section Image"
-                    infoWrapperClass="featured-info"
-                    infoTitleClass="site-title site-title-small"
-                    infoTitle="Full Support"
-                    infoContent="Si massa morbi primis volutpat elementum potenti sapien
-                        egestas porttitor hendrerit nec torquent"
-                  />
+                  {aboutFeatureItems.map(({image, imageAlt, infoContent, infoTitle}, index)=>{
+                   return  <AboutFeatureItem
+                   key={index}
+                   itemClass="about-feature-details"
+                   iconWrapperClass="featured-icons"
+                   iconImage={image}
+                   imageAlt={imageAlt}
+                   infoWrapperClass="featured-info"
+                   infoTitleClass="site-title site-title-small"
+                   infoTitle={infoTitle}
+                   infoContent={infoContent}
+                 />
+                  })}
                 </div>
               </div>
             </div>

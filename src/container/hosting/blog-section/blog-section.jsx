@@ -2,7 +2,7 @@ import React from "react"
 import { BlogStyleWrapper } from "./blog-section.style"
 import BlogItem from "./blog-item"
 
-function BlogSection() {
+function BlogSection({blogItems}) {
   return (
     <BlogStyleWrapper>
       <div className="site-section site-blog-section">
@@ -16,9 +16,20 @@ function BlogSection() {
             </div>
           </div>
           <div className="column-row">
-            <BlogItem />
-            <BlogItem />
-            <BlogItem />
+            {blogItems.map(({image, link, title, publishedAt, cat, commentsCount, buttonText}, index)=>{
+              console.log(commentsCount)
+              return <BlogItem
+              key={index}
+              image={image}
+              link={link}
+              title={title}
+              publishedAt={publishedAt}
+              cat={cat}
+              commentsCount={commentsCount}
+              buttonText={buttonText}
+              />
+            })}
+           
           </div>
         </div>
       </div>

@@ -1,4 +1,4 @@
-import React from "react"
+import React, {useState} from "react"
 import { TestimonialStyle } from "./testimonial.style"
 import { EffectFade, Navigation, Pagination } from "swiper/modules"
 import clientImgOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
@@ -12,8 +12,9 @@ import "swiper/css/navigation"
 import "swiper/css/pagination"
 import TestimonialItem from "./testimonial-item"
 
-function Testimonial() {
-  const images = [clientImgOne, clientImgTwo, clientImgThree]
+function Testimonial({ testimonialItems }) {
+  const [images, changeImages] = useState([]);
+  let newImages=[];
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
@@ -39,66 +40,33 @@ function Testimonial() {
                     return `<span class="${className} custom-bullet"><img src=${images[index]}/></span>`
                   },
                 }}
-                onSwiper={swiper => console.log(swiper)}
-                onSlideChange={() => console.log("slide change")}
+                onSwiper={swiper => {}}
+                onSlideChange={() => {}}
               >
-              <SwiperSlide>
-              <TestimonialItem
-                itemClass="testimonial-section-content"
-                imageWrapperClass="testimonial-image"
-                image={clientImgOne}
-                altImage="Client Image"
-                infoClass="testimonial-info"
-                infoContent=" Vitae per elit pretium placerat convallis dolor neque
-                        mas dignissim nisl est hac ullamcorper ac curabitur
-                        integer eti am magna maximus nec luctus consequat
-                        euismod tellus morbi gravida maecenas tristique blandit
-                        magnis laoreet viverra lorem eros nibh letius
-                        suspendisse."
+                {testimonialItems.map(({image, infoContent, title, semiTitle}, index) => {
+                    newImages.push(image);
+                    // if(index == testimonialItems.length - 1){
+                    //   changeImages(newImages);
+                    // }
+                  return (
+                    <SwiperSlide>
+                      <TestimonialItem
+                      key={index}
+                        itemClass="testimonial-section-content"
+                        imageWrapperClass="testimonial-image"
+                        image={image}
+                        altImage="Client Image"
+                        infoClass="testimonial-info"
+                        infoContent={infoContent}
                         titleClass="site-title site-title-medium"
-                        title="Mitchel Johnson"
+                        title={title}
                         semiTitleClass="testimonial-sub-title"
-                        semiTitle="Developer"
-                />
-              </SwiperSlide>
-               <SwiperSlide>
-               <TestimonialItem
-                itemClass="testimonial-section-content"
-                imageWrapperClass="testimonial-image"
-                image={clientImgTwo}
-                altImage="Client Image"
-                infoClass="testimonial-info"
-                infoContent=" Vitae per elit pretium placerat convallis dolor neque
-                        mas dignissim nisl est hac ullamcorper ac curabitur
-                        integer eti am magna maximus nec luctus consequat
-                        euismod tellus morbi gravida maecenas tristique blandit
-                        magnis laoreet viverra lorem eros nibh letius
-                        suspendisse."
-                        titleClass="site-title site-title-medium"
-                        title="Cheryl S. Aguilar"
-                        semiTitleClass="testimonial-sub-title"
-                        semiTitle="Designer"
-                />
-               </SwiperSlide>
-               <SwiperSlide>
-               <TestimonialItem
-                itemClass="testimonial-section-content"
-                imageWrapperClass="testimonial-image"
-                image={clientImgThree}
-                altImage="Client Image"
-                infoClass="testimonial-info"
-                infoContent=" Vitae per elit pretium placerat convallis dolor neque
-                        mas dignissim nisl est hac ullamcorper ac curabitur
-                        integer eti am magna maximus nec luctus consequat
-                        euismod tellus morbi gravida maecenas tristique blandit
-                        magnis laoreet viverra lorem eros nibh letius
-                        suspendisse."
-                        titleClass="site-title site-title-medium"
-                        title=" Rhys Cameron"
-                        semiTitleClass="testimonial-sub-title"
-                        semiTitle="Developer"
-                />
-               </SwiperSlide>
+                        semiTitle={semiTitle}
+                      />
+                    </SwiperSlide>
+                  )
+                })}
+           
                 <div className="custom-pagination"></div>
               </Swiper>
             </div>

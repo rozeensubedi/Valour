@@ -2,7 +2,7 @@ import React from "react"
 import RegisterNewDomainWrapper from "./register-new-domain.style"
 import DomainListWrapper from "./domain-list-wrapper"
 
-function RegisterNewDomain() {
+function RegisterNewDomain({domainListOne, domainListTwo}) {
   return (
     <RegisterNewDomainWrapper>
       <div className="site-section site-domain-section">
@@ -19,12 +19,12 @@ function RegisterNewDomain() {
           <div className="column-row">
             <div className="column column-6 column-sm-12">
               <DomainListWrapper
-                domainList={[".ninja", ".reviews", ".wiki", ".rentals"]}
+                domainList={domainListOne}
               />
             </div>
             <div className="column column-6 column-sm-12">
               <DomainListWrapper
-                domainList={[".nyx", ".vegas", ".website", ".app"]}
+                domainList={domainListTwo}
               />
             </div>
           </div>

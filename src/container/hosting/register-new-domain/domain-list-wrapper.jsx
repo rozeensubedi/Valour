@@ -1,17 +1,18 @@
 import React from "react"
 
 function DomainListWrapper({ domainList }) {
+
   return (
     <div className="domain-section-content">
       <h3>
         New domains <span>available</span>
       </h3>
       <ul className="domain-list">
-        {domainList.map(item => {
+        {domainList.map(({name, link}, index) => {
           return (
-            <li>
-              <span>{item}</span>
-              <a href="#">Register</a>
+            <li key={index}>
+              <span>{name}</span>
+              <a href={link}>Register</a>
             </li>
           )
         })}

@@ -1,61 +1,39 @@
 import React from "react"
 import { FaCheck } from "react-icons/fa6"
 
-function PricingCard({ type, isPopular }) {
+function PricingCard({ type, price, description, features, link, isPopular }) {
   return (
     <div className="column column-4">
       <div
         className={`pricing-package-wrapper pricing-package-wrapper-${type}`}
       >
-          <h3 className="site-title site-title-medium">{type}</h3>
-          <div className="pricing-package-price">
-            <span className="price-prefix">$</span>
-            <span className="price-amount">15</span>
-            <span className="price-suffix">/month</span>
-            <p className="price-description">
-              Lite Plan, Powerful Value, Unbeatable
-            </p>
-          </div>
-          <div className="pricing-package-features">
-            <ul>
-              <li className="pricing-package-feature">
-                <div className="pricing-package-feature-inner">
-                  <FaCheck size={14} />
+        <h3 className="site-title site-title-medium">{type}</h3>
+        <div className="pricing-package-price">
+          <span className="price-prefix">$</span>
+          <span className="price-amount">{price}</span>
+          <span className="price-suffix">/month</span>
+          <p className="price-description">{description}</p>
+        </div>
+        <div className="pricing-package-features">
+          <ul>
+            {features && features.map(({ featureItem, icon }, index) => {
+              return (
+                <li className="pricing-package-feature">
+                  <div className="pricing-package-feature-inner">
+                    {icon}
 
-                  <span>1 Websites</span>
-                </div>
-              </li>
-              <li className="pricing-package-feature">
-                <div className="pricing-package-feature-inner">
-                  <FaCheck size={14} />
-
-                  <span>1 Websites</span>
-                </div>
-              </li>
-              <li className="pricing-package-feature">
-                <div className="pricing-package-feature-inner">
-                  <FaCheck size={14} />
-
-                  <span>1 Websites</span>
-                </div>
-              </li>
-              <li className="pricing-package-feature">
-                <div className="pricing-package-feature-inner">
-                  <FaCheck size={14} />
-
-                  <span>1 Websites</span>
-                </div>
-              </li>
-              <li className="pricing-package-feature">
-                <div className="pricing-package-feature-inner">
-                  <FaCheck size={14} />
-
-                  <span>1 Websites</span>
-                </div>
-              </li>
-            </ul>
-          </div>
-          <a className="pricing-package-button">Get Started Now</a>
+                    <span>{featureItem}</span>
+                  </div>
+                </li>
+              )
+            })}
+          
+           
+          </ul>
+        </div>
+        <a className="pricing-package-button" href={link}>
+          Get Started Now
+        </a>
         {isPopular && <div className="pricing-feature">Popular</div>}{" "}
       </div>
     </div>

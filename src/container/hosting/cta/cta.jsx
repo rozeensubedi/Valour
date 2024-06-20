@@ -4,7 +4,7 @@ import ctaImg from "../../../common/assets/images/hosting/cta/cta-image.png"
 import ctaImgTwo from "../../../common/assets/images/hosting/cta/cta-image-two.png"
 import CtaItem from "./cta-item"
 
-function Cta() {
+function Cta({ ctaItems }) {
   return (
     <CtaStyle>
       <div className="site-section site-cta-section">
@@ -15,6 +15,23 @@ function Cta() {
           <div className="wrapper">
             <div className="column-row">
               <div className="column column-6">
+                {ctaItems.map(({image, imageAlt, title, content, buttonText}, index) => {
+                  return (
+                    <CtaItem
+                    key={index}
+                      itemClass={"cta-section-info"}
+                      imageWrapperClass={"cta-image"}
+                      image={image}
+                      imageAlt={imageAlt}
+                      ctaDetailClass="cta-detail"
+                      titleClass="site-title site-title-small"
+                      title={title}
+                      content={content}
+                      buttonClass="cta-button"
+                      buttonText={buttonText}
+                    />
+                  )
+                })}
                 <CtaItem
                   itemClass={"cta-section-info"}
                   imageWrapperClass={"cta-image"}

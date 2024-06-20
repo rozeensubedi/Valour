@@ -3,8 +3,8 @@ import TeamSectionWrapper from "./team.style"
 import TeamCard from "./team-card"
 import { IoShareSocialSharp } from "react-icons/io5"
 
-
-function TeamSection() {
+function TeamSection({ teamList }) {
+  console.log(teamList);
   return (
     <TeamSectionWrapper>
       <div className="site-section site-team-section">
@@ -16,23 +16,29 @@ function TeamSection() {
             </h2>
           </header>
           <div className="column-row">
-            <TeamCard
-              itemClass="column column-3 column-md-6 column-sm-12"
-              contentWrapperClass="team-section-content"
-              imageWrapperClass="team-section-image"
-              image={''}
-              altImage="Our Team"
-              detailWrapperClass="team-section-detail"
-              infoWrapperClass="team-name-info"
-              nameClass="site-title site-title-noraml"
-              name="Mike hardson"
-              designation="Senior Developer"
-              iconWrapperClass="team-share-icon"
-              sharePlaceholderIcon={<IoShareSocialSharp size={20} color="#fff" />}
-              socialLinks={<>
-            </>}
-            />
-            
+            {teamList.map(({image, altImage, name, designation, socialLinks}, index) => {
+              return (
+                <TeamCard
+                key={index}
+                  itemClass="column column-3 column-md-6 column-sm-12"
+                  contentWrapperClass="team-section-content"
+                  imageWrapperClass="team-section-image"
+                  image={image}
+                  altImage={altImage}
+                  detailWrapperClass="team-section-detail"
+                  infoWrapperClass="team-name-info"
+                  nameClass="site-title site-title-noraml"
+                  name={name}
+                  designation={designation}
+                  iconWrapperClass="team-share-icon"
+                  sharePlaceholderIcon={
+                    <IoShareSocialSharp size={20} color="#fff" />
+                  }
+                  socialLinks={socialLinks}
+                />
+              )
+            })}
+           
           </div>
         </div>
       </div>

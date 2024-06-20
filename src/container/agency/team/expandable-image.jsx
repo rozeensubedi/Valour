@@ -2,7 +2,6 @@ import React, { memo } from "react"
 import { IoShareSocialSharp } from "react-icons/io5"
 
 function ExpandableImage({ image, isExpanded, content, links, name }) {
-  console.log(name)
 
   const changeExpandSetting = div => {
     const preSelected = document.querySelector(".expanded-image")

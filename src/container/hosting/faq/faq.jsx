@@ -3,8 +3,8 @@ import AccordianItem from "../../../common/components/faq-item"
 import FaqStyleWrapper from "./faq.style"
 import FaqImage from "../../../common/assets/images/hosting/faq/faq-img.jpg"
 
-function Faq() {
-  const [panel, changePanel] = useState("panel1")
+function Faq({faq}) {
+  const [panel, changePanel] = useState("panel0")
   return (
     <FaqStyleWrapper>
       <div className="site-section site-faq-section">
@@ -25,42 +25,18 @@ function Faq() {
                 <h2 className="site-title site-title-big mb-40">
                   Have Questions? We've Got Answers.
                 </h2>
-                <AccordianItem
-                  title="Why buy a domain name from hostie? "
-                  content="Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+                {faq.map(({title, content}, index)=>{
+                  return <AccordianItem
+                  title={title}
+                  content={content}
                   expanded={panel}
                   handleChange={() => {
-                    changePanel("panel1")
+                    changePanel(`panel${index}`)
                   }}
-                  panel={`panel1`}
+                  panel={`panel${index}`}
                 />
-                <AccordianItem
-                  title="How does domain registration work?"
-                  content="Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-                  expanded={panel}
-                  handleChange={() => {
-                    changePanel("panel2")
-                  }}
-                  panel={`panel2`}
-                />
-                <AccordianItem
-                  title="Why is domain name registration required?"
-                  content="Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-                  expanded={panel}
-                  handleChange={() => {
-                    changePanel("panel3")
-                  }}
-                  panel={`panel3`}
-                />
-                <AccordianItem
-                  title="Why is domain name registration required?"
-                  content="Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-                  expanded={panel}
-                  handleChange={() => {
-                    changePanel("panel4")
-                  }}
-                  panel={`panel4`}
-                />
+                })}
+               
               </div>
             </div>
           </div>

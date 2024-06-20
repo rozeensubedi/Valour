@@ -10,7 +10,6 @@ import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 
 function Header() {
-  console.log(data);
   return (
     <HeaderStyleWrapper>
       <div className="wrapper">

@@ -9,7 +9,7 @@ import { FaFacebookF } from "react-icons/fa"
 import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
 
-function Footer() {
+function Footer({ navItems, footerAcceptedPayments }) {
   return (
     <FooterStyleWrapper>
       <div className="site-section site-footer-section">
@@ -27,18 +27,13 @@ function Footer() {
               </p>
               <h3 className="site-title site-title-small">We Accepted</h3>
               <div className="column-row column-row-small">
-                <div className="column column-3">
-                  <img src={JCB} />
-                </div>
-                <div className="column column-3">
-                  <img src={MasterCard} />
-                </div>
-                <div className="column column-3">
-                  <img src={Paypal} />
-                </div>
-                <div className="column column-3">
-                  <img src={Visa} />
-                </div>
+                {footerAcceptedPayments.map(item => {
+                  return (
+                    <div className="column column-3">
+                      <img src={item} />
+                    </div>
+                  )
+                })}
               </div>
             </div>
 
@@ -46,28 +41,7 @@ function Footer() {
               footerClass="column column-2 column-sm-6 column-xs-12 mb-30"
               titleClass="site-title site-title-medium"
               title={"Hosting"}
-              childElement={
-                <ul className="footer-list-items">
-                  <li>
-                    <a href="#">Shared Hosting</a>
-                  </li>
-                  <li>
-                    <a href="#">Dedicated Hosting</a>
-                  </li>
-                  <li>
-                    <a href="#">Reseller Hosting</a>
-                  </li>
-                  <li>
-                    <a href="#">Vps Hosting</a>
-                  </li>
-                  <li>
-                    <a href="#">Wordpress Hosting</a>
-                  </li>
-                  <li>
-                    <a href="#">Cloud Hosting</a>
-                  </li>
-                </ul>
-              }
+              childElement={<ul className="footer-list-items"></ul>}
             />
             <FooterList
               footerClass="column column-2 column-sm-6 column-xs-12 mb-30"
@@ -75,15 +49,13 @@ function Footer() {
               title={"Company"}
               childElement={
                 <ul className="footer-list-items">
-                  <li>
-                    <a href="#">About</a>
-                  </li>
-                  <li>
-                    <a href="#">Blog</a>
-                  </li>
-                  <li>
-                    <a href="#">Faq</a>
-                  </li>
+                  {navItems.map(({ link, text }, index) => {
+                    return (
+                      <li key={index}>
+                        <a href={link}>{text}</a>
+                      </li>
+                    )
+                  })}
                 </ul>
               }
             />

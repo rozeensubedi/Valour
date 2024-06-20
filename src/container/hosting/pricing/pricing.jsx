@@ -2,7 +2,7 @@ import React, { useState } from "react"
 import PricingStyleWrapper from "./pricing.style"
 import PricingCard from "./pricing-card"
 
-function Pricing() {
+function Pricing({pricing}) {
   const [selectedPricingType, changePricingType] = useState("monthly")
   return (
     <PricingStyleWrapper>
@@ -42,9 +42,18 @@ function Pricing() {
             </div>
           </div>
           <div className="column-row">
-            <PricingCard type="lite" />
-            <PricingCard type="premium" isPopular={true} />
-            <PricingCard type="enterprise" />
+            {pricing.map(({type, price, description, features, link, isPopular}, index)=>{
+                return <PricingCard
+                key={index}
+                type={type}
+                price={price}
+                description={description}
+                features={features}
+                link={link}
+                isPopular={isPopular}
+                />
+            })}
+          
           </div>
         </div>
       </div>
