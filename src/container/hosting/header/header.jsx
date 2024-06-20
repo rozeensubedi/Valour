@@ -10,6 +10,11 @@ import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 
 function Header({navItems}) {
+
+  const changeSubMenuSetting = (div) =>{
+  div.nextElementSibling.classList.toggle('submenu-show');
+  }
+
   return (
     <HeaderStyleWrapper>
       <div className="site-header site-header-section">
@@ -20,44 +25,22 @@ function Header({navItems}) {
             </div>
             <div className="header-section header-section-middle">
               <ul className="nav-list">
-                <NavItem
+                {navItems.map(({text, link, subMenu=[]}, index)=>{
+                  console.log(subMenu);
+                  return  <NavItem
+                  key={index}
                   itemClass="nav-item"
                   linkClass=""
-                  link="#"
-                  itemName="Home"
-                  itemIcon={<MdOutlineKeyboardArrowDown />}
-                />
-                <NavItem
-                  itemClass="nav-item"
-                  linkClass=""
-                  link="#"
-                  itemName="Pages"
-                  itemIcon={<MdOutlineKeyboardArrowDown />}
-                />
-                <NavItem
-                  itemClass="nav-item"
-                  linkClass=""
-                  link="#"
-                  itemName="Hosting"
-                  itemIcon={<MdOutlineKeyboardArrowDown />}
+                  link={link}
+                  itemName={text}
+                  itemIcon={subMenu.length > 0 && <MdOutlineKeyboardArrowDown />}
                 >
-                  <SubMenu />
+                 {subMenu.length > 0 && <SubMenu subMenuList={subMenu}/>}
                 </NavItem>
+                })}
+              
 
-                <NavItem
-                  itemClass="nav-item"
-                  linkClass=""
-                  link="#"
-                  itemName="Domain"
-                  itemIcon={<MdOutlineKeyboardArrowDown />}
-                />
-                <NavItem
-                  itemClass="nav-item"
-                  linkClass=""
-                  link="#"
-                  itemName="Help Center"
-                  itemIcon={<MdOutlineKeyboardArrowDown />}
-                />
+               
               </ul>
             </div>
             <div className="section-header section-header-right">
@@ -69,20 +52,23 @@ function Header({navItems}) {
                 <ul className="drawer-list">
                   {data.navItems.map((item, index) => {
                     return (
-                      <div className="">
-                        <li key={index}>
+                      <div key={index} className="">
+                        <li
+                       onClick={(e)=>{
+                        changeSubMenuSetting(e.currentTarget);
+                       }} 
+                        className="sub-nav-item">
                           <a href={item.link}>{item.text}</a>
                           {item.subMenu && <MdOutlineKeyboardArrowDown />}
                         </li>
                         {item.subMenu && (
-                          <ul>
-                            {item.subMenu.map(subMenuItem => {
+                          <ul className="submenu-list">
+                            {item.subMenu.map((subMenuItem, index) => {
                               return (
-                                <li className="submenu-item">
+                                <li key={index} className="submenu-item">
                                   <img src={subMenuItem.image} />
                                   <div className="submenu-content">
                                     <p>{subMenuItem.title}</p>
-                                    <p>{subMenuItem.description}</p>
                                   </div>
                                 </li>
                               )

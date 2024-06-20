@@ -166,7 +166,7 @@ export const data = {
  
   navItems: [
     { link: "#", text: "Home" },
-    { link: "#", text: "Pages" },
+    { link: "#", text: "Pages"},
     {
       link: "#",
       text: "Hosting",

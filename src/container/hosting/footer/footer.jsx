@@ -27,9 +27,9 @@ function Footer({ navItems, footerAcceptedPayments }) {
               </p>
               <h3 className="site-title site-title-small">We Accepted</h3>
               <div className="column-row column-row-small">
-                {footerAcceptedPayments.map(item => {
+                {footerAcceptedPayments.map((item, index) => {
                   return (
-                    <div className="column column-3">
+                    <div key={index} className="column column-3">
                       <img src={item} />
                     </div>
                   )
