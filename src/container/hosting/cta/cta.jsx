@@ -32,35 +32,9 @@ function Cta({ ctaItems }) {
                     />
                   )
                 })}
-                <CtaItem
-                  itemClass={"cta-section-info"}
-                  imageWrapperClass={"cta-image"}
-                  image={ctaImg}
-                  imageAlt="CTA image"
-                  ctaDetailClass="cta-detail"
-                  titleClass="site-title site-title-small"
-                  title="Days money back guarantee"
-                  content="Share processes an data secure lona need to know basis without the
-          need."
-                  buttonClass="cta-button"
-                  buttonText="Know More"
-                />
+               
               </div>
-              <div className="column column-6">
-                <CtaItem
-                  itemClass={"cta-section-info"}
-                  imageWrapperClass={"cta-image"}
-                  image={ctaImgTwo}
-                  imageAlt="CTA image"
-                  ctaDetailClass="cta-detail"
-                  titleClass="site-title site-title-small"
-                  title="Build and protect your brand"
-                  content=" Share processes an data secure lona need to know basis
-                      without the need."
-                  buttonClass="cta-button"
-                  buttonText="Know More"
-                />
-              </div>
+           
             </div>
           </div>
         </div>
