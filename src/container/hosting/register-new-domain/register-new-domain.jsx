@@ -17,7 +17,7 @@ function RegisterNewDomain({domainListOne, domainListTwo}) {
             </p>
           </header>
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <DomainListWrapper
                 domainList={domainListOne}
               />

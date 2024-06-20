@@ -63,7 +63,6 @@ const AboutStyle = styled.section`
   .about-feature-details {
     display: flex;
     gap: 3rem;
-    justify-content: space-between;
     align-items: baseline;
     margin-bottom: 2rem;
     padding-left: 6rem;
@@ -76,5 +75,29 @@ const AboutStyle = styled.section`
     padding: 1rem;
     object-fit: contain;
   }
+  @media only screen and (max-width: 1200px) {
+    .about-right-content {
+      padding-top: 13rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .about-image-two {
+      position: relative;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+    }
+    .about-image.about-image-one {
+      margin-right: 0;
+    }
+      .about-right-content {
+      padding-top: 4rem;
+    }
+    .about-image-two:before {
+      border-left: none;
+    }
+    .about-feature-details{
+       padding-left: 0;
+    }
 `
 export default AboutStyle

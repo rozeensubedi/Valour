@@ -30,8 +30,6 @@ function SubMenu() {
               description="Hosting that gives you tools"
             />{" "}
           </div>
-        </div>
-        <div className="column-row">
           <div className="column column-6">
             <SubMenuItem
               subMenuClass="sub-menu-item"
@@ -49,8 +47,6 @@ function SubMenu() {
               img={VpnHosting}
             />{" "}
           </div>
-        </div>
-        <div className="column-row">
           <div className="column column-6">
             <SubMenuItem
               subMenuClass="sub-menu-item"

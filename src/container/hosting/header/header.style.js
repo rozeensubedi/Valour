@@ -3,123 +3,122 @@ import styled from "styled-components"
 const HeaderStyleWrapper = styled.div`
   background-color: var(--site-primary-color);
   color: #fff;
-  .navbar-inner {
+  .site-header-wrapper {
+    display: grid;
+    gap: 3rem;
     align-items: center;
+    grid-template-columns: auto 1fr auto;
     justify-content: space-between;
-    padding: 20px;
+    padding: 2rem 0;
+  }
+  .header-section {
+    display: flex;
+    align-items: center;
+  }
+  .header-section-left {
+    justify-content: left;
+  }
+  .header-section-middle {
+    justify-content: center;
+  }
+  .header-section-right {
+    justify-content: right;
+  }
+  .header-section-left h2 {
+    letter-spacing: 0.4rem;
   }
   .nav-list {
     display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
     list-style-type: none;
-    justify-content: space-between;
     padding: 0;
     margin: 0;
   }
-  .navbar-button-wrapper {
-    text-align: right;
-  }
-  h2 {
-    font-size: 30px;
-    font-weight: 600;
-    letter-spacing: 5px;
+  .nav-list a {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    font-size: var(--site-font-size-normal);
+    font-weight: 500;
+    color: var(--site-alt-text-color);
   }
   .navbar-button-wrapper button {
-    height: 100%;
-    transition: all 0.3s;
-    text-align: center;
-    background-color: transparent;
-    color: #fff;
-    border-color: #fff;
-    padding: 14px 35px;
-    border-radius: 30px;
     display: inline-flex;
-    align-items: center;
+    background-color: transparent;
+    color: var(--site-alt-text-color);
+    border-color: #fff;
+    padding: 1.5rem 3.5rem;
+    border-radius: 3rem;
     line-height: 100%;
-    font-size: 16px;
+    font-size: var(--site-font-size-normal);
     font-weight: 600;
     cursor: pointer;
-    border: 1px solid white;
-    transition: all 0.4s ease;
+    letter-spacing: 0.2rem;
+    border: 0.1rem solid var(--site-bg-color);
     text-transform: capitalize;
+    transition: all 0.4s ease;
   }
   .navbar-button-wrapper button:hover {
-    background-color: #ffc107;
-    color: #333;
-    border: 1px solid transparent;
-  }
-  .nav-list > div > li {
-    padding: 29px 10px;
-    position: relative;
-    transition: 0.3s;
-  }
-  .nav-list li > a {
-    font-weight: 500;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    color: #fff;
-    font-size: 16px;
-    transition: 0.3s;
-    line-height: 24px;
+    background-color: var(--site-secondary-color);
+    border: 0.1rem solid transparent;
   }
   .nav-item {
     position: relative;
+    padding: 3rem 0;
   }
   .sub-menu {
     position: absolute;
-    top: 75px;
+    top: 8rem;
     left: -165%;
-    z-index: 100;
-    background: #fff;
+    background: var(--site-bg-color);
     color: #333;
-    padding: 20px;
-    border-radius: 10px;
-    min-width: 760px;
-    transition: 0.3s transform ease-in;
-    z-index: 1;
+    padding: 4rem 2rem 2rem;
+    border-radius: 1rem;
+    min-width: 70rem;
     display: none;
-  }
-  .sub-menu-wrapper {
-    padding: 10px 20px;
-  }
-  .sub-menu-wrapper a {
-    display: flex;
-    gap: 5px;
-    align-items: flex-start;
-    justify-content: flex-start;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    z-index: 100;
+    transition: 0.3s transform ease-in;
   }
   .nav-item:hover.nav-item > .sub-menu {
     display: block;
   }
+  .sub-menu-wrapper {
+    padding: 1rem 2rem;
+  }
+  .sub-menu-wrapper a {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
   .sub-menu-item {
-    border: 1px solid #fff;
-    margin-bottom: 20px;
-    margin-right: 50px;
-    text-align: left;
-    transition: 0.3s all ease-in;
-    line-height: 25px;
     width: 100%;
+    border: 0.1rem solid transparent;
+    margin-bottom: 2rem;
+    line-height: 2.5rem;
+    transition: 0.3s all ease-in;
   }
   .sub-menu-item:hover {
-    border: 1px solid #e6e5ff;
-    border-radius: 10px;
+    border: 1px solid #d5d2d2;
   }
   .sub-menu-item a {
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
     color: #4c5671;
     background: transparent;
     border: 1px solid transparent;
     padding: 10px;
     font-weight: 500;
-    font-size: 16px;
+    font-size: var(--site-font-size-normal);
   }
   .sub-menu-item img {
-    margin-right: 12px;
-    padding: 10px;
+    margin-right: 1.2rem;
+    padding: 1rem;
     background: #f0f0ff;
-    width: 46px;
-    border-radius: 4px;
+    width: 4.6rem;
+    border-radius: 0.4rem;
   }
   .sub-menu-item h3 {
     margin: 0;
@@ -131,16 +130,14 @@ const HeaderStyleWrapper = styled.div`
     padding: 0;
   }
 
-  
-    @media only screen and (max-width: 1100px) {
-  .nav-list{
-  display: none;
-  }
-    .navbar-button-wrapper{
-    display: none;
+  @media only screen and (max-width: 1100px) {
+    .nav-list {
+      display: none;
     }
-   
-}
+    .navbar-button-wrapper {
+      display: none;
+    }
+  }
 `
 
 export default HeaderStyleWrapper

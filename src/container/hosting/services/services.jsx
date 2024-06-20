@@ -25,7 +25,7 @@ function Services({ ourServices }) {
               return (
                 <ServiceCard
                 key={index}
-                  classes="column column-4 mb-30"
+                  classes="column column-4 column-sm-12 mb-30"
                   title={title}
                   img={image}
                   paragraphContent={content}
