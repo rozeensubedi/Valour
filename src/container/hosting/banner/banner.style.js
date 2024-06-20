@@ -3,9 +3,9 @@ import shapeImg from "../../../common/assets/images/hosting/banner/shapes.png"
 
 export const BannerStyle = styled.div`
   .site-section.site-banner-section {
-    padding-top: 12rem;
-    padding-bottom: 12rem;
-    min-height: 70rem;
+    padding-top: 15rem;
+    padding-bottom: 15rem;
+    min-height: 80rem;
     background-image: url(${shapeImg});
     background-size: cover;
     background-position: center center;

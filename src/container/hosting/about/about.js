@@ -13,7 +13,7 @@ function About() {
       <div className="site-section site-about-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-left-content">
                 <div className="about-image about-image-one">
                   <img src={aboutImgOne} alt="About Section Image"></img>
@@ -23,7 +23,7 @@ function About() {
                 </div>
               </div>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-right-content">
                 <span className="sub-title">ABOUT US OUR COMPANY</span>
                 <h3 className="site-title site-title-big">

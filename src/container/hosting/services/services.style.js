@@ -80,6 +80,14 @@ const HostingServicesStyle = styled.div`
     z-index: -1;
     transition: all 0.3s ease-in-out;
   }
+  @media only screen and (max-width: 500px) {
+  .service-content-details {
+    flex-direction: column;
+    text-align: center;
+  }
+  .service-button{
+    margin: 0 auto;
+  }
 `
 
 export default HostingServicesStyle

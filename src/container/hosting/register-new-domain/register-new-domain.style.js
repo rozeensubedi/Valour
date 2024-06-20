@@ -4,10 +4,6 @@ const RegisterNewDomainWrapper = styled.div`
   .site-section.site-domain-section {
     padding-top: 5rem;
   }
-  .site-domain-section .section-header {
-    padding: 0 20rem;
-  }
-
   .domain-section-content h3 {
     border-bottom: 0.1rem solid rgb(237 237 237);
     color: #808080;
@@ -51,11 +47,17 @@ const RegisterNewDomainWrapper = styled.div`
   .domain-list a:hover {
     background-color: var(--site-secondary-color);
   }
-  .site-domain-section .column-6: first-child .domain-section-content {
-    padding-right: 3rem;
-  }
-  .site-domain-section .column-6: last-child .domain-section-content {
-    padding-left: 3rem;
+
+  @media only screen and (min-width: 992px) {
+    .site-domain-section .section-header {
+      padding: 0 20rem;
+    }
+    .site-domain-section .column-6:first-child .domain-section-content {
+      padding-right: 3rem;
+    }
+    .site-domain-section .column-6:last-child .domain-section-content {
+      padding-left: 3rem;
+    }
   }
 `
 

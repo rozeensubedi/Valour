@@ -3,7 +3,7 @@ import styled from "styled-components"
 export const CtaStyle = styled.div`
   .site-section.site-cta-section {
     position: relative;
-    padding-top: 15rem;
+    padding-top: 13rem;
     padding-bottom: 20rem;
     margin-bottom: 11.6rem;
     color: var(--site-alt-text-color);
