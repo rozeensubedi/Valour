@@ -9,7 +9,7 @@ import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 
-function Header() {
+function Header({navItems}) {
   return (
     <HeaderStyleWrapper>
       <div className="site-header site-header-section">

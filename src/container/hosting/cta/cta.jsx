@@ -1,7 +1,5 @@
 import React from "react"
 import { CtaStyle } from "./cta.style"
-import ctaImg from "../../../common/assets/images/hosting/cta/cta-image.png"
-import ctaImgTwo from "../../../common/assets/images/hosting/cta/cta-image-two.png"
 import CtaItem from "./cta-item"
 
 function Cta({ ctaItems }) {
@@ -14,9 +12,10 @@ function Cta({ ctaItems }) {
         <div className="cta-section-content">
           <div className="wrapper">
             <div className="column-row">
-              <div className="column column-6">
+             
                 {ctaItems.map(({image, imageAlt, title, content, buttonText}, index) => {
                   return (
+                    <div className="column column-6">
                     <CtaItem
                     key={index}
                       itemClass={"cta-section-info"}
@@ -30,10 +29,11 @@ function Cta({ ctaItems }) {
                       buttonClass="cta-button"
                       buttonText={buttonText}
                     />
+                                  </div>
+
                   )
                 })}
                
-              </div>
            
             </div>
           </div>
