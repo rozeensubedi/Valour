@@ -33,6 +33,11 @@ text-decoration: none;
 button{
  border-radius: 0.4rem;
 }
+ ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
 `
 
 export default HostingStyle

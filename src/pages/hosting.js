@@ -26,10 +26,10 @@ function Hosting() {
       <Cta/>
       <TeamSection/>
       <Testimonial/>
+      <Pricing/>
+      <Faq/>
       <SearchDomain/>
       <ContactUs/>
-      <Faq/>
-      <Pricing/>
       <BlogSection/>
     </div>
   )

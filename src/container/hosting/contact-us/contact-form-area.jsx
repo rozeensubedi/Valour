@@ -1,76 +1,84 @@
 import React from "react"
 import ContactImg from "../../../common/assets/images/hosting/contact-us/contact-us.jpg"
+import { HiArrowLongRight } from "react-icons/hi2"
 
 function ContactFormArea() {
   return (
-    <div className="contact-form-area">
-      <div className="column-row contact-form-wrapper">
-        <div className="column column-6">
-          <img src={ContactImg} />
-        </div>
-        <div className="column column-6">
-          <div className="form-wrapper ">
-            <h6>let's get in touch</h6>
-            <h2>Let's work together?</h2>
-            <form>
-              <div className="column-row">
-                <div className="column column-6">
-                  <div className="form-group">
-                    <input
-                      type="text"
-                      id="name"
-                      name="name"
-                      placeholder="Name"
-                    />
-                    <span>Please fill out this field</span>
-                  </div>
-                </div>
-                <div className="column column-6">
-                  <div className="form-group">
-                    <input
-                      type="text"
-                      id="email"
-                      name="email"
-                      placeholder="Email"
-                    />
-                    <span>Please fill out this field</span>
-                  </div>
+    <div className="column-row">
+      <div className="column column-6 column-sm-12">
+        <div className="form-wrapper ">
+          <span className="sub-title">let's get in touch</span>
+          <h2 className="site-title site-title-big mb-50">
+            Let's work together?
+          </h2>
+          <form>
+            <div className="column-row">
+              <div className="column column-6">
+                <div className="form-group">
+                  <input type="text" id="name" name="name" placeholder="Name" />
                 </div>
               </div>
-              <div className="column-row">
-                <div className="column column-6">
-                  <div className="form-group">
-                    <input
-                      type="number"
-                      id="phone"
-                      name="phone"
-                      placeholder="Phone"
-                    />
-                    <span>Please fill out this field</span>
-                  </div>
-                </div>
-                <div className="column column-6">
-                  <div className="form-group">
-                    <input
-                      type="text"
-                      id="subject"
-                      name="subject"
-                      placeholder="Subject"
-                    />
-                    <span>Please fill out this field</span>
-                  </div>
+              <div className="column column-6">
+                <div className="form-group">
+                  <input
+                    type="text"
+                    id="email"
+                    name="email"
+                    placeholder="Email"
+                  />
                 </div>
               </div>
 
-              <div className="column-row">
-                <div className="column column-12">
-                  <div className="form-group">
-                    <textarea placeholder="Message" />
-                  </div>
+              <div className="column column-6">
+                <div className="form-group">
+                  <input
+                    type="number"
+                    id="phone"
+                    name="phone"
+                    placeholder="Phone"
+                  />
                 </div>
               </div>
-              <input className="send-message" type="submit" value="Send Message"/>
-            </form>
+              <div className="column column-6">
+                <div className="form-group">
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Subject"
+                  />
+                </div>
+              </div>
+
+              <div className="column column-12">
+                <div className="form-group">
+                  <textarea placeholder="Message" />
+                </div>
+              </div>
+              <input
+                className="send-message"
+                type="submit"
+                value="Send Message"
+              />
+            </div>
+          </form>
+        </div>
+      </div>
+      <div className="column column-6">
+        <div className="column-row column-row-collapse">
+          <div className="column column-4">
+            <div className="content-right-info">
+              <HiArrowLongRight />
+              <span>
+                Our excellent services give you the best output in your
+                business.
+              </span>
+            </div>
+          </div>
+          <div className="column column-8">
+            <div className="content-image">
+              <img src={ContactImg} />
+            </div>
           </div>
         </div>
       </div>

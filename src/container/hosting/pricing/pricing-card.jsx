@@ -7,8 +7,7 @@ function PricingCard({ type, isPopular }) {
       <div
         className={`pricing-package-wrapper pricing-package-wrapper-${type}`}
       >
-        <div className="pricing-package-inner">
-          <h4 className="pricing-package-title">{type}</h4>
+          <h3 className="site-title site-title-medium">{type}</h3>
           <div className="pricing-package-price">
             <span className="price-prefix">$</span>
             <span className="price-amount">15</span>
@@ -57,7 +56,6 @@ function PricingCard({ type, isPopular }) {
             </ul>
           </div>
           <a className="pricing-package-button">Get Started Now</a>
-        </div>
         {isPopular && <div className="pricing-feature">Popular</div>}{" "}
       </div>
     </div>

@@ -1,87 +1,90 @@
 import styled from "styled-components"
 
 const SearchDomainStylingWrapper = styled.section`
-  .site-section.site-serach-section{
+  .site-section.site-search-section {
     padding-top: 5rem;
   }
-  .search-domain-wrapper {
-    max-width: 750px;
+  .search-section-content {
+    padding: 8rem 20rem;
     text-align: center;
-    margin: 0 auto;
+    color: var(--site-alt-text-color);
+    background: linear-gradient(
+      278deg,
+      rgba(2, 0, 36, 1) 0%,
+      rgba(68, 68, 247, 1) 0%,
+      rgba(5, 109, 187, 1) 46%,
+      rgba(0, 212, 255, 1) 89%
+    );
   }
-  form {
+  .search-bar form {
     display: flex;
     flex-wrap: wrap;
-    background: #fff;
-  }
-  form {
-    border-radius: 30px;
-    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    background: var(--site-bg-color);
+    border-radius: 3rem;
     overflow: hidden;
-    margin-bottom: 20px;
+    margin-bottom: 2rem;
   }
-  form > input {
-    background-color: #fff;
+  .search-bar input {
+    display: block;
+    background: var(--site-bg-color);
     border: none;
-    height: 55px;
-    padding-left: 20px;
+    height: 6rem;
+    padding-left: 2rem;
     width: 63%;
     border-radius: 0;
     color: #0e314c;
-    font-size: 14px;
-    padding: 10px 15px;
+    font-size: var(--site-font-size-small);
+    padding: 1rem 3rem;
     transition: 0.5s;
-    display: block;
     line-height: 1.5;
     outline: none;
   }
   .domain-select {
-    padding-right: 20px;
+    padding-right: 5.5rem;
     width: 15%;
   }
   .domain-select select {
+    display: block;
     border: none;
     cursor: pointer;
-    height: 55px;
+    height: 6rem;
     padding: 0;
     width: 100%;
     outline: none;
-    font-size: 20px;
-    display: block;
-    font-weight: 400;
+    font-size: var(--site-font-size-small);
     line-height: 1.5;
     transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   }
-  form button {
-    background-color: var(--site-primary-color);
+  .search-bar button {
+    background-color: #18186a;
     cursor: pointer;
     border: none;
-    border-radius: 30px;
+    border-radius: 3rem;
     box-shadow: unset !important;
-    color: #fff;
-    font-size: 14px;
-    font-weight: 600;
-    height: 55px;
+    color: var(--site-alt-text-color);
+    font-size: var(--site-font-size-small);
+    font-weight: 500;
+    height: 6rem;
     outline: 0;
-    padding: 15px 40px;
-    text-transform: uppercase;
+    padding: 1.5rem 4rem;
+    text-transform: capitalize;
     transition: 0.5s;
     width: 22%;
   }
   .domain-list-pricing {
     display: flex;
-    list-style-type: none;
+    flex-wrap: wrap;
     justify-content: space-between;
     padding: 0;
-    margin: 30px 0 0;
+    margin: 3rem 0 0;
     width: 100%;
-    flex-wrap: wrap;
+    list-style-type: none;
   }
   .domain-list-pricing li {
-    border-right: 1px solid #eee;
-    padding-right: 20px;
     display: block;
+    padding-right: 3.5rem;
     font-weight: 500;
+    border-right: 0.1px solid var(--site-bg-color);
   }
   .domain-list-pricing li:last-child {
     border-right: none;
