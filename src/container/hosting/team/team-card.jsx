@@ -1,28 +1,36 @@
 import React from "react"
-import Img from "../../../common/assets/images/hosting/team/team-1.jpg"
-import { IoShareSocialSharp } from "react-icons/io5"
-import { FaFacebookF } from "react-icons/fa6"
-import { FaXTwitter } from "react-icons/fa6"
-import { FaInstagram } from "react-icons/fa6"
 
-function TeamCard() {
+
+function TeamCard({
+  itemClass,
+  contentWrapperClass,
+  imageWrapperClass,
+  image,
+  altImage,
+  detailWrapperClass,
+  infoWrapperClass,
+  nameClass, 
+  name,
+  designation,
+  iconWrapperClass,
+  sharePlaceholderIcon,
+  socialLinks
+}) {
   return (
-    <div className="column column-3 column-md-6 column-sm-12">
-      <div className="team-section-content">
-        <div className="team-section-image">
-          <img src={Img} alt="This is a portfolio image" />
+    <div className={itemClass}>
+      <div className={contentWrapperClass}>
+        <div className={imageWrapperClass}>
+          <img src={image} alt={altImage} />
         </div>
-        <div className="team-section-detail">
-          <div className="team-name-info">
-            <h3 className="site-title site-title-noraml">Mike hardson</h3>
-            <span>Senior Developer</span>
+        <div className={detailWrapperClass}>
+          <div className={infoWrapperClass}>
+            <h3 className={nameClass}>{name}</h3>
+            <span>{designation}</span>
           </div>
-          <div className="team-share-icon">
-            <IoShareSocialSharp size={20} color="#fff" />
+          <div className={iconWrapperClass}>
+            {sharePlaceholderIcon}
             <div className="share-icons">
-              <FaInstagram size={20} color="#333" />
-              <FaXTwitter size={20} color="#333" />
-              <FaFacebookF size={20} color="#333" />
+              {socialLinks}
             </div>
           </div>
         </div>

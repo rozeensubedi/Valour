@@ -18,11 +18,6 @@ function SearchDomain() {
                     <div className="domain-select">
                       <select>
                         <option>.com</option>
-                        <option>.com</option>
-                        <option>.com</option>
-                        <option>.com</option>
-                        <option>.com</option>
-                        <option>.com</option>
                       </select>
                     </div>
                     <button>Search</button>

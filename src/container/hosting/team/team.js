@@ -1,6 +1,8 @@
 import React from "react"
 import TeamSectionWrapper from "./team.style"
 import TeamCard from "./team-card"
+import { IoShareSocialSharp } from "react-icons/io5"
+
 
 function TeamSection() {
   return (
@@ -14,10 +16,23 @@ function TeamSection() {
             </h2>
           </header>
           <div className="column-row">
-            <TeamCard />
-            <TeamCard />
-            <TeamCard />
-            <TeamCard />
+            <TeamCard
+              itemClass="column column-3 column-md-6 column-sm-12"
+              contentWrapperClass="team-section-content"
+              imageWrapperClass="team-section-image"
+              image={''}
+              altImage="Our Team"
+              detailWrapperClass="team-section-detail"
+              infoWrapperClass="team-name-info"
+              nameClass="site-title site-title-noraml"
+              name="Mike hardson"
+              designation="Senior Developer"
+              iconWrapperClass="team-share-icon"
+              sharePlaceholderIcon={<IoShareSocialSharp size={20} color="#fff" />}
+              socialLinks={<>
+            </>}
+            />
+            
           </div>
         </div>
       </div>

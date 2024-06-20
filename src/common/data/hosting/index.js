@@ -5,12 +5,16 @@ import EmployeeFour from "../../assets/images/global/our-team/team-4.jpg"
 import React from "react"
 import {
   FaFacebookF,
+  FaXTwitter,
   FaTwitter,
   FaLinkedinIn,
-  FaPinterestP,
   FaWhatsapp,
-  FaDribbble, FaGithub
+  FaDribbble,
+  FaGithub,
+  FaInstagram,
 } from "react-icons/fa"
+import { FaCheck } from "react-icons/fa6"
+
 
 import CloudHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/cloud-hosting.svg"
 import DedicatedHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/dedicated-hosting.svg"
@@ -23,13 +27,20 @@ import aboutImgTwo from "../../../common/assets/images/hosting/about/about-image
 import aboutImgThree from "../../../common/assets/images/hosting/about/guarantee-icon.png"
 import aboutImgFour from "../../../common/assets/images/hosting/about/service-icon.png"
 import aboutImgFive from "../../../common/assets/images/hosting/about/support-icon.png"
-import BlogImg from '../../../common/assets/images/hosting/contact-us/contact-us.jpg';
+import BlogImg from "../../../common/assets/images/hosting/contact-us/contact-us.jpg"
 import ctaImg from "../../../common/assets/images/hosting/cta/cta-image.png"
 import ctaImgTwo from "../../../common/assets/images/hosting/cta/cta-image-two.png"
 import JCB from "../../../common/assets/images/hosting/footer/payment/jcb.png"
 import MasterCard from "../../../common/assets/images/hosting/footer/payment/master-card.png"
 import Paypal from "../../../common/assets/images/hosting/footer/payment/paypal.png"
 import Visa from "../../../common/assets/images/hosting/footer/payment/visa.png"
+
+import TeamImageOne from "../../../common/assets/images/hosting/team/team-1.jpg"
+
+import ClientImageOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
+import ClientImageTwo from "../../../common/assets/images/hosting/testimonials/client-two.png"
+import ClientImageThree from "../../../common/assets/images/hosting/testimonials/client-three.png"
+
 export const data = {
   team: [
     {
@@ -37,10 +48,10 @@ export const data = {
       designation: "Senior Developer",
       name: "Emily Clark",
       socialMedia: [
-        { icon: <FaLinkedinIn/>, link: "https://www.linkedin.com" },
-        { icon: <FaTwitter/>, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF/>, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp/>, link: "https://www.whatsapp.com" },
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
     {
@@ -48,10 +59,10 @@ export const data = {
       designation: "Project Manager",
       name: "John Doe",
       socialMedia: [
-        { icon: <FaLinkedinIn/>, link: "https://www.linkedin.com" },
-        { icon: <FaTwitter/>, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF/>, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp/>, link: "https://www.whatsapp.com" },
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
     {
@@ -59,10 +70,10 @@ export const data = {
       designation: "UX/UI Designer",
       name: "Sarah Lee",
       socialMedia: [
-        { icon: <FaLinkedinIn/>, link: "https://www.linkedin.com" },
-        { icon: <FaDribbble/>, link: "https://www.dribbble.com" },
-        { icon: <FaFacebookF/>, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp/>, link: "https://www.whatsapp.com" },
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaDribbble />, link: "https://www.dribbble.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
     {
@@ -70,194 +81,428 @@ export const data = {
       designation: "System Administrator",
       name: "James Smith",
       socialMedia: [
-        { icon: <FaLinkedinIn/>, link: "https://www.linkedin.com" },
-        { icon: <FaGithub/>, link: "https://www.github.com" },
-        { icon: <FaFacebookF/>, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp/>, link: "https://www.whatsapp.com" },
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaGithub />, link: "https://www.github.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
   ],
-  domainList:[
+  domainList: [
     {
-            name: '.ninja',
-            link: '#'
+      name: ".ninja",
+      link: "#",
     },
     {
-            name: '.reviews',
-            link: '#'
+      name: ".reviews",
+      link: "#",
     },
     {
-            name: '.wiki',
-            link: '#'
+      name: ".wiki",
+      link: "#",
     },
     {
-            name: '.rentals',
-            link: '#'
+      name: ".rentals",
+      link: "#",
     },
     {
-            name: '.nyx',
-            link: '#'
+      name: ".nyx",
+      link: "#",
     },
     {
-            name: '.vegas',
-            link: '#'
+      name: ".vegas",
+      link: "#",
     },
     {
-            name: '.website',
-            link: '#'
+      name: ".website",
+      link: "#",
     },
     {
-            name: '.app',
-            link: '#'
+      name: ".app",
+      link: "#",
     },
   ],
   ourServices: [
     {
-        title: 'Wordpress Hosting',
-        image: '',
-        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+      title: "Wordpress Hosting",
+      image: "",
+      content:
+        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
-        title: 'Shared Hosting',
-        image: '',
-        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+      title: "Shared Hosting",
+      image: "",
+      content:
+        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
-        title: 'Cloud Servers',
-        image: '',
-        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+      title: "Cloud Servers",
+      image: "",
+      content:
+        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
-        title: 'Free 24/7 Support',
-        image: '',
-        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+      title: "Free 24/7 Support",
+      image: "",
+      content:
+        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
     {
-        title: 'Virtual Private Service',
-        image: '',
-        content: 'WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers'
+      title: "Virtual Private Service",
+      image: "",
+      content:
+        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
   ],
   connectWithUs: [
-    {logo: '', 
-        itemList: ['+14587565', '+135987565'],
-        
-    },
-    {logo: '', 
-        itemList: ["1234 Elm St, Springfield"],
-        
-    },
+    { logo: "", itemList: ["+14587565", "+135987565"] },
+    { logo: "", itemList: ["1234 Elm St, Springfield"] },
     {
-        logo: '',
-        itemList: ['a@gmail.com', 'a@gmail.com']
-    }
-
+      logo: "",
+      itemList: ["a@gmail.com", "a@gmail.com"],
+    },
   ],
   navItems: [
-    {link: '#', text: 'Home'},
-    {link: '#', text: 'Pages'},
-    {link: '#', text: 'Hosting', subMenu: [
-      {image: SharedHosting,
-        title:'Shared Hosting',
-        description: 'Manage Shared Hosting'
-      },
-      {image: DedicatedHosting,
-        title:'Dedicated Hosting',
-        description: 'Hosting that gives you tools'
-      },
-      {image: ResellerHosting,
-        title:'Reseller Hosting',
-        description: 'Earn additional revenue'
-      },
-      {image: VpnHosting,
-        title:'Vps Hosting',
-        description: ''
-      },
-      {image: WordpressHosting,
-        title:'Wordpress Hosting',
-        description: 'WordPress Hosting speed'
-      },
-      {image: CloudHosting,
-        title:'Cloud Hosting',
-        description: 'Manage Cloud Hosting'
-      },
-    ]},
-    {link: '#', text: 'Domain'},
-    {link: '#', text: 'Help Center'},
-
+    { link: "#", text: "Home" },
+    { link: "#", text: "Pages" },
+    {
+      link: "#",
+      text: "Hosting",
+      subMenu: [
+        {
+          image: SharedHosting,
+          title: "Shared Hosting",
+          description: "Manage Shared Hosting",
+        },
+        {
+          image: DedicatedHosting,
+          title: "Dedicated Hosting",
+          description: "Hosting that gives you tools",
+        },
+        {
+          image: ResellerHosting,
+          title: "Reseller Hosting",
+          description: "Earn additional revenue",
+        },
+        { image: VpnHosting, title: "Vps Hosting", description: "" },
+        {
+          image: WordpressHosting,
+          title: "Wordpress Hosting",
+          description: "WordPress Hosting speed",
+        },
+        {
+          image: CloudHosting,
+          title: "Cloud Hosting",
+          description: "Manage Cloud Hosting",
+        },
+      ],
+    },
+    { link: "#", text: "Domain" },
+    { link: "#", text: "Help Center" },
   ],
 
   aboutFeatureItems: [
-   { image:aboutImgThree,
-    imageAlt: 'About Section Image',  
-    infoTitle:'Guaranteed Results',
-    infoContent: "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent"
-  },
-   { image:aboutImgFour,
-    imageAlt: 'About Section Image',  
-    infoTitle:'Quality Services',
-    infoContent: "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent"
-  },
-   { image:aboutImgFive,
-    imageAlt: 'About Section Image',  
-    infoTitle:'Full Support',
-    infoContent: "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent"
-  },
+    {
+      image: aboutImgThree,
+      imageAlt: "About Section Image",
+      infoTitle: "Guaranteed Results",
+      infoContent:
+        "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+    },
+    {
+      image: aboutImgFour,
+      imageAlt: "About Section Image",
+      infoTitle: "Quality Services",
+      infoContent:
+        "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+    },
+    {
+      image: aboutImgFive,
+      imageAlt: "About Section Image",
+      infoTitle: "Full Support",
+      infoContent:
+        "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+    },
   ],
   bannerFeatureItems: [
-    {bannerSpan: '1M+', bannerTitle:"Active Website"},
-    {bannerSpan: '500K', bannerTitle:"Worldwide Website"},
-    {bannerSpan: '48+', bannerTitle:"Web Apps"},
+    { bannerSpan: "1M+", bannerTitle: "Active Website" },
+    { bannerSpan: "500K", bannerTitle: "Worldwide Website" },
+    { bannerSpan: "48+", bannerTitle: "Web Apps" },
   ],
   blogItems: [
     {
       image: BlogImg,
-      link: '#',
-      title: 'First Post Title',
-      publishedAt: 'June 16, 2024',
-      cat: 'Wordpress',
+      link: "#",
+      title: "First Post Title",
+      publishedAt: "June 16, 2024",
+      cat: "Wordpress",
       commentsCount: 0,
-      buttonText: 'View Full Post',
+      buttonText: "View Full Post",
     },
     {
       image: BlogImg,
-      link: '#',
-      title: 'First Post Title',
-      publishedAt: 'June 16, 2024',
-      cat: 'Wordpress',
+      link: "#",
+      title: "First Post Title",
+      publishedAt: "June 16, 2024",
+      cat: "Wordpress",
       commentsCount: 0,
-      buttonText: 'View Full Post',
+      buttonText: "View Full Post",
     },
     {
       image: BlogImg,
-      link: '#',
-      title: 'First Post Title',
-      publishedAt: 'June 16, 2024',
-      cat: 'Wordpress',
+      link: "#",
+      title: "First Post Title",
+      publishedAt: "June 16, 2024",
+      cat: "Wordpress",
       commentsCount: 0,
-      buttonText: 'View Full Post',
+      buttonText: "View Full Post",
     },
   ],
   ctaItems: [
     {
       image: ctaImg,
-      imageAlt: 'CTA image',
-      title: 'Days money back guarantee',
-      content: "Share processes an data secure lona need to know basis without the need." ,  
-      buttonText: 'Know More'
-      
+      imageAlt: "CTA image",
+      title: "Days money back guarantee",
+      content:
+        "Share processes an data secure lona need to know basis without the need.",
+      buttonText: "Know More",
     },
     {
       image: ctaImgTwo,
-      imageAlt: 'CTA image',
-      title: 'Build and protect your brand',
-      content: "Share processes an data secure lona need to know basis without the need." ,  
-      buttonText: 'Know More'
+      imageAlt: "CTA image",
+      title: "Build and protect your brand",
+      content:
+        "Share processes an data secure lona need to know basis without the need.",
+      buttonText: "Know More",
+    },
+  ],
+  footerAcceptedPayments: [JCB, MasterCard, Paypal, Visa],
+  domainList: [
+    { name: ".com", price: "$5.99" },
+    { name: ".in", price: "$3.49" },
+    { name: ".org", price: "$6.99" },
+    {
+      name: ".net",
+      price: "$8.99",
+    },
+    {
+      name: ".biz",
+      price: "$7.49",
+    },
+    {
+      name: ".app",
+      price: "$4.99",
+    },
+  ],
+  teamList: [
+    {
+      image: TeamImageOne,
+      altImage: "Our Team",
+      name: "Mike hardson",
+      designation: "Senior Developer",
+      socialLinks: [
+        {
+          name: <FaInstagram size={20} color="#333" />,
+          link: "https://www.instagram.com",
+        },
+        {
+          name: <FaXTwitter size={20} color="#333" />,
+          link: "https://www.twitter.com",
+        },
+        {
+          name: <FaFacebookF size={20} color="#333" />,
+          link: "https://www.facebook.com",
+        },
+      ],
+    },
+  ],
+  testimonialItems: [
+    {
+      image: ClientImageOne,
+      infoContent:
+        " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
+      title: "Mitchel Johnson",
+      semiTitle: "Developer",
+    },
+    {
+      image: ClientImageTwo,
+      infoContent:
+        " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
+      title: "Cheryl S. Aguilar",
+      semiTitle: "Designer",
+    },
+    {
+      image: ClientImageThree,
+      infoContent:
+        " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
+      title: "Rhys Cameron",
+      semiTitle: "Developer",
+    },
+  ],
+  pricing: [
+    {
+      type: "lite",
+      price: "15",
+      description: "Lite Plan, Powerful Value, Unbeatable",
+      features: [
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "10 GB SSD Storage"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "100 GB Bandwidth"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "1 Website"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Free SSL Certificate"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "5 Email Accounts"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "1 Database"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "24/7 Support"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Daily Backups"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Free Website Builder"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Standard Performance"
+        }
+      ]
+      ,
+      link: '#',
+    },
+    {
+      type: "premium",
+      price: "15",
+      description: "Lite Plan, Powerful Value, Unbeatable",
+      features:[
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "50 GB SSD Storage"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "500 GB Bandwidth"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "5 Websites"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Free SSL Certificate"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Unlimited Email Accounts"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "5 Databases"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Priority Support"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Daily Backups"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Free Website Builder"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Enhanced Performance"
+        }
+      ],
+      link: '#',
+    },
+    {
+      type: "enterprise",
+      price: "15",
+      description: "Lite Plan, Powerful Value, Unbeatable",
+      features:[
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "200 GB SSD Storage"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Unlimited Bandwidth"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Unlimited Websites"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Free SSL Certificate"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Unlimited Email Accounts"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Unlimited Databases"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Dedicated Support"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Hourly Backups"
+        },
+        {
+          "icon": <FaCheck size={14} />,
+          "featureItem": "Free Website Builder"
+        },
+        {
+          "icon":<FaCheck size={14} />,
+          "featureItem": "Maximum Performance"
+        }
+      ],
+      
+      link: '#',
+    },
+  ],
+  faq: [
+    {title: "Why buy a domain name from hostie? ",
+      content: "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+
+    },
+    {title: "How does domain registration work?",
+      content: "Above all else, we strive to outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+      
+    },
+    {title:"Why is domain name registration required?",
+      content: "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
+
+    },
+    {title:"Why is domain name registration required?",
+      content: "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
 
     },
   ],
-  footerAcceptedPayments: [
-    JCB, MasterCard, Paypal, Visa
-  ],
-
 }
