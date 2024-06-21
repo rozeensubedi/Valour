@@ -21,7 +21,7 @@ function Hosting() {
   return (
     <div id="hosting-theme">
       {/* <HostingStyle/>
-      <Header/>
+      <Header navItems={data.navItems}/>
       <Banner bannerFeatureItems={data.bannerFeatureItems}/>
       <About aboutFeatureItems={data.aboutFeatureItems}/>
       <Services

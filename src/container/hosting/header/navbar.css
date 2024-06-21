@@ -69,5 +69,24 @@
    .nav-item svg{
     height: 100%;
    }
+   .sub-nav-item{
+    display: flex !important;
+    align-items: center;
+   }
+   .submenu-item{
+    display: flex !important;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px;
+   }
+   .submenu-list{
+    display: none;
+   }
+   .submenu-show{
+display: block;
+   }
+   .drawer-list li > a{
+    padding: 0.5rem 0 !important;
+   }
   }
   

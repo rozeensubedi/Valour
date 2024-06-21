@@ -44,9 +44,9 @@ function Navbar({ navbarItems }) {
                 {item.dropdownList && (
                   <div className="drop-down">
                     <ul>
-                      {item.dropdownList.map(dropdownItem => {
+                      {item.dropdownList.map((dropdownItem, index) => {
                         return (
-                          <li>
+                          <li key={index}>
                             <a href={dropdownItem.link}>{dropdownItem.title}</a>
                           </li>
                         )
@@ -78,9 +78,9 @@ function Navbar({ navbarItems }) {
                 {dropdownList && (
                   <div className="responsive-sub-menu">
                     <ul>
-                      {dropdownList.map(dropdownItem => {
+                      {dropdownList.map((dropdownItem,index) => {
                         return (
-                          <li>
+                          <li key={index}>
                             <a href={dropdownItem.link}>{dropdownItem.title}</a>
                           </li>
                         )

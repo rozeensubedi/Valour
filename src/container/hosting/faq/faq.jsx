@@ -25,18 +25,17 @@ function Faq({faq}) {
                 <h2 className="site-title site-title-big mb-40">
                   Have Questions? We've Got Answers.
                 </h2>
-                {faq.map(({ title, content }, index) => {
-                  return (
-                    <AccordianItem
-                      title={title}
-                      content={content}
-                      expanded={panel}
-                      handleChange={() => {
-                        changePanel(`panel${index}`)
-                      }}
-                      panel={`panel${index}`}
-                    />
-                  )
+                {faq.map(({title, content}, index)=>{
+                  return <AccordianItem
+                  key={index}
+                  title={title}
+                  content={content}
+                  expanded={panel}
+                  handleChange={() => {
+                    changePanel(`panel${index}`)
+                  }}
+                  panel={`panel${index}`}
+                />
                 })}
               </div>
             </div>
