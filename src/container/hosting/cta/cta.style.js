@@ -4,7 +4,7 @@ export const CtaStyle = styled.div`
   .site-section.site-cta-section {
     position: relative;
     padding-top: 13rem;
-    padding-bottom: 20rem;
+    padding-bottom: 18rem;
     margin-bottom: 11.6rem;
     color: var(--site-alt-text-color);
     background: linear-gradient(
@@ -30,7 +30,7 @@ export const CtaStyle = styled.div`
   }
   .cta-section-content {
     position: absolute;
-    bottom: -11.5rem;
+    bottom: -15rem;
     left: 0;
     width: 100%;
   }
