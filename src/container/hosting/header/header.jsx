@@ -9,10 +9,9 @@ import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 
-function Header({navItems}) {
-
-  const changeSubMenuSetting = (div) =>{
-  div.nextElementSibling.classList.toggle('submenu-show');
+function Header({ navItems }) {
+  const changeSubMenuSetting = div => {
+    div.nextElementSibling.classList.toggle("submenu-show")
   }
 
   return (
@@ -25,21 +24,22 @@ function Header({navItems}) {
             </div>
             <div className="header-section header-section-middle">
               <ul className="nav-list">
-                {navItems.map(({text, link, subMenu=[]}, index)=>{
-                  return  <NavItem
-                  key={index}
-                  itemClass="nav-item"
-                  linkClass=""
-                  link={link}
-                  itemName={text}
-                  itemIcon={subMenu.length > 0 && <MdOutlineKeyboardArrowDown />}
-                >
-                 {subMenu.length > 0 && <SubMenu subMenuList={subMenu}/>}
-                </NavItem>
+                {navItems.map(({ text, link, subMenu = [] }, index) => {
+                  return (
+                    <NavItem
+                      key={index}
+                      itemClass="nav-item"
+                      linkClass=""
+                      link={link}
+                      itemName={text}
+                      itemIcon={
+                        subMenu.length > 0 && <MdOutlineKeyboardArrowDown />
+                      }
+                    >
+                      {subMenu.length > 0 && <SubMenu subMenuList={subMenu} />}
+                    </NavItem>
+                  )
                 })}
-              
-
-               
               </ul>
             </div>
             <div className="section-header section-header-right">
@@ -53,10 +53,11 @@ function Header({navItems}) {
                     return (
                       <div key={index} className="">
                         <li
-                       onClick={(e)=>{
-                        changeSubMenuSetting(e.currentTarget);
-                       }} 
-                        className="sub-nav-item">
+                          onClick={e => {
+                            changeSubMenuSetting(e.currentTarget)
+                          }}
+                          className="sub-nav-item"
+                        >
                           <a href={item.link}>{item.text}</a>
                           {item.subMenu && <MdOutlineKeyboardArrowDown />}
                         </li>

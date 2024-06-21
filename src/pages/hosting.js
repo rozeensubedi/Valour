@@ -19,6 +19,9 @@ import FaqPage from "../container/hosting/pages/faq-page/faq-page.jsx"
 import SharedHosting from "../container/hosting/pages/hosting/shared-hosting/shared-hosting.jsx"
 import Domain from "../container/hosting/pages/domain/domain.jsx"
 import AboutUs from "../container/hosting/pages/about-us/about-us.jsx"
+import ContactPage from "../container/hosting/pages/contact-page/contact-page.jsx"
+import SupportPage from "../container/hosting/pages/support/support.jsx"
+import BlogPage from "../container/hosting/pages/blog-page/blog-page.jsx"
 
 function Hosting() {
   return (
@@ -54,9 +57,8 @@ function Hosting() {
       footerAcceptedPayments={data.footerAcceptedPayments}
       
       /> */}
-      <FaqPage/>
-  
-</div>
+      <BlogPage />
+    </div>
   )
 }
 
