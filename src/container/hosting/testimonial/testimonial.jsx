@@ -1,4 +1,4 @@
-import React, {useState} from "react"
+import React, {useEffect, useState} from "react"
 import { TestimonialStyle } from "./testimonial.style"
 import { EffectFade, Navigation, Pagination } from "swiper/modules"
 import clientImgOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
@@ -14,7 +14,13 @@ import TestimonialItem from "./testimonial-item"
 
 function Testimonial({ testimonialItems }) {
   const [images, changeImages] = useState([]);
-  let newImages=[];
+ let  newImages = [];
+  useEffect(()=>{
+    testimonialItems.forEach(({image}) => {
+      newImages.push(image);
+    });
+    changeImages(newImages)
+  },[])
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
@@ -37,7 +43,7 @@ function Testimonial({ testimonialItems }) {
                   el: ".custom-pagination",
                   clickable: true,
                   renderBullet: (index, className) => {
-                    return `<span class="${className} custom-bullet"><img src=${images[index]}/></span>`
+                    return `<span class="${className} custom-bullet"><img src=${newImages[index]}/></span>`
                   },
                 }}
                 onSwiper={swiper => {}}

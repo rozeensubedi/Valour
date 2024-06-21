@@ -1,15 +1,21 @@
-import React from "react"
+import React, { useEffect, useState } from "react"
 import FooterList from "../../../common/components/footer-list"
 import FooterStyleWrapper from "./footer.style"
-import JCB from "../../../common/assets/images/hosting/footer/payment/jcb.png"
-import MasterCard from "../../../common/assets/images/hosting/footer/payment/master-card.png"
-import Paypal from "../../../common/assets/images/hosting/footer/payment/paypal.png"
-import Visa from "../../../common/assets/images/hosting/footer/payment/visa.png"
 import { FaFacebookF } from "react-icons/fa"
 import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
 
 function Footer({ navItems, footerAcceptedPayments }) {
+  const [hostingLinks, setHostingLinks] = useState([])
+  useEffect(() => {
+    let subMenu = []
+    navItems.forEach((element, index) => {
+      if (element.text == "Hosting") {
+        subMenu.push(element.subMenu)
+      }
+    })
+    setHostingLinks(subMenu)
+  }, [])
   return (
     <FooterStyleWrapper>
       <div className="site-section site-footer-section">
@@ -41,7 +47,18 @@ function Footer({ navItems, footerAcceptedPayments }) {
               footerClass="column column-2 column-sm-6 column-xs-12 mb-30"
               titleClass="site-title site-title-medium"
               title={"Hosting"}
-              childElement={<ul className="footer-list-items"></ul>}
+              childElement={
+                <ul className="footer-list-items">
+                  {hostingLinks.map((item, index) => {
+                    console.log(item)
+                    return (
+                      <li key={index}>
+                        <a href="#">{item.title}</a>
+                      </li>
+                    )
+                  })}
+                </ul>
+              }
             />
             <FooterList
               footerClass="column column-2 column-sm-6 column-xs-12 mb-30"

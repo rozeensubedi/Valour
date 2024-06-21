@@ -8,7 +8,7 @@ function Layout({ children }) {
   return (
     <>
       <HostingStyle />
-      <Header />
+      <Header navItems={data.navItems}/>
       {children}
       <Footer
         navItems={data.navItems}

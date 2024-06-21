@@ -4,7 +4,6 @@ import TeamCard from "./team-card"
 import { IoShareSocialSharp } from "react-icons/io5"
 
 function TeamSection({ teamList }) {
-  console.log(teamList);
   return (
     <TeamSectionWrapper>
       <div className="site-section site-team-section">

@@ -17,7 +17,6 @@ function BlogSection({blogItems}) {
           </div>
           <div className="column-row">
             {blogItems.map(({image, link, title, publishedAt, cat, commentsCount, buttonText}, index)=>{
-              console.log(commentsCount)
               return <BlogItem
               key={index}
               image={image}

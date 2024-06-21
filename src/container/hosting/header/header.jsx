@@ -26,7 +26,6 @@ function Header({navItems}) {
             <div className="header-section header-section-middle">
               <ul className="nav-list">
                 {navItems.map(({text, link, subMenu=[]}, index)=>{
-                  console.log(subMenu);
                   return  <NavItem
                   key={index}
                   itemClass="nav-item"

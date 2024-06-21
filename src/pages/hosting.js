@@ -16,11 +16,14 @@ import Header from "../container/hosting/header/header"
 import Footer from "../container/hosting/footer/footer"
 import { data } from "../common/data/hosting/index.js"
 import FaqPage from "../container/hosting/pages/faq-page/faq-page.jsx"
+import SharedHosting from "../container/hosting/pages/hosting/shared-hosting/shared-hosting.jsx"
+import Domain from "../container/hosting/pages/domain/domain.jsx"
+import AboutUs from "../container/hosting/pages/about-us/about-us.jsx"
 
 function Hosting() {
   return (
     <div id="hosting-theme">
-      {/* <HostingStyle/>
+      <HostingStyle/>
       <Header navItems={data.navItems}/>
       <Banner bannerFeatureItems={data.bannerFeatureItems}/>
       <About aboutFeatureItems={data.aboutFeatureItems}/>
@@ -50,9 +53,9 @@ function Hosting() {
       <Footer navItems={data.navItems}
       footerAcceptedPayments={data.footerAcceptedPayments}
       
-      /> */}
-      <FaqPage />
-    </div>
+      />
+{/* <AboutUs/>     */}
+</div>
   )
 }
 

@@ -16,7 +16,6 @@ function TeamCard({
   sharePlaceholderIcon,
   socialLinks
 }) {
-  console.log(socialLinks);
   return (
     <div className={itemClass}>
       <div className={contentWrapperClass}>
