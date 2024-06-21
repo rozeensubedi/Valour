@@ -1,7 +1,8 @@
-import EmployeeOne from "../../assets/images/global/our-team/team-1.jpg"
-import EmployeeTwo from "../../assets/images/global/our-team/team-2.jpg"
-import EmployeeThree from "../../assets/images/global/our-team/team-3.jpg"
-import EmployeeFour from "../../assets/images/global/our-team/team-4.jpg"
+import EmployeeOne from "../../../common/assets/images/hosting/team/team-1.jpg";
+import EmployeeTwo from "../../../common/assets/images/hosting/team/team-2.jpg";
+import EmployeeThree from "../../../common/assets/images/hosting/team/team-3.jpg";
+import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.jpg";
+
 import React from "react"
 import {
   FaFacebookF,
@@ -22,8 +23,6 @@ import ResellerHosting from "../../../common/assets/images/hosting/header/sub-me
 import SharedHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/shared-hosting.svg"
 import VpnHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/vpn-hosting.svg"
 import WordpressHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/wordpress-hosting.svg"
-import aboutImgOne from "../../../common/assets/images/hosting/about/about-image-one.jpg"
-import aboutImgTwo from "../../../common/assets/images/hosting/about/about-image-two.jpg"
 import aboutImgThree from "../../../common/assets/images/hosting/about/guarantee-icon.png"
 import aboutImgFour from "../../../common/assets/images/hosting/about/service-icon.png"
 import aboutImgFive from "../../../common/assets/images/hosting/about/support-icon.png"
@@ -51,9 +50,10 @@ export const data = {
   team: [
     {
       image: EmployeeOne,
+      altImage:"Our Team",
       designation: "Senior Developer",
       name: "Emily Clark",
-      socialMedia: [
+      socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
         { icon: <FaFacebookF />, link: "https://www.facebook.com" },
@@ -63,8 +63,10 @@ export const data = {
     {
       image: EmployeeTwo,
       designation: "Project Manager",
+      altImage:"Our Team",
+
       name: "John Doe",
-      socialMedia: [
+      socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
         { icon: <FaFacebookF />, link: "https://www.facebook.com" },
@@ -74,8 +76,10 @@ export const data = {
     {
       image: EmployeeThree,
       designation: "UX/UI Designer",
+      altImage:"Our Team",
+
       name: "Sarah Lee",
-      socialMedia: [
+      socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaDribbble />, link: "https://www.dribbble.com" },
         { icon: <FaFacebookF />, link: "https://www.facebook.com" },
@@ -85,8 +89,10 @@ export const data = {
     {
       image: EmployeeFour,
       designation: "System Administrator",
+      altImage:"Our Team",
+
       name: "James Smith",
-      socialMedia: [
+      socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaGithub />, link: "https://www.github.com" },
         { icon: <FaFacebookF />, link: "https://www.facebook.com" },
@@ -298,23 +304,54 @@ export const data = {
   ],
   teamList: [
     {
-      image: TeamImageOne,
-      altImage: "Our Team",
-      name: "Mike hardson",
+      image: EmployeeOne,
+      altImage:"Our Team",
       designation: "Senior Developer",
+      name: "Emily Clark",
       socialLinks: [
-        {
-          name: <FaInstagram size={20} color="#333" />,
-          link: "https://www.instagram.com",
-        },
-        {
-          name: <FaXTwitter size={20} color="#333" />,
-          link: "https://www.twitter.com",
-        },
-        {
-          name: <FaFacebookF size={20} color="#333" />,
-          link: "https://www.facebook.com",
-        },
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
+      ],
+    },
+    {
+      image: EmployeeTwo,
+      designation: "Project Manager",
+      altImage:"Our Team",
+
+      name: "John Doe",
+      socialLinks: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
+      ],
+    },
+    {
+      image: EmployeeThree,
+      designation: "UX/UI Designer",
+      altImage:"Our Team",
+
+      name: "Sarah Lee",
+      socialLinks: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaDribbble />, link: "https://www.dribbble.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
+      ],
+    },
+    {
+      image: EmployeeFour,
+      designation: "System Administrator",
+      altImage:"Our Team",
+
+      name: "James Smith",
+      socialLinks: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaGithub />, link: "https://www.github.com" },
+        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
   ],

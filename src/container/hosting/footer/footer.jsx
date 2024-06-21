@@ -11,7 +11,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
     let subMenu = []
     navItems.forEach((element, index) => {
       if (element.text == "Hosting") {
-        subMenu.push(element.subMenu)
+        subMenu=element.subMenu;
       }
     })
     setHostingLinks(subMenu)
@@ -49,11 +49,10 @@ function Footer({ navItems, footerAcceptedPayments }) {
               title={"Hosting"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingLinks.map((item, index) => {
-                    console.log(item)
+                  {hostingLinks.map(({title}, index) => {
                     return (
                       <li key={index}>
-                        <a href="#">{item.title}</a>
+                        <a href="#">{title}</a>
                       </li>
                     )
                   })}
