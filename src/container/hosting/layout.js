@@ -5,11 +5,20 @@ import { data } from "../../common/data/hosting"
 import HostingStyle from "./hosting.style"
 import PageBanner from "./page-banner/page-banner"
 
-function Layout({ children }) {
+function Layout({ children, navItems, bannerSemiTitle, bannerTitle, bannerContent, bannerButtonText, bannerImage, bannerImageAlt }) {
   return (
     <>
       <HostingStyle />
-      <PageBanner />
+      <PageBanner 
+      navItems={navItems}
+      semiTitle={bannerSemiTitle}
+      title={bannerTitle}
+      content={bannerContent}
+      buttonText={bannerButtonText}
+      image={bannerImage}
+      imageAlt={bannerImageAlt}
+
+      />
       {children}
       <Footer
         navItems={data.navItems}
