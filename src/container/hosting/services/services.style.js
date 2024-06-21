@@ -81,12 +81,13 @@ const HostingServicesStyle = styled.div`
     transition: all 0.3s ease-in-out;
   }
   @media only screen and (max-width: 500px) {
-  .service-content-details {
-    flex-direction: column;
-    text-align: center;
-  }
-  .service-button{
-    margin: 0 auto;
+    .service-content-details {
+      flex-direction: column;
+      text-align: center;
+    }
+    .service-button {
+      margin: 0 auto;
+    }
   }
 `
 
