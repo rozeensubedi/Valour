@@ -1,14 +1,15 @@
 import React from "react"
-import Header from "./header/header"
+
 import Footer from "./footer/footer"
 import { data } from "../../common/data/hosting"
 import HostingStyle from "./hosting.style"
+import PageBanner from "./page-banner/page-banner"
 
 function Layout({ children }) {
   return (
     <>
       <HostingStyle />
-      <Header />
+      <PageBanner />
       {children}
       <Footer
         navItems={data.navItems}

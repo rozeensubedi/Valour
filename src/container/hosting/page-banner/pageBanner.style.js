@@ -1,0 +1,55 @@
+import styled from "styled-components"
+import shapeDot from "../../../common/assets/images/hosting/page-banner/shape-dot.png"
+
+const PageBannerStyle = styled.section`
+  .page-banner-content {
+    position: relative;
+  }
+  .site-page-banner {
+    position: relative;
+    padding: 20rem 0 15rem;
+    color: var(--site-alt-text-color);
+    background: linear-gradient(180deg, #2d86ff 0%, #033aa7 100%);
+  }
+  .site-page-banner:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-image: url(${shapeDot});
+  }
+  .banner-sub-title {
+    display: inline-block;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #ffefef;
+    background: #ffffff1a;
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  .page-banner-content .site-header-section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 222;
+  }
+  .page-banner-image {
+    text-align: right;
+  }
+  .site-page-banner button,
+  .page-banner-content .navbar-button-wrapper button:hover {
+    background-color: #ffc107;
+    color: var(--site-text-color);
+  }
+  .site-page-banner button:hover {
+    background-color: #0c0c5f;
+    color: #ffc107;
+    border-color: #0c0c5f;
+  }
+`
+
+export default PageBannerStyle

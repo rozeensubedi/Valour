@@ -29,7 +29,7 @@ const HeaderStyleWrapper = styled.div`
   }
   .nav-list {
     display: flex;
-    gap: 2rem;
+    gap: 3rem;
     flex-wrap: wrap;
     list-style-type: none;
     padding: 0;

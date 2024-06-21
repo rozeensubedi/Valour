@@ -3,7 +3,7 @@ import AccordianItem from "../../../common/components/faq-item"
 import FaqStyleWrapper from "./faq.style"
 import FaqImage from "../../../common/assets/images/hosting/faq/faq-img.jpg"
 
-function Faq({faq}) {
+function Faq({ faq }) {
   const [panel, changePanel] = useState("panel0")
   return (
     <FaqStyleWrapper>
@@ -25,17 +25,19 @@ function Faq({faq}) {
                 <h2 className="site-title site-title-big mb-40">
                   Have Questions? We've Got Answers.
                 </h2>
-                {faq.map(({title, content}, index)=>{
-                  return <AccordianItem
-                  key={index}
-                  title={title}
-                  content={content}
-                  expanded={panel}
-                  handleChange={() => {
-                    changePanel(`panel${index}`)
-                  }}
-                  panel={`panel${index}`}
-                />
+                {faq.map(({ title, content }, index) => {
+                  return (
+                    <AccordianItem
+                      key={index}
+                      title={title}
+                      content={content}
+                      expanded={panel}
+                      handleChange={() => {
+                        changePanel(`panel${index}`)
+                      }}
+                      panel={`panel${index}`}
+                    />
+                  )
                 })}
               </div>
             </div>
