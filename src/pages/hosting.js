@@ -23,7 +23,7 @@ import AboutUs from "../container/hosting/pages/about-us/about-us.jsx"
 function Hosting() {
   return (
     <div id="hosting-theme">
-      <HostingStyle/>
+      {/* <HostingStyle/>
       <Header navItems={data.navItems}/>
       <Banner bannerFeatureItems={data.bannerFeatureItems}/>
       <About aboutFeatureItems={data.aboutFeatureItems}/>
@@ -53,8 +53,9 @@ function Hosting() {
       <Footer navItems={data.navItems}
       footerAcceptedPayments={data.footerAcceptedPayments}
       
-      />
-{/* <AboutUs/>     */}
+      /> */}
+      <FaqPage/>
+  
 </div>
   )
 }
