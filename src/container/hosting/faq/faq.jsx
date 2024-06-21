@@ -10,7 +10,7 @@ function Faq({faq}) {
       <div className="site-section site-faq-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-image">
                 <img src={FaqImage} />
               </div>
@@ -19,24 +19,25 @@ function Faq({faq}) {
                 <span className="experince-title">Year Experince</span>
               </div>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-wrapper">
                 <span className="sub-title">FAQs</span>
                 <h2 className="site-title site-title-big mb-40">
                   Have Questions? We've Got Answers.
                 </h2>
-                {faq.map(({title, content}, index)=>{
-                  return <AccordianItem
-                  title={title}
-                  content={content}
-                  expanded={panel}
-                  handleChange={() => {
-                    changePanel(`panel${index}`)
-                  }}
-                  panel={`panel${index}`}
-                />
+                {faq.map(({ title, content }, index) => {
+                  return (
+                    <AccordianItem
+                      title={title}
+                      content={content}
+                      expanded={panel}
+                      handleChange={() => {
+                        changePanel(`panel${index}`)
+                      }}
+                      panel={`panel${index}`}
+                    />
+                  )
                 })}
-               
               </div>
             </div>
           </div>

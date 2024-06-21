@@ -5,7 +5,7 @@ import { HiArrowLongRight } from "react-icons/hi2"
 function ContactFormArea() {
   return (
     <div className="column-row">
-      <div className="column column-6 column-sm-12 mb-50">
+      <div className="column column-6 column-md-12 column-sm-12 mb-50">
         <div className="form-wrapper ">
           <span className="sub-title">let's get in touch</span>
           <h2 className="site-title site-title-big mb-50">
@@ -64,7 +64,7 @@ function ContactFormArea() {
           </form>
         </div>
       </div>
-      <div className="column column-6 column-sm-12">
+      <div className="column column-6 column-md-12 column-sm-12">
         <div className="column-row column-row-collapse">
           <div className="column column-4">
             <div className="content-right-info">

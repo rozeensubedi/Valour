@@ -3,7 +3,7 @@ import { FaCheck } from "react-icons/fa6"
 
 function PricingCard({ type, price, description, features, link, isPopular }) {
   return (
-    <div className="column column-4">
+    <div className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
       <div
         className={`pricing-package-wrapper pricing-package-wrapper-${type}`}
       >

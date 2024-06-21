@@ -34,8 +34,26 @@ export const CtaStyle = styled.div`
     left: 0;
     width: 100%;
   }
-  .cta-button{
-     text-align: right;
-     padding-right:2rem;
+  .cta-button {
+    text-align: right;
+    padding-right: 2rem;
+  }
+  @media only screen and (max-width: 991px) {
+    .cta-button {
+      display: none;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .cta-button {
+      display: none;
+    }
+    .cta-section-content {
+      position: relative;
+      bottom: 0;
+      margin-top:5rem;
+    }
+    .site-section.site-cta-section{
+      padding: 10rem 0;
+    }
   }
 `

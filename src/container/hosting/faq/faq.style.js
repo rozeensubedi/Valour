@@ -79,6 +79,15 @@ const FaqStyleWrapper = styled.section`
     padding: 3rem 2rem;
     border-radius: 1rem;
   }
+  @media only screen and (max-width: 1200px) {
+    .site-section.site-faq-section {
+      background-image: none;
+    }
+    .faq-content-image{
+       margin-right: 0;
+       margin-bottom: 5rem;
+    }
+  }
 `
 
 export default FaqStyleWrapper

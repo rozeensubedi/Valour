@@ -30,7 +30,7 @@ const SearchDomainStylingWrapper = styled.section`
     border: none;
     height: 6rem;
     padding-left: 2rem;
-    width: 63%;
+    width: 60%;
     border-radius: 0;
     color: #0e314c;
     font-size: var(--site-font-size-small);
@@ -41,7 +41,7 @@ const SearchDomainStylingWrapper = styled.section`
   }
   .domain-select {
     padding-right: 5.5rem;
-    width: 15%;
+    width: 20%;
   }
   .domain-select select {
     display: block;
@@ -69,7 +69,7 @@ const SearchDomainStylingWrapper = styled.section`
     padding: 1.5rem 4rem;
     text-transform: capitalize;
     transition: 0.5s;
-    width: 22%;
+    width: 20%;
   }
   .domain-list-pricing {
     display: flex;
@@ -89,15 +89,21 @@ const SearchDomainStylingWrapper = styled.section`
   .domain-list-pricing li:last-child {
     border-right: none;
   }
+  @media only screen and (max-width: 1200px) {
+    .search-section-content {
+      padding: 4rem 6rem;
+    }
+  }
   @media (max-width: 991px) {
-    form > input {
+    .search-bar input {
       width: 70%;
     }
     .domain-select {
       width: 30%;
     }
-    form button {
+    .search-bar button {
       width: 100%;
+      border-radius: 0;
     }
   }
 `

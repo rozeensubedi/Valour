@@ -1,6 +1,10 @@
 import styled from "styled-components"
 
 export const ContactUsStyleWrapper = styled.div`
+  .site-section site-contact-section{
+    position: relative;
+    overflow: hidden;
+  }
   padding-top: 5rem;
   .form-group {
     padding-bottom: 2rem;
@@ -63,5 +67,18 @@ export const ContactUsStyleWrapper = styled.div`
     line-height: 1.3;
     color: var(--site-alt-text-color);
     background-color: var(--site-primary-color);
+  }
+  @media only screen and (max-width: 1200px) {
+    .content-image{
+      margin-right: 0;
+      height: 100%;
+    }
+    .content-image img{
+      height: 100%;
+      object-fit: cover;
+    }
+    .column-row-collapse{
+      margin: 0 -1.5rem;
+    }
   }
 `

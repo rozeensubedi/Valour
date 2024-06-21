@@ -12,29 +12,27 @@ function Cta({ ctaItems }) {
         <div className="cta-section-content">
           <div className="wrapper">
             <div className="column-row">
-             
-                {ctaItems.map(({image, imageAlt, title, content, buttonText}, index) => {
+              {ctaItems.map(
+                ({ image, imageAlt, title, content, buttonText }, index) => {
                   return (
-                    <div className="column column-6">
-                    <CtaItem
-                    key={index}
-                      itemClass={"cta-section-info"}
-                      imageWrapperClass={"cta-image"}
-                      image={image}
-                      imageAlt={imageAlt}
-                      ctaDetailClass="cta-detail"
-                      titleClass="site-title site-title-small"
-                      title={title}
-                      content={content}
-                      buttonClass="cta-button"
-                      buttonText={buttonText}
-                    />
-                                  </div>
-
+                    <div className="column column-6 column-xs-12 mb-30">
+                      <CtaItem
+                        key={index}
+                        itemClass={"cta-section-info"}
+                        imageWrapperClass={"cta-image"}
+                        image={image}
+                        imageAlt={imageAlt}
+                        ctaDetailClass="cta-detail"
+                        titleClass="site-title site-title-small"
+                        title={title}
+                        content={content}
+                        buttonClass="cta-button"
+                        buttonText={buttonText}
+                      />
+                    </div>
                   )
-                })}
-               
-           
+                }
+              )}
             </div>
           </div>
         </div>
