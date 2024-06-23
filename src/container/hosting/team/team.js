@@ -19,7 +19,7 @@ function TeamSection({ teamList }) {
               return (
                 <TeamCard
                 key={`teamList${index}`}
-                  itemClass="column column-3 column-md-6 column-sm-12"
+                  itemClass="column column-3 column-md-6 column-sm-6 column-xs-12 mb-sm-30"
                   contentWrapperClass="team-section-content"
                   imageWrapperClass="team-section-image"
                   image={image}

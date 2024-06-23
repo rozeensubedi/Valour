@@ -32,8 +32,7 @@ function SearchDomain({ domainList }) {
                         })}
                       </select>
                     </div>
-                   <Link to={'/domain'}>
-                   <button>Search</button></Link>
+                   <Link to={'/domain'}>Search</Link>
                   </form>
                   <ul className="domain-list-pricing">
                     {domainList.length > 0 &&

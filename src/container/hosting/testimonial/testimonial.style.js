@@ -79,53 +79,75 @@ export const TestimonialStyle = styled.section`
     color: #d7c5eb;
     z-index: -1;
   }
-  .swiper-pagination-bullet img{
+  .swiper-pagination-bullet img {
     width: 10rem;
     height: 10rem;
     object-fit: contain;
-    padding:1rem;
+    padding: 1rem;
   }
-    .custom-pagination {
-  position: absolute;
+  .custom-pagination {
+    position: absolute;
     top: 15% !important;
     left: 42% !important;
     cursor: pointer;
     z-index: 1;
-}
+  }
 
-.custom-bullet {
-  cursor: pointer;
-  display: inline-block;
-  width: 10rem;
-  height: 10rem;
-  opacity: 1;
-  margin-right: 2rem !important;
-  border-radius: 50%;
-  background-color: #ddd;
-}
+  .custom-bullet {
+    cursor: pointer;
+    display: inline-block;
+    width: 10rem;
+    height: 10rem;
+    opacity: 1;
+    margin-right: 2rem !important;
+    border-radius: 50%;
+    background-color: #ddd;
+  }
 
-.swiper-pagination-bullet-active.custom-bullet {
-  border: 0.2rem solid var(--site-primary-color);
-}
+  .swiper-pagination-bullet-active.custom-bullet {
+    border: 0.2rem solid var(--site-primary-color);
+  }
 
-.swiper-button-prev,
-.swiper-button-next {
-   width: 4rem;
-   height: 4rem;
-   background-color: var(--site-primary-color);
-   color: var(--site-alt-text-color);
-   padding: 1rem;
-   border-radius: 50%;
-}
-.swiper-button-prev{
-    top: 25%;
-    left: auto;
-    right: 4%;
-}
-.swiper-button-next{
-    top: 25%;
-    left: auto;
-    right: 0%;
-}
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 4rem;
+    height: 4rem;
+    background-color: var(--site-primary-color);
+    color: var(--site-alt-text-color);
+    padding: 1rem;
+    border-radius: 50%;
+  }
 
+  @media only screen and (min-width: 1141px) {
+    .swiper-button-prev {
+      top: 25%;
+      left: auto;
+      right: 4%;
+    }
+    .swiper-button-next {
+      top: 25%;
+      left: auto;
+      right: 0%;
+    }
+  }
+  @media only screen and (max-width: 1140px) {
+    .testimonial-section-content {
+      grid-template-columns: auto;
+    }
+    .custom-pagination,
+    .testimonial-info svg:first-child {
+      display: none;
+    }
+    .testimonial-image img {
+      height: 45rem;
+      margin: 0 auto;
+    }
+    .testimonial-image {
+      height: 100%;
+    }
+    .testimonial-info {
+      margin-left: 0;
+      padding: 2rem;
+    }
+  }
 `

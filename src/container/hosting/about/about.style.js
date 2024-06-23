@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const AboutStyle = styled.section`
   .site-section.site-about-section {
-    padding: 15rem 0 10rem;
+    padding: 7rem 0 6rem;
   }
   .about-image,
   .about-left-content {
