@@ -27,7 +27,7 @@ function SearchDomain({ domainList }) {
                     <div className="domain-select">
                       <select>
                         {domainName.map(name => {
-                          return <option key={name}>{name}</option>
+                          return <option key={`domainName${name}`}>{name}</option>
                         })}
                       </select>
                     </div>
@@ -37,7 +37,7 @@ function SearchDomain({ domainList }) {
                     {domainList.length > 0 &&
                       domainList.map(({name, price}, index) => {
                         return (
-                          <li key={index} className="domain-item-pricing">
+                          <li key={`domainList${index}`} className="domain-item-pricing">
                             {name} <br /> {price}
                           </li>
                         )

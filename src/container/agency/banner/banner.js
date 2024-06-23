@@ -8,7 +8,7 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 
-const Banner = memo(({ headerBanner }) => {
+const Banner = ({ headerBanner }) => {
   return (
     <BannerStyle>
       <div id="home" className="site-section site-banner-section">
@@ -30,7 +30,7 @@ const Banner = memo(({ headerBanner }) => {
                 {headerBanner.map(
                   ({ semiTitle, title, content, image }, idx) => {
                     return (
-                      <SwiperSlide key={idx}>
+                      <SwiperSlide key={`swiperslide${idx}`}>
                         <div className="slider-image">
                           <img src={image} alt="Slider Image"></img>
                         </div>
@@ -66,6 +66,6 @@ const Banner = memo(({ headerBanner }) => {
       </div>
     </BannerStyle>
   )
-})
+}
 
 export default Banner

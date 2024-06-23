@@ -73,4 +73,4 @@ function AccordianItem({expanded, handleChange, panel, title, content}) {
   )
 }
 
-export default memo(AccordianItem)
+export default AccordianItem

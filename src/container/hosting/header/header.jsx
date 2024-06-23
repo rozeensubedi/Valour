@@ -27,14 +27,15 @@ function Header({navItems}) {
               <ul className="nav-list">
                 {navItems.map(({text, link, subMenu=[]}, index)=>{
                   return  <NavItem
-                  key={index}
+                  key={`headernavItems${index}`}
                   itemClass="nav-item"
                   linkClass=""
                   link={link}
                   itemName={text}
                   itemIcon={subMenu.length > 0 && <MdOutlineKeyboardArrowDown />}
                 >
-                 {subMenu.length > 0 && <SubMenu subMenuList={subMenu}/>}
+
+                 {subMenu.length > 0 && <SubMenu key={`headersubMenu${index}`} subMenuList={subMenu}/>}
                 </NavItem>
                 })}
               
@@ -51,7 +52,7 @@ function Header({navItems}) {
                 <ul className="drawer-list">
                   {data.navItems.map((item, index) => {
                     return (
-                      <div key={index} className="">
+                      <div key={`swipeableNavItem${index}`} className="">
                         <li
                        onClick={(e)=>{
                         changeSubMenuSetting(e.currentTarget);
@@ -64,7 +65,7 @@ function Header({navItems}) {
                           <ul className="submenu-list">
                             {item.subMenu.map((subMenuItem, index) => {
                               return (
-                                <li key={index} className="submenu-item">
+                                <li key={`itemSubMenu${index}`} className="submenu-item">
                                   <img src={subMenuItem.image} />
                                   <div className="submenu-content">
                                     <p>{subMenuItem.title}</p>

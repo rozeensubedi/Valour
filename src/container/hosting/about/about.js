@@ -37,7 +37,7 @@ function About({aboutFeatureItems}) {
                 <div className="about-feature-list">
                   {aboutFeatureItems.map(({image, imageAlt, infoContent, infoTitle}, index)=>{
                    return  <AboutFeatureItem
-                   key={index}
+                   key={`aboutFeatureItems${index}`}
                    itemClass="about-feature-details"
                    iconWrapperClass="featured-icons"
                    iconImage={image}

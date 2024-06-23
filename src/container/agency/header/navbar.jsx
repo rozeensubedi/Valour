@@ -46,7 +46,7 @@ function Navbar({ navbarItems }) {
                     <ul>
                       {item.dropdownList.map((dropdownItem, index) => {
                         return (
-                          <li key={index}>
+                          <li key={`itemDropdownList${index}`}>
                             <a href={dropdownItem.link}>{dropdownItem.title}</a>
                           </li>
                         )
@@ -65,7 +65,7 @@ function Navbar({ navbarItems }) {
         <ul className="drawer-list">
           {navbarContent.map(({ title, link, dropdownList }, index) => {
             return (
-              <li key={title}>
+              <li key={`navbarContent${index}`}>
                 <a
                   onClick={toggleResponsiveNavbar}
                   className="nav-item"
@@ -80,7 +80,7 @@ function Navbar({ navbarItems }) {
                     <ul>
                       {dropdownList.map((dropdownItem,index) => {
                         return (
-                          <li key={index}>
+                          <li key={`swipeableDropdownList${index}`}>
                             <a href={dropdownItem.link}>{dropdownItem.title}</a>
                           </li>
                         )

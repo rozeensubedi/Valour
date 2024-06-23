@@ -35,7 +35,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <div className="column-row column-row-small">
                 {footerAcceptedPayments.map((item, index) => {
                   return (
-                    <div key={index} className="column column-3">
+                    <div key={`footerAcceptedPayments${index}`} className="column column-3">
                       <img src={item} />
                     </div>
                   )
@@ -51,7 +51,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
                 <ul className="footer-list-items">
                   {hostingLinks.map(({title}, index) => {
                     return (
-                      <li key={index}>
+                      <li key={`hostingLinks${index}`}>
                         <a href="#">{title}</a>
                       </li>
                     )
@@ -67,7 +67,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
                 <ul className="footer-list-items">
                   {navItems.map(({ link, text }, index) => {
                     return (
-                      <li key={index}>
+                      <li key={`footerListnavItems${index}`}>
                         <a href={link}>{text}</a>
                       </li>
                     )

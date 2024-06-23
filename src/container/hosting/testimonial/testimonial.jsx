@@ -57,7 +57,7 @@ function Testimonial({ testimonialItems }) {
                   return (
                     <SwiperSlide>
                       <TestimonialItem
-                      key={index}
+                      key={`testimonialItems${index}`}
                         itemClass="testimonial-section-content"
                         imageWrapperClass="testimonial-image"
                         image={image}

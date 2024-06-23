@@ -4,10 +4,19 @@ import Faq from '../../../faq/faq';
 import Pricing from '../../../pricing/pricing';
 import { data } from '../../../../../common/data/hosting';
 import Cta from '../../../cta/cta';
+import PageImage from "../../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
 
 function ResellerHosting() {
   return (
-    <Layout>
+    <Layout
+    navItems={data.navItems}
+      bannerSemiTitle="RESELLER HOSTING"
+      bannerTitle="Flexible Reseller Hosting Plans"
+      bannerContent="Start your own web hosting business with our flexible reseller hosting plans. Offer hosting to your clients with ease and manage accounts through an intuitive control panel."
+      bannerButtonText="Get Started"
+      bannerImage={PageImage}
+      bannerImageAlt="Reseller Hosting Page Banner Image"
+    >
         <div className="wrapper">
             <Pricing pricing={data.pricing}/>
             <Cta ctaItems={data.ctaItems}/>

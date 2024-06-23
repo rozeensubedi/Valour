@@ -26,7 +26,7 @@ function Banner({bannerFeatureItems}) {
               <div className="banner-featured">
                 {bannerFeatureItems.map(({bannerSpan, bannerTitle}, index)=>{
                  return <BannerFeatureItem
-                 key={index}
+                 key={`bannerFeatures${index}`}
                 itemClass="banner-featured-one"
                 bannerSpan={bannerSpan}
                 bannerTitleClass="site-title site-title-normal"

@@ -1,10 +1,12 @@
 import React from "react"
 import HostingServicesStyle from "./services.style"
 import ServiceCard from "./service-card"
+import { Link } from "@reach/router"
 
 function Services({ ourServices }) {
   return (
     <HostingServicesStyle>
+      <Link to="/page">Go to about</Link>
       <div className="site-section site-service-section">
         <div className="wrapper">
           <div className="column-row mb-50">
@@ -18,7 +20,7 @@ function Services({ ourServices }) {
             {ourServices.map(({title, image, content}, index) => {
               return (
                 <ServiceCard
-                key={index}
+                key={`ourServices${index}`}
                   classes="column column-4 column-sm-12 mb-30"
                   title={title}
                   img={image}

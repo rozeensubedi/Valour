@@ -44,7 +44,7 @@ function Pricing({pricing}) {
           <div className="column-row">
             {pricing.map(({type, price, description, features, link, isPopular}, index)=>{
                 return <PricingCard
-                key={index}
+                key={`pricing${index}`}
                 type={type}
                 price={price}
                 description={description}

@@ -10,7 +10,7 @@ function DomainListWrapper({ domainList }) {
       <ul className="domain-list">
         {domainList.map(({name, link}, index) => {
           return (
-            <li key={index}>
+            <li key={`domainList${index}`}>
               <span>{name}</span>
               <a href={link}>Register</a>
             </li>

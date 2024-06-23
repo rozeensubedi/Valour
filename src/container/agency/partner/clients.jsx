@@ -17,7 +17,7 @@ function Clients({ clients }) {
               <div className="column-row column-row-small">
                 {clients.map((client, idx) => {
                   return (
-                    <div key={idx} className="column column-3 column-xs-6 mb-10">
+                    <div key={`clients${idx}`} className="column column-3 column-xs-6 mb-10">
                       <img className="tt" src={client.img} alt="our Client" />
                     </div>
                   )

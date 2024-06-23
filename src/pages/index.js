@@ -4,7 +4,7 @@ import Hosting from "./hosting"
 import "../common/assets/css/index.css"
 
 const IndexPage = () => {
-  return <Hosting/>
+  return <></>
 }
 
 

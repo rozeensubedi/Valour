@@ -4,10 +4,19 @@ import { data } from '../../../../common/data/hosting';
 import About from '../../about/about';
 import TeamSection from '../../team/team';
 import Faq from '../../faq/faq';
+import PageImage from "../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
 
 function AboutUs() {
   return (
-    <Layout>
+    <Layout
+    navItems={data.navItems}
+    bannerSemiTitle={'About Us'}
+    bannerTitle="About Us"
+    bannerContent="Learn more about our company, our mission, and the dedicated team behind our services. We are committed to providing the best hosting solutions and support to help your business succeed."
+    bannerButtonText="Contact Us"
+    bannerImage={PageImage}
+    bannerImageAlt="About Us Page Banner Image"
+    >
         <div className="wrapper">
             <About aboutFeatureItems={data.aboutFeatureItems}/>
             <TeamSection teamList={data.teamList}/>

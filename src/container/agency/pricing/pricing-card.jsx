@@ -21,7 +21,7 @@ function PricingCard({price, pricingType, features}) {
           </p>
           <ul className={"pricing-card-list"}>
             {features.map((feature, idx) => {
-              return <li key={idx}>{feature}</li>
+              return <li key={`features${idx}`}>{feature}</li>
             })}
           </ul>
           <a href="#" className={`pricing-card-btn`}>
@@ -38,4 +38,4 @@ function PricingCard({price, pricingType, features}) {
   )
 }
 
-export default memo(PricingCard)
+export default PricingCard

@@ -17,7 +17,7 @@ function Pricing({pricingList}) {
             {pricingList.map(item => {
               return (
                 <PricingCard
-                  key={item.id}
+                  key={`pricingList${item.id}`}
                   id={item.id}
                   price={item.price}
                   pricingType={item.pricingType}
