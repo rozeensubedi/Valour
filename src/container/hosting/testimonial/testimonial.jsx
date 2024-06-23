@@ -1,11 +1,8 @@
 import React, {useEffect, useState} from "react"
 import { TestimonialStyle } from "./testimonial.style"
 import { EffectFade, Navigation, Pagination } from "swiper/modules"
-import clientImgOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
-import clientImgTwo from "../../../common/assets/images/hosting/testimonials/client-two.png"
-import clientImgThree from "../../../common/assets/images/hosting/testimonials/client-three.png"
+
 import { Swiper, SwiperSlide } from "swiper/react"
-import "./style.css"
 // Import Swiper styles
 import "swiper/css"
 import "swiper/css/navigation"
@@ -43,6 +40,7 @@ function Testimonial({ testimonialItems }) {
                   el: ".custom-pagination",
                   clickable: true,
                   renderBullet: (index, className) => {
+                    console.log(newImages[index]);
                     return `<span class="${className} custom-bullet"><img src=${newImages[index]}/></span>`
                   },
                 }}
@@ -51,9 +49,7 @@ function Testimonial({ testimonialItems }) {
               >
                 {testimonialItems.map(({image, infoContent, title, semiTitle}, index) => {
                     newImages.push(image);
-                    // if(index == testimonialItems.length - 1){
-                    //   changeImages(newImages);
-                    // }
+                   
                   return (
                     <SwiperSlide>
                       <TestimonialItem
