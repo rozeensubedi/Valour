@@ -6,7 +6,6 @@ import { Link } from "@reach/router"
 function Services({ ourServices }) {
   return (
     <HostingServicesStyle>
-      <Link to="/page">Go to about</Link>
       <div className="site-section site-service-section">
         <div className="wrapper">
           <div className="column-row mb-50">
