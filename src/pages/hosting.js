@@ -19,6 +19,8 @@ import { data } from "../common/data/hosting/index.js"
 function Hosting() {
   return (
     <div id="hosting-theme">
+      Hello.
+      Another Hello
       <HostingStyle/>
     
       <Header navItems={data.navItems}/>

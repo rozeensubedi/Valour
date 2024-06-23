@@ -4,6 +4,7 @@ import FooterStyleWrapper from "./footer.style"
 import { FaFacebookF } from "react-icons/fa"
 import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
+import { Link } from "gatsby"
 
 function Footer({ navItems, footerAcceptedPayments }) {
   const [hostingLinks, setHostingLinks] = useState([])
@@ -49,10 +50,10 @@ function Footer({ navItems, footerAcceptedPayments }) {
               title={"Hosting"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingLinks.map(({title}, index) => {
+                  {hostingLinks.map(({title, link}, index) => {
                     return (
                       <li key={`hostingLinks${index}`}>
-                        <a href="#">{title}</a>
+                        <Link to={link}>{title}</Link>
                       </li>
                     )
                   })}
@@ -68,7 +69,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
                   {navItems.map(({ link, text }, index) => {
                     return (
                       <li key={`footerListnavItems${index}`}>
-                        <a href={link}>{text}</a>
+                        <Link to={link}>{text}</Link>
                       </li>
                     )
                   })}

@@ -6,7 +6,7 @@ function SubMenu({ subMenuList }) {
     <div className="sub-menu">
       <div className="sub-menu-wrapper">
         <div className="column-row">
-          {subMenuList.length > 0 && subMenuList.map(({image, title, description}, index) => {
+          {subMenuList.length > 0 && subMenuList.map(({image, title, description, link}, index) => {
             return (
               <div className="column column-6">
                 <SubMenuItem
@@ -16,6 +16,7 @@ function SubMenu({ subMenuList }) {
                   img={image}
                   title={title}
                   description={description}
+                  link={link}
                 />
               </div>
             )

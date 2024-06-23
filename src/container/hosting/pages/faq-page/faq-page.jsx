@@ -20,10 +20,7 @@ function FaqPage() {
     bannerImageAlt="Page Banner Image"
     
     >
-      <Faq
-      
-      faq={data.faq}
-       />
+      <Faq faq={data.faq} />
       <ContactUs/>
     </Layout>
   )

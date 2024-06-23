@@ -7,7 +7,8 @@ const PageBannerStyle = styled.section`
   }
   .site-page-banner {
     position: relative;
-    padding: 20rem 0 15rem;
+    min-height: 70rem;
+    padding: 21rem 0 16rem;
     color: var(--site-alt-text-color);
     background: linear-gradient(180deg, #2d86ff 0%, #033aa7 100%);
   }
@@ -49,6 +50,14 @@ const PageBannerStyle = styled.section`
     background-color: #0c0c5f;
     color: #ffc107;
     border-color: #0c0c5f;
+  }
+  @media only screen and (max-width: 767px) {
+    .site-page-banner .column-row .column-6:last-child {
+      display: none;
+    }
+    .site-page-banner{
+      min-height: 65rem;
+    }
   }
 `
 

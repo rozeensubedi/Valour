@@ -8,11 +8,11 @@ import { RxHamburgerMenu } from "react-icons/rx"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
+import { Link } from "gatsby"
 
-function Header({navItems}) {
-
-  const changeSubMenuSetting = (div) =>{
-  div.nextElementSibling.classList.toggle('submenu-show');
+function Header({ navItems }) {
+  const changeSubMenuSetting = div => {
+    div.nextElementSibling.classList.toggle("submenu-show")
   }
 
   return (
@@ -21,26 +21,46 @@ function Header({navItems}) {
         <div className="wrapper">
           <div className="site-header-wrapper">
             <div className="header-section header-section-left">
-              <h2 className="site-title site-title-big">Hostie</h2>
+              <h2 className="site-title site-title-big"><Link to="/">Hostie</Link></h2>
             </div>
             <div className="header-section header-section-middle">
               <ul className="nav-list">
-                {navItems.map(({text, link, subMenu=[]}, index)=>{
-                  return  <NavItem
-                  key={`headernavItems${index}`}
-                  itemClass="nav-item"
-                  linkClass=""
-                  link={link}
-                  itemName={text}
-                  itemIcon={subMenu.length > 0 && <MdOutlineKeyboardArrowDown />}
-                >
-
-                 {subMenu.length > 0 && <SubMenu key={`headersubMenu${index}`} subMenuList={subMenu}/>}
-                </NavItem>
-                })}
-              
-
-               
+                {navItems.map(
+                  ({ text, link, subMenu = [], subMenuType = "" }, index) => {
+                    return (
+                      <NavItem
+                        key={`headernavItems${index}`}
+                        itemClass="nav-item"
+                        linkClass=""
+                        link={link}
+                        itemName={text}
+                        itemIcon={
+                          subMenu.length > 0 && <MdOutlineKeyboardArrowDown />
+                        }
+                      >
+                        {subMenu.length > 0 &&
+                          subMenuType == "multi-layout" && (
+                            <SubMenu
+                              key={`headersubMenu${index}`}
+                              subMenuList={subMenu}
+                            />
+                          )}
+                        {subMenu.length > 0 && subMenuType == "simple" && (
+                          <ul className="simple-sub-menu">
+                            {subMenu.map(({ title, link }) => {
+                              console.log(link)
+                              return (
+                                <li>
+                                  <Link to={link}>{title}</Link>
+                                </li>
+                              )
+                            })}
+                          </ul>
+                        )}
+                      </NavItem>
+                    )
+                  }
+                )}
               </ul>
             </div>
             <div className="section-header section-header-right">
@@ -54,10 +74,11 @@ function Header({navItems}) {
                     return (
                       <div key={`swipeableNavItem${index}`} className="">
                         <li
-                       onClick={(e)=>{
-                        changeSubMenuSetting(e.currentTarget);
-                       }} 
-                        className="sub-nav-item">
+                          onClick={e => {
+                            changeSubMenuSetting(e.currentTarget)
+                          }}
+                          className="sub-nav-item"
+                        >
                           <a href={item.link}>{item.text}</a>
                           {item.subMenu && <MdOutlineKeyboardArrowDown />}
                         </li>
@@ -65,11 +86,18 @@ function Header({navItems}) {
                           <ul className="submenu-list">
                             {item.subMenu.map((subMenuItem, index) => {
                               return (
-                                <li key={`itemSubMenu${index}`} className="submenu-item">
-                                  <img src={subMenuItem.image} />
-                                  <div className="submenu-content">
-                                    <p>{subMenuItem.title}</p>
-                                  </div>
+                                <li
+                                  key={`itemSubMenu${index}`}
+                                >
+                                  <Link
+                                    to={subMenuItem.link}
+                                    className="submenu-item"
+                                  >
+                                    <img src={subMenuItem.image} />
+                                    <div className="submenu-content">
+                                      <p>{subMenuItem.title}</p>
+                                    </div>
+                                  </Link>
                                 </li>
                               )
                             })}

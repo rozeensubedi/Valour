@@ -1,15 +1,17 @@
+import { Link } from "gatsby"
 import React from "react"
 
-function NavItem({itemClass, linkClass, link, itemName, itemIcon, children}) {
+function NavItem({ itemClass, linkClass, link, itemName, itemIcon, children }) {
   return (
     <div className={itemClass}>
       <li>
-        <a className={linkClass} href={link}>
+        <Link className={linkClass} to={link}>
           {itemName}
           {itemIcon}
-        </a>
+        </Link>
       </li>
       {children}
+     
     </div>
   )
 }

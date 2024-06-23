@@ -3,7 +3,7 @@ exports.createPages=({actions}) => {
   const {createPage} = actions;
   createPage({
     path: `/`,
-    component: require.resolve(`./src/pages/hosting.js`),
+    component: require.resolve(`./src/container/hosting/pages/home/index.jsx`),
 
   });
   createPage({
@@ -22,7 +22,7 @@ exports.createPages=({actions}) => {
 
   })
   createPage({
-    path: '/faq',
+    path: 'faq',
     component: require.resolve(`./src/container/hosting/pages/faq-page/faq-page.jsx`),
 
   })
@@ -54,6 +54,16 @@ exports.createPages=({actions}) => {
   createPage({
     path: '/wordpress-hosting',
     component: require.resolve(`./src/container/hosting/pages/hosting/wordpress-hosting/wordpress-hosting.jsx`),
+
+  })
+  createPage({
+    path: '/support',
+    component: require.resolve(`./src/container/hosting/pages/support/support.jsx`),
+
+  })
+  createPage({
+    path: '/blog-item',
+    component: require.resolve(`./src/container/hosting/pages/blog-page/blog-page.jsx`),
 
   })
 
