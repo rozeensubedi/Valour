@@ -68,7 +68,7 @@ function BlockSelection({testimonials}) {
               <Slider {...settings}>
                 {testimonials.map(item => {
                   return (
-                    <div key={item.id} className="item">
+                    <div key={`testimonials${item.id}`} className="item">
                       <p className="testimonial-content">{item.content}</p>
                       <div className="client-info">
                         <img src={item.img} alt="user-image" />

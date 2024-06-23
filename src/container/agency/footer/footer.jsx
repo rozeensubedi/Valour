@@ -20,7 +20,7 @@ function Footer({quickLinks, importantLinks}) {
                 <>
                   <ul className="footer-list">
                     {quickLinks.map(({title, link}, idx)=>{
-                     return <ListItem key={idx} text={title} link={link} />
+                     return <ListItem key={`quickLinksFooter${idx}`} text={title} link={link} />
                       
                     })}
                   </ul>
@@ -33,7 +33,7 @@ function Footer({quickLinks, importantLinks}) {
                 <>
                   <ul className="footer-list">
                     {importantLinks.map(({text, link}, idx)=>{
-                     return <ListItem key={idx} text={text} link={link} />
+                     return <ListItem key={`importantLinks${idx}`} text={text} link={link} />
                      
                     })}
                   </ul>

@@ -10,4 +10,4 @@ function ListItem({ listClass, link, text, linkClass }) {
   )
 }
 
-export default memo(ListItem)
+export default ListItem

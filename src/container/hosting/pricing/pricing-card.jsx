@@ -18,7 +18,7 @@ function PricingCard({ type, price, description, features, link, isPopular }) {
           <ul>
             {features && features.map(({ featureItem, icon }, index) => {
               return (
-                <li key={index} className="pricing-package-feature">
+                <li key={`features${index}`} className="pricing-package-feature">
                   <div className="pricing-package-feature-inner">
                     {icon}
 

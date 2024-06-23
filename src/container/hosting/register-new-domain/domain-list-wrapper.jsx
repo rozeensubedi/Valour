@@ -1,3 +1,4 @@
+import { Link } from "gatsby"
 import React from "react"
 
 function DomainListWrapper({ domainList }) {
@@ -10,9 +11,9 @@ function DomainListWrapper({ domainList }) {
       <ul className="domain-list">
         {domainList.map(({name, link}, index) => {
           return (
-            <li key={index}>
+            <li key={`domainList${index}`}>
               <span>{name}</span>
-              <a href={link}>Register</a>
+              <Link to={link}>Register</Link>
             </li>
           )
         })}

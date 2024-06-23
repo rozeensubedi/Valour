@@ -38,4 +38,4 @@ function ContactUsInfo() {
   )
 }
 
-export default memo(ContactUsInfo)
+export default ContactUsInfo

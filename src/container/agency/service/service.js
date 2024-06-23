@@ -17,7 +17,7 @@ function Service({services}) {
           </div>
           <div className="column-row">
             {services.map(({title, content}, index)=>{
-              return <div key={`${title}-index`} className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
+              return <div key={`services${title}-index`} className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
               <div className="service-section-detail text-center">
                 <h3 className="site-title site-title-medium">{title}</h3>
                 <p>

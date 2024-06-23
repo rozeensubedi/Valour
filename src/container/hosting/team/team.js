@@ -18,7 +18,7 @@ function TeamSection({ teamList }) {
             {teamList.map(({image, altImage, name, designation, socialLinks}, index) => {
               return (
                 <TeamCard
-                key={index}
+                key={`teamList${index}`}
                   itemClass="column column-3 column-md-6 column-sm-12"
                   contentWrapperClass="team-section-content"
                   imageWrapperClass="team-section-image"

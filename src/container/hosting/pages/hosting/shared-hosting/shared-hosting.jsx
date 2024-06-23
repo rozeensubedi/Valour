@@ -4,10 +4,19 @@ import Faq from '../../../faq/faq';
 import Pricing from '../../../pricing/pricing';
 import { data } from '../../../../../common/data/hosting';
 import Cta from '../../../cta/cta';
+import PageImage from "../../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
 
 function SharedHosting() {
   return (
-    <Layout>
+    <Layout
+    navItems={data.navItems}
+      bannerSemiTitle="SHARED HOSTING"
+      bannerTitle="Affordable Shared Hosting Solutions"
+      bannerContent="Get reliable and affordable shared hosting plans with top-notch performance and support. Perfect for small to medium-sized websites looking to establish an online presence."
+      bannerButtonText="Get Started"
+      bannerImage={PageImage}
+      bannerImageAlt="Shared Hosting Page Banner Image"
+    >
         <div className="wrapper">
             <Pricing pricing={data.pricing}/>
             <Cta ctaItems={data.ctaItems}/>

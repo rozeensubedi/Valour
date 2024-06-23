@@ -3,7 +3,7 @@ import aboutImageOne from "../../../common/assets/images/agency/about-us/about-i
 import aboutImageTwo from "../../../common/assets/images/agency/about-us/about-image-two.jpg"
 import { AboutStyle } from "./about.style"
 
-const About = memo(() => {
+const About = () => {
   return (
     <div id='about' className="site-section site-about-section">
       <AboutStyle>
@@ -37,6 +37,6 @@ const About = memo(() => {
       </AboutStyle>
     </div>
   )
-})
+}
 
 export default About

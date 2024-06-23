@@ -4,6 +4,7 @@ import FooterStyleWrapper from "./footer.style"
 import { FaFacebookF } from "react-icons/fa"
 import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
+import { Link } from "gatsby"
 
 function Footer({ navItems, footerAcceptedPayments }) {
   const [hostingLinks, setHostingLinks] = useState([])
@@ -35,7 +36,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <div className="column-row column-row-small">
                 {footerAcceptedPayments.map((item, index) => {
                   return (
-                    <div key={index} className="column column-3">
+                    <div key={`footerAcceptedPayments${index}`} className="column column-3">
                       <img src={item} />
                     </div>
                   )
@@ -49,10 +50,10 @@ function Footer({ navItems, footerAcceptedPayments }) {
               title={"Hosting"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingLinks.map(({title}, index) => {
+                  {hostingLinks.map(({title, link}, index) => {
                     return (
-                      <li key={index}>
-                        <a href="#">{title}</a>
+                      <li key={`hostingLinks${index}`}>
+                        <Link to={link}>{title}</Link>
                       </li>
                     )
                   })}
@@ -67,8 +68,8 @@ function Footer({ navItems, footerAcceptedPayments }) {
                 <ul className="footer-list-items">
                   {navItems.map(({ link, text }, index) => {
                     return (
-                      <li key={index}>
-                        <a href={link}>{text}</a>
+                      <li key={`footerListnavItems${index}`}>
+                        <Link to={link}>{text}</Link>
                       </li>
                     )
                   })}

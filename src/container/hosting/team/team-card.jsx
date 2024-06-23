@@ -16,7 +16,6 @@ function TeamCard({
   sharePlaceholderIcon,
   socialLinks
 }) {  
-  console.log(socialLinks);
   return (
     <div className={itemClass}>
       <div className={contentWrapperClass}>
@@ -34,7 +33,7 @@ function TeamCard({
               <ul>
               
                 {socialLinks.length > 0 && socialLinks.map(({link, icon}, index)=>{
-                  return <li key={index}>
+                  return <li key={`socialLinks${index}`}>
                   <a href={link}>{icon}</a>
                 </li>
                 })}

@@ -15,18 +15,14 @@ import BlogSection from "../container/hosting/blog-section/blog-section"
 import Header from "../container/hosting/header/header"
 import Footer from "../container/hosting/footer/footer"
 import { data } from "../common/data/hosting/index.js"
-import FaqPage from "../container/hosting/pages/faq-page/faq-page.jsx"
-import SharedHosting from "../container/hosting/pages/hosting/shared-hosting/shared-hosting.jsx"
-import Domain from "../container/hosting/pages/domain/domain.jsx"
-import AboutUs from "../container/hosting/pages/about-us/about-us.jsx"
-import ContactPage from "../container/hosting/pages/contact-page/contact-page.jsx"
-import SupportPage from "../container/hosting/pages/support/support.jsx"
-import BlogPage from "../container/hosting/pages/blog-page/blog-page.jsx"
 
 function Hosting() {
   return (
     <div id="hosting-theme">
-      {/* <HostingStyle/>
+      Hello.
+      Another Hello
+      <HostingStyle/>
+    
       <Header navItems={data.navItems}/>
       <Banner bannerFeatureItems={data.bannerFeatureItems}/>
       <About aboutFeatureItems={data.aboutFeatureItems}/>
@@ -56,9 +52,9 @@ function Hosting() {
       <Footer navItems={data.navItems}
       footerAcceptedPayments={data.footerAcceptedPayments}
       
-      /> */}
-      <BlogPage />
-    </div>
+      />
+  
+</div>
   )
 }
 

@@ -1,7 +1,7 @@
-import EmployeeOne from "../../../common/assets/images/hosting/team/team-1.jpg";
-import EmployeeTwo from "../../../common/assets/images/hosting/team/team-2.jpg";
-import EmployeeThree from "../../../common/assets/images/hosting/team/team-3.jpg";
-import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.jpg";
+import EmployeeOne from "../../../common/assets/images/hosting/team/team-1.jpg"
+import EmployeeTwo from "../../../common/assets/images/hosting/team/team-2.jpg"
+import EmployeeThree from "../../../common/assets/images/hosting/team/team-3.jpg"
+import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.jpg"
 
 import React from "react"
 import {
@@ -15,7 +15,6 @@ import {
   FaInstagram,
 } from "react-icons/fa"
 import { FaCheck } from "react-icons/fa6"
-
 
 import CloudHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/cloud-hosting.svg"
 import DedicatedHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/dedicated-hosting.svg"
@@ -34,12 +33,9 @@ import MasterCard from "../../../common/assets/images/hosting/footer/payment/mas
 import Paypal from "../../../common/assets/images/hosting/footer/payment/paypal.png"
 import Visa from "../../../common/assets/images/hosting/footer/payment/visa.png"
 
-import TeamImageOne from "../../../common/assets/images/hosting/team/team-1.jpg"
-
 import ClientImageOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
 import ClientImageTwo from "../../../common/assets/images/hosting/testimonials/client-two.png"
 import ClientImageThree from "../../../common/assets/images/hosting/testimonials/client-three.png"
-
 
 import serviceImgOne from "../../../common/assets/images/hosting/service/service-icon-one.png"
 import serviceImgTwo from "../../../common/assets/images/hosting/service/service-icon-two.png"
@@ -50,7 +46,7 @@ export const data = {
   team: [
     {
       image: EmployeeOne,
-      altImage:"Our Team",
+      altImage: "Our Team",
       designation: "Senior Developer",
       name: "Emily Clark",
       socialLinks: [
@@ -63,7 +59,7 @@ export const data = {
     {
       image: EmployeeTwo,
       designation: "Project Manager",
-      altImage:"Our Team",
+      altImage: "Our Team",
 
       name: "John Doe",
       socialLinks: [
@@ -76,7 +72,7 @@ export const data = {
     {
       image: EmployeeThree,
       designation: "UX/UI Designer",
-      altImage:"Our Team",
+      altImage: "Our Team",
 
       name: "Sarah Lee",
       socialLinks: [
@@ -89,7 +85,7 @@ export const data = {
     {
       image: EmployeeFour,
       designation: "System Administrator",
-      altImage:"Our Team",
+      altImage: "Our Team",
 
       name: "James Smith",
       socialLinks: [
@@ -103,38 +99,37 @@ export const data = {
   domainListOne: [
     {
       name: ".ninja",
-      link: "#",
+      link: "/domain",
     },
     {
       name: ".reviews",
-      link: "#",
+      link: "/domain",
     },
     {
       name: ".wiki",
-      link: "#",
+      link: "/domain",
     },
     {
       name: ".rentals",
-      link: "#",
+      link: "/domain",
     },
-    
   ],
   domainListTwo: [
     {
       name: ".nyx",
-      link: "#",
+      link: "/domain",
     },
     {
       name: ".vegas",
-      link: "#",
+      link: "/domain",
     },
     {
       name: ".website",
-      link: "#",
+      link: "/domain",
     },
     {
       name: ".app",
-      link: "#",
+      link: "/domain",
     },
   ],
   ourServices: [
@@ -169,44 +164,56 @@ export const data = {
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
     },
   ],
- 
+
   navItems: [
-    { link: "#", text: "Home" },
-    { link: "#", text: "Pages"},
+    { link: "/", text: "Home" },
     {
-      link: "#",
+      link: "/shared-hosting",
       text: "Hosting",
+      subMenuType: 'multi-layout',
       subMenu: [
         {
           image: SharedHosting,
           title: "Shared Hosting",
           description: "Manage Shared Hosting",
+          link: "/shared-hosting",
         },
         {
           image: DedicatedHosting,
           title: "Dedicated Hosting",
           description: "Hosting that gives you tools",
+          link: "/dedicated-hosting",
         },
         {
           image: ResellerHosting,
           title: "Reseller Hosting",
           description: "Earn additional revenue",
+          link: "/reseller-hosting",
         },
-        { image: VpnHosting, title: "Vps Hosting", description: "" },
+        { image: VpnHosting, title: "Vps Hosting", description: "" , link: "/vps-hosting"},
         {
           image: WordpressHosting,
           title: "Wordpress Hosting",
           description: "WordPress Hosting speed",
+          link: "/wordpress-hosting",
         },
         {
           image: CloudHosting,
           title: "Cloud Hosting",
           description: "Manage Cloud Hosting",
+          link: "/cloud-hosting",
         },
       ],
     },
-    { link: "#", text: "Domain" },
-    { link: "#", text: "Help Center" },
+    { link: "/domain", text: "Domain" },
+    { link: "/support", text: "Help Center",  subMenuType: 'simple',
+      subMenu: [
+
+      {title: 'Faq', link: '/faq'},
+      {title: 'Support', link: '/support'},
+      {title: 'Contact', link: '/contact-us'}
+
+    ] },
   ],
 
   aboutFeatureItems: [
@@ -240,7 +247,7 @@ export const data = {
   blogItems: [
     {
       image: BlogImg,
-      link: "#",
+      link: "/blog-item",
       title: "First Post Title",
       publishedAt: "June 16, 2024",
       cat: "Wordpress",
@@ -249,7 +256,7 @@ export const data = {
     },
     {
       image: BlogImg,
-      link: "#",
+      link: "/blog-item",
       title: "Second Post Title",
       publishedAt: "June 18, 2024",
       cat: "Wordpress",
@@ -258,7 +265,7 @@ export const data = {
     },
     {
       image: BlogImg,
-      link: "#",
+      link: "/blog-item",
       title: "Third Post Title",
       publishedAt: "June 20, 2024",
       cat: "Wordpress",
@@ -286,26 +293,29 @@ export const data = {
   ],
   footerAcceptedPayments: [JCB, MasterCard, Paypal, Visa],
   domainList: [
-    { name: ".com", price: "$5.99" },
-    { name: ".in", price: "$3.49" },
-    { name: ".org", price: "$6.99" },
+    { name: ".com", price: "$5.99", link: "/domain" },
+    { name: ".in", price: "$3.49", link: "/domain" },
+    { name: ".org", price: "$6.99", link: "/domain" },
     {
       name: ".net",
       price: "$8.99",
+      link: "/domain",
     },
     {
       name: ".biz",
       price: "$7.49",
+      link: "/domain",
     },
     {
       name: ".app",
       price: "$4.99",
+      link: "/domain",
     },
   ],
   teamList: [
     {
       image: EmployeeOne,
-      altImage:"Our Team",
+      altImage: "Our Team",
       designation: "Senior Developer",
       name: "Emily Clark",
       socialLinks: [
@@ -318,7 +328,7 @@ export const data = {
     {
       image: EmployeeTwo,
       designation: "Project Manager",
-      altImage:"Our Team",
+      altImage: "Our Team",
 
       name: "John Doe",
       socialLinks: [
@@ -331,7 +341,7 @@ export const data = {
     {
       image: EmployeeThree,
       designation: "UX/UI Designer",
-      altImage:"Our Team",
+      altImage: "Our Team",
 
       name: "Sarah Lee",
       socialLinks: [
@@ -344,7 +354,7 @@ export const data = {
     {
       image: EmployeeFour,
       designation: "System Administrator",
-      altImage:"Our Team",
+      altImage: "Our Team",
 
       name: "James Smith",
       socialLinks: [
@@ -385,99 +395,97 @@ export const data = {
       description: "Lite Plan, Powerful Value, Unbeatable",
       features: [
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "10 GB SSD Storage"
+          icon: <FaCheck size={14} />,
+          featureItem: "10 GB SSD Storage",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "100 GB Bandwidth"
+          icon: <FaCheck size={14} />,
+          featureItem: "100 GB Bandwidth",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "1 Website"
+          icon: <FaCheck size={14} />,
+          featureItem: "1 Website",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Free SSL Certificate"
+          icon: <FaCheck size={14} />,
+          featureItem: "Free SSL Certificate",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "5 Email Accounts"
+          icon: <FaCheck size={14} />,
+          featureItem: "5 Email Accounts",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "1 Database"
+          icon: <FaCheck size={14} />,
+          featureItem: "1 Database",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "24/7 Support"
+          icon: <FaCheck size={14} />,
+          featureItem: "24/7 Support",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Daily Backups"
+          icon: <FaCheck size={14} />,
+          featureItem: "Daily Backups",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Free Website Builder"
+          icon: <FaCheck size={14} />,
+          featureItem: "Free Website Builder",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Standard Performance"
-        }
-      ]
-      ,
-      link: '#',
+          icon: <FaCheck size={14} />,
+          featureItem: "Standard Performance",
+        },
+      ],
+      link: "#",
       isPopular: false,
-
     },
     {
       isPopular: true,
       type: "premium",
       price: "25",
       description: "Premium Plan, Optimal Balance, Enhanced Features",
-      features:[
+      features: [
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "50 GB SSD Storage"
+          icon: <FaCheck size={14} />,
+          featureItem: "50 GB SSD Storage",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "500 GB Bandwidth"
+          icon: <FaCheck size={14} />,
+          featureItem: "500 GB Bandwidth",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "5 Websites"
+          icon: <FaCheck size={14} />,
+          featureItem: "5 Websites",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Free SSL Certificate"
+          icon: <FaCheck size={14} />,
+          featureItem: "Free SSL Certificate",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Unlimited Email Accounts"
+          icon: <FaCheck size={14} />,
+          featureItem: "Unlimited Email Accounts",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "5 Databases"
+          icon: <FaCheck size={14} />,
+          featureItem: "5 Databases",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Priority Support"
+          icon: <FaCheck size={14} />,
+          featureItem: "Priority Support",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Daily Backups"
+          icon: <FaCheck size={14} />,
+          featureItem: "Daily Backups",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Free Website Builder"
+          icon: <FaCheck size={14} />,
+          featureItem: "Free Website Builder",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Enhanced Performance"
-        }
+          icon: <FaCheck size={14} />,
+          featureItem: "Enhanced Performance",
+        },
       ],
-      link: '#',
+      link: "#",
     },
     {
       isPopular: false,
@@ -485,68 +493,72 @@ export const data = {
       type: "enterprise",
       price: "100",
       description: "Enterprise Plan, Maximum Resources, Ultimate Performance",
-      features:[
+      features: [
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "200 GB SSD Storage"
+          icon: <FaCheck size={14} />,
+          featureItem: "200 GB SSD Storage",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Unlimited Bandwidth"
+          icon: <FaCheck size={14} />,
+          featureItem: "Unlimited Bandwidth",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Unlimited Websites"
+          icon: <FaCheck size={14} />,
+          featureItem: "Unlimited Websites",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Free SSL Certificate"
+          icon: <FaCheck size={14} />,
+          featureItem: "Free SSL Certificate",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Unlimited Email Accounts"
+          icon: <FaCheck size={14} />,
+          featureItem: "Unlimited Email Accounts",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Unlimited Databases"
+          icon: <FaCheck size={14} />,
+          featureItem: "Unlimited Databases",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Dedicated Support"
+          icon: <FaCheck size={14} />,
+          featureItem: "Dedicated Support",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Hourly Backups"
+          icon: <FaCheck size={14} />,
+          featureItem: "Hourly Backups",
         },
         {
-          "icon": <FaCheck size={14} />,
-          "featureItem": "Free Website Builder"
+          icon: <FaCheck size={14} />,
+          featureItem: "Free Website Builder",
         },
         {
-          "icon":<FaCheck size={14} />,
-          "featureItem": "Maximum Performance"
-        }
+          icon: <FaCheck size={14} />,
+          featureItem: "Maximum Performance",
+        },
       ],
-      
-      link: '#',
+
+      link: "#",
     },
   ],
   faq: [
-    {title: "Why buy a domain name from hostie? ",
-      content: "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-
+    {
+      title: "Why buy a domain name from hostie? ",
+      content:
+        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
     },
-    {title: "How does domain registration work?",
-      content: "Above all else, we strive to outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-      
+    {
+      title: "How does domain registration work?",
+      content:
+        "Above all else, we strive to outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
     },
-    {title:"Why is domain name registration required?",
-      content: "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-
+    {
+      title: "Why is domain name registration required?",
+      content:
+        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
     },
-    {title:"Why is domain name registration required?",
-      content: "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over."
-
+    {
+      title: "Why is domain name registration required?",
+      content:
+        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
     },
   ],
 }

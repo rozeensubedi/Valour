@@ -95,4 +95,4 @@ function ContactUsForm() {
   )
 }
 
-export default memo(ContactUsForm)
+export default ContactUsForm

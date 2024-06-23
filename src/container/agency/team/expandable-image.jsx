@@ -42,7 +42,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
             {links.map(({ link, icon, title }, idx) => {
               return (
                 <a
-                  key={idx}
+                  key={`links${idx}`}
                   href={link}
                   className={`team-social-share-icon team-share-icon-${title}`}
                 >
@@ -63,4 +63,4 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
     </div>
   )
 }
-export default memo(ExpandableImage)
+export default ExpandableImage

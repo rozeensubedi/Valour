@@ -28,7 +28,7 @@ function Faq({ faq }) {
                 {faq.map(({ title, content }, index) => {
                   return (
                     <AccordianItem
-                      key={index}
+                      key={`faqItem${index}`}
                       title={title}
                       content={content}
                       expanded={panel}

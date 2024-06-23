@@ -28,7 +28,7 @@ function Team({expandableImages}) {
           </div>
           <div className="column-row">
             {expandableImages.map(({image, isExpanded, content, links,name}, index) => {
-              return <ExpandableImage key={index} name={name} image={image} isExpanded={isExpanded} content={content} links={links}  />
+              return <ExpandableImage key={`expandableImages${index}`} name={name} image={image} isExpanded={isExpanded} content={content} links={links}  />
             })}
            
           </div>

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react"
 import SearchDomainStylingWrapper from "./search-domain.style"
+import { Link } from "gatsby"
 
 function SearchDomain({ domainList }) {
   const [domainName, setDomainName] = useState([])
@@ -26,18 +27,19 @@ function SearchDomain({ domainList }) {
                     <input type="text" placeholder="Search domain name here" />
                     <div className="domain-select">
                       <select>
-                        {domainName.map(name => {
-                          return <option key={name}>{name}</option>
+                        {domainName.map((name) => {
+                          return <option key={`domainName${name}`}>{name}</option>
                         })}
                       </select>
                     </div>
-                    <button>Search</button>
+                   <Link to={'/domain'}>
+                   <button>Search</button></Link>
                   </form>
                   <ul className="domain-list-pricing">
                     {domainList.length > 0 &&
                       domainList.map(({name, price}, index) => {
                         return (
-                          <li key={index} className="domain-item-pricing">
+                          <li key={`domainList${index}`} className="domain-item-pricing">
                             {name} <br /> {price}
                           </li>
                         )
