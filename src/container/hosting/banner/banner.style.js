@@ -10,7 +10,6 @@ export const BannerStyle = styled.div`
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
-    margin-bottom: 0;
     background-color: rgb(200 174 255 / 12%);
   }
   .site-banner-section .column-6:first-child {

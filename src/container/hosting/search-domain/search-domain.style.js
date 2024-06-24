@@ -55,7 +55,7 @@ const SearchDomainStylingWrapper = styled.section`
     line-height: 1.5;
     transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   }
-  .search-bar button {
+  .search-bar a {
     background-color: #18186a;
     cursor: pointer;
     border: none;
@@ -101,7 +101,7 @@ const SearchDomainStylingWrapper = styled.section`
     .domain-select {
       width: 30%;
     }
-    .search-bar button {
+    .search-bar a {
       width: 100%;
       border-radius: 0;
     }

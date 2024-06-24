@@ -134,23 +134,24 @@ const HeaderStyleWrapper = styled.div`
     padding: 0;
   }
   .simple-sub-menu {
+    position: absolute;
+    top: 8rem;
     list-style-type: none;
     background-color: #fff;
-    color: #333;
     margin: 0;
+    padding: 1rem 0;
+    width: 25rem;
     display: none;
-    position: absolute;
-  }
+    }
 
   .simple-sub-menu > li {
-    padding: 20px 20px;
+    padding: 1rem 2rem;
     color: #333;
   }
   .simple-sub-menu a {
     color: #333;
   }
   .simple-sub-menu > li:hover {
-    background-color: rgba(255, 0, 0, 0.2);
     cursor: pointer;
   }
 

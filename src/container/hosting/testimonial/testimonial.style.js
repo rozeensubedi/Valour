@@ -117,14 +117,37 @@ export const TestimonialStyle = styled.section`
     padding: 1rem;
     border-radius: 50%;
   }
-  .swiper-button-prev {
-    top: 25%;
-    left: auto;
-    right: 4%;
+
+  @media only screen and (min-width: 1141px) {
+    .swiper-button-prev {
+      top: 25%;
+      left: auto;
+      right: 4%;
+    }
+    .swiper-button-next {
+      top: 25%;
+      left: auto;
+      right: 0%;
+    }
   }
-  .swiper-button-next {
-    top: 25%;
-    left: auto;
-    right: 0%;
+  @media only screen and (max-width: 1140px) {
+    .testimonial-section-content {
+      grid-template-columns: auto;
+    }
+    .custom-pagination,
+    .testimonial-info svg:first-child {
+      display: none;
+    }
+    .testimonial-image img {
+      height: 45rem;
+      margin: 0 auto;
+    }
+    .testimonial-image {
+      height: 100%;
+    }
+    .testimonial-info {
+      margin-left: 0;
+      padding: 2rem;
+    }
   }
 `

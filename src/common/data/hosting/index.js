@@ -25,7 +25,9 @@ import WordpressHosting from "../../../common/assets/images/hosting/header/sub-m
 import aboutImgThree from "../../../common/assets/images/hosting/about/guarantee-icon.png"
 import aboutImgFour from "../../../common/assets/images/hosting/about/service-icon.png"
 import aboutImgFive from "../../../common/assets/images/hosting/about/support-icon.png"
-import BlogImg from "../../../common/assets/images/hosting/contact-us/contact-us.jpg"
+import BlogImg from "../../../common/assets/images/hosting/blog/blog-img-three.jpg"
+import BlogImgTwo from "../../../common/assets/images/hosting/blog/blog-img-four.jpg"
+import BlogImgThree from "../../../common/assets/images/hosting/blog/blog-img-five.jpg"
 import ctaImg from "../../../common/assets/images/hosting/cta/cta-image.png"
 import ctaImgTwo from "../../../common/assets/images/hosting/cta/cta-image-two.png"
 import JCB from "../../../common/assets/images/hosting/footer/payment/jcb.png"
@@ -170,7 +172,7 @@ export const data = {
     {
       link: "/shared-hosting",
       text: "Hosting",
-      subMenuType: 'multi-layout',
+      subMenuType: "multi-layout",
       subMenu: [
         {
           image: SharedHosting,
@@ -190,7 +192,12 @@ export const data = {
           description: "Earn additional revenue",
           link: "/reseller-hosting",
         },
-        { image: VpnHosting, title: "Vps Hosting", description: "" , link: "/vps-hosting"},
+        {
+          image: VpnHosting,
+          title: "Vps Hosting",
+          description: "",
+          link: "/vps-hosting",
+        },
         {
           image: WordpressHosting,
           title: "Wordpress Hosting",
@@ -206,14 +213,16 @@ export const data = {
       ],
     },
     { link: "/domain", text: "Domain" },
-    { link: "/support", text: "Help Center",  subMenuType: 'simple',
+    {
+      link: "/support",
+      text: "Help Center",
+      subMenuType: "simple",
       subMenu: [
-
-      {title: 'Faq', link: '/faq'},
-      {title: 'Support', link: '/support'},
-      {title: 'Contact', link: '/contact-us'}
-
-    ] },
+        { title: "Faq", link: "/faq" },
+        { title: "Support", link: "/support" },
+        { title: "Contact", link: "/contact-us" },
+      ],
+    },
   ],
 
   aboutFeatureItems: [
@@ -248,25 +257,25 @@ export const data = {
     {
       image: BlogImg,
       link: "/blog-item",
-      title: "First Post Title",
+      title: "How Does Website Hosting Work?",
       publishedAt: "June 16, 2024",
       cat: "Wordpress",
       commentsCount: 0,
       buttonText: "View Full Post",
     },
     {
-      image: BlogImg,
+      image: BlogImgTwo,
       link: "/blog-item",
-      title: "Second Post Title",
+      title: "How can I Host My Own Website?",
       publishedAt: "June 18, 2024",
       cat: "Wordpress",
       commentsCount: 1,
       buttonText: "View Full Post",
     },
     {
-      image: BlogImg,
+      image: BlogImgThree,
       link: "/blog-item",
-      title: "Third Post Title",
+      title: "Do You Offer a Script Auto-Installer?",
       publishedAt: "June 20, 2024",
       cat: "Wordpress",
       commentsCount: 2,
