@@ -1,8 +1,13 @@
-import React from 'react'
+import React from "react"
+import Hosting from "./hosting"
+import HealthCare from "./healthcare"
+import "../common/assets/css/index.css"
 
 function Index() {
   return (
-    <div>Hello</div>
+    <div>
+      <HealthCare/>
+    </div>
   )
 }
 
