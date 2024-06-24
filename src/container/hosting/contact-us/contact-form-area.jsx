@@ -1,6 +1,8 @@
 import React from "react"
 import ContactImg from "../../../common/assets/images/hosting/contact-us/contact-us.jpg"
 import { HiArrowLongRight } from "react-icons/hi2"
+import ReactCurvedText from 'react-curved-text';
+
 
 function ContactFormArea() {
   return (
@@ -69,6 +71,24 @@ function ContactFormArea() {
           <div className="column column-4">
             <div className="content-right-info">
               <HiArrowLongRight />
+             <div>
+             <ReactCurvedText
+            width={300}
+            height={300}
+            cx={150}
+            cy={150}
+            rx={100}
+            ry={100}
+            startOffset={50}
+            reversed={false}
+            text="My name is Rupesh Mahat. My name is Saroj Magar."
+            svgProps={{ className: "rotating-curved-text" }}
+            textProps={{ style: { fontSize: 24 } }}
+            textPathProps={null}
+            tspanProps={null}
+            ellipseProps={null}
+        />
+             </div>
               <span>
                 Our excellent services give you the best output in your
                 business.
