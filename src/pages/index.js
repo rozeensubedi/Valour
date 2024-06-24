@@ -1,11 +1,12 @@
-import React from 'react'
-import Faq from '../container/healthcare/faq/faq'
-import '../common/assets/css/index.css';
+import React from "react"
+import Hosting from "./hosting"
+import HealthCare from "./healthcare"
+import "../common/assets/css/index.css"
 
 function Index() {
   return (
     <div>
-      <Faq/>
+      <HealthCare/>
     </div>
   )
 }

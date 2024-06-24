@@ -1,8 +1,13 @@
-import React from 'react'
+import React from "react"
+import HealthcareStyle from "../container/healthcare/healthcare.style"
+import Banner from "../container/healthcare/banner/banner"
 
 function HealthCare() {
   return (
-    <div>HealthCare</div>
+    <div id="healthcare">
+      <HealthcareStyle />
+      <Banner />
+    </div>
   )
 }
 

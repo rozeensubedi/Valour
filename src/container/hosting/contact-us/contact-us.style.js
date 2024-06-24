@@ -1,7 +1,7 @@
 import styled from "styled-components"
 
 export const ContactUsStyleWrapper = styled.div`
-  .site-section site-contact-section{
+  .site-section site-contact-section {
     position: relative;
     overflow: hidden;
   }
@@ -68,38 +68,50 @@ export const ContactUsStyleWrapper = styled.div`
     color: var(--site-alt-text-color);
     background-color: var(--site-primary-color);
   }
+  tspan {
+    letter-spacing: 0.8rem;
+    word-spacing: 1rem;
+    fill: #fff;
+  }
+  .content-right-info > svg {
+    position: absolute;
+    top: 170px;
+    width: 4rem;
+    height: 4rem;
+  }
+
   @media only screen and (max-width: 1200px) {
-    .content-image{
+    .content-image {
       margin-right: 0;
       height: 100%;
     }
-    .content-image img{
+    .content-image img {
       height: 100%;
       object-fit: cover;
     }
-    .column-row-collapse{
+    .column-row-collapse {
       margin: 0 -1.5rem;
     }
   }
-    .rotating-curved-text{
-    -webkit-animation: spin 4s linear infinite;
-    -moz-animation: spin 4s linear infinite;
-    animation: spin 4s linear infinite;
+  .rotating-curved-text {
+    -webkit-animation: spin 6s linear infinite;
+    -moz-animation: spin 6s linear infinite;
+    animation: spin 6s linear infinite;
+  }
+  @-moz-keyframes spin {
+    100% {
+      -moz-transform: rotate(360deg);
     }
-    @-moz-keyframes spin {
-  100% {
-    -moz-transform: rotate(360deg);
   }
-}
-@-webkit-keyframes spin {
-  100% {
-    -webkit-transform: rotate(360deg);
+  @-webkit-keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+    }
   }
-}
-@keyframes spin {
-  100% {
-    -webkit-transform: rotate(360deg);
-    transform: rotate(360deg);
+  @keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+      transform: rotate(360deg);
+    }
   }
-}
 `
