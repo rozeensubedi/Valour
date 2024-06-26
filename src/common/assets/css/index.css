@@ -1112,3 +1112,7 @@ input[type="submit"]:hover {
   justify-content: space-between;
   align-items: flex-start;
 }
+
+  .swiper-wrapper {
+    box-sizing: inherit;
+  }

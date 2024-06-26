@@ -14,7 +14,7 @@ const HealthcareStyle = createGlobalStyle`
   --preloader-throbber-bg: var(--site-text-color);
   --site-rgb-color: 0, 0, 0;
   --site-alt-rgb-color: 255, 255, 255;
-  --site-font-size-normal: 1.6rem;
+  --site-font-size-normal: 1.8rem;
   --site-font-size-small: 2rem;
   --site-font-size-medium: 2.5rem;
   --site-font-size-big: 5rem;
