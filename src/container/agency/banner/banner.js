@@ -20,7 +20,7 @@ const Banner = ({ headerBanner }) => {
                 modules={[Navigation, Pagination, A11y]}
                 spaceBetween={0}
                 loop={true}
-                slidesPerView={1}
+                slidesPerView={2}
                 navigation
                 pagination={{ clickable: true }}
                 scrollbar={{ draggable: true }}
