@@ -3,7 +3,7 @@ import styled from "styled-components"
 const TestimonialStyleWrapper = styled.section`
 
 padding-top: 50px;
-text-align: left;
+text-align: center;
 span{
 display: block;
 font-size: 18px;
@@ -30,6 +30,7 @@ line-height: 1.125;
              }
 
 .testimonial-item{
+text-align: left;
     height: 100%;
         background-color: #F5F7FA;
     -webkit-box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.04);

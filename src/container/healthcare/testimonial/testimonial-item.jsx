@@ -3,6 +3,7 @@ import Quote from '../../../common/assets/images/healthcare/testimonial/quote.sv
 
 import { IoIosStar, IoIosStarHalf, IoIosStarOutline  } from "react-icons/io";
 import {ImageOne} from '../../../common/assets/images/global/our-team/team-1.jpg';
+
 function TestimonialItem() {
   return (
     <div className="testimonial-item">
@@ -23,14 +24,14 @@ function TestimonialItem() {
       </p>
       <div className="testimonial-info-wrapper">
         <div className="client-info">
-          <img src={ImageOne} />
+          <img src={ImageOne} alt="Alt Image" />
           <div className="client-info-content">
             <h3>Pelican Steve</h3>
             <p>Neurologist</p>
           </div>
         </div>
         <div className="quote-wrapper">
-          <img src={Quote} />
+          <img src={Quote} alt="testimonial-quote-pic"/>
         </div>
       </div>
     </div>
