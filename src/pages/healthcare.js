@@ -13,11 +13,11 @@ function HealthCare() {
     <div id="healthcare">
       <HealthcareStyle />
       <Banner />
-      <Faq/>
-      <Testimonials/>
       <Categories/>
       <About/>
       <Service/>
+      <Faq/>
+      <Testimonials/>
       <ContactUs/>
     </div>
   )
