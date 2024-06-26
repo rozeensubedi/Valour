@@ -1,6 +1,5 @@
-
-exports.createPages=({actions}) => {
-  const {createPage} = actions;
+exports.createPages = ({ actions }) => {
+  const { createPage } = actions
   // createPage({
   //   path: `/`,
   //   component: require.resolve(`./src/container/hosting/pages/home/index.jsx`),
@@ -9,7 +8,7 @@ exports.createPages=({actions}) => {
   // createPage({
   //   path: '/about-us',
   //   component: require.resolve(`./src/container/hosting/pages/about-us/about-us.jsx`),
-    
+
   // })
   // createPage({
   //   path: '/contact-us',
@@ -66,5 +65,4 @@ exports.createPages=({actions}) => {
   //   component: require.resolve(`./src/container/hosting/pages/blog-page/blog-page.jsx`),
 
   // })
-
 }
