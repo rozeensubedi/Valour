@@ -8,6 +8,10 @@ import Categories from "../container/healthcare/categories/categories"
 import Service from "../container/healthcare/services/services"
 import ContactUs from "../container/healthcare/contact/contact"
 import Counter from "../container/healthcare/counter/counter"
+import Team from "../container/healthcare/team/team"
+import Partner from "../container/healthcare/partner/partner"
+import Cta from "../container/healthcare/cta/cta"
+import LatestBlog from "../container/healthcare/latest-post/latest-post"
 import Footer from "../container/healthcare/footer/footer"
 
 function HealthCare() {
@@ -15,6 +19,17 @@ function HealthCare() {
     <div id="healthcare">
       <HealthcareStyle />
       <Banner />
+      <Categories/>
+      <About/>
+      <Service/>
+      <Faq/>
+      <Testimonials/>
+      <ContactUs/>
+      <Counter/>
+      <Team/>
+      <Partner/>
+      <Cta/>
+      <LatestBlog/>
       <Counter />
       <Categories />
       <About />

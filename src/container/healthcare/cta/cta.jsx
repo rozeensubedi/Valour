@@ -1,0 +1,38 @@
+import React from 'react'
+import CtaStyle from './cta.style'
+
+function Cta() {
+  return (
+    <CtaStyle>
+      <div className="site-section site-cta-section">
+        <div className="wrapper">
+          <div className="cta-section-content">
+            <div className="column-row">
+              <div className="column column-7">
+                <h2 className="site-title site-title-big">
+                  Subscribe to the updates!
+                </h2>
+                <p>
+                  Sign up to our newsletter and be the first to know about the
+                  latest news, special offers, events, and discounts.
+                </p>
+              </div>
+              <div className="column column-5">
+                <form action="">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Your email address"
+                  />
+                  <button>Subscribe</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </CtaStyle>
+  )
+}
+
+export default Cta
