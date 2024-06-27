@@ -42,5 +42,11 @@ module.exports = {
     //     ignoreIndex: true, // Ignore `index.js` files in the `src/pages/` directory
     //   },
     // },
+    {
+      resolve: `gatsby-plugin-styled-components`,
+      options: {
+        // Add any options here
+      },
+    },
   ],
 }

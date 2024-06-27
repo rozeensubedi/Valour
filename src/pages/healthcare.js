@@ -7,12 +7,14 @@ import About from "../container/healthcare/about/about"
 import Categories from "../container/healthcare/categories/categories"
 import Service from "../container/healthcare/services/services"
 import ContactUs from "../container/healthcare/contact/contact"
+import Counter from "../container/healthcare/counter/counter"
 
 function HealthCare() {
   return (
     <div id="healthcare">
       <HealthcareStyle />
       <Banner />
+      <Counter/>
       <Categories/>
       <About/>
       <Service/>
