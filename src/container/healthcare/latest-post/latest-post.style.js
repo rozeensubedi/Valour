@@ -1,11 +1,64 @@
 import styled from "styled-components"
 
-
 const LatestBlogStyle = styled.div`
-
-
-
-
-
+  .blog-content-image {
+    position: relative;
+    border-radius: 0.5rem 0.5rem 0 0;
+    overflow: hidden;
+  }
+  .blog-content-image img {
+    width: 100%;
+    height: 26rem;
+    object-fit: cover;
+    -webkit-transition: 0.4s ease;
+    transition: 0.4s ease;
+  }
+  .blog-content-category a {
+    color: var(--site-alt-text-color) !important;
+    font-size: 1.3rem;
+    line-height: 1.5;
+  }
+  .blog-content-category {
+    position: absolute;
+    right: 2rem;
+    top: 2rem;
+    background: #2ac28e;
+    padding: 0.4rem 1.5rem;
+    border-radius: 0.9rem;
+  }
+  .blog-content-meta {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  .blog-content-meta span {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    font-size: 1.6rem;
+    color: #5c728e;
+  }
+  .blog-content-meta svg,
+  .blog-content-detail a {
+    color: var(--site-primary-color);
+    font-weight: 500;
+  }
+  .blog-content-detail p {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 1.5rem 0;
+    color: #5c728e;
+    font-size: 1.6rem;
+  }
+  .blog-content-detail {
+    padding: 18px 27px 30px 27px;
+  }
+  .blog-section-content {
+    border-radius: 1rem;
+    box-shadow: 4px 4px 20px 0px rgba(0, 0, 0, 0.09);
+  }
 `
 export default LatestBlogStyle
