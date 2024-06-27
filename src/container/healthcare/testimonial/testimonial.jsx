@@ -18,7 +18,7 @@ function Testimonials() {
         <div className="testimonial-list">
             <Swiper
                 modules={[Navigation, Pagination, A11y]}
-                spaceBetween={0}
+                spaceBetween={30}
                 loop={true}
                 slidesPerView={2}
                 navigation={false}
