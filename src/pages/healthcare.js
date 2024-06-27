@@ -30,13 +30,6 @@ function HealthCare() {
       <Partner/>
       <Cta/>
       <LatestBlog/>
-      <Counter />
-      <Categories />
-      <About />
-      <Service />
-      <Faq />
-      <Testimonials />
-      <ContactUs />
       <Footer />
     </div>
   )
