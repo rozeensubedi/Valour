@@ -30,20 +30,17 @@ function Footer() {
           <li> CArdiology Care</li>
           <li> Urgent Care</li>
           <li> Orthopedic Care</li>
-         
         </ul>
       </div>
       <div className="links-wrapper">
         <h3>Recent Posts</h3>
         <div className="recent-posts-wrapper">
-          <img src="" alt="image"/>
+          <img src="" alt="image" />
           <div className="post-title-wrapper">
             <h4>How Business Is Taking Over And</h4>
-            <div className="post-date">
-              December 7, 2023
-            </div>
+            <div className="post-date">December 7, 2023</div>
           </div>
-          </div>       
+        </div>
       </div>
     </div>
   )

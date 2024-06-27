@@ -15,14 +15,14 @@ function HealthCare() {
     <div id="healthcare">
       <HealthcareStyle />
       <Banner />
-      <Counter/>
-      <Categories/>
-      <About/>
-      <Service/>
-      <Faq/>
-      <Testimonials/>
-      <ContactUs/>
-      <Footer/>
+      <Counter />
+      <Categories />
+      <About />
+      <Service />
+      <Faq />
+      <Testimonials />
+      <ContactUs />
+      <Footer />
     </div>
   )
 }
