@@ -12,11 +12,13 @@ import Team from "../container/healthcare/team/team"
 import Partner from "../container/healthcare/partner/partner"
 import Cta from "../container/healthcare/cta/cta"
 import LatestBlog from "../container/healthcare/latest-post/latest-post"
+import Header from "../container/healthcare/header/header"
 
 function HealthCare() {
   return (
     <div id="healthcare">
       <HealthcareStyle />
+      <Header/>
       <Banner />
       <Categories/>
       <About/>
