@@ -22,7 +22,7 @@ font-weight: 600;
 font-size: 48px;
 line-height: 1.125;
 }
-.faq-item{
+.accordian-item{
 border-radius: 20px;
 margin-bottom: 24px;
 transition: 0.4s ease-in-out;
@@ -32,7 +32,7 @@ text-align: left;
 position: relative;
 z-index: 3;
 }
-.faq-item-title{
+.accordian-title{
 width: 100%;
 font-size: 18px;
 font-weight: 800;
@@ -51,26 +51,20 @@ display: flex;
 align-items: center;
 -webkit-box-align: center;
 justify-content: space-between;
-padding: 22px 45px 22px 30px;
-
+padding: 10px 20px;
 }
-.faq-item-content{
+.accordian-title > div{
+    justify-content: space-between;
+}
+.accordian-content{
 border-radius: 0;
 border: none;
 padding: 0px 30px 30px 30px;
 margin-top: -7px;
 color: #788094;
 }
-.faq-item-collapsible{
-height: 0px;
-transition: height 0.2s;
-}
-.faq-item-collapsible-show{
-height: 100% !important;
-}
-.column-row{
-    align-items: center;
-}
+
+
     img{
     width: 100%;
     }
