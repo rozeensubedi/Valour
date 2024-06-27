@@ -7,6 +7,10 @@ import About from "../container/healthcare/about/about"
 import Categories from "../container/healthcare/categories/categories"
 import Service from "../container/healthcare/services/services"
 import ContactUs from "../container/healthcare/contact/contact"
+import Team from "../container/healthcare/team/team"
+import Partner from "../container/healthcare/partner/partner"
+import Cta from "../container/healthcare/cta/cta"
+import LatestBlog from "../container/healthcare/latest-post/latest-post"
 
 function HealthCare() {
   return (
@@ -19,6 +23,10 @@ function HealthCare() {
       <Faq/>
       <Testimonials/>
       <ContactUs/>
+      <Team/>
+      <Partner/>
+      <Cta/>
+      <LatestBlog/>
     </div>
   )
 }

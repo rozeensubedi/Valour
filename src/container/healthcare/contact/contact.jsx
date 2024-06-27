@@ -23,7 +23,8 @@ function ContactUs() {
                           type="text"
                           id="name"
                           name="name"
-                          placeholder="Name"
+                          className="from-items"
+                          placeholder="Your Name:"
                         />
                       </div>
                     </div>
@@ -33,7 +34,8 @@ function ContactUs() {
                           type="text"
                           id="email"
                           name="email"
-                          placeholder="Email"
+                          className="from-items"
+                          placeholder="Email address:"
                         />
                       </div>
                     </div>
@@ -42,14 +44,15 @@ function ContactUs() {
                         <select
                           id="cars"
                           name="cars"
+                          className="from-items"
                           placeholder="Choose Your Department"
                         >
                           <option value="Choose Your Department">
                             Choose Your Department
                           </option>
-                          <option value="saab">Saab</option>
-                          <option value="fiat">Fiat</option>
-                          <option value="audi">Audi</option>
+                          <option value="saab">Department 1</option>
+                          <option value="fiat">Department 2</option>
+                          <option value="audi">Department 3</option>
                         </select>
                       </div>
                     </div>
@@ -58,36 +61,38 @@ function ContactUs() {
                         <select
                           id="cars"
                           name="cars"
+                          className="from-items"
                           placeholder="Choose Your Department"
                         >
-                          <option value=" Choose Doctor">Choose Doctor</option>
-                          <option value="saab">Saab</option>
-                          <option value="fiat">Fiat</option>
-                          <option value="audi">Audi</option>
+                          <option value=" Choose Doctor">Choose doctor</option>
+                          <option value="saab">Doctor 1</option>
+                          <option value="fiat">Doctor 2</option>
+                          <option value="audi">Doctor 3</option>
                         </select>
                       </div>
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
                         <input
-                          type="number"
+                          type="text"
                           id="date"
                           name="date"
-                          placeholder="Date"
+                          className="from-items"
+                          placeholder="mm/dd/yyyy"
                         />
                       </div>
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
                         <input
-                          type="number"
+                          type="text"
                           id="phone"
                           name="phone"
-                          placeholder="Phone"
+                          className="from-items"
+                          placeholder="Phone Number"
                         />
                       </div>
                     </div>
-
                     <div className="column column-12">
                       <input
                         className="send-message"
