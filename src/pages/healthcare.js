@@ -8,6 +8,7 @@ import Categories from "../container/healthcare/categories/categories"
 import Service from "../container/healthcare/services/services"
 import ContactUs from "../container/healthcare/contact/contact"
 import Counter from "../container/healthcare/counter/counter"
+import Footer from "../container/healthcare/footer/footer"
 
 function HealthCare() {
   return (
@@ -21,6 +22,7 @@ function HealthCare() {
       <Faq/>
       <Testimonials/>
       <ContactUs/>
+      <Footer/>
     </div>
   )
 }
