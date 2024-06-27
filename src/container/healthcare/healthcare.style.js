@@ -38,6 +38,11 @@ button{
   margin: 0;
   padding: 0;
 }
+button{
+ padding: 1.6rem 2rem;
+ font-size: 1.6rem;
+ font-weight: 500;
+}
 `
 
 export default HealthcareStyle

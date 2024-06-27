@@ -3,7 +3,11 @@ import { FaFacebook } from "react-icons/fa"
 import { FaXTwitter } from "react-icons/fa6"
 import { FaInstagram } from "react-icons/fa"
 import { FaPinterestP } from "react-icons/fa"
+import { HiOutlineMail } from "react-icons/hi"
+import { FaLocationDot } from "react-icons/fa6"
+import { BsFillTelephoneFill } from "react-icons/bs"
 import HeaderStyle from "./header.style"
+import { CiSearch } from "react-icons/ci"
 
 function Header() {
   return (
@@ -12,7 +16,22 @@ function Header() {
             <div className="top-header-section">
                 <div className="wrapper">
                     <div className="top-header-content">
-                        <div className="top-left-content"></div>
+                        <div className="top-left-content">
+                            <ul>
+                                <li>
+                                    <span className="icons-items"><BsFillTelephoneFill /></span>
+                                    <span className="title-items">+1 (700) 230-0035</span>
+                                </li>
+                                <li>
+                                    <span className="icons-items"><HiOutlineMail /></span>
+                                    <span className="title-items">medifix@gmail.com</span>
+                                </li>
+                                <li>
+                                    <span className="icons-items"><FaLocationDot /></span>
+                                    <span className="title-items">36D Street Brooklyn, New York</span>
+                                </li>
+                            </ul>
+                        </div>
                         <div className="top-right-content">
                             <ul>
                                 <li><a href=""><FaFacebook /></a></li>
@@ -20,6 +39,28 @@ function Header() {
                                 <li><a href=""><FaInstagram /></a></li>
                                 <li><a href=""><FaPinterestP /></a></li>
                             </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div className="main-header-section">
+                <div className="wrapper">
+                    <div className="header-section-wrapper">
+                        <div className="header-section header-left-content">
+                            <h2 className="site-title site-title-big">HealthCare</h2>
+                        </div>
+                        <div className="header-section header-center-content">
+                            <ul>
+                                <li><a href="">Home</a></li>
+                                <li><a href="">About</a></li>
+                                <li><a href="">Service</a></li>
+                                <li><a href="">Blog</a></li>
+                                <li><a href="">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div className="header-section header-right-content">
+                            <CiSearch />
+                            <button>Appointment</button>
                         </div>
                     </div>
                 </div>
