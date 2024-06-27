@@ -8,7 +8,7 @@ const BannerStyle = styled.div`
   }
   .site-banner-section {
     position: relative;
-    padding: 12rem 0;
+    padding: 15rem 0 11rem;
     background-color: #ecf7ff;
   }
   .banner-left-content {
