@@ -6,8 +6,12 @@ import { CiMail } from "react-icons/ci"
 import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
 import { SlCalender } from "react-icons/sl"
+import { data } from "../../../common/data/healthcare/index.js"
+import { BiLogoSass } from "react-icons/bi"
 
 function Footer() {
+  const { navbar, blogs } = data
+
   return (
     <FooterStyleWrapper>
       <div className="site-footer-section">
@@ -40,31 +44,15 @@ function Footer() {
               <div className="links-wrapper">
                 <h3 className="site-title site-title-medium">Quick Links</h3>
                 <ul>
-                  <li>
-                    {" "}
-                    <IoIosArrowForward />
-                    About Us
-                  </li>
-                  <li>
-                    {" "}
-                    <IoIosArrowForward />
-                    About Us
-                  </li>
-                  <li>
-                    {" "}
-                    <IoIosArrowForward />
-                    About Us
-                  </li>
-                  <li>
-                    {" "}
-                    <IoIosArrowForward />
-                    About Us
-                  </li>
-                  <li>
-                    {" "}
-                    <IoIosArrowForward />
-                    About Us
-                  </li>
+                  {navbar.map(({ title, link }, index) => {
+                    return (
+                      <li key={`navItem-${index}`}>
+                        {" "}
+                        <IoIosArrowForward />
+                        {title}
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
             </div>
@@ -92,16 +80,23 @@ function Footer() {
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="recent-posts">
                 <h3 className="site-title site-title-medium">Recent Posts</h3>
-                <div className="post-wrapper">
-                  <img src={FirstBlogImage} alt="image" />
-                  <div className="post-title-wrapper">
-                    <h4>How Business Is Taking Over And</h4>
-                    <p className="post-date">
-                      <SlCalender color={"#04CE78"} />
-                      December 7, 2023
-                    </p>
-                  </div>
-                </div>
+                {blogs.map(({title, link, date, author, tags, image, content}, index) => {
+                 if(index< 2){
+                  return (
+                    <div key={`footerblog-${index}`} className="post-wrapper">
+                     <a href={link}> <img src={image} alt="image" /></a>
+                      <div className="post-title-wrapper">
+                        <h4><a href={link}>{title}</a></h4>
+                        <p className="post-date">
+                          <SlCalender color={"#04CE78"} />
+                         {date}
+                        </p>
+                      </div>
+                    </div>
+                  )
+                 }
+                })}
+               
               </div>
             </div>
           </div>

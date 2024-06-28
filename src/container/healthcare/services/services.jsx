@@ -1,9 +1,10 @@
-import React from 'react'
-import ServiceStyle from './services.style'
-import ServiceImgOne from "../../../common/assets/images/healthcare/services/service-img-one.jpg"
-import ServiceShape from "../../../common/assets/images/healthcare/services/service-shape.png"
+import React from "react"
+import ServiceStyle from "./services.style"
+import { data } from "../../../common/data/healthcare"
 
 function Service() {
+  const { services } = data
+
   return (
     <ServiceStyle>
       <div className="site-section site-service-section">
@@ -19,72 +20,33 @@ function Service() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-xs-12">
-              <div className="service-section-content">
-                <div className="service-shape-box">
-                  <img src={ServiceShape} alt="Shape Image"></img>
-                </div>
-                <div className="service-content-image">
-                  <img src={ServiceImgOne} alt="Service Section Image"></img>
-                </div>
-                <div className="service-content-detail">
-                  <span>Dr. Lenin Michel</span>
-                  <h3 className="site-title site-title-medium">
-                    Health & Research
-                  </h3>
-                  <p>
-                    Exploring intersections of health and research to advance
-                    medicine, improve treatments, and enhance well-being
-                    globally through innovative studies.
-                  </p>
-                  <button>Read More</button>
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12">
-              <div className="service-section-content">
-                <div className="service-shape-box">
-                  <img src={ServiceShape} alt="Shape Image"></img>
-                </div>
-                <div className="service-content-image">
-                  <img src={ServiceImgOne} alt="Service Section Image"></img>
-                </div>
-                <div className="service-content-detail">
-                  <span>Dr. Lenin Michel</span>
-                  <h3 className="site-title site-title-medium">
-                    Health & Research
-                  </h3>
-                  <p>
-                    Exploring intersections of health and research to advance
-                    medicine, improve treatments, and enhance well-being
-                    globally through innovative studies.
-                  </p>
-                  <button>Read More</button>
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12">
-              <div className="service-section-content">
-                <div className="service-shape-box">
-                  <img src={ServiceShape} alt="Shape Image"></img>
-                </div>
-                <div className="service-content-image">
-                  <img src={ServiceImgOne} alt="Service Section Image"></img>
-                </div>
-                <div className="service-content-detail">
-                  <span>Dr. Lenin Michel</span>
-                  <h3 className="site-title site-title-medium">
-                    Health & Research
-                  </h3>
-                  <p>
-                    Exploring intersections of health and research to advance
-                    medicine, improve treatments, and enhance well-being
-                    globally through innovative studies.
-                  </p>
-                  <button>Read More</button>
-                </div>
-              </div>
-            </div>
+            {services.map(
+              (
+                { image, shapeImage, name, title, content, buttonText, link },
+                index
+              ) => {
+                return (
+                  <div key={`services-${index}`} className="column column-4 column-sm-6 column-xs-12">
+                    <div className="service-section-content">
+                      <div className="service-shape-box">
+                        <img src={shapeImage} alt="Shape Image"></img>
+                      </div>
+                      <div className="service-content-image">
+                        <img src={image} alt="Service Section Image"></img>
+                      </div>
+                      <div className="service-content-detail">
+                        <span>{name}</span>
+                        <h3 className="site-title site-title-medium">
+                          {title}
+                        </h3>
+                        <p>{content}</p>
+                        <button>{buttonText}</button>
+                      </div>
+                    </div>
+                  </div>
+                )
+              }
+            )}
           </div>
         </div>
       </div>

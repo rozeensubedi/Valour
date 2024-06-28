@@ -3,9 +3,11 @@ import AboutImgOne from "../../../common/assets/images/healthcare/about/about-on
 import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.jpg"
 import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.jpg"
 import AboutStyle from "./about.style"
-import { BiSolidCheckCircle } from "react-icons/bi"
+import { data } from "../../../common/data/healthcare"
 
 function About() {
+  const { aboutSectionFeatures } = data
+
   return (
     <AboutStyle>
       <div className="site-section site-about-section">
@@ -35,30 +37,14 @@ function About() {
                 </p>
                 <div className="about-section-feature">
                   <ul>
-                    <li>
-                      <BiSolidCheckCircle />
-                      Monthly Checkups
-                    </li>
-                    <li>
-                      <BiSolidCheckCircle />
-                      Cosmetic Filling
-                    </li>
-                    <li>
-                      <BiSolidCheckCircle />
-                      Caring Medical Team
-                    </li>
-                    <li>
-                      <BiSolidCheckCircle />
-                      Dental X-Ray
-                    </li>
-                    <li>
-                      <BiSolidCheckCircle />
-                      Proactive and Fast Results
-                    </li>
-                    <li>
-                      <BiSolidCheckCircle />
-                      Complete Crown
-                    </li>
+                    {aboutSectionFeatures.map(({ icon, item }, index) => {
+                      return (
+                        <li key={`aboutSectionFeatures${index}`}>
+                          {icon}
+                          {item}
+                        </li>
+                      )
+                    })}
                   </ul>
                 </div>
 

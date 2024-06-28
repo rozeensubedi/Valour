@@ -101,6 +101,13 @@ const FooterStyleWrapper = styled.section`
       flex-direction: column;
     }
   }
+    .post-wrapper img{
+    height: 85px;
+    width: auto;
+    }
+    .post-wrapper a{
+    color: var(--site-alt-text-color);
+    }
 `
 
 export default FooterStyleWrapper

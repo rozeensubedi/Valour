@@ -13,8 +13,10 @@ import TeamImgFour from "../../../common/assets/images/healthcare/team/team-img-
 import { Pagination, Autoplay } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
+import { data } from "../../../common/data/healthcare"
 
 function Team() {
+  const { ourDoctors } = data
   return (
     <TeamStyle>
       <div className="site-section site-team-section">
@@ -29,7 +31,7 @@ function Team() {
               </header>
             </div>
             <div className="column column-4">
-                <button>See All Doctors</button>
+              <button>See All Doctors</button>
             </div>
           </div>
           <div className="team-section-slider">
@@ -44,149 +46,41 @@ function Team() {
                 disableOnInteraction: false,
               }}
               pagination={{ clickable: true }}
-              onSwiper={swiper => console.log(swiper)}
-              onSlideChange={() => console.log("slide change")}
+              onSwiper={swiper => {}}
+              onSlideChange={() => {}}
             >
-              <SwiperSlide>
-                <div className="team-section-content">
-                  <div className="team-content-image">
-                    <img src={TeamImgOne} alt="Team Image"></img>
-                  </div>
-                  <div className="team-content-detail text-center">
-                    <span className="team-sub-title">MEDICAL SPECIALIST</span>
-                    <h3 className="site-title site-title-medium">
-                      Dr. Eliza William
-                    </h3>
-                    <ul className="team-social-link">
-                      <li>
-                        <a href="">
-                          <FaFacebookF />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaXTwitter />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaInstagram />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaLinkedinIn />
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="team-section-content">
-                  <div className="team-content-image">
-                    <img src={TeamImgTwo} alt="Team Image"></img>
-                  </div>
-                  <div className="team-content-detail text-center">
-                    <span className="team-sub-title">ASSISTANT SURGEON</span>
-                    <h3 className="site-title site-title-medium">
-                      Dr. Edward Berry
-                    </h3>
-                    <ul className="team-social-link">
-                      <li>
-                        <a href="">
-                          <FaFacebookF />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaXTwitter />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaInstagram />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaLinkedinIn />
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="team-section-content">
-                  <div className="team-content-image">
-                    <img src={TeamImgThree} alt="Team Image"></img>
-                  </div>
-                  <div className="team-content-detail text-center">
-                    <span className="team-sub-title">CARDIOLOGIST</span>
-                    <h3 className="site-title site-title-medium">
-                      Dr. Raymond K. Flannery
-                    </h3>
-                    <ul className="team-social-link">
-                      <li>
-                        <a href="">
-                          <FaFacebookF />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaXTwitter />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaInstagram />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaLinkedinIn />
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="team-section-content">
-                  <div className="team-content-image">
-                    <img src={TeamImgFour} alt="Team Image"></img>
-                  </div>
-                  <div className="team-content-detail text-center">
-                    <span className="team-sub-title">ASSISTANT SURGEON</span>
-                    <h3 className="site-title site-title-medium">
-                      Dr. Natalie R. Smith
-                    </h3>
-                    <ul className="team-social-link">
-                      <li>
-                        <a href="">
-                          <FaFacebookF />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaXTwitter />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaInstagram />
-                        </a>
-                      </li>
-                      <li>
-                        <a href="">
-                          <FaLinkedinIn />
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </SwiperSlide>
+              {ourDoctors.map(
+                ({ name, designation, socialLinks, image }, index) => {
+                  return (
+                    <SwiperSlide>
+                      <div className="team-section-content">
+                        <div className="team-content-image">
+                          <img src={image} alt="Team Image"></img>
+                        </div>
+                        <div className="team-content-detail text-center">
+                          <span className="team-sub-title">
+                            {designation}
+                          </span>
+                          <h3 className="site-title site-title-medium">
+                            {name}
+                          </h3>
+                          <ul className="team-social-link">
+                            {socialLinks.map(({link, icon}, index)=>{
+                              return  <li>
+                              <a href={link}>
+                                {icon}
+                              </a>
+                            </li>
+                            })}
+                           
+                          </ul>
+                        </div>
+                      </div>
+                    </SwiperSlide>
+                  )
+                }
+              )}
+
             </Swiper>
           </div>
         </div>

@@ -7,7 +7,6 @@ function FaqItem() {
   const [showItem, setShowItem] = useState(false);
   
   const toggleFaqContent = (e) => {
-    console.log('Btn Click trigger.........');
     e.currentTarget.nextElementSibling.classList.toggle('faq-item-collapsible-show');
     setShowItem(!showItem);
   }

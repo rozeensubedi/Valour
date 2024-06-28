@@ -1,0 +1,17 @@
+import React from "react"
+
+function CategoryItem({ icon, title, content }) {
+  return (
+    <div className="column column-4 column-sm-6 column-xs-12">
+      <div className="categories-section-content">
+        <div className="categories-image">{icon}</div>
+        <div className="categories-detail">
+          <h3 className="site-title site-title-medium">{title}</h3>
+          <div className="categories-detail-info">{content}</div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default CategoryItem
