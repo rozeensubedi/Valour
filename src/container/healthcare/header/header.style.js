@@ -165,5 +165,10 @@ const HeaderStyle = styled.div`
     background: none;
     border: none;
     }
+    @media screen and (max-width: 1100px) {
+    .header-right-content > button, .header-center-content{
+      display: none;
+    }
+}
 `
 export default HeaderStyle

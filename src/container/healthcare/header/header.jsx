@@ -10,12 +10,14 @@ import HeaderStyle from "./header.style"
 import { CiSearch } from "react-icons/ci"
 import { data } from "../../../common/data/healthcare/index"
 import { IoIosClose } from "react-icons/io"
+import SwipeableTemporaryDrawer from '../../../common/components/drawer'
+import './navbar.css';
+import { IoIosArrowDown } from "react-icons/io"
 
 function Header() {
   const { navbar } = data
 
   const openSearchBar = () => {
-    console.log("Hello")
     let backdrop = document.querySelector(`.search-backdrop`)
     backdrop.classList.toggle("active")
   }
@@ -95,26 +97,59 @@ function Header() {
                 </ul>
               </div>
               <div className="header-section header-right-content">
-                <button
-               onClick={openSearchBar} 
-                className="navbar-search">
-                  <CiSearch  color={'#333'}/>
+                <button onClick={openSearchBar} className="navbar-search">
+                  <CiSearch color={"#333"} />
                 </button>
                 <button>Appointment</button>
+                <div className="hamburger-wrapper">
+                {/*  */}
+                <SwipeableTemporaryDrawer>
+                <ul className="drawer-list">
+          {navbar.map(({ title, link, dropdownList }, index) => {
+            return (
+              <li key={`navbarContent${index}`}>
+                <a
+                  className="nav-item"
+                  href={link}
+                >
+                  {title}
+                  {dropdownList && <IoIosArrowDown size={16} />}
+                </a>
+                {/*  */}
+                {dropdownList && (
+                  <div className="responsive-sub-menu">
+                    <ul>
+                      {dropdownList.map((dropdownItem,index) => {
+                        return (
+                          <li key={`swipeableDropdownList${index}`}>
+                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                          </li>
+                        )
+                      })}
+                    </ul>
+                  </div>
+                )}
+              </li>
+            )
+          })}
+        </ul>
+
+                </SwipeableTemporaryDrawer>
+                {/*  */}
               </div>
+              </div>
+            
             </div>
           </div>
         </div>
       </div>
       <div className="search-backdrop">
-        <button            onClick={openSearchBar} 
-        >
+        <button onClick={openSearchBar}>
           <IoIosClose size={50} />
         </button>
         <form>
           <input type="text" name="search-result" id="search-result" />
-          <button
-          type="submit" className="submit-btn">
+          <button type="submit" className="submit-btn">
             <CiSearch size={50} />
           </button>
         </form>
