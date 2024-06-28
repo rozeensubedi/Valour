@@ -5,7 +5,6 @@ import CategoryItem from "./category-item"
 
 function Categories() {
   const { category } = data
-  console.log(category);
   return (
     <CategoriesStyle>
       <div className="site-section site-categories-section">

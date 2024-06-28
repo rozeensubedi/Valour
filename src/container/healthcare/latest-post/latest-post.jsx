@@ -25,44 +25,41 @@ function LatestBlog() {
             </div>
           </div>
           <div className="column-row">
-            {blogs.map(({title, link, date, author, tags, image, content}, index) => {
-              return (
-                <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-                  <div className="blog-section-content">
-                    <div className="blog-content-image">
-                      <img src={image} alt="Blog Section Image"></img>
-                      <div className="blog-content-category">
-                        <span>
-                          <a href={link}>{tags}</a>
-                        </span>
+            {blogs.map(
+              ({ title, link, date, author, tags, image, content }, index) => {
+                return (
+                  <div key={`blog-item-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                    <div className="blog-section-content">
+                      <div className="blog-content-image">
+                        <img src={image} alt="Blog Section Image"></img>
+                        <div className="blog-content-category">
+                          <span>
+                            <a href={link}>{tags}</a>
+                          </span>
+                        </div>
                       </div>
-                    </div>
-                    <div className="blog-content-detail">
-                      <div className="blog-content-meta">
-                        <span>
-                          <FaRegUserCircle />
-                          {author}
-                        </span>
-                        <span>
-                          <FaRegCalendarAlt />
-                         {date}
-                        </span>
+                      <div className="blog-content-detail">
+                        <div className="blog-content-meta">
+                          <span>
+                            <FaRegUserCircle />
+                            {author}
+                          </span>
+                          <span>
+                            <FaRegCalendarAlt />
+                            {date}
+                          </span>
+                        </div>
+                        <h3 className="site-title site-title-medium">
+                          {title}
+                        </h3>
+                        <p>{content}</p>
+                        <a href="http://">Read More</a>
                       </div>
-                      <h3 className="site-title site-title-medium">
-                       {title}
-                      </h3>
-                      <p>
-                        {content}
-                      </p>
-                      <a href="http://">Read More</a>
                     </div>
                   </div>
-                </div>
-              )
-            })}
-          
-            
-          
+                )
+              }
+            )}
           </div>
         </div>
       </div>

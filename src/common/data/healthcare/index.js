@@ -12,7 +12,23 @@ import { IoIosArrowDown } from "react-icons/io"
 import BlogImgOne from "../../assets/images/healthcare/blog/blog-img-one.jpg"
 import BlogImgTwo from "../../assets/images/healthcare/blog/blog-img-two.jpg"
 import BlogImgThree from "../../assets/images/healthcare/blog/blog-img-three.jpg"
-
+import Quote from "../../assets/images/healthcare/testimonial/quote.svg"
+import { ImageOne } from "../../assets/images/global/our-team/team-1.jpg"
+import TeamImgOne from "../../assets/images/healthcare/team/team-img-one.jpg"
+import TeamImgTwo from "../../assets/images/healthcare/team/team-img-two.jpg"
+import TeamImgThree from "../../assets/images/healthcare/team/team-img-three.jpg"
+import TeamImgFour from "../../assets/images/healthcare/team/team-img-four.jpg"
+import PartnerImgOne from "../../assets/images/healthcare/partner/partner-img-one.png"
+import PartnerImgTwo from "../../assets/images/healthcare/partner/partner-img-two.png"
+import PartnerImgThree from "../../assets/images/healthcare/partner/partner-img-three.png"
+import PartnerImgFour from "../../assets/images/healthcare/partner/partner-img-four.png"
+import PartnerImgFive from "../../assets/images/healthcare/partner/partner-img-five.png"
+import {
+  FaFacebookF,
+  FaXTwitter,
+  FaInstagram,
+  FaLinkedinIn,
+} from "react-icons/fa6"
 export const data = {
   navbar: [
     { title: "Home", link: "#" },
@@ -186,7 +202,7 @@ export const data = {
         itaque sed vitae alias amet id numquam, iure ipsa explicabo adipisci?`,
       image: "",
       name: "Pelican Steve",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Neurologist",
     },
     {
@@ -194,7 +210,7 @@ export const data = {
       content: `Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.`,
       image: "",
       name: "Anna Belle",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Cardiologist",
     },
     {
@@ -202,7 +218,7 @@ export const data = {
       content: `Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?`,
       image: "",
       name: "John Doe",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Dermatologist",
     },
     {
@@ -210,7 +226,7 @@ export const data = {
       content: `Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?`,
       image: "",
       name: "Jane Smith",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Pediatrician",
     },
     {
@@ -218,7 +234,7 @@ export const data = {
       content: `Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.`,
       image: "",
       name: "Michael Johnson",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Orthopedic Surgeon",
     },
     {
@@ -226,7 +242,7 @@ export const data = {
       content: `Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.`,
       image: "",
       name: "Emily Brown",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Psychiatrist",
     },
     {
@@ -234,7 +250,7 @@ export const data = {
       content: `Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.`,
       image: "",
       name: "William Davis",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Gastroenterologist",
     },
     {
@@ -242,7 +258,7 @@ export const data = {
       content: `But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system.`,
       image: "",
       name: "Laura Wilson",
-      imageQuote: "",
+      imageQuote: Quote,
       designation: "Endocrinologist",
     },
   ],
@@ -255,67 +271,45 @@ export const data = {
     {
       name: "Dr. Natalie William",
       designation: "Assistant Surgeon",
-      image: "",
+      image: TeamImgOne,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: "Facebook" },
-        { link: "https://www.twitter.com", icon: "Twitter" },
-        { link: "https://www.instagram.com", icon: "Instagram" },
-        { link: "https://www.linkedin.com", icon: "LinkedIn" },
+        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.twitter.com", icon: <FaXTwitter /> },
+        { link: "https://www.instagram.com", icon: <FaInstagram /> },
+        { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
       ],
     },
     {
       name: "Dr. James Smith",
       designation: "Chief Cardiologist",
-      image: "",
+      image: TeamImgTwo,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: "Facebook" },
-        { link: "https://www.twitter.com", icon: "Twitter" },
-        { link: "https://www.instagram.com", icon: "Instagram" },
-        { link: "https://www.linkedin.com", icon: "LinkedIn" },
+        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.twitter.com", icon: <FaXTwitter /> },
+        { link: "https://www.instagram.com", icon: <FaInstagram /> },
+        { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
       ],
     },
     {
       name: "Dr. Linda Johnson",
       designation: "Senior Dermatologist",
-      image: "",
+      image: TeamImgThree,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: "Facebook" },
-        { link: "https://www.twitter.com", icon: "Twitter" },
-        { link: "https://www.instagram.com", icon: "Instagram" },
-        { link: "https://www.linkedin.com", icon: "LinkedIn" },
+        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.twitter.com", icon: <FaXTwitter /> },
+        { link: "https://www.instagram.com", icon: <FaInstagram /> },
+        { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
       ],
     },
     {
       name: "Dr. Michael Brown",
       designation: "Orthopedic Surgeon",
-      image: "",
+      image: TeamImgFour,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: "Facebook" },
-        { link: "https://www.twitter.com", icon: "Twitter" },
-        { link: "https://www.instagram.com", icon: "Instagram" },
-        { link: "https://www.linkedin.com", icon: "LinkedIn" },
-      ],
-    },
-    {
-      name: "Dr. Emily Davis",
-      designation: "Pediatric Specialist",
-      image: "",
-      socialLinks: [
-        { link: "https://www.facebook.com", icon: "Facebook" },
-        { link: "https://www.twitter.com", icon: "Twitter" },
-        { link: "https://www.instagram.com", icon: "Instagram" },
-        { link: "https://www.linkedin.com", icon: "LinkedIn" },
-      ],
-    },
-    {
-      name: "Dr. Robert Wilson",
-      designation: "Neurologist",
-      image: "",
-      socialLinks: [
-        { link: "https://www.facebook.com", icon: "Facebook" },
-        { link: "https://www.twitter.com", icon: "Twitter" },
-        { link: "https://www.instagram.com", icon: "Instagram" },
-        { link: "https://www.linkedin.com", icon: "LinkedIn" },
+        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.twitter.com", icon: <FaXTwitter /> },
+        { link: "https://www.instagram.com", icon: <FaInstagram /> },
+        { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
       ],
     },
   ],
@@ -329,7 +323,7 @@ export const data = {
       image: BlogImgOne,
       content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
                         sed do eiusmod tempor inci ut labore et dolore magna
-                        aliqua. Quis ipsum susp endisse ultrices gravida tempor.`
+                        aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
     },
     {
       title: "Advancements in Neurological Treatments",
@@ -341,8 +335,7 @@ export const data = {
       content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
       sed do eiusmod tempor inci ut labore et dolore magna
       aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
-}
-    ,
+    },
     {
       title: "Innovative Approaches to Pediatric Care",
       link: "#",
@@ -352,8 +345,11 @@ export const data = {
       image: BlogImgThree,
       content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
       sed do eiusmod tempor inci ut labore et dolore magna
-      aliqua. Quis ipsum susp endisse ultrices gravida tempor.`
-},
+      aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
+    },
     ,
+  ],
+  ourPartners: [
+    PartnerImgOne, PartnerImgTwo, PartnerImgThree, PartnerImgFour, PartnerImgFive
   ],
 }

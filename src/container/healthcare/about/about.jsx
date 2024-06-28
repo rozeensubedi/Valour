@@ -3,7 +3,6 @@ import AboutImgOne from "../../../common/assets/images/healthcare/about/about-on
 import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.jpg"
 import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.jpg"
 import AboutStyle from "./about.style"
-import { BiSolidCheckCircle } from "react-icons/bi"
 import { data } from "../../../common/data/healthcare"
 
 function About() {

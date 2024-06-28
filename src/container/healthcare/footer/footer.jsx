@@ -14,97 +14,106 @@ function Footer() {
 
   return (
     <FooterStyleWrapper>
-      <div className="wrapper">
-        <div className="column-row">
-          <div className="column column-4 column-md-11 column-sm-12">
-            <div className="footer-content-wrapper">
-              <h2>Mediax</h2>
-              <p className="footer-content-paragraph">
-                Subscribe to out newsletter today to receive latest news
-                administrate cost effective for tactical data.
-              </p>
-              <p>
-                <IoLocationOutline color={"#04CE78"} />
-                2478 Street City Ohio 90255
-              </p>
-              <p>
-                <CiMail color={"#04CE78"} />
-                info@mediax.com
-              </p>
-              <p>
-                <FiPhone color={"#04CE78"} />
-                +(402) 763 282 46
-              </p>
-            </div>
-          </div>
-          <div className="column column-2 column-md-11 column-sm-12">
-            <div className="links-wrapper">
-              <h3>Quick Links</h3>
-              <ul>
-                {navbar.map(({ title, link }, index) => {
-                  return (
-                    <li key={`navbarFooter${index}`}>
-                      <IoIosArrowForward />
-                      <a href={link}>{title}</a>
-                    </li>
-                  )
-                })}
-              </ul>
-            </div>
-          </div>
-          <div className="column column-2 column-md-11 column-sm-12">
-            <div className="links-wrapper">
-              <h3>Popular Service</h3>
-              <ul>
-                <li>
-                  <IoIosArrowForward /> CArdiology Care
-                </li>
-                <li>
-                  <IoIosArrowForward /> CArdiology Care
-                </li>
-                <li>
-                  <IoIosArrowForward /> CArdiology Care
-                </li>
-                <li>
-                  <IoIosArrowForward /> CArdiology Care
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div className="column column-3 column-md-11 column-sm-12">
-            <div className="recent-posts">
-              <h3>Recent Posts</h3>
-              {blogs.map(({title, link, date,image}, index) => {
-               if(index < 2){
-                return (
-                  <div className="post-wrapper">
-                    <a href={link}><img src={image} alt="image" /></a>
-                    <div className="post-title-wrapper">
-                      <h4><a href={link}>{title}</a></h4>
-                      <p className="post-date">
-                        <SlCalender color={"#04CE78"} />
-                        {date}
-                      </p>
-                    </div>
-                  </div>
-                )
-               }
-              })}
-           
-            </div>
-          </div>
-        </div>
-      </div>
-      <div className="footer-two">
+      <div className="site-footer-section">
         <div className="wrapper">
-          <p>
-            Copyright 2024 <a href="#">Mediax</a>. All Rights Reserved.
-          </p>
-          <ul className="social-links-wrapper">
-            <li>Facebook</li>
-            <li>Facebook</li>
-            <li>Facebook</li>
-          </ul>
+          <div className="column-row mb-20">
+            <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
+              <div className="footer-section-content">
+                <h2 className="site-title site-title-big mb-30">Healthcare</h2>
+                <p className="footer-content-paragraph">
+                  Subscribe to out newsletter today to receive latest news
+                  administrate cost effective for tactical data.
+                </p>
+                <ul>
+                  <li>
+                    <IoLocationOutline color={"#04CE78"} />
+                    2478 Street City Ohio 90255
+                  </li>
+                  <li>
+                    <CiMail color={"#04CE78"} />
+                    info@mediax.com
+                  </li>
+                  <li>
+                    <FiPhone color={"#04CE78"} />
+                    +(402) 763 282 46
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div className="column column-2 column-md-6 column-sm-6 column-xs-12">
+              <div className="links-wrapper">
+                <h3 className="site-title site-title-medium">Quick Links</h3>
+                <ul>
+                  {navbar.map(({ title, link }, index) => {
+                    return (
+                      <li key={`navItem-${index}`}>
+                        {" "}
+                        <IoIosArrowForward />
+                        {title}
+                      </li>
+                    )
+                  })}
+                </ul>
+              </div>
+            </div>
+            <div className="column column-2 column-md-6 column-sm-6 column-xs-12">
+              <div className="links-wrapper">
+                <h3 className="site-title site-title-medium">
+                  Popular Service
+                </h3>
+                <ul>
+                  <li>
+                    <IoIosArrowForward /> CArdiology Care
+                  </li>
+                  <li>
+                    <IoIosArrowForward /> CArdiology Care
+                  </li>
+                  <li>
+                    <IoIosArrowForward /> CArdiology Care
+                  </li>
+                  <li>
+                    <IoIosArrowForward /> CArdiology Care
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
+              <div className="recent-posts">
+                <h3 className="site-title site-title-medium">Recent Posts</h3>
+                {blogs.map(({title, link, date, author, tags, image, content}, index) => {
+                 if(index< 2){
+                  return (
+                    <div key={`footerblog-${index}`} className="post-wrapper">
+                     <a href={link}> <img src={image} alt="image" /></a>
+                      <div className="post-title-wrapper">
+                        <h4><a href={link}>{title}</a></h4>
+                        <p className="post-date">
+                          <SlCalender color={"#04CE78"} />
+                         {date}
+                        </p>
+                      </div>
+                    </div>
+                  )
+                 }
+                })}
+               
+              </div>
+            </div>
+          </div>
+          <div className="column-row">
+            <div className="column column-12">
+              <div className="footer-bottom-area">
+                <p>
+                  Copyright 2024 <a href="#">Mediax</a>. All Rights Reserved.
+                </p>
+                <ul className="social-links-wrapper">
+                  <li>Facebook</li>
+                  <li>Facebook</li>
+                  <li>Facebook</li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </FooterStyleWrapper>

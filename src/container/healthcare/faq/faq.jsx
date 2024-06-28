@@ -1,5 +1,4 @@
 import React, { useState } from "react"
-import FaqItem from "./faq-item"
 import FaqImage from "../../../common/assets/images/healthcare/faq/faq-image.png"
 import FaqStyleWrapper from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
@@ -23,6 +22,7 @@ function Faq() {
                 let prefix = index >9 ? index: '0'+index;
                 return (
                   <AccordianItem
+                  key={`accordianfaq-${index}`}
                     expanded={expanded}
                     openingIcon={openingIcon}
                     closingIcon={closingIcon}
