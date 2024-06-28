@@ -41,11 +41,12 @@ const AccordionDetails = styled(MuiAccordionDetails)(({ theme }) => ({
   padding: theme.spacing(2),
 }))
 
-function AccordianItem({expanded, handleChange, panel, title, content}) {
+function AccordianItem({expanded, handleChange, panel, title, content, openingIcon, closingIcon}) {
   return (
     <Accordion
       className="accordian-item"
       expanded={expanded === panel}
+     
       onChange={()=>{
         handleChange(panel);
       }}
@@ -63,7 +64,8 @@ function AccordianItem({expanded, handleChange, panel, title, content}) {
             expanded == panel && "accordian-title-icon-expanded"
           }`}
         >
-          <IoIosArrowDown size={14} />
+          {expanded == panel && openingIcon}
+          {expanded != panel && closingIcon}
         </span>
       </AccordionSummary>
       <AccordionDetails className="accordian-content">

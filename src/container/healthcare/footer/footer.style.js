@@ -57,6 +57,7 @@ const FooterStyleWrapper = styled.section`
   .post-wrapper {
     display: flex;
     gap: 8px;
+    margin-bottom: 10px;
   }
   .post-wrapper .post-title-wrapper {
     color: #fff;
@@ -66,6 +67,12 @@ const FooterStyleWrapper = styled.section`
     margin: 0 0 8px 0;
     text-transform: capitalize;
   }
+    .post-wrapper h4{
+    margin-bottom: 0;
+    }
+    .post-wrapper a{
+    color: #fff;
+    }
   .post-title-wrapper a:hover {
     color: #04ce78;
   }
@@ -118,6 +125,10 @@ const FooterStyleWrapper = styled.section`
   }
     .recent-posts{
     padding-bottom: 50px;
+    }
+    .post-wrapper img{
+    height: 100%;
+    width: auto;
     }
 `
 

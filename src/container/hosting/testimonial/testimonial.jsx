@@ -40,7 +40,6 @@ function Testimonial({ testimonialItems }) {
                   el: ".custom-pagination",
                   clickable: true,
                   renderBullet: (index, className) => {
-                    console.log(newImages[index]);
                     return `<span class="${className} custom-bullet"><img src=${newImages[index]}/></span>`
                   },
                 }}

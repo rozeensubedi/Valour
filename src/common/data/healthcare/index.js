@@ -1,10 +1,26 @@
 import BannerImageOne from "../../assets/images/healthcare/banner/banner-img-one.jpg"
 import BannerImageTwo from "../../assets/images/healthcare/banner/banner-img-two.jpg"
 import BannerImageThree from "../../assets/images/healthcare/banner/banner-img-three.jpg"
-import { FaRegCalendarAlt, FaLocationDot, FaUserDoctor } from "react-icons/fa"
-import ServiceImageOne from "../../common/assets/images/healthcare/services/service-img-one.jpg"
-import ServiceShape from "../../common/assets/images/healthcare/services/service-shape.png"
-const data = {
+import { FaLocationDot } from "react-icons/fa6"
+import { FaUserDoctor } from "react-icons/fa6"
+import { FaRegCalendarAlt } from "react-icons/fa"
+import ServiceImageOne from "../../assets/images/healthcare/services/service-img-one.jpg"
+import ServiceShape from "../../assets/images/healthcare/services/service-shape.png"
+import React from "react"
+import { BiSolidCheckCircle } from "react-icons/bi"
+import { IoIosArrowDown } from "react-icons/io"
+import BlogImgOne from "../../assets/images/healthcare/blog/blog-img-one.jpg"
+import BlogImgTwo from "../../assets/images/healthcare/blog/blog-img-two.jpg"
+import BlogImgThree from "../../assets/images/healthcare/blog/blog-img-three.jpg"
+
+export const data = {
+  navbar: [
+    { title: "Home", link: "#" },
+    { title: "About", link: "#" },
+    { title: "Service", link: "#" },
+    { title: "Blog", link: "#" },
+    { title: "Contact", link: "#" },
+  ],
   bannerContent: [
     {
       title: "Protect Your Health And Take Care Your Health",
@@ -68,24 +84,11 @@ const data = {
       ),
       icon: <FaLocationDot />,
     },
-    {
-      title: "Our Location",
-      content: (
-        <>
-          <p>
-            Search our locations to find the one nearest you Get the answers and
-            assurance you deserve with accuracy you can trust.
-          </p>
-          <button>Get DIRECTIONS</button>
-        </>
-      ),
-      icon: <FaLocationDot />,
-    },
+
     {
       title: "Emergency Service",
       content: (
         <>
-          <h3 className="site-title site-title-medium">Emergency Service</h3>
           <div className="categories-detail-info">
             <p>
               Our Location Emergency Medical Services, more commonly known as
@@ -152,22 +155,22 @@ const data = {
   faqs: [
     {
       title: "What services does the clinic offer?",
-      openingIcon: "",
-      closingIcon: "",
+      openingIcon: <IoIosArrowDown size={14} />,
+      closingIcon: <IoIosArrowDown size={14} />,
       content:
         "Our clinic is strategically located for easy access, ensuring that you can reach us conveniently from various parts of the community. We also provide accessibility.",
     },
     {
       title: "How can I book an appointment?",
-      openingIcon: "",
-      closingIcon: "",
+      openingIcon: <IoIosArrowDown size={14} />,
+      closingIcon: <IoIosArrowDown size={14} />,
       content:
         "Booking an appointment with us is simple and convenient. You can book online through our website or call our clinic during business hours.",
     },
     {
       title: "What are the clinic's operating hours?",
-      openingIcon: "",
-      closingIcon: "",
+      openingIcon: <IoIosArrowDown size={14} />,
+      closingIcon: <IoIosArrowDown size={14} />,
       content:
         "Our clinic operates Monday to Friday from 8 AM to 6 PM and Saturday from 9 AM to 1 PM. We are closed on Sundays and public holidays.",
     },
@@ -245,7 +248,7 @@ const data = {
   ],
   counterContent: [
     { number: 69, suffix: "k+", text: "Satisfied Patients" },
-    { number: 15, suffix: "+", text: "Experienced Doctors" },
+    { number: 150, suffix: "+", text: "Experienced Doctors" },
     { number: 120, suffix: "k+", text: "Successful Surgeries" },
   ],
   ourDoctors: [
@@ -322,21 +325,35 @@ const data = {
       link: "#",
       date: "June 11, 2024",
       author: "Admin",
-      tags: ["medical"],
+      tags: "medical",
+      image: BlogImgOne,
+      content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor inci ut labore et dolore magna
+                        aliqua. Quis ipsum susp endisse ultrices gravida tempor.`
     },
     {
       title: "Advancements in Neurological Treatments",
       link: "#",
       date: "July 5, 2024",
       author: "Admin",
-      tags: ["neurology"],
-    },
+      tags: "neurology",
+      image: BlogImgTwo,
+      content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+      sed do eiusmod tempor inci ut labore et dolore magna
+      aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
+}
+    ,
     {
       title: "Innovative Approaches to Pediatric Care",
       link: "#",
       date: "August 20, 2024",
       author: "Admin",
-      tags: ["pediatrics"],
-    },
+      tags: "pediatrics",
+      image: BlogImgThree,
+      content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+      sed do eiusmod tempor inci ut labore et dolore magna
+      aliqua. Quis ipsum susp endisse ultrices gravida tempor.`
+},
+    ,
   ],
 }
