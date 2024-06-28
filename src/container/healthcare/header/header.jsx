@@ -9,9 +9,16 @@ import { BsFillTelephoneFill } from "react-icons/bs"
 import HeaderStyle from "./header.style"
 import { CiSearch } from "react-icons/ci"
 import { data } from "../../../common/data/healthcare/index"
+import { IoIosClose } from "react-icons/io"
 
 function Header() {
   const { navbar } = data
+
+  const openSearchBar = () => {
+    console.log("Hello")
+    let backdrop = document.querySelector(`.search-backdrop`)
+    backdrop.classList.toggle("active")
+  }
 
   return (
     <HeaderStyle>
@@ -80,7 +87,7 @@ function Header() {
                 <ul>
                   {navbar.map((item, index) => {
                     return (
-                      <li key={item+index+'header'}>
+                      <li key={item + index + "header"}>
                         <a href={item.link}>{item.title}</a>
                       </li>
                     )
@@ -88,12 +95,29 @@ function Header() {
                 </ul>
               </div>
               <div className="header-section header-right-content">
-                <CiSearch />
+                <button
+               onClick={openSearchBar} 
+                className="navbar-search">
+                  <CiSearch  color={'#333'}/>
+                </button>
                 <button>Appointment</button>
               </div>
             </div>
           </div>
         </div>
+      </div>
+      <div className="search-backdrop">
+        <button            onClick={openSearchBar} 
+        >
+          <IoIosClose size={50} />
+        </button>
+        <form>
+          <input type="text" name="search-result" id="search-result" />
+          <button
+          type="submit" className="submit-btn">
+            <CiSearch size={50} />
+          </button>
+        </form>
       </div>
     </HeaderStyle>
   )
