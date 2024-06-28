@@ -5,21 +5,23 @@ import CounterItemStyleWrapper from "./counter.style"
 function Counter() {
   return (
     <CounterItemStyleWrapper>
-      <div className="wrapper">
-      <div className="counter-wrapper">
-        <div className="counter-lists">
-         <CounterItem/>
-         <div className="divider"></div>
-         <CounterItem/>
-         <div className="divider"></div>
+      <div className="site-section site-counter-section">
+        <div className="wrapper">
+          <div className="counter-wrapper">
+            <div className="counter-lists">
+              <CounterItem />
+              <div className="divider"></div>
+              <CounterItem />
+              <div className="divider"></div>
 
-         <CounterItem/>
-         <div className="divider"></div>
+              <CounterItem />
+              <div className="divider"></div>
 
-         <CounterItem/>
+              <CounterItem />
+            </div>
+          </div>
         </div>
       </div>
-    </div>
     </CounterItemStyleWrapper>
   )
 }
