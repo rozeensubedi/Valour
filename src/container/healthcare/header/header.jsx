@@ -10,8 +10,8 @@ import HeaderStyle from "./header.style"
 import { CiSearch } from "react-icons/ci"
 import { data } from "../../../common/data/healthcare/index"
 import { IoIosClose } from "react-icons/io"
-import SwipeableTemporaryDrawer from '../../../common/components/drawer'
-import './navbar.css';
+import SwipeableTemporaryDrawer from "../../../common/components/drawer"
+import "./navbar.css"
 import { IoIosArrowDown } from "react-icons/io"
 
 function Header() {
@@ -102,43 +102,40 @@ function Header() {
                 </button>
                 <button>Appointment</button>
                 <div className="hamburger-wrapper">
-                {/*  */}
-                <SwipeableTemporaryDrawer>
-                <ul className="drawer-list">
-          {navbar.map(({ title, link, dropdownList }, index) => {
-            return (
-              <li key={`navbarContent${index}`}>
-                <a
-                  className="nav-item"
-                  href={link}
-                >
-                  {title}
-                  {dropdownList && <IoIosArrowDown size={16} />}
-                </a>
-                {/*  */}
-                {dropdownList && (
-                  <div className="responsive-sub-menu">
-                    <ul>
-                      {dropdownList.map((dropdownItem,index) => {
+                  {/*  */}
+                  <SwipeableTemporaryDrawer>
+                    <ul className="drawer-list">
+                      {navbar.map(({ title, link, dropdownList }, index) => {
                         return (
-                          <li key={`swipeableDropdownList${index}`}>
-                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                          <li key={`navbarContent${index}`}>
+                            <a className="nav-item" href={link}>
+                              {title}
+                              {dropdownList && <IoIosArrowDown size={16} />}
+                            </a>
+                            {/*  */}
+                            {dropdownList && (
+                              <div className="responsive-sub-menu">
+                                <ul>
+                                  {dropdownList.map((dropdownItem, index) => {
+                                    return (
+                                      <li key={`swipeableDropdownList${index}`}>
+                                        <a href={dropdownItem.link}>
+                                          {dropdownItem.title}
+                                        </a>
+                                      </li>
+                                    )
+                                  })}
+                                </ul>
+                              </div>
+                            )}
                           </li>
                         )
                       })}
                     </ul>
-                  </div>
-                )}
-              </li>
-            )
-          })}
-        </ul>
-
-                </SwipeableTemporaryDrawer>
-                {/*  */}
+                  </SwipeableTemporaryDrawer>
+                  {/*  */}
+                </div>
               </div>
-              </div>
-            
             </div>
           </div>
         </div>

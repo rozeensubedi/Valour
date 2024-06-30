@@ -89,9 +89,25 @@ const FooterStyleWrapper = styled.section`
   }
   .social-links-wrapper {
     display: flex;
-    gap: 5rem;
+    gap: 2rem;
     margin-bottom: 2rem;
   }
+    .social-links-wrapper li{
+        background: #333;
+        padding: 15px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+        .social-links-wrapper li:hover{
+        background-color: var(--site-primary-color);
+        }
+         .social-links-wrapper a{
+           display: flex;
+        justify-content: center;
+        align-items: center;
+         }
   .recent-posts {
     padding-bottom: 5rem;
   }
