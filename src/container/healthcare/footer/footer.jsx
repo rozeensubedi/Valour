@@ -10,7 +10,7 @@ import { data } from "../../../common/data/healthcare/index.js"
 import { BiLogoSass } from "react-icons/bi"
 
 function Footer() {
-  const { navbar, blogs } = data
+  const { navbar, blogs, socialLinks } = data
 
   return (
     <FooterStyleWrapper>
@@ -107,9 +107,10 @@ function Footer() {
                   Copyright 2024 <a href="#">Mediax</a>. All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
-                  <li>Facebook</li>
-                  <li>Facebook</li>
-                  <li>Facebook</li>
+                 {socialLinks.map(({link, icon}, index)=>{
+                  return <li key={`socialLinkFooter-${index}`}><a href={link}>{icon}</a></li>
+                 })}
+                
                 </ul>
               </div>
             </div>

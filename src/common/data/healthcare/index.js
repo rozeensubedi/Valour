@@ -30,6 +30,12 @@ import {
   FaLinkedinIn,
 } from "react-icons/fa6"
 export const data = {
+  socialLinks: [
+    { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+    { link: "https://www.twitter.com", icon: <FaXTwitter /> },
+    { link: "https://www.instagram.com", icon: <FaInstagram /> },
+    { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
+  ],
   navbar: [
     { title: "Home", link: "#" },
     { title: "About", link: "#" },
