@@ -64,5 +64,18 @@ const CtaStyle = styled.div`
   .cta-section-content p {
     font-size: 1.6rem;
   }
+  .site-cta-section input[type="email"]:focus {
+    border-color: transparent;
+  }
+  @media only screen and (max-width: 991px) {
+    .cta-section-content {
+      padding: 6rem 7rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .cta-section-content {
+      padding: 3rem;
+    }
+  }
 `
 export default CtaStyle

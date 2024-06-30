@@ -2,7 +2,7 @@ import styled from "styled-components"
 import CategoriesImgThree from "../../../common/assets/images/healthcare/categories/categories-img-three.jpg"
 
 const CategoriesStyle = styled.div`
-  .site-section.site-categories-section{
+  .site-section.site-categories-section {
     padding-top: 5rem;
   }
   .categories-detail-info ul {
@@ -244,6 +244,20 @@ const CategoriesStyle = styled.div`
   .contact-number .number {
     font-size: 2.5rem;
     font-weight: 800;
+  }
+  @media only screen and (max-width: 767px) {
+    .categories-detail {
+      border-radius: 3rem;
+      padding:3rem;
+      clip-path: none;
+      overflow: hidden;
+    }
+    .categories-section-content .categories-image{
+      top: 1.3rem;
+      right: 1.3rem;
+    }
+    .site-categories-section .column-4:nth-child(3) .categories-image {
+       background-color: transparent;
   }
 `
 

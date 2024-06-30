@@ -57,5 +57,16 @@ const AboutStyle = styled.div`
     padding-bottom: 1rem;
     font-size: var(--site-font-size-normal);
   }
+  @media only screen and (max-width: 991px) {
+    .about-right-content {
+      padding-left: 0;
+  }
+  @media only screen and (max-width: 767px) {
+    .about-image-one {
+      display: none;
+  }
+    .about-image-two {
+      width: 100%;
+  }
 `
 export default AboutStyle

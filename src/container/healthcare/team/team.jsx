@@ -22,7 +22,7 @@ function Team() {
       <div className="site-section site-team-section">
         <div className="wrapper">
           <div className="column-row mb-40">
-            <div className="column column-8">
+            <div className="column column-8 column-xs-12 mb-xs-30">
               <header>
                 <span className="sub-title">Our Doctors</span>
                 <h2 className="site-title site-title-big">
@@ -30,7 +30,7 @@ function Team() {
                 </h2>
               </header>
             </div>
-            <div className="column column-4">
+            <div className="column column-4 column-xs-12">
               <button>See All Doctors</button>
             </div>
           </div>
@@ -39,11 +39,19 @@ function Team() {
               // install Swiper modules
               modules={[Pagination, Autoplay]}
               spaceBetween={30}
-              slidesPerView={3}
+              slidesPerView={1}
               loop={true}
               autoplay={{
                 delay: 5000,
                 disableOnInteraction: false,
+              }}
+              breakpoints={{
+                768: {
+                  slidesPerView: 2,
+                },
+                992: {
+                  slidesPerView: 3,
+                },
               }}
               pagination={{ clickable: true }}
               onSwiper={swiper => {}}
@@ -58,21 +66,18 @@ function Team() {
                           <img src={image} alt="Team Image"></img>
                         </div>
                         <div className="team-content-detail text-center">
-                          <span className="team-sub-title">
-                            {designation}
-                          </span>
+                          <span className="team-sub-title">{designation}</span>
                           <h3 className="site-title site-title-medium">
                             {name}
                           </h3>
                           <ul className="team-social-link">
-                            {socialLinks.map(({link, icon}, index)=>{
-                              return  <li>
-                              <a href={link}>
-                                {icon}
-                              </a>
-                            </li>
+                            {socialLinks.map(({ link, icon }, index) => {
+                              return (
+                                <li>
+                                  <a href={link}>{icon}</a>
+                                </li>
+                              )
                             })}
-                           
                           </ul>
                         </div>
                       </div>
@@ -80,7 +85,6 @@ function Team() {
                   )
                 }
               )}
-
             </Swiper>
           </div>
         </div>

@@ -16,11 +16,20 @@ const PartnerStyle = styled.div`
     box-shadow: 0 5px 20px 5px rgba(119, 196, 212, 0.15);
     border-color: transparent;
   }
-  .site-partner-section .column-3:nth-of-type(4n+0){
+  .site-partner-section .column-3:nth-of-type(4n + 0) {
     border-right: none;
   }
-  .site-partner-section .column-3:nth-of-type(n+5){
+  .site-partner-section .column-3:nth-of-type(n + 5) {
     border-bottom: none;
+  }
+  @media only screen and (max-width: 767px) {
+    .site-partner-section .column-3:nth-child(even) {
+      border-right: none;
+    }
+    .site-partner-section .column-3:nth-of-type(5),
+    .site-partner-section .column-3:nth-of-type(6) {
+      border-bottom: 0.1rem solid #eee;
+    }
   }
 `
 export default PartnerStyle

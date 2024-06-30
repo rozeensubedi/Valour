@@ -52,9 +52,11 @@ const TeamStyle = styled.div`
   .team-section-slider .swiper {
     padding: 1rem 1rem 6rem !important;
   }
-  .site-team-section .column-4 {
-    align-self: end;
-    text-align: end;
+  @media only screen and (min-width: 768px) {
+    .site-team-section .column-4 {
+      align-self: end;
+      text-align: end;
+    }
   }
 `
 export default TeamStyle

@@ -265,6 +265,7 @@ export const data = {
   counterContent: [
     { number: 69, suffix: "k+", text: "Satisfied Patients" },
     { number: 150, suffix: "+", text: "Experienced Doctors" },
+    { number: 8, suffix: "+", text: "Year Experiences" },
     { number: 120, suffix: "k+", text: "Successful Surgeries" },
   ],
   ourDoctors: [
@@ -350,6 +351,13 @@ export const data = {
     ,
   ],
   ourPartners: [
-    PartnerImgOne, PartnerImgTwo, PartnerImgThree, PartnerImgFour, PartnerImgFive
+    PartnerImgOne,
+    PartnerImgTwo,
+    PartnerImgThree,
+    PartnerImgFour,
+    PartnerImgFive,
+    PartnerImgFour,
+    PartnerImgOne,
+    PartnerImgTwo,
   ],
 }
