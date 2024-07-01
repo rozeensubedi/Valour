@@ -4,6 +4,7 @@ import Footer from "./footer/footer"
 import { data } from "../../common/data/hosting"
 import HostingStyle from "./hosting.style"
 import PageBanner from "./page-banner/page-banner"
+import '../../common/assets/css/index.css';
 
 function Layout({ children, navItems, bannerSemiTitle, bannerTitle, bannerContent, bannerButtonText, bannerImage, bannerImageAlt }) {
   return (
