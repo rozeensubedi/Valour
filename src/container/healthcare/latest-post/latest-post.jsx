@@ -26,9 +26,9 @@ function LatestBlog() {
           </div>
           <div className="column-row">
             {blogs.map(
-              ({ title, link, date, author, tags, image, content }, index) => {
+              ({ title, link, date, author, tags, image, content, animationAttribute }, index) => {
                 return (
-                  <div key={`blog-item-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                  <div key={`blog-item-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
                     <div className="blog-section-content">
                       <div className="blog-content-image">
                         <img src={image} alt="Blog Section Image"></img>

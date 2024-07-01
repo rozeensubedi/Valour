@@ -16,7 +16,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import { data } from "../../../common/data/healthcare"
 
 function Team() {
-  const { ourDoctors } = data
+  const { ourDoctors} = data
   return (
     <TeamStyle>
       <div className="site-section site-team-section">
@@ -58,10 +58,10 @@ function Team() {
               onSlideChange={() => {}}
             >
               {ourDoctors.map(
-                ({ name, designation, socialLinks, image }, index) => {
+                ({ name, designation, socialLinks, image ,animationAttribute}, index) => {
                   return (
                     <SwiperSlide>
-                      <div className="team-section-content">
+                      <div className="team-section-content" data-aos={animationAttribute}>
                         <div className="team-content-image">
                           <img src={image} alt="Team Image"></img>
                         </div>

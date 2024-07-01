@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react"
 import { IoIosStar, IoIosStarHalf, IoIosStarOutline } from "react-icons/io"
 
 function TestimonialItem(
-  { stars, content, image, name, imageQuote, designation },
+  { stars, content, image, name, imageQuote, designation, animationAttribute },
   index
 ) {
   const [starArray, setStarArray] = useState([])
@@ -25,7 +25,7 @@ function TestimonialItem(
   }, [stars])
 
   return (
-    <div className="testimonial-content-detail">
+    <div className="testimonial-content-detail" data-aos={animationAttribute}>
       <div className="review-stars mb-20">
         {starArray.map(starItem => {
           return <>{starItem}</>

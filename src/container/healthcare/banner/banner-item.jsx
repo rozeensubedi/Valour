@@ -1,6 +1,6 @@
 import React from 'react'
 
-function BannerItem({title, link, buttonText,image, content}) {
+function BannerItem({title, link, buttonText ,image, content}) {
   return (
     <div className="slider-content">
       <div className="column-row">

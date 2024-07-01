@@ -1,6 +1,5 @@
 import styled from "styled-components"
 import BannerShape from "../../../common/assets/images/healthcare/banner/map-bg.png"
-
 const BannerStyle = styled.div`
   .slider-content {
     position: relative;
@@ -8,7 +7,7 @@ const BannerStyle = styled.div`
   }
   .site-banner-section {
     position: relative;
-    padding: 15rem 0 11rem;
+    padding: 15rem 0 6rem;
     background-color: #ecf7ff;
   }
   .site-banner-section button a {
@@ -44,6 +43,9 @@ const BannerStyle = styled.div`
   }
   .swiper-slide-visible .banner-left-content {
     opacity: 1;
+  }
+  .site-banner-section .swiper{
+    padding-bottom: 6rem;
   }
   @media only screen and (min-width: 992px) {
     .banner-right-content {

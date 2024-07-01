@@ -8,7 +8,7 @@ function Cta() {
         <div className="wrapper">
           <div className="cta-section-content">
             <div className="column-row">
-              <div className="column column-7 column-sm-12">
+              <div className="column column-7 column-sm-12" data-aos="zoom-in-right">
                 <h2 className="site-title site-title-big">
                   Subscribe to the updates!
                 </h2>
@@ -17,7 +17,7 @@ function Cta() {
                   latest news, special offers, events, and discounts.
                 </p>
               </div>
-              <div className="column column-5 column-sm-12">
+              <div className="column column-5 column-sm-12" data-aos="zoom-in-left">
                 <form action="">
                   <input
                     type="email"
