@@ -43,6 +43,7 @@ button{
  font-size: 1.6rem;
  font-weight: 500;
 }
+
 `
 
 export default HealthcareStyle

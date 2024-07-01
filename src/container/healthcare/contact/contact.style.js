@@ -1,15 +1,20 @@
 import styled from "styled-components"
 
 const ContactUsStyle = styled.div`
-  .site-contact-section .column-6:first-child {
+  .site-section.site-contact-section {
     color: var(--site-alt-text-color);
     background-color: var(--site-primary-color);
+    padding-bottom: 0;
+  }
+  .contact-right-content,
+  .contact-right-content img {
+    height: 100%;
+    object-fit: cover;
   }
   .contact-left-content {
     width: 60rem;
     margin-left: auto;
     margin-right: 4rem;
-    margin-top: 15rem;
   }
   .contact-left-content .sub-title,
   .contact-left-content .sub-title:before {
@@ -39,8 +44,18 @@ const ContactUsStyle = styled.div`
     text-indent: 0px !important;
     outline: none;
   }
+  .site-contact-section .column-6:first-child{
+    align-self: center;
+  }
   .from-items::placeholder {
     color: var(--site-alt-text-color);
+  }
+  @media only screen and (max-width: 1300px) {
+    .contact-left-content {
+      width: 100%;
+      padding: 4rem;
+      margin: 0;
+    }
   }
 `
 export default ContactUsStyle

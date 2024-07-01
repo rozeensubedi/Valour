@@ -10,12 +10,19 @@ function Categories() {
       <div className="site-section site-categories-section">
         <div className="wrapper">
           <div className="column-row">
-            {category.map(({title, content, icon}, index) => {
-            
-              return (
-                <CategoryItem key={`category${index}`} title={title} content={content} icon={icon}/>
-              )
-            })}
+            {category.map(
+              ({ title, content, icon, animationAttribute = "" }, index) => {
+                return (
+                  <CategoryItem
+                    animationAttribute={animationAttribute}
+                    key={`category${index}`}
+                    title={title}
+                    content={content}
+                    icon={icon}
+                  />
+                )
+              }
+            )}
           </div>
         </div>
       </div>

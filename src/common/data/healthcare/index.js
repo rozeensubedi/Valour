@@ -5,6 +5,8 @@ import { FaLocationDot } from "react-icons/fa6"
 import { FaUserDoctor } from "react-icons/fa6"
 import { FaRegCalendarAlt } from "react-icons/fa"
 import ServiceImageOne from "../../assets/images/healthcare/services/service-img-one.jpg"
+import ServiceImageTwo from "../../assets/images/healthcare/services/service-img-two.jpg"
+import ServiceImageThree from "../../assets/images/healthcare/services/service-img-three.jpg"
 import ServiceShape from "../../assets/images/healthcare/services/service-shape.png"
 import React from "react"
 import { BiSolidCheckCircle } from "react-icons/bi"
@@ -13,7 +15,10 @@ import BlogImgOne from "../../assets/images/healthcare/blog/blog-img-one.jpg"
 import BlogImgTwo from "../../assets/images/healthcare/blog/blog-img-two.jpg"
 import BlogImgThree from "../../assets/images/healthcare/blog/blog-img-three.jpg"
 import Quote from "../../assets/images/healthcare/testimonial/quote.svg"
-import { ImageOne } from "../../assets/images/global/our-team/team-1.jpg"
+import TestimonialImgOne from "../../../common/assets/images/healthcare/testimonial/testimonial-img-one.webp"
+import TestimonialImgTwo from "../../../common/assets/images/healthcare/testimonial/testimonial-img-two.webp"
+import TestimonialImgThree from "../../../common/assets/images/healthcare/testimonial/testimonial-img-three.webp"
+import TestimonialImgFour from "../../../common/assets/images/healthcare/testimonial/testimonial-img-four.webp"
 import TeamImgOne from "../../assets/images/healthcare/team/team-img-one.jpg"
 import TeamImgTwo from "../../assets/images/healthcare/team/team-img-two.jpg"
 import TeamImgThree from "../../assets/images/healthcare/team/team-img-three.jpg"
@@ -71,6 +76,7 @@ export const data = {
   ],
   category: [
     {
+      animationAttribute: "fade-down-right",
       title: "Schedule Hours",
       content: (
         <ul>
@@ -94,6 +100,7 @@ export const data = {
       icon: <FaRegCalendarAlt />,
     },
     {
+      animationAttribute: "fade-up",
       title: "Our Location",
       content: (
         <>
@@ -106,8 +113,8 @@ export const data = {
       ),
       icon: <FaLocationDot />,
     },
-
     {
+      animationAttribute: "fade-down-left",
       title: "Emergency Service",
       content: (
         <>
@@ -144,6 +151,7 @@ export const data = {
     {
       image: ServiceImageOne,
       shapeImage: ServiceShape,
+      animationAttribute: "zoom-in-up",
       name: "Dr. Lenin Michel",
       title: "Health & Research",
       content:
@@ -152,9 +160,9 @@ export const data = {
       link: "#",
     },
     {
-      image: ServiceImageOne,
+      image: ServiceImageTwo,
       shapeImage: ServiceShape,
-
+      animationAttribute: "zoom-in",
       name: "Dr. Sophia Carter",
       title: "Public Health Initiatives",
       content:
@@ -163,9 +171,9 @@ export const data = {
       link: "#",
     },
     {
-      image: ServiceImageOne,
+      image: ServiceImageThree,
       shapeImage: ServiceShape,
-
+      animationAttribute: "zoom-in-up",
       name: "Dr. Mark Thompson",
       title: "Clinical Innovations",
       content:
@@ -206,63 +214,32 @@ export const data = {
         maxime saepe id. Saepe modi maiores eum rem, accusantium, excepturi quia
         culpa quae a laboriosam adipisci natus vel enim. Molestiae, quia sit
         itaque sed vitae alias amet id numquam, iure ipsa explicabo adipisci?`,
-      image: "",
+      image: TestimonialImgOne,
       name: "Pelican Steve",
       imageQuote: Quote,
       designation: "Neurologist",
     },
     {
-      stars: "4.0",
-      content: `Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.`,
-      image: "",
-      name: "Anna Belle",
-      imageQuote: Quote,
-      designation: "Cardiologist",
-    },
-    {
       stars: "4.5",
-      content: `Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?`,
-      image: "",
+      content: `Ut enim ad minima veniam, quis Mauris sagittis rhoncus sociosqu lectus euismod lobortis aliquam molestie non pharetra sagittis eros. Amet tellus ornare aptent senectus aptent eget consequat felis nullam mattis tellus. Fames urna imperdiet mus sociosqu.`,
+      image: TestimonialImgTwo,
       name: "John Doe",
       imageQuote: Quote,
       designation: "Dermatologist",
     },
     {
-      stars: "5.0",
-      content: `Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?`,
-      image: "",
-      name: "Jane Smith",
-      imageQuote: Quote,
-      designation: "Pediatrician",
-    },
-    {
-      stars: "3.0",
-      content: `Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.`,
-      image: "",
-      name: "Michael Johnson",
-      imageQuote: Quote,
-      designation: "Orthopedic Surgeon",
-    },
-    {
       stars: "4.2",
-      content: `Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.`,
-      image: "",
+      content: `Quam Ornare commodo erat integer odio condimentum enim ultrices maecenas in sollicitudin ipsum orci montes massa nostra phasellus ipsum adipiscing. A dis litora vitae, erat, cubilia. Vel nullam neque. Phasellus.`,
+      image: TestimonialImgThree,
       name: "Emily Brown",
       imageQuote: Quote,
       designation: "Psychiatrist",
     },
-    {
-      stars: "3.8",
-      content: `Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.`,
-      image: "",
-      name: "William Davis",
-      imageQuote: Quote,
-      designation: "Gastroenterologist",
-    },
+
     {
       stars: "4.7",
-      content: `But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system.`,
-      image: "",
+      content: `Leo posuere interdum cubilia molestie etiam dui habitasse cras fermentum semper risus ornare, consequat sagittis, ac orci, fringilla amet accumsan class eros sapien, nostra parturient. Massa maecenas nascetur dictumst blandit.`,
+      image: TestimonialImgFour,
       name: "Laura Wilson",
       imageQuote: Quote,
       designation: "Endocrinologist",

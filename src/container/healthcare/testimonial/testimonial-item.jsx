@@ -1,15 +1,12 @@
 import React, { useEffect, useState } from "react"
-import Quote from "../../../common/assets/images/healthcare/testimonial/quote.svg"
 
 import { IoIosStar, IoIosStarHalf, IoIosStarOutline } from "react-icons/io"
-import { ImageOne } from "../../../common/assets/images/global/our-team/team-1.jpg"
 
 function TestimonialItem(
   { stars, content, image, name, imageQuote, designation },
   index
 ) {
-
-  const [starArray, setStarArray] = useState([]);
+  const [starArray, setStarArray] = useState([])
   useEffect(() => {
     let newStars = []
     let floatStar = parseFloat(stars)
@@ -19,30 +16,27 @@ function TestimonialItem(
       } else if (i > floatStar) {
         if (i - floatStar < 1) {
           newStars.push(<IoIosStarHalf size={25} color="#FFB539" />)
-        }else {
-          newStars.push(<IoIosStarOutline size={25} color="#FFB539" />
-          )
-
+        } else {
+          newStars.push(<IoIosStarOutline size={25} color="#FFB539" />)
         }
       }
     }
-    setStarArray(newStars);
+    setStarArray(newStars)
   }, [stars])
 
   return (
-    <div className="testimonial-item">
-      <div className="review-stars">
-        {starArray.map((starItem)=>{
-            return <>{starItem}</>
+    <div className="testimonial-content-detail">
+      <div className="review-stars mb-20">
+        {starArray.map(starItem => {
+          return <>{starItem}</>
         })}
-       
       </div>
       <p className="review-text">{content}</p>
       <div className="testimonial-info-wrapper">
         <div className="client-info">
-          <img src={ImageOne} alt="Alt Image" />
+          <img src={image} alt="Alt Image" />
           <div className="client-info-content">
-            <h3>{name}</h3>
+            <h3 className="site-title site-title-medium">{name}</h3>
             <p>{designation}</p>
           </div>
         </div>

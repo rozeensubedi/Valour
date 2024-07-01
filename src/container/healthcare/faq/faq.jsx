@@ -10,36 +10,39 @@ function Faq() {
   const { faqs } = data
   return (
     <FaqStyleWrapper>
-      <div className="wrapper">
-        <div className="column-row">
-          <div className="column column-6">
-            <span className="faq-semi-title">FAQS</span>
-            <h2 className="faq-title">
-              Frequently Asked Have <br /> Any Question ?
-            </h2>
-            <div className="faq-wrapper">
-              {faqs.map(({title, content, openingIcon, closingIcon}, index) => {
-                let prefix = index >9 ? index: '0'+index;
-                return (
-                  <AccordianItem
-                  key={`accordianfaq-${index}`}
-                    expanded={expanded}
-                    openingIcon={openingIcon}
-                    closingIcon={closingIcon}
-                    handleChange={() => {
-                      setExpanded(`panel${index}`)
-                    }}
-                    panel={`panel${index}`}
-                    title={`${prefix} ${title}`}
-                    content={content}
-                  />
-                )
-              })}
-             
+      <div className="site-section site-faq-section">
+        <div className="wrapper">
+          <div className="column-row">
+            <div className="column column-6 column-sm-12">
+              <span className="sub-title">FAQS</span>
+              <h2 className="site-title site-title-big mb-50">
+                Frequently Asked Have <br /> Any Question ?
+              </h2>
+              <div className="faq-wrapper">
+                {faqs.map(
+                  ({ title, content, openingIcon, closingIcon }, index) => {
+                    let prefix = index > 9 ? index : "0" + index
+                    return (
+                      <AccordianItem
+                        key={`accordianfaq-${index}`}
+                        expanded={expanded}
+                        openingIcon={openingIcon}
+                        closingIcon={closingIcon}
+                        handleChange={() => {
+                          setExpanded(`panel${index}`)
+                        }}
+                        panel={`panel${index}`}
+                        title={`${prefix} ${title}`}
+                        content={content}
+                      />
+                    )
+                  }
+                )}
+              </div>
             </div>
-          </div>
-          <div className="column column-6">
-            <img src={FaqImage} loading="lazy" />
+            <div className="column column-6 column-sm-12">
+              <img src={FaqImage} loading="lazy" />
+            </div>
           </div>
         </div>
       </div>

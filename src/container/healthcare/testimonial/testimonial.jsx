@@ -14,41 +14,55 @@ function Testimonials() {
   const { testimonials } = data
   return (
     <TestimonialStyleWrapper>
-      <div className="wrapper">
-        <span>Testimonials</span>
-        <h3>What Our Customers Says?</h3>
-        <div className="testimonial-list">
-          <Swiper
-            modules={[Navigation, Pagination, A11y]}
-            spaceBetween={30}
-            loop={true}
-            slidesPerView={2}
-            navigation={false}
-            pagination={false}
-            scrollbar={{ draggable: true }}
-            onSwiper={swiper => {}}
-            onSlideChange={() => {}}
-          >
-            {testimonials.map(
-              (
-                { stars, content, image, name, imageQuote, designation },
-                index
-              ) => {
-                return (
-                  <SwiperSlide key={`testimonial-slider-${index}`}>
-                    <TestimonialItem
-                      stars={stars}
-                      content={content}
-                      image={image}
-                      name={name}
-                      imageQuote={imageQuote}
-                      designation={designation}
-                    />
-                  </SwiperSlide>
-                )
-              }
-            )}
-          </Swiper>
+      <div className="site-section site-testimonial-section">
+        <div className="wrapper">
+          <header className="text-center mb-50">
+            <span className="sub-title">Testimonials</span>
+            <h2 className="site-title site-title-big">
+              What Our Customers Says?
+            </h2>
+          </header>
+          <div className="testimonial-section-content">
+            <Swiper
+              modules={[Navigation, Pagination, A11y]}
+              spaceBetween={30}
+              loop={true}
+              slidesPerView={1}
+              breakpoints={{
+                768: {
+                  slidesPerView: 2,
+                },
+                992: {
+                  slidesPerView: 2,
+                },
+              }}
+              navigation={false}
+              pagination={false}
+              scrollbar={{ draggable: true }}
+              onSwiper={swiper => {}}
+              onSlideChange={() => {}}
+            >
+              {testimonials.map(
+                (
+                  { stars, content, image, name, imageQuote, designation },
+                  index
+                ) => {
+                  return (
+                    <SwiperSlide key={`testimonial-slider-${index}`}>
+                      <TestimonialItem
+                        stars={stars}
+                        content={content}
+                        image={image}
+                        name={name}
+                        imageQuote={imageQuote}
+                        designation={designation}
+                      />
+                    </SwiperSlide>
+                  )
+                }
+              )}
+            </Swiper>
+          </div>
         </div>
       </div>
     </TestimonialStyleWrapper>
