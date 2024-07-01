@@ -4,7 +4,6 @@ import { MdOutlineKeyboardArrowDown } from "react-icons/md"
 import SubMenu from "./sub-menu"
 import NavItem from "../../../common/components/nav-item"
 import ButtonWrapper from "../../../common/components/button-wrapper"
-import { RxHamburgerMenu } from "react-icons/rx"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
@@ -39,13 +38,13 @@ function Header({ navItems }) {
                         }
                       >
                         {subMenu.length > 0 &&
-                          subMenuType == "multi-layout" && (
+                          subMenuType === "multi-layout" && (
                             <SubMenu
                               key={`headersubMenu${index}`}
                               subMenuList={subMenu}
                             />
                           )}
-                        {subMenu.length > 0 && subMenuType == "simple" && (
+                        {subMenu.length > 0 && subMenuType === "simple" && (
                           <ul className="simple-sub-menu">
                             {subMenu.map(({ title, link }) => {
                               return (
@@ -92,7 +91,7 @@ function Header({ navItems }) {
                                     to={subMenuItem.link}
                                     className="submenu-item"
                                   >
-                                    <img src={subMenuItem.image} />
+                                    <img src={subMenuItem.image} alt="submenu"/>
                                     <div className="submenu-content">
                                       <p>{subMenuItem.title}</p>
                                     </div>

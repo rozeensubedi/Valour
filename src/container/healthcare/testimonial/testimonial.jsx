@@ -1,5 +1,4 @@
 import React from "react"
-import TestimonialStyleWrapper from "./testimonial.style"
 import TestimonialItem from "./testimonial-item"
 
 import { Navigation, Pagination, A11y } from "swiper/modules"
@@ -9,6 +8,7 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 import { data } from "../../../common/data/healthcare"
+import TestimonialStyleWrapper from "./testimonial.style"
 
 function Testimonials() {
   const { testimonials } = data
@@ -50,6 +50,7 @@ function Testimonials() {
                   return (
                     <SwiperSlide key={`testimonial-slider-${index}`}>
                       <TestimonialItem
+                      key={`testimonial-map-${index}`}
                         stars={stars}
                         content={content}
                         image={image}

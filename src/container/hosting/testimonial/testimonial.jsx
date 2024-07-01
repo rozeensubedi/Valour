@@ -1,5 +1,4 @@
 import React, {useEffect, useState} from "react"
-import { TestimonialStyle } from "./testimonial.style"
 import { EffectFade, Navigation, Pagination } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
@@ -8,6 +7,7 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 import TestimonialItem from "./testimonial-item"
+import { TestimonialStyle } from "./testimonial.style"
 
 function Testimonial({ testimonialItems }) {
   const [images, changeImages] = useState([]);
@@ -50,9 +50,9 @@ function Testimonial({ testimonialItems }) {
                     newImages.push(image);
                    
                   return (
-                    <SwiperSlide>
+                    <SwiperSlide key={`testimonialItems${index}`}>
                       <TestimonialItem
-                      key={`testimonialItems${index}`}
+                  
                         itemClass="testimonial-section-content"
                         imageWrapperClass="testimonial-image"
                         image={image}
