@@ -51,7 +51,7 @@ function Team() {
               {ourDoctors.map(
                 ({ name, designation, socialLinks, image ,animationAttribute}, index) => {
                   return (
-                    <SwiperSlide>
+                    <SwiperSlide key={`ourdoctors-swiper-slide=${index}`}>
                       <div className="team-section-content" data-aos={animationAttribute}>
                         <div className="team-content-image">
                           <img src={image} alt="Team"></img>
