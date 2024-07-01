@@ -3,10 +3,15 @@ import HealthcareLayout from '../../healthcare-layout'
 import Categories from '../../categories/categories'
 import ContactUs from '../../contact/contact'
 import Cta from '../../cta/cta'
+import { data } from '../../../../common/data/healthcare'
 
 function ContactPage() {
   return (
-    <HealthcareLayout>
+    <HealthcareLayout
+    navItems={data.navItems}
+    bannerTitle={'Contact Us'}
+    bannerContent={'Reach out to us today'}
+    >
         <Categories/>
         <ContactUs/>
         <Cta/>

@@ -7,7 +7,6 @@ function BlogDetailContent({ title, children, blogs }) {
   console.log(blogs);
   return (
     <>
-      <HealthcareLayout>
         <div className="blog-page-content">
           <div className="wrapper">
             <div className="column-row">
@@ -57,7 +56,6 @@ function BlogDetailContent({ title, children, blogs }) {
             </div>
           </div>
         </div>
-      </HealthcareLayout>
     </>
   )
 }
