@@ -1,22 +1,25 @@
 import React from 'react'
 import BlogDetailContent from '../../../../common/components/blog-detail-content'
 import { data } from '../../../../common/data/healthcare'
+import HealthcareLayout from '../../healthcare-layout';
 
 
 function BlogDetail() {
 
   const {blogItemInfo, blogs} = data;
-  console.log("blogItemInfo")
-  console.log(blogItemInfo)
+
   return (
-    <div>
+    <HealthcareLayout
+    bannerTitle={'Blog Title'}
+    bannerContent={'Blog SemiTitle'}
+    >
         <BlogDetailContent
           title={blogItemInfo.title}
           blogs={blogs}
         >
           {blogItemInfo.content}
         </BlogDetailContent>
-    </div>
+    </HealthcareLayout>
   )
 }
 

@@ -1,8 +1,9 @@
 import React from "react"
 import PageBannerStyle from "./page-banner.style"
 import { MdKeyboardDoubleArrowRight } from "react-icons/md"
+import { Link } from "gatsby"
 
-function PageBanner() {
+function PageBanner({title, bannerContent}) {
   return (
     <PageBannerStyle>
       <div className="site-section site-page-banner">
@@ -10,17 +11,16 @@ function PageBanner() {
           <div className="column-row">
             <div className="column column-12">
               <div className="page-banner-content">
-                <h2 className="site-title site-title-big">About</h2>
+                <h2 className="site-title site-title-big">{title}</h2>
                 <p>
-                  Duis aute irure dolor in reprehenderit in voluptate velit
-                  essecillum dolore fugiat nulla pariatur
+                 {bannerContent}
                 </p>
                 <ul className="breadcumb-menu">
                   <li>
-                    <a href="">Home</a>
+                    <Link to="/">Home</Link>
                     <MdKeyboardDoubleArrowRight />
                   </li>
-                  <li>About</li>
+                  <li>{title}</li>
                 </ul>
               </div>
             </div>

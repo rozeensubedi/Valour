@@ -7,7 +7,7 @@ import '../../common/assets/css/index.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
-function HealthcareLayout({children}) {
+function HealthcareLayout({children, navItems, bannerSemiTitle, bannerTitle,bannerContent, bannerButtonText, bannerImage, bannerImageAlt}) {
 
   useEffect(() => {
     AOS.init({ duration: 2000 }); // Adjust the duration as needed
@@ -18,7 +18,10 @@ function HealthcareLayout({children}) {
       <HealthcareStyle />
       <Header />
       <PageBanner 
-      
+      navItems={navItems}
+      title={bannerTitle}
+      bannerContent={bannerContent}
+
       />
       {children}
       <Footer />
