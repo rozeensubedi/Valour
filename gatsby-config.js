@@ -35,13 +35,13 @@ module.exports = {
         display: "swap",
       },
     },
-    // {
-    //   resolve: `gatsby-plugin-page-creator`,
-    //   options: {
-    //     path: `${__dirname}/src/pages`,
-    //     ignoreIndex: true, // Ignore `index.js` files in the `src/pages/` directory
-    //   },
-    // },
+    {
+      resolve: `gatsby-plugin-page-creator`,
+      options: {
+        path: `${__dirname}/src/pages`,
+        ignoreIndex: true, // Ignore `index.js` files in the `src/pages/` directory
+      },
+    },
     {
       resolve: `gatsby-plugin-styled-components`,
       options: {
