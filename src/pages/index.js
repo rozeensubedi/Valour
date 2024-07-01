@@ -1,4 +1,4 @@
-import React, {useEffect} from "react"
+import React, { useEffect } from "react"
 import Hosting from "./hosting"
 import HealthCare from "./healthcare"
 import "../common/assets/css/index.css"
@@ -13,7 +13,7 @@ function Index() {
   }, [])
   return (
     <div>
-      <BlogDetail />
+      <HealthCare />
     </div>
   )
 }
