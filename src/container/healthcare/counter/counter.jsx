@@ -11,21 +11,19 @@ function Counter() {
       <div className="site-section site-counter-section">
         <div className="wrapper">
           <div className="counter-wrapper">
-            <div className="counter-lists">
+            <div className="column-row">
               {counterContent.map(({ number, suffix, text }, index) => {
                 return (
                   <>
-                   {index > 0 && <div className="divider"></div>}
-                    <CounterItem 
-                    key={`counterContentItem${index}`}
-                    number={number}
-                    suffix={suffix}
-                    text={text}
+                    <CounterItem
+                      key={`counterContentItem${index}`}
+                      number={number}
+                      suffix={suffix}
+                      text={text}
                     />
                   </>
                 )
               })}
-            
             </div>
           </div>
         </div>

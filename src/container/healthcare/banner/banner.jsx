@@ -1,6 +1,6 @@
 import React from "react"
 import BannerStyle from "./banner.style"
-import { Navigation, Pagination, EffectFade } from "swiper/modules"
+import { Pagination, EffectFade } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
 import { data } from "../../../common/data/healthcare"
@@ -10,7 +10,7 @@ import "swiper/css"
 import "swiper/css/effect-fade"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
-import BannerItem from "../header/banner-item"
+import BannerItem from "./banner-item"
 
 function Banner() {
   const { bannerContent } = data
@@ -21,10 +21,9 @@ function Banner() {
         <div className="wrapper">
           <Swiper
             // install Swiper modules
-            modules={[Navigation, Pagination, EffectFade]}
+            modules={[Pagination, EffectFade]}
             spaceBetween={0}
             slidesPerView={1}
-            navigation
             effect={"fade"}
             pagination={{ clickable: true }}
             scrollbar={{ draggable: true }}

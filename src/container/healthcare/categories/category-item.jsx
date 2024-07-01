@@ -1,8 +1,8 @@
 import React from "react"
 
-function CategoryItem({ icon, title, content }) {
+function CategoryItem({ icon, title, content, animationAttribute }) {
   return (
-    <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+    <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
       <div className="categories-section-content">
         <div className="categories-image">{icon}</div>
         <div className="categories-detail">

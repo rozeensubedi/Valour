@@ -22,11 +22,11 @@ function Service() {
           <div className="column-row">
             {services.map(
               (
-                { image, shapeImage, name, title, content, buttonText, link },
+                { image, shapeImage, name, title, content, buttonText, link, animationAttribute },
                 index
               ) => {
                 return (
-                  <div key={`services-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                  <div key={`services-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
                     <div className="service-section-content">
                       <div className="service-shape-box">
                         <img src={shapeImage} alt="Shape Image"></img>

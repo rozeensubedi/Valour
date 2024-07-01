@@ -114,13 +114,12 @@ const HeaderStyle = styled.div`
     transform: rotate(0);
     transition: all ease 0.4s;
   }
-    .active{
+  .active {
     opacity: 1 !important;
     z-index: 100 !important;
-    }
+  }
 
   .search-backdrop form {
-   
     width: 60%;
     outline: none;
     transform: translate(-50%, -50%) scale(1);
@@ -161,14 +160,31 @@ const HeaderStyle = styled.div`
     height: 70px;
     transition: all ease 0.4s;
   }
-    .navbar-search{
+  .navbar-search {
     background: none;
     border: none;
-    }
-    @media screen and (max-width: 1100px) {
-    .header-right-content > button, .header-center-content{
+  }
+  @media screen and (max-width: 1100px) {
+    .header-right-content > button,
+    .header-center-content {
       display: none;
     }
-}
+  }
+  @media screen and (max-width: 991px) {
+    .top-right-content {
+      display: none;
+    }
+    .top-header-content {
+      justify-content: center;
+    }
+    .header-section-wrapper{
+      grid-template-columns: auto auto;
+    }
+  }
+  @media screen and (max-width: 767px) {
+    .top-header-section {
+      display: none;
+    }
+  }
 `
 export default HeaderStyle

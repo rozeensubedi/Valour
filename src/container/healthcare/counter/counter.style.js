@@ -2,10 +2,11 @@ import styled from "styled-components"
 import CounterImg from "../../../common/assets/images/healthcare/counter/counter-img.png"
 
 const CounterItemStyleWrapper = styled.div`
+  padding-top: 5rem;
   .counter-wrapper {
     position: relative;
     background-color: var(--site-primary-color);
-    padding: 6rem;
+    padding: 8rem 2rem;
     border-radius: 3rem;
     color: var(--site-alt-text-color);
   }
@@ -21,17 +22,12 @@ const CounterItemStyleWrapper = styled.div`
     background-size: auto;
     background-position: top center;
   }
-  .counter-lists {
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    gap: 5rem;
-    z-index: 10;
+  .counter-wrapper .column-3 {
+    border-right: 0.2rem solid var(--site-bg-color);
+    text-align: center;
   }
-  .divider {
-    width: 0.1rem;
-    height: 8rem;
-    background-color: var(--site-bg-color);
+  .counter-wrapper .column-3:last-child {
+    border-right: none;
   }
   .box-number {
     font-size: 6.4rem;
@@ -48,6 +44,40 @@ const CounterItemStyleWrapper = styled.div`
   .box-text {
     margin-bottom: -0.5rem;
     line-height: 1.75;
+  }
+  @media only screen and (max-width: 991px) {
+    .counter-wrapper .column-3 {
+      padding: 2rem;
+    }
+    .counter-wrapper .column-3:nth-child(even) {
+      border-right: none;
+    }
+    .counter-wrapper .column-3:nth-child(1),
+    .counter-wrapper .column-3:nth-child(2) {
+      border-bottom: 0.2rem solid var(--site-bg-color);
+    }
+    .counter-wrapper{
+     padding: 4rem 0;
+    }
+    .site-counter-section .column-row{
+      margin: 0 5rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .counter-wrapper .column-3 {
+      padding: 2rem;
+      border-right: none;
+      border-bottom: 0.2rem solid var(--site-bg-color);
+    }
+    .counter-wrapper .column-3:last-child {
+      border-bottom: none;
+    }
+    .counter-wrapper{
+     padding: 2rem 0;
+    }
+    .site-counter-section .column-row{
+      margin: 0 3rem;
+    }
   }
 `
 export default CounterItemStyleWrapper

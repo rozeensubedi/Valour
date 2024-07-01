@@ -11,38 +11,14 @@ const BannerStyle = styled.div`
     padding: 15rem 0 11rem;
     background-color: #ecf7ff;
   }
-  .banner-left-content {
-    padding-right: 6rem;
-  }
-  .banner-right-content {
-    padding-left: 6rem;
-  }
-  .site-banner-section: before {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 34%;
-    height: 100%;
-    background-color: #031d36;
-    z-index: 0;
-  }
-  .site-banner-section: after {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 34%;
-    height: 100%;
-    background-image: url(${BannerShape});
-    background-position: top right;
-    background-repeat: no-repeat;
-    background-size: cover;
+  .site-banner-section button a {
+    color: var(--site-alt-text-color);
   }
   .site-banner-section .column-6:first-child {
     align-self: center;
   }
   .banner-right-content img {
+    width: 100%;
     height: 50rem;
     border-radius: 3rem;
     object-fit: cover;
@@ -68,6 +44,44 @@ const BannerStyle = styled.div`
   }
   .swiper-slide-visible .banner-left-content {
     opacity: 1;
+  }
+  @media only screen and (min-width: 992px) {
+    .banner-right-content {
+      padding-left: 6rem;
+    }
+    .banner-left-content {
+      padding-right: 6rem;
+    }
+    .site-banner-section: before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 34%;
+      height: 100%;
+      background-color: #031d36;
+      z-index: 0;
+    }
+    .site-banner-section: after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 34%;
+      height: 100%;
+      background-image: url(${BannerShape});
+      background-position: top right;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .banner-right-content img {
+      height: 40rem;
+    }
+    .site-banner-section {
+      padding: 8rem 0 5rem;
+    }
   }
 `
 export default BannerStyle
