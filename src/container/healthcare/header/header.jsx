@@ -13,6 +13,7 @@ import { IoIosClose } from "react-icons/io"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
 import { IoIosArrowDown } from "react-icons/io"
+import { Link } from "gatsby"
 
 function Header() {
   const { navbar } = data
@@ -83,14 +84,14 @@ function Header() {
           <div className="wrapper">
             <div className="header-section-wrapper">
               <div className="header-section header-left-content">
-                <h2 className="site-title site-title-big">HealthCare</h2>
+                <h2 className="site-title site-title-big"><Link to="/">HealthCare</Link></h2>
               </div>
               <div className="header-section header-center-content">
                 <ul>
                   {navbar.map((item, index) => {
                     return (
                       <li key={item + index + "header"}>
-                        <a href={item.link}>{item.title}</a>
+                        <Link to={item.link}>{item.title}</Link>
                       </li>
                     )
                   })}

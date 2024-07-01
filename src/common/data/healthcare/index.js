@@ -42,11 +42,11 @@ export const data = {
     { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
   ],
   navbar: [
-    { title: "Home", link: "#" },
-    { title: "About", link: "#" },
-    { title: "Service", link: "#" },
-    { title: "Blog", link: "#" },
-    { title: "Contact", link: "#" },
+    { title: "Home", link: "/" },
+    { title: "About", link: "/about" },
+    { title: "Service", link: "/service" },
+    { title: "Blog", link: "/blog-item" },
+    { title: "Contact", link: "/contact" },
   ],
   bannerContent: [
     {
@@ -343,4 +343,72 @@ export const data = {
     PartnerImgOne,
     PartnerImgTwo,
   ],
+  blogItemInfo: {
+    title: 'The Importance of Regular Health Caheck-Ups',
+    content: ( <>
+     <p>
+      Regular health check-ups are a crucial part of maintaining
+      overall well-being and early detection of potential health
+      issues.
+    </p>
+    <p>
+      Regular health check-ups are a crucial part of maintaining
+      overall well-being and early detection of potential health
+      issues. Understanding the significance of these check-ups
+      can help individuals take proactive steps towards better
+      health, whether it’s for preventive care, managing chronic
+      conditions, or identifying new health concerns. Essentially,
+      regular health check-ups involve a comprehensive evaluation
+      of your health status by a healthcare professional,
+      including various tests and screenings tailored to your age,
+      gender, and medical history.
+    </p>
+    <p>
+      Preventive Care: One of the primary benefits of regular
+      health check-ups is preventive care. By undergoing routine
+      screenings and tests, healthcare providers can detect early
+      signs of diseases such as hypertension, diabetes, and
+      certain cancers, often before symptoms appear.
+    </p>
+    <p>
+      Managing Chronic Conditions: For individuals with chronic
+      conditions such as heart disease, asthma, or arthritis,
+      regular health check-ups are essential for monitoring the
+      condition, adjusting treatments, and preventing
+      complications.
+    </p>
+    <p>
+      Personalized Health Advice: During a health check-up,
+      doctors provide personalized health advice based on the
+      patient’s lifestyle, family history, and current health
+      status. This may include recommendations on diet, exercise,
+      stress management, and vaccinations.
+    </p>
+    <p>
+      Building a Health History: Regular visits to a healthcare
+      provider help build a comprehensive health history, making
+      it easier to identify patterns and make informed decisions
+      about your health. This can be particularly valuable in
+      diagnosing and treating conditions that may develop over
+      time.
+    </p>
+    <p>
+      Early Detection Saves Lives: Early detection of serious
+      health conditions can significantly improve treatment
+      outcomes and survival rates. Regular screenings, such as
+      mammograms, colonoscopies, and blood tests, can catch
+      diseases in their earliest stages when they are most
+      treatable.
+    </p>
+    <p>
+      Peace of Mind: Knowing that you are taking proactive steps
+      to monitor and maintain your health can provide peace of
+      mind. Regular health check-ups can alleviate anxiety about
+      potential health issues and help you feel more in control of
+      your well-being.
+    </p>
+    </>),
+  
+  }
+
 }
