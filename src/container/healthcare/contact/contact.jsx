@@ -8,7 +8,7 @@ function ContactUs() {
       <div className="site-section site-contact-section">
         <div className="wrapper-fluid">
           <div className="column-row column-row-collapse">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12" data-aos="fade-down-right">
               <div className="contact-left-content">
                 <span className="sub-title">Book With Us Now</span>
                 <h2 className="site-title site-title-big">
@@ -106,7 +106,7 @@ function ContactUs() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="contact-right-content">
-                <img src={ContactImg} alt="Contact us Image"></img>
+                <img src={ContactImg} alt="Contact us Image" data-aos="fade-left"></img>
               </div>
             </div>
           </div>

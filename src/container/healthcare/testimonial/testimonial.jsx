@@ -31,9 +31,7 @@ function Testimonials() {
               breakpoints={{
                 768: {
                   slidesPerView: 2,
-                },
-                992: {
-                  slidesPerView: 2,
+                  
                 },
               }}
               navigation={false}
@@ -44,7 +42,7 @@ function Testimonials() {
             >
               {testimonials.map(
                 (
-                  { stars, content, image, name, imageQuote, designation },
+                  { stars, content, image, name, imageQuote, designation, animationAttribute ="" },
                   index
                 ) => {
                   return (
@@ -52,6 +50,7 @@ function Testimonials() {
                       <TestimonialItem
                       key={`testimonial-map-${index}`}
                         stars={stars}
+                        animationAttribute={animationAttribute}
                         content={content}
                         image={image}
                         name={name}

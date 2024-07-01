@@ -13,7 +13,7 @@ function Faq() {
       <div className="site-section site-faq-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12" data-aos="flip-up">
               <span className="sub-title">FAQS</span>
               <h2 className="site-title site-title-big mb-50">
                 Frequently Asked Have <br /> Any Question ?

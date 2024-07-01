@@ -1,6 +1,6 @@
 import React from "react"
 import BannerStyle from "./banner.style"
-import { Pagination, EffectFade } from "swiper/modules"
+import { Pagination, EffectFade, Autoplay } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
 import { data } from "../../../common/data/healthcare"
@@ -21,10 +21,15 @@ function Banner() {
         <div className="wrapper">
           <Swiper
             // install Swiper modules
-            modules={[Pagination, EffectFade]}
+            modules={[Pagination, EffectFade, Autoplay]}
             spaceBetween={0}
             slidesPerView={1}
             effect={"fade"}
+            loop={true}
+            autoplay={{
+              delay: 5000,
+              disableOnInteraction: false,
+            }}
             pagination={{ clickable: true }}
             scrollbar={{ draggable: true }}
             onSwiper={swiper => {}}
@@ -34,7 +39,13 @@ function Banner() {
               ({ title, content, buttonText, link, image }, index) => {
                 return (
                   <SwiperSlide key={`${index}-banner`}>
-                    <BannerItem title={title} content={content} buttonText={buttonText} link={link} image={image}/>
+                    <BannerItem
+                      title={title}
+                      content={content}
+                      buttonText={buttonText}
+                      link={link}
+                      image={image}
+                    />
                   </SwiperSlide>
                 )
               }
