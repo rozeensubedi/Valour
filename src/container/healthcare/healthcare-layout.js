@@ -1,16 +1,25 @@
-import React from 'react'
+import React, {useEffect} from 'react'
 import HealthcareStyle from './healthcare.style'
 import Header from './header/header'
 import Footer from './footer/footer'
 import PageBanner from './page-banner/page-banner'
 import '../../common/assets/css/index.css';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 
 function HealthcareLayout({children}) {
+
+  useEffect(() => {
+    AOS.init({ duration: 2000 }); // Adjust the duration as needed
+  }, []);
+
   return (
     <>
       <HealthcareStyle />
       <Header />
-      <PageBanner />
+      <PageBanner 
+      
+      />
       {children}
       <Footer />
     </>

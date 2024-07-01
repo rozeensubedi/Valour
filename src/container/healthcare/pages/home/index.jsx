@@ -1,4 +1,4 @@
-import React from 'react'
+import React, {useEffect} from 'react'
 import HealthcareStyle from '../../healthcare.style'
 import Header from '../../header/header'
 import Banner from '../../banner/banner'
@@ -16,7 +16,12 @@ import LatestBlog from '../../latest-post/latest-post'
 import Footer from '../../footer/footer'
 import '../../../../common/assets/css/index.css';
 
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 function Index() {
+  useEffect(() => {
+    AOS.init({ duration: 2000 }); // Adjust the duration as needed
+  }, []);
   return (
     <>
         <HealthcareStyle/>
