@@ -1,10 +1,7 @@
 import React from "react"
 import "../assets/css/blog-detail.css"
-import { blogImg } from "../assets/images/hosting/blog/blog-img.jpg"
-import HealthcareLayout from "../../container/healthcare/healthcare-layout"
 
 function BlogDetailContent({ title, children, blogs }) {
-  console.log(blogs);
   return (
     <>
         <div className="blog-page-content">
@@ -12,7 +9,7 @@ function BlogDetailContent({ title, children, blogs }) {
             <div className="column-row">
               <div className="column column-8 column-sm-12">
                 <div className="blog-content-image mb-20">
-                  <img src={blogImg} alt="Blog Content Image"></img>
+                  {/* <img src={blogImg} alt="Blog Content Image"></img> */}
                 </div>
                 <div className="blog-content-header">
                   <h3 className="site-title site-title-medium">{title}</h3>

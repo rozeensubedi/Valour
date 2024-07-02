@@ -17,6 +17,7 @@ function WordpressHosting() {
       bannerButtonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="WordPress Hosting Page Banner Image"
+      buttonText={'View More'}
    >
         <div className="wrapper">
             <Pricing pricing={data.pricing}/>

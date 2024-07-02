@@ -1,19 +1,10 @@
 import React from "react"
-import TeamStyle from "./team.style"
-import {
-  FaFacebookF,
-  FaXTwitter,
-  FaInstagram,
-  FaLinkedinIn,
-} from "react-icons/fa6"
-import TeamImgOne from "../../../common/assets/images/healthcare/team/team-img-one.jpg"
-import TeamImgTwo from "../../../common/assets/images/healthcare/team/team-img-two.jpg"
-import TeamImgThree from "../../../common/assets/images/healthcare/team/team-img-three.jpg"
-import TeamImgFour from "../../../common/assets/images/healthcare/team/team-img-four.jpg"
 import { Pagination, Autoplay } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
 import { data } from "../../../common/data/healthcare"
+
+import TeamStyle from "./team.style"
 
 function Team() {
   const { ourDoctors} = data
@@ -60,10 +51,10 @@ function Team() {
               {ourDoctors.map(
                 ({ name, designation, socialLinks, image ,animationAttribute}, index) => {
                   return (
-                    <SwiperSlide>
+                    <SwiperSlide key={`ourdoctors-swiper-slide=${index}`}>
                       <div className="team-section-content" data-aos={animationAttribute}>
                         <div className="team-content-image">
-                          <img src={image} alt="Team Image"></img>
+                          <img src={image} alt="Team"></img>
                         </div>
                         <div className="team-content-detail text-center">
                           <span className="team-sub-title">{designation}</span>
@@ -73,7 +64,7 @@ function Team() {
                           <ul className="team-social-link">
                             {socialLinks.map(({ link, icon }, index) => {
                               return (
-                                <li>
+                                <li key={`socialLink-team-${index}`}>
                                   <a href={link}>{icon}</a>
                                 </li>
                               )

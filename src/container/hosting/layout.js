@@ -6,7 +6,7 @@ import HostingStyle from "./hosting.style"
 import PageBanner from "./page-banner/page-banner"
 import '../../common/assets/css/index.css';
 
-function Layout({ children, navItems, bannerTitle, bannerContent,}) {
+function Layout({ children, navItems,buttonText, bannerTitle, bannerContent,}) {
   return (
     <>
       <HostingStyle />
@@ -14,6 +14,7 @@ function Layout({ children, navItems, bannerTitle, bannerContent,}) {
       navItems={navItems}
       title={bannerTitle}
       content={bannerContent}
+      buttonText={buttonText}
       />
       {children}
       <Footer
