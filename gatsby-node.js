@@ -5,7 +5,7 @@ const {agencyRoutes} = require("./src/routes/agency");
 
 exports.createPages = ({ actions }) => {
   const { createPage } = actions
-  let route = agencyRoutes;
+  let route = hostingRoutes;
 
   route.forEach(({ path, component }) => {
     createPage({
