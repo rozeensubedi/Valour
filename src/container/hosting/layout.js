@@ -6,13 +6,14 @@ import HostingStyle from "./hosting.style"
 import PageBanner from "./page-banner/page-banner"
 import '../../common/assets/css/index.css';
 
-function Layout({ children, navItems,buttonText, bannerTitle, bannerContent,}) {
+function Layout({ children,bannerSemiTitle, navItems,buttonText, bannerTitle, bannerContent,}) {
   return (
     <>
       <HostingStyle />
       <PageBanner 
       navItems={navItems}
       title={bannerTitle}
+      semiTitle={bannerSemiTitle}
       content={bannerContent}
       buttonText={buttonText}
       />
