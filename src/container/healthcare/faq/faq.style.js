@@ -47,8 +47,10 @@ const FaqStyleWrapper = styled.section`
     margin-top: -0.7rem;
     color: #788094;
   }
-  img {
+  .site-faq-section img {
     width: 100%;
+    height: 80rem;
+    object-fit: cover;
   }
   .site-faq-section .column-6:first-child {
     align-self: center;
