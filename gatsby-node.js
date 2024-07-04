@@ -1,7 +1,6 @@
-const {healthCareRoutes} = require("./src/routes/healthcare")
-const {hostingRoutes} = require("./src/routes/hosting")
-const {agencyRoutes} = require("./src/routes/agency");
-
+const { healthCareRoutes } = require("./src/routes/healthcare")
+const { hostingRoutes } = require("./src/routes/hosting")
+const { agencyRoutes } = require("./src/routes/agency")
 
 exports.createPages = ({ actions }) => {
   const { createPage } = actions
