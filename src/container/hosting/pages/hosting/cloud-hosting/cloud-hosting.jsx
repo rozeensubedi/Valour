@@ -13,7 +13,7 @@ function CloudHosting() {
     bannerSemiTitle="CLOUD HOSTING"
     bannerTitle="Flexible and Scalable Cloud Hosting Solutions"
     bannerContent="Discover powerful cloud hosting solutions designed to meet the needs of growing businesses. Scale resources as needed and enjoy high performance and reliability."
-    bannerButtonText="Get Started"
+    buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Cloud Hosting Page Banner Image"
     >

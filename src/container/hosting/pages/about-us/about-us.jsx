@@ -13,9 +13,10 @@ function AboutUs() {
     bannerSemiTitle={'About Us'}
     bannerTitle="About Us"
     bannerContent="Learn more about our company, our mission, and the dedicated team behind our services. We are committed to providing the best hosting solutions and support to help your business succeed."
-    bannerButtonText="Contact Us"
+    buttonText="Contact Us"
     bannerImage={PageImage}
     bannerImageAlt="About Us Page Banner Image"
+
     >
         <div className="wrapper">
             <About aboutFeatureItems={data.aboutFeatureItems}/>

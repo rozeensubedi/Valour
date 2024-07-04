@@ -1,13 +1,11 @@
 import React from "react"
 import FooterStyleWrapper from "./footer.style.js"
-import FirstBlogImage from "../../../common/assets/images/healthcare/blog/blog-img-one.jpg"
 import { IoLocationOutline } from "react-icons/io5"
 import { CiMail } from "react-icons/ci"
 import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
 import { SlCalender } from "react-icons/sl"
 import { data } from "../../../common/data/healthcare/index.js"
-import { BiLogoSass } from "react-icons/bi"
 
 function Footer() {
   const { navbar, blogs, socialLinks } = data

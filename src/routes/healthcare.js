@@ -1,3 +1,5 @@
+// This page has all the healthcare-routes, add , remove and edit as necessary
+
 const path = '../container/healthcare/pages';
 
 const healthCareRoutes = [
@@ -21,6 +23,7 @@ const healthCareRoutes = [
         path: "/service",
         component: require.resolve(`${path}/service-page/service-page.jsx`),
       },
+    
 ];
 
 module.exports= {healthCareRoutes}

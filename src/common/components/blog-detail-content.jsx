@@ -1,5 +1,7 @@
 import React from "react"
 import "../assets/css/blog-detail.css"
+import RecentPosts from "./blog-sidebar-recent-posts"
+import BlogSidebarRecentComments from "./blog-sidebar-recent-comments"
 
 function BlogDetailContent({ title, children, blogs }) {
   return (
@@ -27,27 +29,8 @@ function BlogDetailContent({ title, children, blogs }) {
                       <button>Search</button>
                     </form>
                   </div>
-                  <div className="blog-sidebar blog-recent-post">
-                    <h3 className="site-title site-title-medium mb-30">
-                      Recent Posts
-                    </h3>
-                    <ul>
-                      {blogs.map((blogItem, index) => {
-                       return <li key={`blogs-detail-blog-${index}`}>
-                          <h4>
-                            <a href={blogItem.link}>{blogItem.title}</a>
-                          </h4>
-                        </li>
-                      })}
-                     
-                    </ul>
-                  </div>
-                  <div className="blog-sidebar blog-page-comment">
-                    <h3 className="site-title site-title-medium mb-30">
-                      Recent Comments
-                    </h3>
-                    <p>No comments to show.</p>
-                  </div>
+                 <RecentPosts blogs={blogs}/>
+                  <BlogSidebarRecentComments/>
                 </div>
               </div>
             </div>

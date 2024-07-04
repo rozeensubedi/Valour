@@ -1,3 +1,5 @@
+// This path specifies all the routes for hosting. Add , remove or edit as necessary
+
 const path = '../container/hosting/pages';
 
  const hostingRoutes = [
@@ -77,6 +79,7 @@ const path = '../container/hosting/pages';
       `${path}/blog-page/blog-page.jsx`
     ),
   },
+ 
 ]
 
 module.exports={hostingRoutes}
