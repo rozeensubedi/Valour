@@ -1,4 +1,4 @@
-import React, { memo } from "react"
+import React from "react"
 import { IoShareSocialSharp } from "react-icons/io5"
 
 function ExpandableImage({ image, isExpanded, content, links, name }) {

@@ -13,7 +13,7 @@ function VpsHosting() {
       bannerSemiTitle="VPS HOSTING"
       bannerTitle="Flexible VPS Hosting Solutions"
       bannerContent="Take control of your hosting environment with our powerful VPS hosting plans. Enjoy dedicated resources, root access, and scalability for your growing business needs."
-      bannerButtonText="Get Started"
+      buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="VPS Hosting Page Banner Image"
     >

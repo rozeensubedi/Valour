@@ -14,7 +14,7 @@ function SupportPage() {
       bannerSemiTitle="Hosting Support"
       bannerTitle="Expert And Friendly Hosting Support"
       bannerContent="Our support team is famous for being fast, friendly and helpful. Our customers confirm. "
-      bannerButtonText="Support"
+      buttonText="Support"
       bannerImage={PageImage}
       bannerImageAlt="Page Banner Image"
     >

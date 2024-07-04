@@ -13,7 +13,7 @@ function SharedHosting() {
       bannerSemiTitle="SHARED HOSTING"
       bannerTitle="Affordable Shared Hosting Solutions"
       bannerContent="Get reliable and affordable shared hosting plans with top-notch performance and support. Perfect for small to medium-sized websites looking to establish an online presence."
-      bannerButtonText="Get Started"
+      buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Shared Hosting Page Banner Image"
     >

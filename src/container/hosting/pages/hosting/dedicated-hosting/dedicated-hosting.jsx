@@ -13,7 +13,7 @@ function DedicatedHosting() {
     bannerSemiTitle="DEDICATED HOSTING"
     bannerTitle="Powerful Dedicated Hosting Solutions"
     bannerContent="Experience unmatched performance and control with our dedicated hosting plans. Perfect for high-traffic websites and resource-intensive applications."
-    bannerButtonText="Get Started"
+    buttonText="Get Started"
     bannerImage={PageImage}
     bannerImageAlt="Dedicated Hosting Page Banner Image"
     >

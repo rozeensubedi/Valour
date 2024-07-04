@@ -14,10 +14,9 @@ function WordpressHosting() {
       bannerSemiTitle="WORDPRESS HOSTING"
       bannerTitle="Optimized WordPress Hosting Solutions"
       bannerContent="Power your website with our optimized WordPress hosting plans. Enjoy enhanced performance, security, and easy management for your WordPress site."
-      bannerButtonText="Get Started"
+      buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="WordPress Hosting Page Banner Image"
-      buttonText={'View More'}
    >
         <div className="wrapper">
             <Pricing pricing={data.pricing}/>

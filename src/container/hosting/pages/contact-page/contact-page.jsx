@@ -13,7 +13,7 @@ function ContactPage() {
       bannerContent="ou can also do this by logging into a server directly, but
                     the process requires some technical knowledge since a single
                     mistake can break your entire site "
-      bannerButtonText="Ask a Question"
+      buttonText="Ask a Question"
       bannerImage={PageImage}
       bannerImageAlt="Page Banner Image"
     >

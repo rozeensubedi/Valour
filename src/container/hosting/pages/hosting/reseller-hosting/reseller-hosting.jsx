@@ -13,7 +13,7 @@ function ResellerHosting() {
       bannerSemiTitle="RESELLER HOSTING"
       bannerTitle="Flexible Reseller Hosting Plans"
       bannerContent="Start your own web hosting business with our flexible reseller hosting plans. Offer hosting to your clients with ease and manage accounts through an intuitive control panel."
-      bannerButtonText="Get Started"
+      buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Reseller Hosting Page Banner Image"
     >
