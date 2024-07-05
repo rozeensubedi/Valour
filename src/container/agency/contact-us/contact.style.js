@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 export const ContactUsStylingWrapper = styled.div`
-  .site-section.site-contact-section{
-    padding-top:5rem;
-  }
   .header-text {
     position: relative;
     display: inline-block;
@@ -33,6 +30,7 @@ export const ContactUsStylingWrapper = styled.div`
     margin-bottom: 4.5rem;
     border-color: rgba(113, 113, 113, 0.7);
     font-size: var(--site-font-size-normal);
+    outline: none;
   }
   .site-contact-section .column.column-7 {
     padding-right: 5rem;

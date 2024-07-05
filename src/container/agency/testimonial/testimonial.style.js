@@ -3,7 +3,8 @@ import bgImage from "../../../common/assets/images/agency/testimonial/testimonia
 
 export const TestimonialWrapper = styled.div`
   .site-testimonial-section {
-     margin-bottom: 15rem;
+     padding-top: 0;
+     padding-bottom: 9rem;
   }
   .block-section-image {
     position: relative;

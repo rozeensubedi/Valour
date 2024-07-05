@@ -2,7 +2,6 @@ import styled from "styled-components"
 
 export const TeamStyle = styled.div`
   .site-section.site-team-section {
-    padding: 10rem 0;
     background-color: #f6f6f6;
   }
   .site-team-section .column-row:last-child {
