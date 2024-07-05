@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const SearchDomainStylingWrapper = styled.section`
-  .site-section.site-search-section {
-    padding-top: 5rem;
-  }
   .search-section-content {
     padding: 8rem 20rem;
     text-align: center;

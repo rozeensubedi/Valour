@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const RegisterNewDomainWrapper = styled.div`
-  .site-section.site-domain-section {
-    padding-top: 5rem;
-  }
   .domain-section-content h3 {
     border-bottom: 0.1rem solid rgb(237 237 237);
     color: #808080;

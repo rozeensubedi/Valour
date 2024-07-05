@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const AboutStyle = styled.section`
-  .site-section.site-about-section {
-    padding: 7rem 0 6rem;
-  }
   .about-image,
   .about-left-content {
     position: relative;

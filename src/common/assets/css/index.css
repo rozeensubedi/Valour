@@ -1080,8 +1080,8 @@ input[type="submit"]:hover {
 
 /* -------------------------- Additional Css-------------------------- */
 .site-section {
-  margin-bottom: 5rem;
-  padding-bottom: 5rem;
+  padding-top: 10rem;
+  padding-bottom: 10rem;
 }
 .sub-title {
   position: relative;

@@ -1,11 +1,13 @@
 import styled from "styled-components"
 
 export const ContactUsStyleWrapper = styled.div`
+  .site-section.site-contact-section {
+    padding: 7rem 0;
+  }
   .site-section site-contact-section {
     position: relative;
     overflow: hidden;
   }
-  padding-top: 5rem;
   .form-group {
     padding-bottom: 2rem;
     text-align: left;

@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const TeamSectionWrapper = styled.section`
-  .site-section.site-team-section {
-    padding-top: 10rem;
-  }
   .team-section-content {
     position: relative;
   }

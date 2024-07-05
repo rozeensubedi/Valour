@@ -4,8 +4,6 @@ import TestimonialShape from "../../../common/assets/images/hosting/testimonials
 export const TestimonialStyle = styled.section`
   .site-section.site-testimonial-section {
     background-color: rgb(59 43 82 / 3%);
-    padding-top: 10rem;
-    padding-bottom: 10rem;
   }
   .testimonial-section-content {
     display: grid;

@@ -1,7 +1,9 @@
 import styled from "styled-components"
 
 export const BlogStyleWrapper = styled.section`
-  padding-top: 5rem;
+  .site-section.site-blog-section {
+    padding: 7rem 0;
+  }
   .blog-item-wrapper {
     background-color: var(--site-bg-color);
     margin-top: 3rem;
