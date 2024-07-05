@@ -4,6 +4,8 @@ import shapeDot from "../../../common/assets/images/hosting/page-banner/shape-do
 const PageBannerStyle = styled.section`
   .page-banner-content {
     position: relative;
+    padding-top: 0;
+    padding-bottom: 5rem;
   }
   .site-page-banner {
     position: relative;

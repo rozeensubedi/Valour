@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const SearchDomainStylingWrapper = styled.section`
-  .site-section.site-search-section {
-    padding-top: 5rem;
-  }
   .search-section-content {
     padding: 8rem 20rem;
     text-align: center;
@@ -14,6 +11,16 @@ const SearchDomainStylingWrapper = styled.section`
       rgba(68, 68, 247, 1) 0%,
       rgba(5, 109, 187, 1) 46%,
       rgba(0, 212, 255, 1) 89%
+    );
+    clip-path: polygon(
+      0px 0,
+      calc(100% - 60px) 0,
+      100% 60px,
+      100% calc(100% - 0px),
+      calc(100% - 0px) 100%,
+      60px 100%,
+      0 calc(100% - 60px),
+      0 0px
     );
   }
   .search-bar form {

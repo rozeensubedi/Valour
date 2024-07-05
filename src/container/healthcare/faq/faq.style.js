@@ -4,7 +4,7 @@ const FaqStyleWrapper = styled.section`
   .site-section.site-faq-section {
     background: var(--site-primary-color);
     color: var(--site-alt-text-color);
-    padding-bottom: 0;
+    padding: 0;
   }
   .accordian-item {
     border-radius: 2rem;

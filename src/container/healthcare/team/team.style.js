@@ -1,6 +1,10 @@
 import styled from "styled-components"
 
 const TeamStyle = styled.div`
+  .site-section.site-team-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
   .team-section-content img {
     width: 100%;
     height: 30rem;

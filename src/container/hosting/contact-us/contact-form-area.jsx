@@ -1,5 +1,5 @@
 import React from "react"
-import ContactImg from "../../../common/assets/images/hosting/contact-us/contact-us.jpg"
+import ContactImg from "../../../common/assets/images/hosting/contact-us/contact-us.webp"
 import { HiArrowLongRight } from "react-icons/hi2"
 import ReactCurvedText from "react-curved-text"
 

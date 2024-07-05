@@ -1,10 +1,6 @@
 import styled from "styled-components"
 
 const TestimonialStyleWrapper = styled.section`
-  .site-section.site-testimonial-section {
-    padding-top: 10rem;
-  }
-
   .testimonial-content-detail {
     position: relative;
     display: flex;

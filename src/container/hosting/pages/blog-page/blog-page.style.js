@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import blogImg from "../../../../common/assets/images/hosting/blog/blog-img.jpg"
+import blogImg from "../../../../common/assets/images/hosting/blog/blog-img.webp"
 
 const BlogPageStyle = styled.div`
   .blog-page-banner {

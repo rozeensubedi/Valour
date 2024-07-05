@@ -1,7 +1,7 @@
 import React, { useState } from "react"
 import AccordianItem from "../../../common/components/faq-item"
 import FaqStyleWrapper from "./faq.style"
-import FaqImage from "../../../common/assets/images/hosting/faq/faq-img.jpg"
+import FaqImage from "../../../common/assets/images/hosting/faq/faq-img.webp"
 
 function Faq({ faq }) {
   const [panel, changePanel] = useState("panel0")

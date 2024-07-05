@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import faqImgShape from "../../../common/assets/images/hosting/faq/faq-shape.png"
+import faqImgShape from "../../../common/assets/images/hosting/faq/faq-shape.webp"
 
 const FaqStyleWrapper = styled.section`
   .site-section.site-faq-section {
@@ -83,9 +83,9 @@ const FaqStyleWrapper = styled.section`
     .site-section.site-faq-section {
       background-image: none;
     }
-    .faq-content-image{
-       margin-right: 0;
-       margin-bottom: 5rem;
+    .faq-content-image {
+      margin-right: 0;
+      margin-bottom: 5rem;
     }
   }
 `

@@ -2,9 +2,6 @@ import styled from "styled-components"
 
 const PricingStyleWrapper = styled.section`
   text-align: center;
-  padding-top: 5rem;
-  padding-bottom: 5rem;
-
   .pricing-payment-type button {
     background-color: var(--site-bg-color);
     color: #333;
@@ -54,7 +51,8 @@ const PricingStyleWrapper = styled.section`
   }
   .pricing-package-price {
     padding-bottom: 2rem;
-    margin: 1rem 0;
+    margin: 2rem 0;
+    min-height: 19rem;
   }
   .pricing-heading-title {
     color: #333;

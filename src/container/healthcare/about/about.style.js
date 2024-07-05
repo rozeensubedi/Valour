@@ -2,8 +2,6 @@ import styled from "styled-components"
 
 const AboutStyle = styled.div`
   .site-section.site-about-section {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
     background-color: #f6f9ff;
   }
   .about-left-content {

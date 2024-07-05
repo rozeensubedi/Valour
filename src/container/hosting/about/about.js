@@ -1,13 +1,10 @@
 import React from "react"
-import aboutImgOne from "../../../common/assets/images/hosting/about/about-image-one.jpg"
-import aboutImgTwo from "../../../common/assets/images/hosting/about/about-image-two.jpg"
-import aboutImgThree from "../../../common/assets/images/hosting/about/guarantee-icon.png"
-import aboutImgFour from "../../../common/assets/images/hosting/about/service-icon.png"
-import aboutImgFive from "../../../common/assets/images/hosting/about/support-icon.png"
+import aboutImgOne from "../../../common/assets/images/hosting/about/about-image-one.webp"
+import aboutImgTwo from "../../../common/assets/images/hosting/about/about-image-two.webp"
 import AboutStyle from "./about.style"
 import AboutFeatureItem from "./about-feature-item"
 
-function About({aboutFeatureItems}) {
+function About({ aboutFeatureItems }) {
   return (
     <AboutStyle>
       <div className="site-section site-about-section">
@@ -35,19 +32,23 @@ function About({aboutFeatureItems}) {
                   because you've seen it. Here are real numbers
                 </p>
                 <div className="about-feature-list">
-                  {aboutFeatureItems.map(({image, imageAlt, infoContent, infoTitle}, index)=>{
-                   return  <AboutFeatureItem
-                   key={`aboutFeatureItems${index}`}
-                   itemClass="about-feature-details"
-                   iconWrapperClass="featured-icons"
-                   iconImage={image}
-                   imageAlt={imageAlt}
-                   infoWrapperClass="featured-info"
-                   infoTitleClass="site-title site-title-small"
-                   infoTitle={infoTitle}
-                   infoContent={infoContent}
-                 />
-                  })}
+                  {aboutFeatureItems.map(
+                    ({ image, imageAlt, infoContent, infoTitle }, index) => {
+                      return (
+                        <AboutFeatureItem
+                          key={`aboutFeatureItems${index}`}
+                          itemClass="about-feature-details"
+                          iconWrapperClass="featured-icons"
+                          iconImage={image}
+                          imageAlt={imageAlt}
+                          infoWrapperClass="featured-info"
+                          infoTitleClass="site-title site-title-small"
+                          infoTitle={infoTitle}
+                          infoContent={infoContent}
+                        />
+                      )
+                    }
+                  )}
                 </div>
               </div>
             </div>

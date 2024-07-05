@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const TeamSectionWrapper = styled.section`
-  .site-section.site-team-section {
-    padding-top: 10rem;
-  }
   .team-section-content {
     position: relative;
   }
@@ -20,7 +17,7 @@ const TeamSectionWrapper = styled.section`
   .team-section-content:hover:after {
     top: -0.3rem;
     left: 0.3rem;
-    box-shadow: 0.7rem -0.7rem 0.7rem 0 #0400ff73;
+    box-shadow: 0.7rem -0.7rem 0 0 var(--site-primary-color);
   }
   .team-section-image img {
     width: 100%;

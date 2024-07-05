@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 const FooterStyleWrapper = styled.footer`
-  padding-top: 5rem;
   .site-footer-section p {
     font-size: var(--site-font-size-normal);
     margin-bottom: 2rem;

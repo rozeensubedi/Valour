@@ -1,5 +1,5 @@
-import React, {useEffect, useState} from "react"
-import { EffectFade, Navigation, Pagination } from "swiper/modules"
+import React, { useEffect, useState } from "react"
+import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
 // Import Swiper styles
@@ -10,14 +10,14 @@ import TestimonialItem from "./testimonial-item"
 import { TestimonialStyle } from "./testimonial.style"
 
 function Testimonial({ testimonialItems }) {
-  const [images, changeImages] = useState([]);
- let  newImages = [];
-  useEffect(()=>{
-    testimonialItems.forEach(({image}) => {
-      newImages.push(image);
-    });
+  const [images, changeImages] = useState([])
+  let newImages = []
+  useEffect(() => {
+    testimonialItems.forEach(({ image }) => {
+      newImages.push(image)
+    })
     changeImages(newImages)
-  },[])
+  }, [])
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
@@ -31,10 +31,15 @@ function Testimonial({ testimonialItems }) {
                 </h2>
               </header>
               <Swiper
-                modules={[EffectFade, Navigation, Pagination]}
+                modules={[EffectFade, Navigation, Pagination, Autoplay]}
                 spaceBetween={50}
                 effect={"fade"}
                 slidesPerView={1}
+                loop={true}
+                autoplay={{
+                  delay: 5000,
+                  disableOnInteraction: false,
+                }}
                 navigation
                 pagination={{
                   el: ".custom-pagination",
@@ -46,28 +51,29 @@ function Testimonial({ testimonialItems }) {
                 onSwiper={swiper => {}}
                 onSlideChange={() => {}}
               >
-                {testimonialItems.map(({image, infoContent, title, semiTitle}, index) => {
-                    newImages.push(image);
-                   
-                  return (
-                    <SwiperSlide key={`testimonialItems${index}`}>
-                      <TestimonialItem
-                  
-                        itemClass="testimonial-section-content"
-                        imageWrapperClass="testimonial-image"
-                        image={image}
-                        altImage="Client Image"
-                        infoClass="testimonial-info"
-                        infoContent={infoContent}
-                        titleClass="site-title site-title-medium"
-                        title={title}
-                        semiTitleClass="testimonial-sub-title"
-                        semiTitle={semiTitle}
-                      />
-                    </SwiperSlide>
-                  )
-                })}
-           
+                {testimonialItems.map(
+                  ({ image, infoContent, title, semiTitle }, index) => {
+                    newImages.push(image)
+
+                    return (
+                      <SwiperSlide key={`testimonialItems${index}`}>
+                        <TestimonialItem
+                          itemClass="testimonial-section-content"
+                          imageWrapperClass="testimonial-image"
+                          image={image}
+                          altImage="Client Image"
+                          infoClass="testimonial-info"
+                          infoContent={infoContent}
+                          titleClass="site-title site-title-medium"
+                          title={title}
+                          semiTitleClass="testimonial-sub-title"
+                          semiTitle={semiTitle}
+                        />
+                      </SwiperSlide>
+                    )
+                  }
+                )}
+
                 <div className="custom-pagination"></div>
               </Swiper>
             </div>

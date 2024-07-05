@@ -4,7 +4,7 @@ const ContactUsStyle = styled.div`
   .site-section.site-contact-section {
     color: var(--site-alt-text-color);
     background-color: var(--site-primary-color);
-    padding-bottom: 0;
+    padding: 0;
   }
   .contact-right-content,
   .contact-right-content img {
