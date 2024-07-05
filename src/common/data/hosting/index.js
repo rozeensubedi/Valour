@@ -1,7 +1,7 @@
-import EmployeeOne from "../../../common/assets/images/hosting/team/team-1.jpg"
-import EmployeeTwo from "../../../common/assets/images/hosting/team/team-2.jpg"
-import EmployeeThree from "../../../common/assets/images/hosting/team/team-3.jpg"
-import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.jpg"
+import EmployeeOne from "../../../common/assets/images/hosting/team/team-1.webp"
+import EmployeeTwo from "../../../common/assets/images/hosting/team/team-2.webp"
+import EmployeeThree from "../../../common/assets/images/hosting/team/team-3.webp"
+import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.webp"
 
 import React from "react"
 import {
@@ -25,9 +25,9 @@ import WordpressHosting from "../../../common/assets/images/hosting/header/sub-m
 import aboutImgThree from "../../../common/assets/images/hosting/about/guarantee-icon.png"
 import aboutImgFour from "../../../common/assets/images/hosting/about/service-icon.png"
 import aboutImgFive from "../../../common/assets/images/hosting/about/support-icon.png"
-import BlogImg from "../../../common/assets/images/hosting/blog/blog-img-three.jpg"
-import BlogImgTwo from "../../../common/assets/images/hosting/blog/blog-img-four.jpg"
-import BlogImgThree from "../../../common/assets/images/hosting/blog/blog-img-five.jpg"
+import BlogImg from "../../../common/assets/images/hosting/blog/blog-img-three.webp"
+import BlogImgTwo from "../../../common/assets/images/hosting/blog/blog-img-four.webp"
+import BlogImgThree from "../../../common/assets/images/hosting/blog/blog-img-five.webp"
 import ctaImg from "../../../common/assets/images/hosting/cta/cta-image.png"
 import ctaImgTwo from "../../../common/assets/images/hosting/cta/cta-image-two.png"
 import JCB from "../../../common/assets/images/hosting/footer/payment/jcb.png"
@@ -35,15 +35,15 @@ import MasterCard from "../../../common/assets/images/hosting/footer/payment/mas
 import Paypal from "../../../common/assets/images/hosting/footer/payment/paypal.png"
 import Visa from "../../../common/assets/images/hosting/footer/payment/visa.png"
 
-import ClientImageOne from "../../../common/assets/images/hosting/testimonials/client-one.png"
-import ClientImageTwo from "../../../common/assets/images/hosting/testimonials/client-two.png"
-import ClientImageThree from "../../../common/assets/images/hosting/testimonials/client-three.png"
+import ClientImageOne from "../../../common/assets/images/hosting/testimonials/client-one.webp"
+import ClientImageTwo from "../../../common/assets/images/hosting/testimonials/client-two.webp"
+import ClientImageThree from "../../../common/assets/images/hosting/testimonials/client-three.webp"
 
 import serviceImgOne from "../../../common/assets/images/hosting/service/service-icon-one.png"
 import serviceImgTwo from "../../../common/assets/images/hosting/service/service-icon-two.png"
 import serviceImgThree from "../../../common/assets/images/hosting/service/service-icon-three.png"
 import serviceImgFour from "../../../common/assets/images/hosting/service/service-icon-four.png"
-import serviceImgFive from "../../../common/assets/images/hosting/service/service-img.png"
+import serviceImgFive from "../../../common/assets/images/hosting/service/service-img.webp"
 export const data = {
   team: [
     {
@@ -158,6 +158,12 @@ export const data = {
       image: serviceImgFour,
       content:
         "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
+    },
+    {
+      title: "Website Builder",
+      image: serviceImgOne,
+      content:
+        "Create professional websites easily with intuitive drag-and-drop builder.",
     },
     {
       title: "Virtual Private Service",

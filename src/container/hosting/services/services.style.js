@@ -28,6 +28,10 @@ const HostingServicesStyle = styled.div`
     height: 8rem;
     object-fit: contain;
   }
+  .column-4:last-child .service-content-image img {
+    object-fit: cover;
+    border-radius: 50%;
+  }
   .service-content-info p {
     margin: 1.5rem 0;
   }

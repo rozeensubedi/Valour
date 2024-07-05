@@ -3,7 +3,7 @@ import BlogPageStyle from "./blog-page.style"
 import Header from "../../header/header"
 import HostingStyle from "../../hosting.style"
 import { data } from "../../../../common/data/hosting/index"
-import blogImg from "../../../../common/assets/images/hosting/blog/blog-img-two.jpg"
+import blogImg from "../../../../common/assets/images/hosting/blog/blog-img-two.webp"
 import Footer from "../../footer/footer"
 import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 

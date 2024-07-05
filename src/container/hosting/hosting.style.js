@@ -38,6 +38,9 @@ button{
   margin: 0;
   padding: 0;
 }
+.page-layout .site-cta-section{
+   margin-bottom: 17rem !important;
+}
 `
 
 export default HostingStyle

@@ -1,6 +1,6 @@
 //create and import routes here from ./src/routes/
 
-// const {healthCareRoutes} = require("./src/routes/healthcare")
+const {healthCareRoutes} = require("./src/routes/healthcare")
 const {hostingRoutes} = require("./src/routes/hosting") 
 const {agencyRoutes} = require("./src/routes/agency");
 
@@ -9,7 +9,7 @@ const path = require('path');
 exports.createPages = ({ actions }) => {
 
   const { createPage } = actions
-  let route = healthCareRoutes
+  let route = hostingRoutes
 
   route.forEach(({ path, component }) => {
     createPage({

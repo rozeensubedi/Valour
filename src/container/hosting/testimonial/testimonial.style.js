@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import TestimonialShape from "../../../common/assets/images/hosting/testimonials/testimonial-shape.jpg"
+import TestimonialShape from "../../../common/assets/images/hosting/testimonials/testimonial-shape.webp"
 
 export const TestimonialStyle = styled.section`
   .site-section.site-testimonial-section {

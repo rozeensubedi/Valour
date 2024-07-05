@@ -20,7 +20,7 @@ const TeamSectionWrapper = styled.section`
   .team-section-content:hover:after {
     top: -0.3rem;
     left: 0.3rem;
-    box-shadow: 0.7rem -0.7rem 0.7rem 0 #0400ff73;
+    box-shadow: 0.7rem -0.7rem 0 0 var(--site-primary-color);
   }
   .team-section-image img {
     width: 100%;

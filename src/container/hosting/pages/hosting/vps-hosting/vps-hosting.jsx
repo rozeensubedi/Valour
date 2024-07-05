@@ -5,6 +5,7 @@ import Pricing from '../../../pricing/pricing';
 import { data } from '../../../../../common/data/hosting';
 import Cta from '../../../cta/cta';
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
+import SearchDomain from "../../../search-domain/search-domain"
 
 function VpsHosting() {
   return (
@@ -17,11 +18,10 @@ function VpsHosting() {
       bannerImage={PageImage}
       bannerImageAlt="VPS Hosting Page Banner Image"
     >
-        <div className="wrapper">
             <Pricing pricing={data.pricing}/>
             <Cta ctaItems={data.ctaItems}/>
+            <SearchDomain domainList={data.domainList}/>
             <Faq faq={data.faq}/>
-        </div>
     </Layout>
   )
 }

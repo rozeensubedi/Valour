@@ -10,17 +10,19 @@ function Layout({ children, navItems,buttonText, bannerTitle, bannerContent,}) {
   return (
     <>
       <HostingStyle />
-      <PageBanner 
-      navItems={navItems}
-      title={bannerTitle}
-      content={bannerContent}
-      buttonText={buttonText}
-      />
-      {children}
-      <Footer
-        navItems={data.navItems}
-        footerAcceptedPayments={data.footerAcceptedPayments}
-      />
+      <div className="page-layout">
+        <PageBanner
+          navItems={navItems}
+          title={bannerTitle}
+          content={bannerContent}
+          buttonText={buttonText}
+        />
+        {children}
+        <Footer
+          navItems={data.navItems}
+          footerAcceptedPayments={data.footerAcceptedPayments}
+        />
+      </div>
     </>
   )
 }

@@ -15,6 +15,16 @@ const SearchDomainStylingWrapper = styled.section`
       rgba(5, 109, 187, 1) 46%,
       rgba(0, 212, 255, 1) 89%
     );
+    clip-path: polygon(
+      0px 0,
+      calc(100% - 60px) 0,
+      100% 60px,
+      100% calc(100% - 0px),
+      calc(100% - 0px) 100%,
+      60px 100%,
+      0 calc(100% - 60px),
+      0 0px
+    );
   }
   .search-bar form {
     display: flex;

@@ -5,11 +5,12 @@ import Pricing from '../../../pricing/pricing';
 import { data } from '../../../../../common/data/hosting';
 import Cta from '../../../cta/cta';
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
+import SearchDomain from "../../../search-domain/search-domain"
 
 function ResellerHosting() {
   return (
     <Layout
-    navItems={data.navItems}
+      navItems={data.navItems}
       bannerSemiTitle="RESELLER HOSTING"
       bannerTitle="Flexible Reseller Hosting Plans"
       bannerContent="Start your own web hosting business with our flexible reseller hosting plans. Offer hosting to your clients with ease and manage accounts through an intuitive control panel."
@@ -17,11 +18,10 @@ function ResellerHosting() {
       bannerImage={PageImage}
       bannerImageAlt="Reseller Hosting Page Banner Image"
     >
-        <div className="wrapper">
-            <Pricing pricing={data.pricing}/>
-            <Cta ctaItems={data.ctaItems}/>
-            <Faq faq={data.faq}/>
-        </div>
+      <Pricing pricing={data.pricing} />
+      <Cta ctaItems={data.ctaItems} />
+      <SearchDomain domainList={data.domainList} />
+      <Faq faq={data.faq} />
     </Layout>
   )
 }
