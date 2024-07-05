@@ -22,6 +22,7 @@ function Layout({ children,bannerSemiTitle, navItems,buttonText, bannerTitle, ba
         navItems={data.navItems}
         footerAcceptedPayments={data.footerAcceptedPayments}
       />
+      
     </>
   )
 }
