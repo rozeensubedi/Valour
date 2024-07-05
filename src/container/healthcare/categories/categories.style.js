@@ -2,9 +2,6 @@ import styled from "styled-components"
 import CategoriesImgThree from "../../../common/assets/images/healthcare/categories/categories-img-three.jpg"
 
 const CategoriesStyle = styled.div`
-  .site-section.site-categories-section {
-    padding-top: 5rem;
-  }
   .categories-detail-info ul {
     list-style: none;
     margin: 0;

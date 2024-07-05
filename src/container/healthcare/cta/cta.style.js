@@ -3,6 +3,10 @@ import CtaShape from "../../../common/assets/images/healthcare/cta/subscribe-sha
 
 
 const CtaStyle = styled.div`
+  .site-section.site-cta-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
   .cta-section-content {
     position: relative;
     padding: 10rem 8rem;

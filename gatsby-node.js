@@ -9,7 +9,7 @@ const path = require('path');
 exports.createPages = ({ actions }) => {
 
   const { createPage } = actions
-  let route = hostingRoutes
+  let route = agencyRoutes
 
   route.forEach(({ path, component }) => {
     createPage({

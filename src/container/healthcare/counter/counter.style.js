@@ -2,7 +2,9 @@ import styled from "styled-components"
 import CounterImg from "../../../common/assets/images/healthcare/counter/counter-img.png"
 
 const CounterItemStyleWrapper = styled.div`
-  padding-top: 5rem;
+  .site-section.site-counter-section {
+    padding-bottom: 5rem;
+  }
   .counter-wrapper {
     position: relative;
     background-color: var(--site-primary-color);
@@ -56,10 +58,10 @@ const CounterItemStyleWrapper = styled.div`
     .counter-wrapper .column-3:nth-child(2) {
       border-bottom: 0.2rem solid var(--site-bg-color);
     }
-    .counter-wrapper{
-     padding: 4rem 0;
+    .counter-wrapper {
+      padding: 4rem 0;
     }
-    .site-counter-section .column-row{
+    .site-counter-section .column-row {
       margin: 0 5rem;
     }
   }
@@ -72,10 +74,10 @@ const CounterItemStyleWrapper = styled.div`
     .counter-wrapper .column-3:last-child {
       border-bottom: none;
     }
-    .counter-wrapper{
-     padding: 2rem 0;
+    .counter-wrapper {
+      padding: 2rem 0;
     }
-    .site-counter-section .column-row{
+    .site-counter-section .column-row {
       margin: 0 3rem;
     }
   }

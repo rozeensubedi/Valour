@@ -2,6 +2,10 @@ import styled from "styled-components"
 
 
 const PartnerStyle = styled.div`
+  .site-section.site-partner-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
   .partner-content-image {
     display: flex;
     justify-content: center;

@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const ServiceStyle = styled.div`
-  .site-section.site-service-section{
-     padding-top: 5rem;
-  }
   .service-section-content {
     position: relative;
     padding: 3rem;
