@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.png"
+import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.webp"
 
 export const FaqStyle = styled.div`
   .accordian-list {

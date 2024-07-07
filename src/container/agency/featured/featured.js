@@ -1,6 +1,6 @@
 import React from "react"
 import { FeaturedStyle } from "./featured.style"
-import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.jpg"
+import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.webp"
 import FeaturedItem from "./featured-item"
 
 function Featured({ featureList }) {
@@ -18,11 +18,7 @@ function Featured({ featureList }) {
                 <div className="column-row">
                   {featureList.map(({ img, title, content }, index) => {
                     return (
-                     <FeaturedItem
-                     title={title}
-                     img={img}
-                     content={content}
-                     />
+                      <FeaturedItem title={title} img={img} content={content} />
                     )
                   })}
                 </div>
