@@ -74,8 +74,6 @@ export const FeaturedStyle = styled.div`
   }
   .site-section.site-featured-section {
     background-color: #e3ebff;
-    padding-top: 10rem;
-    padding-bottom: 10rem;
   }
   .client-info {
     position: absolute;

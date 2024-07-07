@@ -2,6 +2,9 @@ import styled from "styled-components"
 import IconsImage from "../../../common/assets/images/agency/pattern/pattern.png"
 
 export const BannerStyle = styled.div`
+  .site-section.site-banner-section{
+    padding: 0;
+  }
   .slider-image {
     position: relative;
   }

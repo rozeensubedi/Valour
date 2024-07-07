@@ -2,8 +2,6 @@ import styled from "styled-components"
 
 export const PricingStyleWrapper = styled.div`
   .site-pricing-section {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
     background-color: #f1f1f1;
   }
   ul {

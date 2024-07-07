@@ -2,9 +2,6 @@ import styled from "styled-components"
 import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.png"
 
 export const FaqStyle = styled.div`
-  .site-section.site-faq-section {
-    padding-top: 5rem;
-  }
   .accordian-list {
     margin: 0;
     padding: 0;
