@@ -34,6 +34,21 @@ import SliderImageTwo from "../../assets/images/agency/slider/slider-image-two.j
 import SliderImageThree from "../../assets/images/agency/slider/slider-image-three.jpg"
 
 export const data = {
+  socialLinks:[
+    {
+      icon: <FaFacebookF/>, 
+      link: 'https://www.facebook.com'
+    },
+    {
+      icon: <FaTwitter/>, 
+      link: 'https://www.twitter.com'
+    },
+    {
+      icon: <FaLinkedinIn/>, 
+      link: 'https://www.linkedin.com'
+    },
+    
+  ],
   icons: [
     {
       facebook: <FaFacebookF />,

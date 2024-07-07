@@ -29,4 +29,25 @@ export const FooterStylingWrapper = styled.div`
     display: inline-block;
     outline: 0 !important;
   }
+    .social-links{
+    list-style: none;
+  display: flex;
+  justify-content-flex-start;
+  margin: 0;
+  padding: 0;
+  gap: 5px
+
+    }
+  .social-links li{
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 50px;
+
+  }
+  .social-links a{
+    color: #333;
+      display: flex;
+    align-items: center;
+  justify-content: center;
+  }
 `

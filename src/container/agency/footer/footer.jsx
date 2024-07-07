@@ -7,13 +7,13 @@ import { BiPhoneCall } from "react-icons/bi"
 import { IoLocationOutline } from "react-icons/io5"
 import FooterInfo from "./footer-info"
 
-function Footer({quickLinks, importantLinks}) {
+function Footer({quickLinks, importantLinks, socialLinks}) {
   return (
     <FooterStylingWrapper>
       <footer className="site-footer-section">
         <div className="wrapper">
           <div className="column-row">
-            <FooterInfo />
+            <FooterInfo socialLinks={socialLinks}/>
             <FooterList
               title={"Quick Links"}
               childElement={
@@ -49,7 +49,7 @@ function Footer({quickLinks, importantLinks}) {
                       text={
                         <div className="icon-text-wrapper">
                           <MdOutlineEmail color="#FF6809" size={20} />
-                          <span>hello@doji.com</span>
+                          <span>valour@theme.com</span>
                         </div>
                       }
                       link={"#"}

@@ -36,6 +36,7 @@ function Index() {
     <Team expandableImages={data.expandableImages}/>
     <Contact />
     <Footer
+    socialLinks={data.socialLinks}
     quickLinks={data.navbar[1].navItems}
     importantLinks={data.importantLinks}
     />
