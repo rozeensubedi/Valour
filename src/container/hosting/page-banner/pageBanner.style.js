@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import shapeDot from "../../../common/assets/images/hosting/page-banner/shape-dot.png"
+import shapeDot from "../../../common/assets/images/hosting/page-banner/shape-dot.webp"
 
 const PageBannerStyle = styled.section`
   .page-banner-content {
@@ -57,7 +57,7 @@ const PageBannerStyle = styled.section`
     .site-page-banner .column-row .column-6:last-child {
       display: none;
     }
-    .site-page-banner{
+    .site-page-banner {
       min-height: 65rem;
     }
   }

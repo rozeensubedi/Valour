@@ -8,6 +8,7 @@ import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 import { Link } from "gatsby"
+import hostingLogo from "../../../common/assets/images/hosting/header/hosting-logo.webp"
 
 function Header({ navItems }) {
   const changeSubMenuSetting = div => {
@@ -20,7 +21,7 @@ function Header({ navItems }) {
         <div className="wrapper">
           <div className="site-header-wrapper">
             <div className="header-section header-section-left">
-              <h2 className="site-title site-title-big"><Link to="/">Hostie</Link></h2>
+               <Link to="/"><img src={hostingLogo}></img></Link>
             </div>
             <div className="header-section header-section-middle">
               <ul className="nav-list">

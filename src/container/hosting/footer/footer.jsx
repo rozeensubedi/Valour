@@ -5,6 +5,7 @@ import { FaFacebookF } from "react-icons/fa"
 import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
 import { Link } from "gatsby"
+import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
 
 function Footer({ navItems, footerAcceptedPayments }) {
   const [hostingLinks, setHostingLinks] = useState([])
@@ -23,7 +24,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-4 column-sm-6 column-xs-12 mb-30">
-              <h2 className="site-title site-title-medium">hostco</h2>
+              <img src={footerLogo} alt="Footer logo image"></img>
               <p>
                 We are Hostco, a web hosting company with 24/7 customer support.
                 We provide best hosting solutions for your hosting needs. Our

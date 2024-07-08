@@ -81,6 +81,10 @@ export const ContactUsStyleWrapper = styled.div`
     width: 4rem;
     height: 4rem;
   }
+  .send-message {
+    border-radius: 0.4rem;
+    box-shadow: -4px 4px 0px 0px #e3e9ed;
+  }
 
   @media only screen and (max-width: 1200px) {
     .content-image {
