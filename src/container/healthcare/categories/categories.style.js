@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import CategoriesImgThree from "../../../common/assets/images/healthcare/categories/categories-img-three.jpg"
+import CategoriesImgThree from "../../../common/assets/images/healthcare/categories/categories-img-three.webp"
 
 const CategoriesStyle = styled.div`
   .categories-detail-info ul {

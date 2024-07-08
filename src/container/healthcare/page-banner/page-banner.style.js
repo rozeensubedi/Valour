@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import PageBanner from "../../../common/assets/images/healthcare/page-banner/page-banner-img.jpg"
+import PageBanner from "../../../common/assets/images/healthcare/page-banner/page-banner-img.webp"
 
 const PageBannerStyle = styled.div`
   .site-page-banner {

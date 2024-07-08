@@ -6,6 +6,7 @@ import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
 import { SlCalender } from "react-icons/sl"
 import { data } from "../../../common/data/healthcare/index.js"
+import LogoImg from "../../../common/assets/images/healthcare/header/healthcare-logo.webp"
 
 function Footer() {
   const { navbar, blogs, socialLinks } = data
@@ -17,7 +18,7 @@ function Footer() {
           <div className="column-row mb-20">
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="footer-section-content">
-                <h2 className="site-title site-title-big mb-30">Healthcare</h2>
+                <img className="mb-20" src={LogoImg} alt="Footer Logo Image"></img>
                 <p className="footer-content-paragraph">
                   Subscribe to out newsletter today to receive latest news
                   administrate cost effective for tactical data.
@@ -78,23 +79,35 @@ function Footer() {
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="recent-posts">
                 <h3 className="site-title site-title-medium">Recent Posts</h3>
-                {blogs.map(({title, link, date, author, tags, image, content}, index) => {
-                 if(index< 2){
-                  return (
-                    <div key={`footerblog-${index}`} className="post-wrapper">
-                     <a href={link}> <img src={image} alt="image" /></a>
-                      <div className="post-title-wrapper">
-                        <h4><a href={link}>{title}</a></h4>
-                        <p className="post-date">
-                          <SlCalender color={"#04CE78"} />
-                         {date}
-                        </p>
-                      </div>
-                    </div>
-                  )
-                 }
-                })}
-               
+                {blogs.map(
+                  (
+                    { title, link, date, author, tags, image, content },
+                    index
+                  ) => {
+                    if (index < 2) {
+                      return (
+                        <div
+                          key={`footerblog-${index}`}
+                          className="post-wrapper"
+                        >
+                          <a href={link}>
+                            {" "}
+                            <img src={image} alt="image" />
+                          </a>
+                          <div className="post-title-wrapper">
+                            <h4>
+                              <a href={link}>{title}</a>
+                            </h4>
+                            <p className="post-date">
+                              <SlCalender color={"#04CE78"} />
+                              {date}
+                            </p>
+                          </div>
+                        </div>
+                      )
+                    }
+                  }
+                )}
               </div>
             </div>
           </div>
@@ -105,10 +118,13 @@ function Footer() {
                   Copyright 2024 <a href="#">Mediax</a>. All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
-                 {socialLinks.map(({link, icon}, index)=>{
-                  return <li key={`socialLinkFooter-${index}`}><a href={link}>{icon}</a></li>
-                 })}
-                
+                  {socialLinks.map(({ link, icon }, index) => {
+                    return (
+                      <li key={`socialLinkFooter-${index}`}>
+                        <a href={link}>{icon}</a>
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
             </div>

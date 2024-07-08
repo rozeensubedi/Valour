@@ -1,6 +1,6 @@
 import React from "react"
 import ContactUsStyle from "./contact.style"
-import ContactImg from "../../../common/assets/images/healthcare/contact/contact-img.jpg"
+import ContactImg from "../../../common/assets/images/healthcare/contact/contact-img.webp"
 
 function ContactUs() {
   return (

@@ -14,6 +14,7 @@ import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
 import { IoIosArrowDown } from "react-icons/io"
 import { Link } from "gatsby"
+import LogoImg from "../../../common/assets/images/healthcare/header/healthcare-logo.webp"
 
 function Header() {
   const { navbar } = data
@@ -84,7 +85,9 @@ function Header() {
           <div className="wrapper">
             <div className="header-section-wrapper">
               <div className="header-section header-left-content">
-                <h2 className="site-title site-title-big"><Link to="/">HealthCare</Link></h2>
+                <Link to="/">
+                  <img src={LogoImg} alt="Heathcare Logo Image"></img>
+                </Link>
               </div>
               <div className="header-section header-center-content">
                 <ul>

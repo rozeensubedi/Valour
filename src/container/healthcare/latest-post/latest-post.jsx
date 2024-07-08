@@ -2,10 +2,8 @@ import React from "react"
 import LatestBlogStyle from "./latest-post.style"
 import { FaRegCalendarAlt } from "react-icons/fa"
 import { FaRegUserCircle } from "react-icons/fa"
-import BlogImgOne from "../../../common/assets/images/healthcare/blog/blog-img-one.jpg"
-import BlogImgTwo from "../../../common/assets/images/healthcare/blog/blog-img-two.jpg"
-import BlogImgThree from "../../../common/assets/images/healthcare/blog/blog-img-three.jpg"
 import { data } from "../../../common/data/healthcare"
+import { Link } from "gatsby"
 
 function LatestBlog() {
   const { blogs } = data
@@ -26,16 +24,30 @@ function LatestBlog() {
           </div>
           <div className="column-row">
             {blogs.map(
-              ({ title, link, date, author, tags, image, content, animationAttribute }, index) => {
+              (
+                {
+                  title,
+                  link,
+                  date,
+                  author,
+                  tags,
+                  image,
+                  content,
+                  animationAttribute,
+                },
+                index
+              ) => {
                 return (
-                  <div key={`blog-item-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
+                  <div
+                    key={`blog-item-${index}`}
+                    className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
+                    data-aos={animationAttribute}
+                  >
                     <div className="blog-section-content">
                       <div className="blog-content-image">
                         <img src={image} alt="Blog Section Image"></img>
                         <div className="blog-content-category">
-                          <span>
-                            <a href={link}>{tags}</a>
-                          </span>
+                          <span>{tags}</span>
                         </div>
                       </div>
                       <div className="blog-content-detail">
@@ -53,7 +65,7 @@ function LatestBlog() {
                           {title}
                         </h3>
                         <p>{content}</p>
-                        <a href="http://">Read More</a>
+                        <Link href={link}>Read More</Link>
                       </div>
                     </div>
                   </div>

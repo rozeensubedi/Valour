@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import CounterImg from "../../../common/assets/images/healthcare/counter/counter-img.png"
+import CounterImg from "../../../common/assets/images/healthcare/counter/counter-img.webp"
 
 const CounterItemStyleWrapper = styled.div`
   .site-section.site-counter-section {

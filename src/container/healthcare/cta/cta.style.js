@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import CtaShape from "../../../common/assets/images/healthcare/cta/subscribe-shape.png"
+import CtaShape from "../../../common/assets/images/healthcare/cta/subscribe-shape.webp"
 
 
 const CtaStyle = styled.div`
