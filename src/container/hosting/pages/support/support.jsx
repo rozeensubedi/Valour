@@ -1,7 +1,7 @@
 import React from "react"
 import Layout from "../../layout"
 import { data } from "../../../../common/data/hosting"
-import PageImage from "../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
+import PageImage from "../../../../common/assets/images/hosting/page-banner/support-page-image.webp"
 import About from "../../about/about"
 import Services from "../../services/services"
 import Testimonial from "../../testimonial/testimonial"

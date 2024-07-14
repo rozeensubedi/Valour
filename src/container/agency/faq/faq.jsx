@@ -1,5 +1,5 @@
 import React, { useState } from "react"
-import FaqImage from "../../../common/assets/images/agency/faq/faq.jpg"
+import FaqImage from "../../../common/assets/images/agency/faq/faq.webp"
 import { FaqStyle } from "./faq.style.js"
 import AccordianItem from "./accordian-item"
 

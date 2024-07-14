@@ -1,5 +1,5 @@
-import React from "react"
-import ContactUsImg from "../../../common/assets/images/agency/contact-us/contact-us-img.jpg"
+import React, { memo } from "react"
+import ContactUsImg from "../../../common/assets/images/agency/contact-us/contact-us-img.webp"
 import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
 function ContactUsInfo() {

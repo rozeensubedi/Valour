@@ -1,6 +1,6 @@
 import React, {memo} from "react"
 import { FeaturedStyle } from "./featured.style"
-import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.jpg"
+import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.webp"
 import FeaturedItem from "./featured-item"
 
 const  Featured = memo(

@@ -1,10 +1,10 @@
-import React from 'react'
-import Layout from '../../../layout';
-import Faq from '../../../faq/faq';
-import Pricing from '../../../pricing/pricing';
-import { data } from '../../../../../common/data/hosting';
-import Cta from '../../../cta/cta';
-import PageImage from "../../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
+import React from "react"
+import Layout from "../../../layout"
+import Faq from "../../../faq/faq"
+import Pricing from "../../../pricing/pricing"
+import { data } from "../../../../../common/data/hosting"
+import Cta from "../../../cta/cta"
+import PageImage from "../../../../../common/assets/images/hosting/page-banner/reseller-page-image.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
 function ResellerHosting() {

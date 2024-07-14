@@ -13,7 +13,7 @@ function PageBanner({semiTitle, title, content, buttonText, image, imageAlt, nav
               <div className="column-row">
                 <div className="column column-6 column-sm-6 column-xs-12">
                   <span className="banner-sub-title">{semiTitle}</span>
-                  <h1 className="site-title site-title-big mb-20">{title}</h1>
+                  <h2 className="site-title site-title-big mb-20">{title}</h2>
                   <p className="mb-20">{content}</p>
                   <button>{buttonText}</button>
                 </div>

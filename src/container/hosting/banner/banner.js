@@ -11,9 +11,9 @@ function Banner({bannerFeatureItems}) {
           <div className="column-row">
             <div className="column column-6 column-sm-12">
               <span className="sub-title">Fast WordPress Hosting</span>
-              <h1 className="site-title site-title-big">
+              <h2 className="site-title site-title-big">
                 Establish Your Business Presence On The Internet.
-              </h1>
+              </h2>
               <p>
                 Experience lightning-fast speeds, unparalleled uptime, and
                 exceptional support with GoHost. Join thousands of satisfied

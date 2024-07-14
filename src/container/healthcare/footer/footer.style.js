@@ -64,7 +64,7 @@ const FooterStyleWrapper = styled.section`
     top: 61px;
     left: 17px;
   }
-  img {
+  .post-wrapper img {
     object-fit: cover;
     border-radius: 1rem;
     width: 8rem;
@@ -92,22 +92,22 @@ const FooterStyleWrapper = styled.section`
     gap: 2rem;
     margin-bottom: 2rem;
   }
-    .social-links-wrapper li{
-        background: #333;
-        padding: 15px;
-        border-radius: 50%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-        .social-links-wrapper li:hover{
-        background-color: var(--site-primary-color);
-        }
-         .social-links-wrapper a{
-           display: flex;
-        justify-content: center;
-        align-items: center;
-         }
+  .social-links-wrapper li {
+    background: #333;
+    padding: 15px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .social-links-wrapper li:hover {
+    background-color: var(--site-primary-color);
+  }
+  .social-links-wrapper a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
   .recent-posts {
     padding-bottom: 5rem;
   }
@@ -117,13 +117,13 @@ const FooterStyleWrapper = styled.section`
       flex-direction: column;
     }
   }
-    .post-wrapper img{
+  .post-wrapper img {
     height: 85px;
     width: auto;
-    }
-    .post-wrapper a{
+  }
+  .post-wrapper a {
     color: var(--site-alt-text-color);
-    }
+  }
 `
 
 export default FooterStyleWrapper

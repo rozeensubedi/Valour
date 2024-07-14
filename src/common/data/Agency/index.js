@@ -9,29 +9,29 @@ import {
 } from "react-icons/fa"
 import { GrGooglePlus } from "react-icons/gr"
 //Image
-import LogoImage from "../../assets/images/agency/icon/logo.png"
-import featuredImgOne from "../../assets/images/agency/icon/icons-one.png"
-import featuredImgTwo from "../../assets/images/agency/icon/icons-two.png"
-import featuredImgThree from "../../assets/images/agency/icon/icons-three.png"
-import featuredImgFour from "../../assets/images/agency/icon/icons-four.png"
-import ClientOne from "../../assets/images/agency/clients/partner-one.png"
-import ClientTwo from "../../assets/images/agency/clients/partner-two.png"
-import ClientThree from "../../assets/images/agency/clients/partner-three.png"
-import ClientFour from "../../assets/images/agency/clients/partner-four.png"
-import ClientFive from "../../assets/images/agency/clients/partner-five.png"
-import ClientSix from "../../assets/images/agency/clients/partner-six.png"
-import ClientSeven from "../../assets/images/agency/clients/partner-seven.png"
-import ClientEight from "../../assets/images/agency/clients/partner-eight.png"
-import Port1 from "../../assets/images/agency/what-clients-say/port-1.jpg"
-import Port2 from "../../assets/images/agency/what-clients-say/port-2.jpg"
-import Port3 from "../../assets/images/agency/what-clients-say/port-3.jpg"
-import teamImgOne from "../../assets/images/agency/expandable/team-one.jpg"
-import teamImgTwo from "../../assets/images/agency/expandable/team-two.jpg"
-import teamImgThree from "../../assets/images/agency/expandable/team-three.jpg"
-import teamImgFour from "../../assets/images/agency/expandable/team-four.jpg"
-import SliderImage from "../../assets/images/agency/slider/slider-image-one.jpg"
-import SliderImageTwo from "../../assets/images/agency/slider/slider-image-two.jpg"
-import SliderImageThree from "../../assets/images/agency/slider/slider-image-three.jpg"
+import LogoImage from "../../assets/images/agency/icon/logo.webp"
+import featuredImgOne from "../../assets/images/agency/icon/icons-one.webp"
+import featuredImgTwo from "../../assets/images/agency/icon/icons-two.webp"
+import featuredImgThree from "../../assets/images/agency/icon/icons-three.webp"
+import featuredImgFour from "../../assets/images/agency/icon/icons-four.webp"
+import ClientOne from "../../assets/images/agency/clients/partner-one.webp"
+import ClientTwo from "../../assets/images/agency/clients/partner-two.webp"
+import ClientThree from "../../assets/images/agency/clients/partner-three.webp"
+import ClientFour from "../../assets/images/agency/clients/partner-four.webp"
+import ClientFive from "../../assets/images/agency/clients/partner-five.webp"
+import ClientSix from "../../assets/images/agency/clients/partner-six.webp"
+import ClientSeven from "../../assets/images/agency/clients/partner-seven.webp"
+import ClientEight from "../../assets/images/agency/clients/partner-eight.webp"
+import Port1 from "../../assets/images/agency/what-clients-say/port-1.webp"
+import Port2 from "../../assets/images/agency/what-clients-say/port-2.webp"
+import Port3 from "../../assets/images/agency/what-clients-say/port-3.webp"
+import teamImgOne from "../../assets/images/agency/expandable/team-one.webp"
+import teamImgTwo from "../../assets/images/agency/expandable/team-two.webp"
+import teamImgThree from "../../assets/images/agency/expandable/team-three.webp"
+import teamImgFour from "../../assets/images/agency/expandable/team-four.webp"
+import SliderImage from "../../assets/images/agency/slider/slider-image-one.webp"
+import SliderImageTwo from "../../assets/images/agency/slider/slider-image-two.webp"
+import SliderImageThree from "../../assets/images/agency/slider/slider-image-three.webp"
 
 export const data = {
   socialLinks:[
@@ -64,7 +64,6 @@ export const data = {
         {
           title: "Home",
           link: "#home",
-          
         },
         { title: "About", link: "#about" },
         { title: "Features", link: "#features" },
@@ -73,7 +72,6 @@ export const data = {
         {
           title: "Contact",
           link: "#contact",
-        
         },
       ],
     },

@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import IconsImage from "../../../common/assets/images/agency/pattern/pattern.png"
+import IconsImage from "../../../common/assets/images/agency/pattern/pattern.webp"
 
 export const BannerStyle = styled.div`
   .site-section.site-banner-section{

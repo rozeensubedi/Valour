@@ -1,7 +1,7 @@
 import React from "react"
-import AboutImgOne from "../../../common/assets/images/healthcare/about/about-one.jpg"
-import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.jpg"
-import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.jpg"
+import AboutImgOne from "../../../common/assets/images/healthcare/about/about-one.webp"
+import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.webp"
+import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.webp"
 import AboutStyle from "./about.style"
 import { data } from "../../../common/data/healthcare"
 

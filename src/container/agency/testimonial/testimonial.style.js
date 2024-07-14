@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import bgImage from "../../../common/assets/images/agency/testimonial/testimonial-bg-image.jpg"
+import bgImage from "../../../common/assets/images/agency/testimonial/testimonial-bg-image.webp"
 
 export const TestimonialWrapper = styled.div`
   .site-testimonial-section {

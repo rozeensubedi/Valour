@@ -3,6 +3,7 @@ import LatestBlogStyle from "./latest-post.style"
 import { FaRegCalendarAlt } from "react-icons/fa"
 import { FaRegUserCircle } from "react-icons/fa"
 import { data } from "../../../common/data/healthcare"
+import { Link } from "gatsby"
 
 function LatestBlog() {
   const { blogs } = data
@@ -23,16 +24,30 @@ function LatestBlog() {
           </div>
           <div className="column-row">
             {blogs.map(
-              ({ title, link, date, author, tags, image, content, animationAttribute }, index) => {
+              (
+                {
+                  title,
+                  link,
+                  date,
+                  author,
+                  tags,
+                  image,
+                  content,
+                  animationAttribute,
+                },
+                index
+              ) => {
                 return (
-                  <div key={`blog-item-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
+                  <div
+                    key={`blog-item-${index}`}
+                    className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
+                    data-aos={animationAttribute}
+                  >
                     <div className="blog-section-content">
                       <div className="blog-content-image">
                         <img src={image} alt="Blog Section Image"/>
                         <div className="blog-content-category">
-                          <span>
-                            <a href={link}>{tags}</a>
-                          </span>
+                          <span>{tags}</span>
                         </div>
                       </div>
                       <div className="blog-content-detail">
@@ -50,7 +65,7 @@ function LatestBlog() {
                           {title}
                         </h3>
                         <p>{content}</p>
-                        <a href={link}>View Post</a>
+                        <Link href={link}>Read More</Link>
                       </div>
                     </div>
                   </div>
