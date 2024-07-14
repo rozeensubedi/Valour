@@ -3,9 +3,9 @@ import aboutImageOne from "../../../common/assets/images/agency/about-us/about-i
 import aboutImageTwo from "../../../common/assets/images/agency/about-us/about-image-two.jpg"
 import { AboutStyle } from "./about.style"
 
-const About = () => {
+const About = memo(() => {
   return (
-    <div id='about' className="site-section site-about-section">
+    <section id='about' className="site-section site-about-section">
       <AboutStyle>
         <div className="wrapper">
           <div className="column-row">
@@ -25,18 +25,18 @@ const About = () => {
             <div className="column column-6 column-sm-12">
               <div className='about-section-image'>
               <div className='about-image about-image-one'>
-              <img src={aboutImageOne} alt='about-us-img' loading='lazy'></img>
+              <img src={aboutImageOne} alt='About us - team working' loading='lazy'></img>
               </div>
               <div className='about-image about-image-two'>
-              <img src={aboutImageTwo} alt='about-us-img' loading='lazy'></img>
+              <img src={aboutImageTwo} alt='About us - creative process' loading='lazy'></img>
               </div>
               </div>
             </div>
           </div>
         </div>
       </AboutStyle>
-    </div>
+    </section>
   )
-}
+})
 
 export default About

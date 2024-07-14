@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-export const ContactUsStylingWrapper = styled.div`
+export const ContactUsStylingWrapper = styled.section`
   .header-text {
     position: relative;
     display: inline-block;

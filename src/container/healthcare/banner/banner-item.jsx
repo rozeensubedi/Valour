@@ -15,7 +15,9 @@ function BannerItem({title, link, buttonText ,image, content}) {
         </div>
         <div className="column column-6 column-sm-12">
           <div className="banner-right-content">
-            <img src={image} alt="Banner Section Image"></img>
+          
+              <img src={image} alt={`Banner image for ${title}`} />
+            
           </div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-export const ClientWrapper = styled.div`
+export const ClientWrapper = styled.section`
   .column-row-small .column-3:nth-child(odd) img {
     background: #4fa1e4;
   }

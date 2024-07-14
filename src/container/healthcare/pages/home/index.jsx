@@ -1,23 +1,25 @@
-import React, {useEffect} from 'react'
+import React, { useEffect, Suspense, lazy } from 'react';
 import HealthcareStyle from '../../healthcare.style'
 import Header from '../../header/header'
-import Banner from '../../banner/banner'
-import Categories from '../../categories/categories'
-import About from '../../about/about'
-import Service from '../../services/services'
-import Faq from '../../faq/faq'
-import Testimonials from '../../testimonial/testimonial'
-import ContactUs from '../../contact/contact'
-import Counter from '../../counter/counter'
-import Team from '../../team/team'
-import Partner from '../../partner/partner'
-import Cta from '../../cta/cta'
-import LatestBlog from '../../latest-post/latest-post'
 import Footer from '../../footer/footer'
 import '../../../../common/assets/css/index.css';
 
+const Banner = lazy(() => import('../../banner/banner'));
+const Categories = lazy(() => import('../../categories/categories'));
+const About = lazy(() => import('../../about/about'));
+const Service = lazy(() => import('../../services/services'));
+const Faq = lazy(() => import('../../faq/faq'));
+const Testimonials = lazy(() => import('../../testimonial/testimonial'));
+const ContactUs = lazy(() => import('../../contact/contact'));
+const Counter = lazy(() => import('../../counter/counter'));
+const Team = lazy(() => import('../../team/team'));
+const Partner = lazy(() => import('../../partner/partner'));
+const Cta = lazy(() => import('../../cta/cta'));
+const LatestBlog = lazy(() => import('../../latest-post/latest-post'));
+
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import { Helmet } from 'react-helmet';
 function Index() {
   useEffect(() => {
     AOS.init({ duration: 2000 }); // Adjust the duration as needed
@@ -25,8 +27,23 @@ function Index() {
   return (
     <>
         <HealthcareStyle/>
+        <Helmet>
+        <title>{"Valour"}</title>
+        <meta name="description" content="Valour Description" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Valour Title" />
+        <meta property="og:title" content="Valour Title" />
+        <meta property="og:description" content="Valour Description" />
+        <meta property="og:url" content="https://www.valour-netlify.com/" />
+        <link rel="canonical" href="https://www.valour-netlify.com/" />
+        <link
+          rel="icon"
+          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👤</text></svg>"
+        />
+      </Helmet>
         <Header/>
-        <Banner/>
+      <Suspense fallback={<></>}>
+      <Banner/>
         <Categories/>
         <About/>
         <Service/>
@@ -38,6 +55,7 @@ function Index() {
         <Partner/>
         <Cta/>
         <LatestBlog/>
+      </Suspense>
         <Footer/>
     </>
   )

@@ -44,7 +44,7 @@ function Faq({faqs}) {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-right-content">
                 <div className="faq-section-image">
-                  <img src={FaqImage} alt="" />
+                  <img src={FaqImage} alt="FAQ Section Image" />
                 </div>
                 <span>Why Choose Us</span>
               </div>

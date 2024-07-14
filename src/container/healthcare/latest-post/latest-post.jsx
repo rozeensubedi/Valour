@@ -2,9 +2,6 @@ import React from "react"
 import LatestBlogStyle from "./latest-post.style"
 import { FaRegCalendarAlt } from "react-icons/fa"
 import { FaRegUserCircle } from "react-icons/fa"
-import BlogImgOne from "../../../common/assets/images/healthcare/blog/blog-img-one.jpg"
-import BlogImgTwo from "../../../common/assets/images/healthcare/blog/blog-img-two.jpg"
-import BlogImgThree from "../../../common/assets/images/healthcare/blog/blog-img-three.jpg"
 import { data } from "../../../common/data/healthcare"
 
 function LatestBlog() {
@@ -31,7 +28,7 @@ function LatestBlog() {
                   <div key={`blog-item-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
                     <div className="blog-section-content">
                       <div className="blog-content-image">
-                        <img src={image} alt="Blog Section Image"></img>
+                        <img src={image} alt="Blog Section Image"/>
                         <div className="blog-content-category">
                           <span>
                             <a href={link}>{tags}</a>
@@ -53,7 +50,7 @@ function LatestBlog() {
                           {title}
                         </h3>
                         <p>{content}</p>
-                        <a href="http://">Read More</a>
+                        <a href={link}>View Post</a>
                       </div>
                     </div>
                   </div>

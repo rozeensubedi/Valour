@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-export const FeaturedStyle = styled.div`
+export const FeaturedStyle = styled.section`
   .featured-icons img {
     width: 9rem;
     height: 9rem;

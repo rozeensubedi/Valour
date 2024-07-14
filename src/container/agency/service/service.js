@@ -24,7 +24,7 @@ function Service({services}) {
                   {content}
                 </p>
                 <div className="icons-button">
-                  <IoIosArrowRoundForward size={30}/>
+                  <IoIosArrowRoundForward size={30} aria-label={`Navigate to ${title}`}/>
                 </div>
               </div>
             </div>

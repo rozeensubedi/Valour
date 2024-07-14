@@ -308,7 +308,7 @@ export const data = {
   blogs: [
     {
       title: "Transplantation Techniques & Heart Surgery",
-      link: "#",
+      link: "/blog-item",
       date: "June 11, 2024",
       author: "Admin",
       tags: "medical",
@@ -320,7 +320,7 @@ export const data = {
     },
     {
       title: "Advancements in Neurological Treatments",
-      link: "#",
+      link: "/blog-item",
       date: "July 5, 2024",
       author: "Admin",
       tags: "neurology",
@@ -332,7 +332,7 @@ export const data = {
     },
     {
       title: "Innovative Approaches to Pediatric Care",
-      link: "#",
+      link: "/blog-item",
       date: "August 20, 2024",
       author: "Admin",
       tags: "pediatrics",

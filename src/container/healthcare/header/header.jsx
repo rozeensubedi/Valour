@@ -1,19 +1,15 @@
-import React from "react"
-import { FaFacebook } from "react-icons/fa"
-import { FaXTwitter } from "react-icons/fa6"
-import { FaInstagram } from "react-icons/fa"
-import { FaPinterestP } from "react-icons/fa"
-import { HiOutlineMail } from "react-icons/hi"
-import { FaLocationDot } from "react-icons/fa6"
-import { BsFillTelephoneFill } from "react-icons/bs"
-import HeaderStyle from "./header.style"
-import { CiSearch } from "react-icons/ci"
-import { data } from "../../../common/data/healthcare/index"
-import { IoIosClose } from "react-icons/io"
-import SwipeableTemporaryDrawer from "../../../common/components/drawer"
-import "./navbar.css"
-import { IoIosArrowDown } from "react-icons/io"
-import { Link } from "gatsby"
+import React from "react";
+import { FaFacebook, FaInstagram, FaPinterestP } from "react-icons/fa";
+import { FaXTwitter, FaLocationDot } from "react-icons/fa6";
+import { HiOutlineMail } from "react-icons/hi";
+import { BsFillTelephoneFill } from "react-icons/bs";
+import { CiSearch } from "react-icons/ci";
+import { IoIosClose, IoIosArrowDown } from "react-icons/io";
+import { Link } from "gatsby";
+import HeaderStyle from "./header.style";
+import { data } from "../../../common/data/healthcare/index";
+import SwipeableTemporaryDrawer from "../../../common/components/drawer";
+import "./navbar.css";
 
 function Header() {
   const { navbar } = data
@@ -35,13 +31,13 @@ function Header() {
                     <span className="icons-items">
                       <BsFillTelephoneFill />
                     </span>
-                    <span className="title-items">+1 (700) 230-0035</span>
+                    <span className="title-items" aria-hidden="true">+1 (700) 230-0035</span>
                   </li>
                   <li>
-                    <span className="icons-items">
+                    <span className="icons-items" aria-hidden="true">
                       <HiOutlineMail />
                     </span>
-                    <span className="title-items">medifix@gmail.com</span>
+                    <span className="title-items" aria-hidden="true">medifix@gmail.com</span>
                   </li>
                   <li>
                     <span className="icons-items">
@@ -56,22 +52,22 @@ function Header() {
               <div className="top-right-content">
                 <ul>
                   <li>
-                    <a href="">
+                    <a href="https://www.facebook.com">
                       <FaFacebook />
                     </a>
                   </li>
                   <li>
-                    <a href="">
+                    <a href="https://www.twitter.com">
                       <FaXTwitter />
                     </a>
                   </li>
                   <li>
-                    <a href="">
+                    <a href="https://www.instagram.com">
                       <FaInstagram />
                     </a>
                   </li>
                   <li>
-                    <a href="">
+                    <a href="https://www.pinterest.com">
                       <FaPinterestP />
                     </a>
                   </li>
@@ -98,7 +94,7 @@ function Header() {
                 </ul>
               </div>
               <div className="header-section header-right-content">
-                <button onClick={openSearchBar} className="navbar-search">
+                <button onClick={openSearchBar} className="navbar-search" aria-label="Open Search Bar">
                   <CiSearch color={"#333"} />
                 </button>
                 <button>Appointment</button>
@@ -141,8 +137,8 @@ function Header() {
           </div>
         </div>
       </div>
-      <div className="search-backdrop">
-        <button onClick={openSearchBar}>
+      <div className="search-backdrop" aria-hidden="true">
+        <button onClick={openSearchBar} aria-label="close Search Bar">
           <IoIosClose size={50} />
         </button>
         <form>

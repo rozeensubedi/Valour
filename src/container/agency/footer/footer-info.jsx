@@ -10,8 +10,8 @@ function FooterInfo({socialLinks}) {
         sit amet consectetur. Sed amet eget gravida nec totor.
       </p>
       <ul className="social-links">
-        {socialLinks.map(({icon, link},index)=>{
-          return <li key={`footer-social-links-${index}`}><a  href={link}>{icon} </a></li>
+        {socialLinks && socialLinks.map(({icon, link},index)=>{
+          return <li key={`footer-social-links-${index}`}><a aria-label={`Link to ${icon}`} href={link}>{icon} </a></li>
         })}
       </ul>
     </div>

@@ -34,6 +34,7 @@ function Banner() {
             scrollbar={{ draggable: true }}
             onSwiper={swiper => {}}
             onSlideChange={() => {}}
+            aria-live="polite"
           >
             {bannerContent.map(
               ({ title, content, buttonText, link, image }, index) => {
@@ -45,6 +46,8 @@ function Banner() {
                       buttonText={buttonText}
                       link={link}
                       image={image}
+                      alt={`Banner image ${index + 1}`}
+
                     />
                   </SwiperSlide>
                 )
