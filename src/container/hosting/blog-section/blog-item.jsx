@@ -6,7 +6,7 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
           <a href={link}>
-            <img src={image} />
+            <img src={image} alt={title} loading="lazy"/>
           </a>
         </div>
         <h3 className="site-title site-title-small">

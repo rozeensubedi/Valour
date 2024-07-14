@@ -10,14 +10,12 @@ import TestimonialItem from "./testimonial-item"
 import { TestimonialStyle } from "./testimonial.style"
 
 function Testimonial({ testimonialItems }) {
-  const [images, changeImages] = useState([])
-  let newImages = []
+  const [newImages, setNewImages] = useState([]);
+
   useEffect(() => {
-    testimonialItems.forEach(({ image }) => {
-      newImages.push(image)
-    })
-    changeImages(newImages)
-  }, [])
+    const images = testimonialItems.map(({ image }) => image);
+    setNewImages(images);
+  }, [testimonialItems]);
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
@@ -45,7 +43,7 @@ function Testimonial({ testimonialItems }) {
                   el: ".custom-pagination",
                   clickable: true,
                   renderBullet: (index, className) => {
-                    return `<span class="${className} custom-bullet"><img src=${newImages[index]}/></span>`
+                    return `<span class="${className} custom-bullet"><img src=${newImages[index]} alt="Swiper pagination Image ${index}"/></span>`
                   },
                 }}
                 onSwiper={swiper => {}}

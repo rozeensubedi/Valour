@@ -21,9 +21,9 @@ function Header({ navItems }) {
         <div className="wrapper">
           <div className="site-header-wrapper">
             <div className="header-section header-section-left">
-               <Link to="/"><img src={hostingLogo}></img></Link>
+               <Link to="/" aria-label="Valour Hosting Home"><img src={hostingLogo} alt="Hosting Site Logo" loading="lazy"/></Link>
             </div>
-            <div className="header-section header-section-middle">
+            <nav className="header-section header-section-middle" aria-label="Main Navigation">
               <ul className="nav-list">
                 {navItems.map(
                   ({ text, link, subMenu = [], subMenuType = "" }, index) => {
@@ -49,7 +49,7 @@ function Header({ navItems }) {
                           <ul className="simple-sub-menu">
                             {subMenu.map(({ title, link }) => {
                               return (
-                                <li>
+                                <li key={`simpleSubMenu${index}`}>
                                   <Link to={link}>{title}</Link>
                                 </li>
                               )
@@ -61,7 +61,7 @@ function Header({ navItems }) {
                   }
                 )}
               </ul>
-            </div>
+            </nav>
             <div className="section-header section-header-right">
               <ButtonWrapper
                 wrapperClass="navbar-button-wrapper"
@@ -92,7 +92,7 @@ function Header({ navItems }) {
                                     to={subMenuItem.link}
                                     className="submenu-item"
                                   >
-                                    <img src={subMenuItem.image} alt="submenu"/>
+                                    <img src={subMenuItem.image} alt={subMenuItem.title} loading="lazy" />
                                     <div className="submenu-content">
                                       <p>{subMenuItem.title}</p>
                                     </div>

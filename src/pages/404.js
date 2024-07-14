@@ -10,7 +10,7 @@ const NotFoundPage = () => (
  <ErrorPageStyleWrapper>
    <div className="error-wrapper">
     <h1>404: Not Found</h1>
-    <p>You just hit a route that doesn&#39;t exist... the sadness.</p>
+    <p>You just hit a route that doesn't exist... the sadness.</p>
     <Link to="/">Go home</Link>
   </div>
  </ErrorPageStyleWrapper>

@@ -24,7 +24,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-4 column-sm-6 column-xs-12 mb-30">
-              <img src={footerLogo} alt="Footer logo image"></img>
+              <img src={footerLogo} alt="Footer logo image" loading="lazy"></img>
               <p>
                 We are Hostco, a web hosting company with 24/7 customer support.
                 We provide best hosting solutions for your hosting needs. Our
@@ -38,7 +38,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
                 {footerAcceptedPayments.map((item, index) => {
                   return (
                     <div key={`footerAcceptedPayments${index}`} className="column column-3">
-                      <img src={item} />
+                    <img src={item} alt={`Accepted Payment ${index + 1}`} loading="lazy" />
                     </div>
                   )
                 })}

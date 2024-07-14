@@ -12,7 +12,7 @@ function Faq({ faq }) {
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-image">
-                <img src={FaqImage} />
+                <img src={FaqImage} alt="FAQ Image"/>
               </div>
               <div className="experince-year">
                 <span className="experince-number">5+</span>

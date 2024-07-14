@@ -32,7 +32,7 @@ const  Featured = memo(
               <div className="column column-4 column-md-6 column-sm-12 column-xs-12">
                 <div className="featured-right-content">
                   <div className="client-section-image">
-                    <img src={featuredImageTwo} alt="Satisfied Clients"></img>
+                    <img src={featuredImageTwo} alt="Satisfied Clients" loading="lazy"/>
                   </div>
                   <div className="client-info">
                     <h3 className="site-title site-title-big">4200+</h3>

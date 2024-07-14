@@ -27,7 +27,7 @@ const Navbar = React.memo(({ navbarItems }) => {
   return (
     <nav className="header-area bottom-header-area" aria-label="Main Navigation">
       <a href="#" className="navbar-brand" alt="Brand Logo">
-        <img src={navbarImage} alt="Company Logo"/>
+        <img src={navbarImage} alt="Company Logo" loading="lazy"/>
       </a>
       <div className="navbar-list-and-button">
         <ul className="navbar-list">

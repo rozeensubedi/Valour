@@ -20,8 +20,8 @@ function Banner({bannerFeatureItems}) {
                 customers today!
               </p>
               <div className="banner-button">
-                <button>Choose A Plan</button>
-                <button>Get More Power</button>
+                <button aria-label="Choose A Plan">Choose A Plan</button>
+                <button aria-label="Get More Power">Get More Power</button>
               </div>
               <div className="banner-featured">
                 {bannerFeatureItems.map(({bannerSpan, bannerTitle}, index)=>{
@@ -36,7 +36,7 @@ function Banner({bannerFeatureItems}) {
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <img src={bannerImage} alt="Banner Image "></img>
+              <img src={bannerImage} alt="Banner Image "loading="lazy" />
             </div>
           </div>
         </div>

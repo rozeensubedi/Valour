@@ -16,11 +16,15 @@ function ContactFormArea() {
             <div className="column-row">
               <div className="column column-6">
                 <div className="form-group">
+                <label htmlFor="name">Name</label>
+
                   <input type="text" id="name" name="name" placeholder="Name" />
                 </div>
               </div>
               <div className="column column-6">
                 <div className="form-group">
+                <label htmlFor="email">Name</label>
+
                   <input
                     type="text"
                     id="email"
@@ -32,6 +36,8 @@ function ContactFormArea() {
 
               <div className="column column-6">
                 <div className="form-group">
+                <label htmlFor="phone">Name</label>
+
                   <input
                     type="number"
                     id="phone"
@@ -42,6 +48,8 @@ function ContactFormArea() {
               </div>
               <div className="column column-6">
                 <div className="form-group">
+                <label htmlFor="subject">Name</label>
+
                   <input
                     type="text"
                     id="subject"
@@ -53,7 +61,8 @@ function ContactFormArea() {
 
               <div className="column column-12">
                 <div className="form-group">
-                  <textarea placeholder="Message" />
+                <label htmlFor="message">Message</label>
+                <textarea id="message" name="message" placeholder="Message"></textarea>
                 </div>
               </div>
               <input
@@ -96,7 +105,7 @@ function ContactFormArea() {
           </div>
           <div className="column column-8">
             <div className="content-image">
-              <img src={ContactImg} />
+              <img src={ContactImg} alt="Contact Us" loading="lazy"/>
             </div>
           </div>
         </div>

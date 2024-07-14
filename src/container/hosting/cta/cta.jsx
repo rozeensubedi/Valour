@@ -15,7 +15,7 @@ function Cta({ ctaItems }) {
               {ctaItems.map(
                 ({ image, imageAlt, title, content, buttonText }, index) => {
                   return (
-                    <div className="column column-6 column-xs-12 mb-30">
+                    <div className="column column-6 column-xs-12 mb-30" key={`cta${index}`}>
                       <CtaItem
                         key={`cta${index}`}
                         itemClass={"cta-section-info"}

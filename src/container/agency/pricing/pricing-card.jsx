@@ -1,6 +1,6 @@
 import React, { memo } from "react"
 
-function PricingCard({price, pricingType, features}) {
+function PricingCard({ price, pricingType, features }) {
   return (
     <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
       <div
