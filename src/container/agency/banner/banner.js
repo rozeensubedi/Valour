@@ -33,7 +33,7 @@ const Banner = memo(({ headerBanner }) => {
                     return (
                       <SwiperSlide key={`swiperslide${idx}`}>
                         <div className="slider-image">
-                          <img src={image} alt={`slide ${idx}`} loading="lazy"/>
+                          <img src={image} alt={`slide ${idx}`}/>
                         </div>
                         <div className="slider-details">
                           <div className="wrapper">

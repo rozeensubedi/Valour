@@ -21,7 +21,7 @@ const TopHeader = React.memo(
           {keys.map((key, index) => {
             let IconComponent = icons[key]
             return (
-              <a key={`keys${index}`} href="#" className="header-icon-wrapper" tabIndex="0" arial-label={key+'-icon'}
+              <a key={`keys${index}`} href="#" alt className="header-icon-wrapper" tabIndex="0" arial-label={key+'-icon'}
               rel="noopener noreferrer"
               >
                 {IconComponent}
