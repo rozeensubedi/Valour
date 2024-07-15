@@ -45,7 +45,7 @@ function LatestBlog() {
                   >
                     <div className="blog-section-content">
                       <div className="blog-content-image">
-                        <img src={image} alt="Blog Section Image"/>
+                        <img src={image} alt="Blog Section"/>
                         <div className="blog-content-category">
                           <span>{tags}</span>
                         </div>
@@ -65,7 +65,7 @@ function LatestBlog() {
                           {title}
                         </h3>
                         <p>{content}</p>
-                        <Link href={link}>Read More</Link>
+                        <Link href={link}>View Blog Post</Link>
                       </div>
                     </div>
                   </div>

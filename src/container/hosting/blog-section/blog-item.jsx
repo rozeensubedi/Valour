@@ -15,9 +15,9 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
         <p className="blog-meta">
           <span className="published-at">{publisdedAt}</span>
           in
-          <a href="#">{cat}</a>|
+          <a href="#header-wrapper">{cat}</a>|
           <span className="comments-number">
-            <a href="#">{commentsCount} {parseInt(commentsCount) > 1 ? 'comments': 'comment'}</a>
+            <a href="#header-wrapper">{commentsCount} {parseInt(commentsCount) > 1 ? 'comments': 'comment'}</a>
           </span>
         </p>
         <a className="view-post" href={link}>{buttonText}</a>

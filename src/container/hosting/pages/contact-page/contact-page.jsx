@@ -15,7 +15,7 @@ function ContactPage() {
                     mistake can break your entire site "
       buttonText="Ask a Question"
       bannerImage={PageImage}
-      bannerImageAlt="Page Banner Image"
+      bannerImageAlt="Page Banner "
     >
       <ContactUs />
     </Layout>

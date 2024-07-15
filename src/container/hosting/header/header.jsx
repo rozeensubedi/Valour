@@ -73,6 +73,9 @@ function Header({ navItems }) {
                     return (
                       <div key={`swipeableNavItem${index}`} className="">
                         <li
+                        onKeyDown={e => {
+                          changeSubMenuSetting(e.currentTarget)
+                        }}
                           onClick={e => {
                             changeSubMenuSetting(e.currentTarget)
                           }}

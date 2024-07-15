@@ -16,11 +16,11 @@ function About() {
             <div className="column column-6 column-sm-12 mb-sm-30" data-aos="fade-right">
               <div className="about-left-content">
                 <div className="about-image-one">
-                  <img src={AboutImgOne} alt="About Image"/>
-                  <img src={AboutImgTwo} alt="About Image"/>
+                  <img src={AboutImgOne} alt="About"/>
+                  <img src={AboutImgTwo} alt="About"/>
                 </div>
                 <div className="about-image-two">
-                  <img src={AboutImgThree} alt="About Image" />
+                  <img src={AboutImgThree} alt="About" />
                 </div>
               </div>
             </div>

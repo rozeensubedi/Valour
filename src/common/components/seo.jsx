@@ -1,8 +1,6 @@
 import React from "react"
-import { useSiteMetadata } from "./use-site-metadata"
 
 export const SEO = () => {
-  const { title, description, siteUrl } = useSiteMetadata()
 
   // const seo = {
   //   title: title || defaultTitle,

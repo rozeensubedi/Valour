@@ -19,6 +19,8 @@ function ContactUs() {
                   <div className="column-row">
                     <div className="column column-6">
                       <div className="form-group">
+                      <label htmlFor="name"></label>
+
                         <input
                           type="text"
                           id="name"
@@ -30,6 +32,8 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
+                      <label htmlFor="email"></label>
+
                         <input
                           type="text"
                           id="email"
@@ -41,6 +45,8 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
+                      <label htmlFor="cars"></label>
+
                         <select
                           id="cars"
                           name="cars"
@@ -58,6 +64,8 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
+                      <label htmlFor="cars"></label>
+
                         <select
                           id="cars"
                           name="cars"
@@ -73,6 +81,8 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
+                      <label htmlFor="date"></label>
+
                         <input
                           type="text"
                           id="date"
@@ -84,6 +94,8 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
+                      <label htmlFor="phone"></label>
+
                         <input
                           type="text"
                           id="phone"
@@ -94,7 +106,10 @@ function ContactUs() {
                       </div>
                     </div>
                     <div className="column column-12">
+                    <label htmlFor="send-message"></label>
+
                       <input
+                      id="send-message"
                         className="send-message"
                         type="submit"
                         value="Send Message"
@@ -106,7 +121,7 @@ function ContactUs() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="contact-right-content">
-                <img src={ContactImg} alt="Contact us Image" data-aos="fade-left"></img>
+                <img src={ContactImg} alt="Contact us" data-aos="fade-left" loading="lazy"/>
               </div>
             </div>
           </div>

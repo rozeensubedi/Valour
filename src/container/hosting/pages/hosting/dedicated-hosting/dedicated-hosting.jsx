@@ -16,7 +16,7 @@ function DedicatedHosting() {
       bannerContent="Experience unmatched performance and control with our dedicated hosting plans. Perfect for high-traffic websites and resource-intensive applications."
       buttonText="Get Started"
       bannerImage={PageImage}
-      bannerImageAlt="Dedicated Hosting Page Banner Image"
+      bannerImageAlt="Dedicated Hosting Page Banner"
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

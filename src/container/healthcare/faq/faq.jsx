@@ -41,7 +41,7 @@ function Faq() {
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <img src={FaqImage} loading="lazy" alt="Faq Image"/>
+              <img src={FaqImage} loading="lazy" alt="Faq Placeholder"/>
             </div>
           </div>
         </div>

@@ -1,4 +1,4 @@
-import React, { memo } from "react"
+import React from "react"
 import { styled } from "@mui/material/styles"
 import MuiAccordion from "@mui/material/Accordion"
 import MuiAccordionSummary from "@mui/material/AccordionSummary"
@@ -58,11 +58,11 @@ function AccordianItem({expanded, handleChange, panel, title, content, openingIc
         </div>
         <span
           className={`accordian-title-icon-wrapper ${
-            expanded == panel && "accordian-title-icon-expanded"
+            expanded === panel && "accordian-title-icon-expanded"
           }`}
         >
-          {expanded == panel && openingIcon}
-          {expanded != panel && closingIcon}
+          {expanded === panel && openingIcon}
+          {expanded !== panel && closingIcon}
         </span>
       </AccordionSummary>
       <AccordionDetails className="accordian-content">

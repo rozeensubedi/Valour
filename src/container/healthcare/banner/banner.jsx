@@ -46,7 +46,7 @@ function Banner() {
                       buttonText={buttonText}
                       link={link}
                       image={image}
-                      alt={`Banner image ${index + 1}`}
+                      alt={`Banner ${index + 1}`}
 
                     />
                   </SwiperSlide>

@@ -3,6 +3,9 @@ import HealthcareStyle from '../../healthcare.style'
 import Header from '../../header/header'
 import Footer from '../../footer/footer'
 import '../../../../common/assets/css/index.css';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import { Helmet } from 'react-helmet';
 
 const Banner = lazy(() => import('../../banner/banner'));
 const Categories = lazy(() => import('../../categories/categories'));
@@ -17,9 +20,7 @@ const Partner = lazy(() => import('../../partner/partner'));
 const Cta = lazy(() => import('../../cta/cta'));
 const LatestBlog = lazy(() => import('../../latest-post/latest-post'));
 
-import AOS from 'aos';
-import 'aos/dist/aos.css';
-import { Helmet } from 'react-helmet';
+
 function Index() {
   useEffect(() => {
     AOS.init({ duration: 2000 }); // Adjust the duration as needed

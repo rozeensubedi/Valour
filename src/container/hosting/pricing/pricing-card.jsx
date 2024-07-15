@@ -1,5 +1,4 @@
 import React from "react"
-import { FaCheck } from "react-icons/fa6"
 
 function PricingCard({ type, price, description, features, link, isPopular }) {
   return (

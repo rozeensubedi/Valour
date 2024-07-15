@@ -25,7 +25,8 @@ function Faq({faqs}) {
                   <ul className="accordian-list">
                     {faqs.map((item, idx) => {
                       return (
-                        <AccordianItem
+                        <li>
+                          <AccordianItem
                           key={idx}
                           title={item.title}
                           content={item.content}
@@ -35,6 +36,7 @@ function Faq({faqs}) {
                           }}
                           panel={`panel${idx}`}
                         />
+                        </li>
                       )
                     })}
                   </ul>
@@ -44,7 +46,7 @@ function Faq({faqs}) {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-right-content">
                 <div className="faq-section-image">
-                  <img src={FaqImage} alt="FAQ Section Image" loading="lazy"/>
+                  <img src={FaqImage} alt="FAQ Section" loading="lazy"/>
                 </div>
                 <span>Why Choose Us</span>
               </div>

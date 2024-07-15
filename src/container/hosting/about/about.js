@@ -13,10 +13,10 @@ function About({ aboutFeatureItems }) {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-left-content">
                 <div className="about-image about-image-one">
-                  <img src={aboutImgOne} alt="About Section Image" loading="lazy"/>
+                  <img src={aboutImgOne} alt="About Section" loading="lazy"/>
                 </div>
                 <div className="about-image about-image-two">
-                  <img src={aboutImgTwo} alt="About Section Image" loading="lazy"/>
+                  <img src={aboutImgTwo} alt="About Section" loading="lazy"/>
                 </div>
               </div>
             </div>

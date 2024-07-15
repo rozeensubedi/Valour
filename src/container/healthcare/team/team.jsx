@@ -65,7 +65,7 @@ function Team() {
                             {socialLinks.map(({ link, icon }, index) => {
                               return (
                                 <li key={`socialLink-team-${index}`}>
-                                  <a href={link} >{icon}</a>
+                                  <a href={link} aria-label="social-icon">{icon}</a>
                                 </li>
                               )
                             })}

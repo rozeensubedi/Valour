@@ -3,7 +3,7 @@ import {SEO} from '../common/components/seo';
 import {useSiteMetadata} from "../common/components/use-site-metadata";
 
 function Head() {
-  const { title, description, siteUrl } = useSiteMetadata(); // Fetch site metadata
+  const { title, description } = useSiteMetadata(); // Fetch site metadata
 
   return (
     <SEO

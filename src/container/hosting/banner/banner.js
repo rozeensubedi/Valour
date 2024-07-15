@@ -36,7 +36,7 @@ function Banner({bannerFeatureItems}) {
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <img src={bannerImage} alt="Banner Image "loading="lazy" />
+              <img src={bannerImage} alt="Banner"/>
             </div>
           </div>
         </div>

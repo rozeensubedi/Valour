@@ -43,7 +43,7 @@ function Testimonial({ testimonialItems }) {
                   el: ".custom-pagination",
                   clickable: true,
                   renderBullet: (index, className) => {
-                    return `<span class="${className} custom-bullet"><img src=${newImages[index]} alt="Swiper pagination Image ${index}"/></span>`
+                    return `<span class="${className} custom-bullet"><img src=${newImages[index]} alt="Swiper pagination Image ${index}" loading="lazy"/></span>`
                   },
                 }}
                 onSwiper={swiper => {}}

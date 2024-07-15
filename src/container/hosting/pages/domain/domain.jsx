@@ -15,7 +15,7 @@ function Domain() {
       bannerContent="Search for the perfect domain name for your website. Our domain search tool makes it easy to find the right name and get your website up and running quickly."
       buttonText="Search Domains"
       bannerImage={PageImage}
-      bannerImageAlt="Domain Page Banner Image"
+      bannerImageAlt="Domain Page Banner"
     >
       <SearchDomain domainList={data.domainList} />
       <RegisterNewDomain

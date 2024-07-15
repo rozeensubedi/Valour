@@ -1,3 +1,4 @@
+import { Link } from "gatsby"
 import React from "react"
 import { IoMdCall } from "react-icons/io"
 import { SiMinutemailer } from "react-icons/si"
@@ -21,11 +22,11 @@ const TopHeader = React.memo(
           {keys.map((key, index) => {
             let IconComponent = icons[key]
             return (
-              <a key={`keys${index}`} href="#" alt className="header-icon-wrapper" tabIndex="0" arial-label={key+'-icon'}
+              <Link key={`keys${index}`} to="/" className="header-icon-wrapper" tabIndex="0" arial-label={key+'-icon'}
               rel="noopener noreferrer"
               >
                 {IconComponent}
-              </a>
+              </Link>
             )
           })}
         </div>
