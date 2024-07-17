@@ -8,7 +8,7 @@ const path = require("path")
 
 exports.createPages = ({ actions }) => {
   const { createPage } = actions
-  let route = healthCareRoutes
+  let route = agencyRoutes
 
   route.forEach(({ path, component }) => {
     createPage({
