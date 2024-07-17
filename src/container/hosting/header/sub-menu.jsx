@@ -8,7 +8,7 @@ function SubMenu({ subMenuList }) {
         <div className="column-row">
           {subMenuList.length > 0 && subMenuList.map(({image, title, description, link}, index) => {
             return (
-              <div className="column column-6">
+              <div className="column column-6" key={`subMenuList${index}`}>
                 <SubMenuItem
                 key={`subMenuList${index}`}
                   subMenuClass="sub-menu-item"

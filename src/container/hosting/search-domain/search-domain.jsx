@@ -3,14 +3,12 @@ import SearchDomainStylingWrapper from "./search-domain.style"
 import { Link } from "gatsby"
 
 function SearchDomain({ domainList }) {
-  const [domainName, setDomainName] = useState([])
+  const [domainNames, setDomainNames] = useState([]);
+
   useEffect(() => {
-    let newName = []
-    domainList.forEach(element => {
-      newName.push(element.name)
-    })
-    setDomainName(newName)
-  }, [])
+    const names = domainList.map((domain) => domain.name);
+    setDomainNames(names);
+  }, [domainList]);
 
   return (
     <SearchDomainStylingWrapper>
@@ -27,7 +25,7 @@ function SearchDomain({ domainList }) {
                     <input type="text" placeholder="Search domain name here" />
                     <div className="domain-select">
                       <select>
-                        {domainName.map((name) => {
+                        {domainNames.map((name) => {
                           return <option key={`domainName${name}`}>{name}</option>
                         })}
                       </select>

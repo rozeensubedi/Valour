@@ -8,7 +8,6 @@ function ServiceCard({
   paragraphContent,
   contentTitle,
   footerTitle,
-  footerTitleSpan,
   buttonText,
   buttonLink,
 }) {
@@ -19,7 +18,7 @@ function ServiceCard({
         <div className="service-content-details">
           {img && (
             <div className="service-content-image">
-              <img src={img} />
+              <img src={img} alt="Service" loading="lazy"/>
             </div>
           )}
 

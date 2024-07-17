@@ -8,7 +8,7 @@ function TestimonialItem({
   return (
       <div className={itemClass}>
         <div className={imageWrapperClass}>
-          <img src={image} alt={altImage} />
+          <img src={image} alt={altImage} loading="lazy"/>
         </div>
         <div className={infoClass}>
           <BiSolidLeftArrow />

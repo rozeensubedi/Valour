@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const ServiceStyle = styled.div`
+const ServiceStyle = styled.section`
   .service-section-content {
     position: relative;
     padding: 3rem;

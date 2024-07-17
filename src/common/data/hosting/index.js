@@ -6,13 +6,11 @@ import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.webp
 import React from "react"
 import {
   FaFacebookF,
-  FaXTwitter,
   FaTwitter,
   FaLinkedinIn,
   FaWhatsapp,
   FaDribbble,
   FaGithub,
-  FaInstagram,
 } from "react-icons/fa"
 import { FaCheck } from "react-icons/fa6"
 

@@ -11,7 +11,11 @@ function RecentPosts(
           return (
             <li key={`blogs-detail-blog-${index}`}>
               <h4>
-                <a href={blogItem.link}>{blogItem.title}</a>
+                <a href={blogItem.link}
+                  aria-label="Visit our Blog Page"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >{blogItem.title}</a>
               </h4>
             </li>
           )

@@ -45,6 +45,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
                   key={`links${idx}`}
                   href={link}
                   className={`team-social-share-icon team-share-icon-${title}`}
+                  aria-label={title-'icon'}
                 >
                   <span>{icon}</span>
                 </a>

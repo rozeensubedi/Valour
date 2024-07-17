@@ -1,6 +1,6 @@
-import React, { memo } from "react"
+import React from "react"
 
-function PricingCard({price, pricingType, features}) {
+function PricingCard({ price, pricingType, features }) {
   return (
     <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
       <div
@@ -24,7 +24,7 @@ function PricingCard({price, pricingType, features}) {
               return <li key={`features${idx}`}>{feature}</li>
             })}
           </ul>
-          <a href="#" className={`pricing-card-btn`}>
+          <a href="#header-wrapper" className={`pricing-card-btn`}>
             Choose Plan
           </a>
           <p

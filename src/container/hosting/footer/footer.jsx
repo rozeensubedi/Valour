@@ -12,19 +12,19 @@ function Footer({ navItems, footerAcceptedPayments }) {
   useEffect(() => {
     let subMenu = []
     navItems.forEach((element, index) => {
-      if (element.text == "Hosting") {
+      if (element.text === "Hosting") {
         subMenu=element.subMenu;
       }
     })
     setHostingLinks(subMenu)
-  }, [])
+  }, [navItems])
   return (
     <FooterStyleWrapper>
       <div className="site-section site-footer-section">
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-4 column-sm-6 column-xs-12 mb-30">
-              <img src={footerLogo} alt="Footer logo image"></img>
+              <img src={footerLogo} alt="Footer logo" loading="lazy"></img>
               <p>
                 We are Hostco, a web hosting company with 24/7 customer support.
                 We provide best hosting solutions for your hosting needs. Our
@@ -38,7 +38,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
                 {footerAcceptedPayments.map((item, index) => {
                   return (
                     <div key={`footerAcceptedPayments${index}`} className="column column-3">
-                      <img src={item} />
+                    <img src={item} alt={`Accepted Payment ${index + 1}`} loading="lazy" />
                     </div>
                   )
                 })}
@@ -85,7 +85,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <form action="">
                 <div className="form-email-wrapper">
                   <input type="email" placeholder="enter your email" />
-                  <a className="button-subscribe" href="">
+                  <a className="button-subscribe" href="#header-wrapper">
                     Submit
                   </a>
                 </div>
@@ -94,13 +94,13 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <div className="social-link-wrapper">
                 <h3 className="site-title site-title-small">Follow Us on</h3>
                 <div className="social-links">
-                  <a href="#">
+                  <a href="#header-wrapper" aria-label="facebook-icon">
                     <FaFacebookF />
                   </a>
-                  <a href="#">
+                  <a href="#header-wrapper" aria-label="facebook-icon">
                     <LiaLinkedinIn />
                   </a>
-                  <a href="#">
+                  <a href="#header-wrapper" aria-label="facebook-icon">
                     <BsTwitterX />
                   </a>
                 </div>

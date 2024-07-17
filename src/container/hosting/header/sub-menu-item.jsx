@@ -5,7 +5,7 @@ function SubMenuItem({subMenuClass,img, title, description, subMenuTitleWrapperC
   return (
     <div className={subMenuClass}>
           <Link to={link}>
-            <img src={img}/>
+            <img src={img} alt={title} className="sub-menu-image" loading="lazy"/>
             <div className={subMenuTitleWrapperClass}>
               <h3>{title}</h3>
               <p>{description}</p>

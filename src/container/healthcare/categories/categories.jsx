@@ -19,6 +19,8 @@ function Categories() {
                     title={title}
                     content={content}
                     icon={icon}
+                    altText={`Icon representing ${title}`}
+
                   />
                 )
               }

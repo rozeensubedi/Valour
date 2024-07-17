@@ -13,7 +13,7 @@ function Partner() {
               return (
                 <div key={`ourpartners-${index}`} className="column column-3 column-xs-6">
                   <div className="partner-content-image">
-                    <img src={image} alt="Partner Image"></img>
+                    <img src={image} alt="Partner"/>
                   </div>
                 </div>
               )

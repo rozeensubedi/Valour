@@ -21,9 +21,10 @@ export default function SwipeableTemporaryDrawer({ children }) {
 
   return (
     <div className="site-offcanvas">
-      <span onClick={toggleDrawer(!isDrawerOpen)} className="hamburger-menu">
+      <button onClick={toggleDrawer(!isDrawerOpen)} className="hamburger-menu" aria-label="Open Menu"
+      >
         <RxHamburgerMenu size={25} />
-      </span>
+      </button>
       <SwipeableDrawer
         anchor="right"
         open={isDrawerOpen}
@@ -31,7 +32,7 @@ export default function SwipeableTemporaryDrawer({ children }) {
         onOpen={toggleDrawer(true)}
       >
         <div className="drawer-wrapper">
-          <button onClick={toggleDrawer(false)}>
+          <button onClick={toggleDrawer(false)} aria-label="Close Menu">
             <RxCross1 size={20} />
           </button>
           {children}

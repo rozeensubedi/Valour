@@ -21,7 +21,7 @@ function Pricing({pricing}) {
                     changePricingType("monthly")
                   }}
                   className={`monthly-selector ${
-                    selectedPricingType == "monthly"
+                    selectedPricingType === "monthly"
                       ? "pricing-type-active"
                       : ""
                   }`}
@@ -33,7 +33,7 @@ function Pricing({pricing}) {
                     changePricingType("annual")
                   }}
                   className={`annual-selector ${
-                    selectedPricingType == "annual" ? "pricing-type-active" : ""
+                    selectedPricingType === "annual" ? "pricing-type-active" : ""
                   }`}
                 >
                   Anually

@@ -4,7 +4,7 @@ function CtaItem({itemClass, imageWrapperClass, image, imageAlt, ctaDetailClass,
   return (
     <div className={itemClass}>
       <div className={imageWrapperClass}>
-        <img src={image} alt={imageAlt}></img>
+        <img src={image} alt={imageAlt} loading="lazy"></img>
       </div>
       <div className={ctaDetailClass}>
         <h3 className={titleClass}>
@@ -14,7 +14,7 @@ function CtaItem({itemClass, imageWrapperClass, image, imageAlt, ctaDetailClass,
           {content}
         </p>
         <div className={buttonClass}>
-          <button>{buttonText}</button>
+          <button aria-label={buttonText}>{buttonText}</button>
         </div>
       </div>
     </div>

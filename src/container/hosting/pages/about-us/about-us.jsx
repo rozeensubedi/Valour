@@ -15,7 +15,7 @@ function AboutUs() {
     bannerContent="Learn more about our company, our mission, and the dedicated team behind our services. We are committed to providing the best hosting solutions and support to help your business succeed."
     buttonText="Contact Us"
     bannerImage={PageImage}
-    bannerImageAlt="About Us Page Banner Image"
+    bannerImageAlt="About Us Page Banner"
 
     >
         <div className="wrapper">

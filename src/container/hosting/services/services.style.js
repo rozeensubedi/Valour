@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const HostingServicesStyle = styled.div`
+const HostingServicesStyle = styled.section`
   .site-section {
     background-color: rgb(241, 245, 249);
     padding-top: 10rem;

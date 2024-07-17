@@ -9,13 +9,15 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `Valour | Multiple template Website`,
-    description: `Valour Website templates `,
+    title: `Valour | Gatsby.js Template - Agency, Hosting, Healthcare`,
+description: `Explore Valour, a versatile Gatsby.js template featuring demo templates for agency, hosting, and healthcare.`,
+
     author: ``,
     siteUrl: `https://gatsbystarterdefaultsource.gatsbyjs.io/`,
   },
   plugins: [
     `gatsby-plugin-image`,
+    `gatsby-plugin-react-helmet`,
     {
       resolve: `gatsby-source-filesystem`,
       options: {

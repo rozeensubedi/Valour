@@ -30,6 +30,7 @@ function BlockSelection({testimonials}) {
                 size={35}
                 color="black"
                 className="video-icon"
+                aria-label="Play Video"
               />
             </div>
             {showVideo && (
@@ -71,7 +72,7 @@ function BlockSelection({testimonials}) {
                     <div key={`testimonials${item.id}`} className="item">
                       <p className="testimonial-content">{item.content}</p>
                       <div className="client-info">
-                        <img src={item.img} alt="user-image" />
+                        <img src={item.img} alt={`${item.name}`} loading="lazy"/>
                         <div className="client-info-content">
                           <h3>{item.name}</h3>
                           <p>{item.designation}</p>

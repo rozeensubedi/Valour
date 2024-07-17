@@ -3,7 +3,7 @@ import aboutImageOne from "../../../common/assets/images/agency/about-us/about-i
 import aboutImageTwo from "../../../common/assets/images/agency/about-us/about-image-two.webp"
 import { AboutStyle } from "./about.style"
 
-const About = () => {
+const About = memo(() => {
   return (
     <div id="about" className="site-section site-about-section">
       <AboutStyle>
@@ -47,6 +47,6 @@ const About = () => {
       </AboutStyle>
     </div>
   )
-}
+})
 
 export default About

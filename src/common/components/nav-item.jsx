@@ -3,16 +3,15 @@ import React from "react"
 
 function NavItem({ itemClass, linkClass, link, itemName, itemIcon, children }) {
   return (
-    <div className={itemClass}>
-      <li>
+      <li className={itemClass}>
         <Link className={linkClass} to={link}>
           {itemName}
           {itemIcon}
         </Link>
+        {children}
+
       </li>
-      {children}
      
-    </div>
   )
 }
 

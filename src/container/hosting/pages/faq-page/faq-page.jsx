@@ -16,7 +16,7 @@ function FaqPage() {
                     mistake can break your entire site "
       buttonText="Ask a Question"
       bannerImage={PageImage}
-      bannerImageAlt="Page Banner Image"
+      bannerImageAlt="Page Banner"
     >
       <Faq faq={data.faq} />
       <ContactUs />

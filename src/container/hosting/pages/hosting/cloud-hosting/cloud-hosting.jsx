@@ -16,7 +16,7 @@ function CloudHosting() {
       bannerContent="Discover powerful cloud hosting solutions designed to meet the needs of growing businesses. Scale resources as needed and enjoy high performance and reliability."
       buttonText="Get Started"
       bannerImage={PageImage}
-      bannerImageAlt="Cloud Hosting Page Banner Image"
+      bannerImageAlt="Cloud Hosting Page Banner"
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

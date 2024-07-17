@@ -54,7 +54,7 @@ function Team() {
                     <SwiperSlide key={`ourdoctors-swiper-slide=${index}`}>
                       <div className="team-section-content" data-aos={animationAttribute}>
                         <div className="team-content-image">
-                          <img src={image} alt="Team"></img>
+                          <img src={image} alt="Team"/>
                         </div>
                         <div className="team-content-detail text-center">
                           <span className="team-sub-title">{designation}</span>
@@ -65,7 +65,7 @@ function Team() {
                             {socialLinks.map(({ link, icon }, index) => {
                               return (
                                 <li key={`socialLink-team-${index}`}>
-                                  <a href={link}>{icon}</a>
+                                  <a href={link} aria-label="social-icon">{icon}</a>
                                 </li>
                               )
                             })}

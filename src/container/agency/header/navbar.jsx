@@ -3,33 +3,31 @@ import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
 import { IoIosArrowDown } from "react-icons/io"
 
-function Navbar({ navbarItems }) {
+const Navbar = React.memo(({ navbarItems }) => {
   const [navName, setNavName] = useState([])
 
   const navbarImage = navbarItems[0].image
   const navbarContent = navbarItems[1].navItems
   const navbarButton = navbarItems[2].navbarButton
   useEffect(() => {
-    let navbarName = []
-    navbarContent.forEach(name => {
-      navbarName.push(name.title.toLowerCase())
-    })
+    let navbarName = navbarContent.map(name => name.title.toLowerCase())
+
     setNavName(navbarName)
-    return () => {}
-  }, [])
+  }, [navbarContent])
 
   const toggleResponsiveNavbar = e => {
-    if (e.currentTarget.nextElementSibling) {
-      e.currentTarget.nextElementSibling.style.display == "block"
-        ? (e.currentTarget.nextElementSibling.style.display = "none")
-        : (e.currentTarget.nextElementSibling.style.display = "block")
+    const nextSibling = e.currentTarget.nextElementSibling;
+    if (nextSibling) {
+      const isExpanded = nextSibling.style.display === "block";
+      nextSibling.style.display = isExpanded ? "none" : "block";
+      e.currentTarget.setAttribute("aria-expanded", !isExpanded);
     }
   }
 
   return (
-    <div className="header-area bottom-header-area">
-      <a href="#" className="navbar-brand">
-        <img src={navbarImage} />
+    <nav className="header-area bottom-header-area" aria-label="Main Navigation">
+      <a href="#" className="navbar-brand" alt="Brand Logo">
+        <img src={navbarImage} alt="Company Logo" loading="lazy"/>
       </a>
       <div className="navbar-list-and-button">
         <ul className="navbar-list">
@@ -47,7 +45,8 @@ function Navbar({ navbarItems }) {
                       {item.dropdownList.map((dropdownItem, index) => {
                         return (
                           <li key={`itemDropdownList${index}`}>
-                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
+                            <a href={dropdownItem.link}>
+                              {dropdownItem.title}</a>
                           </li>
                         )
                       })}
@@ -70,6 +69,8 @@ function Navbar({ navbarItems }) {
                   onClick={toggleResponsiveNavbar}
                   className="nav-item"
                   href={link}
+                  aria-expanded="false"
+                  aria-controls={`dropdown-${index}`}
                 >
                   {title}
                   {dropdownList && <IoIosArrowDown size={16} />}
@@ -78,7 +79,7 @@ function Navbar({ navbarItems }) {
                 {dropdownList && (
                   <div className="responsive-sub-menu">
                     <ul>
-                      {dropdownList.map((dropdownItem,index) => {
+                      {dropdownList.map((dropdownItem, index) => {
                         return (
                           <li key={`swipeableDropdownList${index}`}>
                             <a href={dropdownItem.link}>{dropdownItem.title}</a>
@@ -93,8 +94,8 @@ function Navbar({ navbarItems }) {
           })}
         </ul>
       </SwipeableTemporaryDrawer>
-    </div>
+    </nav>
   )
-}
+})
 
 export default Navbar

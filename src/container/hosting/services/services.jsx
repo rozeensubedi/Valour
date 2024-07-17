@@ -1,7 +1,6 @@
 import React from "react"
 import HostingServicesStyle from "./services.style"
 import ServiceCard from "./service-card"
-import { Link } from "@reach/router"
 
 function Services({ ourServices }) {
   return (

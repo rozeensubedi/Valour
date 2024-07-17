@@ -1,4 +1,4 @@
-import React, { memo } from "react"
+import React from "react"
 import ContactUsImg from "../../../common/assets/images/agency/contact-us/contact-us-img.webp"
 import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 
@@ -11,22 +11,22 @@ function ContactUsInfo() {
           Duis convallis convallis pretium nibh ipsumtellus id interdum velit
           laoreet.
         </p>
-        <img alt="contact-us-img" src={ContactUsImg} />
+        <img alt="Contact Us" src={ContactUsImg} loading="lazy"/>
         <div className="contact-detail-info">
           <h4 className="site-title site-title-medium">Enquries</h4>
           <div className="contact-info-group">
-            <a href="#">info@example.com</a>
-            <a href="#">contact@example.com</a>
+            <a href="#header-wrapper" >info@example.com</a>
+            <a href="#header-wrapper">contact@example.com</a>
           </div>
           <div className="contact-social-links">
             <div className="social-links">
-              <a href="#">
+              <a aria-label="facebook-icon" href="#header-wrapper">
                 <FaFacebookF />
               </a>
-              <a href="#">
+              <a aria-label="twitter-icon" href="#header-wrapper">
                 <FaTwitter />
               </a>
-              <a href="#">
+              <a aria-label="linkedin-icon" href="#header-wrapper">
                 <FaLinkedinIn />
               </a>
             </div>

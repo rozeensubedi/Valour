@@ -7,6 +7,7 @@ import { IoIosArrowForward } from "react-icons/io"
 import { SlCalender } from "react-icons/sl"
 import { data } from "../../../common/data/healthcare/index.js"
 import LogoImg from "../../../common/assets/images/healthcare/header/healthcare-logo.webp"
+import { Link } from "gatsby"
 
 function Footer() {
   const { navbar, blogs, socialLinks } = data
@@ -18,7 +19,7 @@ function Footer() {
           <div className="column-row mb-20">
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="footer-section-content">
-                <img className="mb-20" src={LogoImg} alt="Footer Logo Image"></img>
+                <img className="mb-20" src={LogoImg} alt="Footer Logo"></img>
                 <p className="footer-content-paragraph">
                   Subscribe to out newsletter today to receive latest news
                   administrate cost effective for tactical data.
@@ -92,7 +93,7 @@ function Footer() {
                         >
                           <a href={link}>
                             {" "}
-                            <img src={image} alt="image" />
+                            <img src={image} alt="footer blog item" />
                           </a>
                           <div className="post-title-wrapper">
                             <h4>
@@ -106,6 +107,7 @@ function Footer() {
                         </div>
                       )
                     }
+                    else return <></>;
                   }
                 )}
               </div>
@@ -115,7 +117,7 @@ function Footer() {
             <div className="column column-12">
               <div className="footer-bottom-area">
                 <p>
-                  Copyright 2024 <a href="#">Mediax</a>. All Rights Reserved.
+                  Copyright 2024 <strong>Mediax</strong>. All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
                   {socialLinks.map(({ link, icon }, index) => {

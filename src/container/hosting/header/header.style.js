@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const HeaderStyleWrapper = styled.div`
+const HeaderStyleWrapper = styled.header`
   background-color: var(--site-primary-color);
   color: #fff;
   .site-header-wrapper {

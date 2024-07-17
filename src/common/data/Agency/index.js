@@ -37,15 +37,20 @@ export const data = {
   socialLinks:[
     {
       icon: <FaFacebookF/>, 
-      link: 'https://www.facebook.com'
+      link: 'https://www.facebook.com',
+      text: 'facebook'
     },
     {
       icon: <FaTwitter/>, 
-      link: 'https://www.twitter.com'
+      link: 'https://www.twitter.com',
+      text: 'twitter'
+
     },
     {
       icon: <FaLinkedinIn/>, 
-      link: 'https://www.linkedin.com'
+      link: 'https://www.linkedin.com',
+      text: 'linkedin'
+
     },
     
   ],
