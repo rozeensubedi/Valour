@@ -15,7 +15,7 @@ const HotelStyle = createGlobalStyle`
   --site-rgb-color: 0, 0, 0;
   --site-alt-rgb-color: 255, 255, 255;
   --site-font-size-normal: 1.6rem;
-  --site-font-size-small: 2rem;
+  --site-font-size-small: 1rem;
   --site-font-size-medium: 2.5rem;
   --site-font-size-big: 5rem;
   --site-font-size-large: 7rem;
@@ -38,6 +38,7 @@ button{
   margin: 0;
   padding: 0;
 }
+  .
 
 `
 
