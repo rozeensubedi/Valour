@@ -51,6 +51,7 @@ function Pricing({pricing}) {
                 features={features}
                 link={link}
                 isPopular={isPopular}
+                selectedPricingType={selectedPricingType}
                 />
             })}
           

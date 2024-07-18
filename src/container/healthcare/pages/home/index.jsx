@@ -5,8 +5,7 @@ import Footer from '../../footer/footer'
 import '../../../../common/assets/css/index.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import { Helmet } from 'react-helmet';
-
+import {Seo} from "../../../../common/components/seo";
 const Banner = lazy(() => import('../../banner/banner'));
 const Categories = lazy(() => import('../../categories/categories'));
 const About = lazy(() => import('../../about/about'));
@@ -21,27 +20,20 @@ const Cta = lazy(() => import('../../cta/cta'));
 const LatestBlog = lazy(() => import('../../latest-post/latest-post'));
 
 
-function Index() {
+function Index({pageContext}) {
+  const {siteMetadata} = pageContext; 
   useEffect(() => {
     AOS.init({ duration: 2000 }); // Adjust the duration as needed
   }, []);
+
   return (
     <>
         <HealthcareStyle/>
-        <Helmet>
-        <title>{"Valour"}</title>
-        <meta name="description" content="Valour Description" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Valour Title" />
-        <meta property="og:title" content="Valour Title" />
-        <meta property="og:description" content="Valour Description" />
-        <meta property="og:url" content="https://www.valour-netlify.com/" />
-        <link rel="canonical" href="https://www.valour-netlify.com/" />
-        <link
-          rel="icon"
-          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👤</text></svg>"
+        <Seo
+        title={siteMetadata.title}
+        description={siteMetadata.description}
+        author={siteMetadata.author}
         />
-      </Helmet>
         <Header/>
       <Suspense fallback={<></>}>
       <Banner/>

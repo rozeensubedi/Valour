@@ -7,12 +7,13 @@ import Partner from '../../partner/partner'
 import LatestBlog from '../../latest-post/latest-post'
 import { data } from '../../../../common/data/healthcare'
 
-function ServicePage() {
+function ServicePage({pageContext}) {
   return (
     <HealthcareLayout
     navItems={data.navItems}
     bannerTitle={'Services'}
     bannerContent={'More about our Services'}
+    pageContext={pageContext}
   >
         <Service/>
         <Faq/>

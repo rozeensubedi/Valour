@@ -7,7 +7,7 @@ import Cta from "../../../cta/cta"
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/dedicated-page-image.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
-function DedicatedHosting() {
+function DedicatedHosting({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function DedicatedHosting() {
       buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Dedicated Hosting Page Banner"
+      pageContext={pageContext}
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

@@ -7,7 +7,7 @@ import Cta from "../../../cta/cta"
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/cloud-page-image.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
-function CloudHosting() {
+function CloudHosting({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function CloudHosting() {
       buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Cloud Hosting Page Banner"
+      pageContext={pageContext}
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

@@ -4,7 +4,7 @@ import { data } from "../../../../common/data/hosting"
 import ContactUs from "../../contact-us/contact-us"
 import PageImage from "../../../../common/assets/images/hosting/page-banner/contact-page-image.webp"
 
-function ContactPage() {
+function ContactPage({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -16,6 +16,7 @@ function ContactPage() {
       buttonText="Ask a Question"
       bannerImage={PageImage}
       bannerImageAlt="Page Banner "
+      pageContext={pageContext}
     >
       <ContactUs />
     </Layout>

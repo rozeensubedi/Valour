@@ -1,24 +1,50 @@
-import React from "react"
+import React from "react";
+import { Helmet } from "react-helmet";
 
-export const SEO = () => {
-
-  // const seo = {
-  //   title: title || defaultTitle,
-  //   description: description || defaultDescription,
-  //   url: `${siteUrl}${pathname || ``}`,
-  // }
+export const Seo = ({ title, description, author, lang = "en", meta = [] }) => {
+  const metaTags = [
+    {
+      name: "description",
+      content: description,
+    },
+    {
+      property: "og:title",
+      content: title,
+    },
+    {
+      property: "og:description",
+      content: description,
+    },
+    {
+      property: "og:type",
+      content: "website",
+    },
+    {
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:creator",
+      content: author,
+    },
+    {
+      name: "twitter:title",
+      content: title,
+    },
+    {
+      name: "twitter:description",
+      content: description,
+    },
+  ].concat(meta);
 
   return (
-    <>
-      {/* <title>{seo.title}</title>
-      <meta name="description" content={seo.description} />
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={seo.title} />
-      <meta name="twitter:url" content={seo.url} />
-      <meta name="twitter:description" content={seo.description} />
-      <meta name="twitter:image" content={seo.image} />
-      <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👤</text></svg>" />
-      {children} */}
-    </>
-  )
-}
+    <Helmet
+      htmlAttributes={{
+        lang,
+      }}
+      title={title}
+      titleTemplate={`%s | ${author}`}
+      meta={metaTags}
+    />
+  );
+};

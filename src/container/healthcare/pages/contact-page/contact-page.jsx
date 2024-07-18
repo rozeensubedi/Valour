@@ -5,12 +5,13 @@ import ContactUs from '../../contact/contact'
 import Cta from '../../cta/cta'
 import { data } from '../../../../common/data/healthcare'
 
-function ContactPage() {
+function ContactPage({pageContext}) {
   return (
     <HealthcareLayout
     navItems={data.navItems}
     bannerTitle={'Contact Us'}
     bannerContent={'Reach out to us today'}
+    pageContext={pageContext}
     >
         <Categories/>
         <ContactUs/>

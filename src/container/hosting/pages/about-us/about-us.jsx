@@ -6,7 +6,7 @@ import TeamSection from '../../team/team';
 import Faq from '../../faq/faq';
 import PageImage from "../../../../common/assets/images/hosting/page-banner/pagebanner-one.png"
 
-function AboutUs() {
+function AboutUs({pageContext}) {
   return (
     <Layout
     navItems={data.navItems}
@@ -16,7 +16,7 @@ function AboutUs() {
     buttonText="Contact Us"
     bannerImage={PageImage}
     bannerImageAlt="About Us Page Banner"
-
+    pageContext={pageContext}
     >
         <div className="wrapper">
             <About aboutFeatureItems={data.aboutFeatureItems}/>

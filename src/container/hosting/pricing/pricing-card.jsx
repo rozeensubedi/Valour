@@ -1,6 +1,6 @@
 import React from "react"
 
-function PricingCard({ type, price, description, features, link, isPopular }) {
+function PricingCard({ type, price, description, features, link, isPopular, selectedPricingType }) {
   return (
     <div className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
       <div
@@ -9,7 +9,7 @@ function PricingCard({ type, price, description, features, link, isPopular }) {
         <h3 className="site-title site-title-medium">{type}</h3>
         <div className="pricing-package-price">
           <span className="price-prefix">$</span>
-          <span className="price-amount">{price}</span>
+          <span className="price-amount">{selectedPricingType == 'monthly' ? price.monthly : price.yearly}</span>
           <span className="price-suffix">/month</span>
           <p className="price-description">{description}</p>
         </div>
