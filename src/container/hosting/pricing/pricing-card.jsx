@@ -9,7 +9,7 @@ function PricingCard({ type, price, description, features, link, isPopular, sele
         <h3 className="site-title site-title-medium">{type}</h3>
         <div className="pricing-package-price">
           <span className="price-prefix">$</span>
-          <span className="price-amount">{selectedPricingType == 'monthly' ? price.monthly : price.yearly}</span>
+          <span className="price-amount">{selectedPricingType === 'monthly' ? price.monthly : price.yearly}</span>
           <span className="price-suffix">/month</span>
           <p className="price-description">{description}</p>
         </div>

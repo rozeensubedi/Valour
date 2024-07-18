@@ -3,12 +3,13 @@
 const { healthCareRoutes } = require("./src/routes/healthcare")
 const { hostingRoutes } = require("./src/routes/hosting")
 const { agencyRoutes } = require("./src/routes/agency")
+const { hotelRoutes } = require("./src/routes/hotel")
 
 const path = require("path")
 
 exports.createPages = async ({ graphql, actions }) => {
   const { createPage } = actions
-  let route = hostingRoutes
+  let route = hotelRoutes
 
   const result = await graphql(`
     query MyQuery {

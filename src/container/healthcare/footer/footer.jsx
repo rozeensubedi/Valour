@@ -7,7 +7,6 @@ import { IoIosArrowForward } from "react-icons/io"
 import { SlCalender } from "react-icons/sl"
 import { data } from "../../../common/data/healthcare/index.js"
 import LogoImg from "../../../common/assets/images/healthcare/header/healthcare-logo.webp"
-import { Link } from "gatsby"
 
 function Footer() {
   const { navbar, blogs, socialLinks } = data
