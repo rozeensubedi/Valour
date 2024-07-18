@@ -215,6 +215,8 @@ const CategoriesStyle = styled.section`
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    position: relative;
+    z-index: 1;
   }
   .site-categories-section .column-4:nth-child(3) .categories-detail:before {
     content: "";

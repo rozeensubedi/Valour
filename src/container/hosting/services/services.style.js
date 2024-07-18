@@ -89,6 +89,10 @@ const HostingServicesStyle = styled.section`
       flex-direction: column;
       text-align: center;
     }
+    .column-4:last-child .service-content-image img{
+      width: 10rem;
+      height: 10rem;
+    } 
     .service-button {
       margin: 0 auto;
     }

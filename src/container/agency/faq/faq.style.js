@@ -113,6 +113,10 @@ export const FaqStyle = styled.div`
     content: "";
     z-index: -1;
   }
+  .faq-content-detail .accordian-list li:first-child .MuiPaper-root {
+    margin-bottom: 2rem;
+  }
+
   @media only screen and (max-width: 1200px) {
     .faq-right-content {
       margin-right: 0;

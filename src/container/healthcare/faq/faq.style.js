@@ -62,5 +62,13 @@ const FaqStyleWrapper = styled.section`
   .site-faq-section .sub-title:before {
     color: var(--site-alt-text-color);
   }
+  @media only screen and (max-width: 991px) {
+    .site-faq-section img{
+      height: 100%;
+    }
+    .site-section.site-faq-section{
+       padding-top: 8rem;
+    }
+  }
 `
 export default FaqStyleWrapper

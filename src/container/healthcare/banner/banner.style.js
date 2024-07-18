@@ -84,6 +84,9 @@ const BannerStyle = styled.div`
     .site-banner-section {
       padding: 8rem 0 5rem;
     }
+    .banner-left-content h2 {
+      -webkit-line-clamp: 2;
+    }
   }
 `
 export default BannerStyle
