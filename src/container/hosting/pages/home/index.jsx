@@ -4,8 +4,7 @@ import Header from '../../header/header';
 import { data } from '../../../../common/data/hosting';
 import Banner from '../../banner/banner';
 import '../../../../common/assets/css/index.css';
-import { Helmet } from 'react-helmet';
-
+import { Seo } from '../../../../common/components/seo';
 // Lazy-loaded components
 const LazyAbout = React.lazy(() => import('../../about/about'));
 const LazyServices = React.lazy(() => import('../../services/services'));
@@ -20,24 +19,16 @@ const LazyBlogSection = React.lazy(() => import('../../blog-section/blog-section
 const LazyContactUs = React.lazy(() => import('../../contact-us/contact-us'));
 const LazyFooter = React.lazy(() => import('../../footer/footer'));
 
-function Hosting() {
+function Hosting({pageContext}) {
+  const {siteMetadata} = pageContext;
   return (
     <>
       <HostingStyle />
-      <Helmet>
-        <title>{"Valour || Hosting"}</title>
-        <meta name="description" content="Description for valour" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Valour Title" />
-        <meta property="og:title" content="Valour Title" />
-        <meta property="og:description" content="Valour Description" />
-        <meta property="og:url" content="https://www.valour-netlify.com/" />
-        <link rel="canonical" href="https://www.valour-netlify.com/" />
-        <link
-          rel="icon"
-          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👤</text></svg>"
-        />
-      </Helmet>
+     <Seo
+      title={siteMetadata.title}
+      description={siteMetadata.description}
+      author={siteMetadata.author}
+     />
       <Header navItems={data.navItems} />
       <Banner bannerFeatureItems={data.bannerFeatureItems} />
 

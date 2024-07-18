@@ -4,7 +4,7 @@ import { data } from '../../../../common/data/healthcare'
 import HealthcareLayout from '../../healthcare-layout';
 
 
-function BlogDetail() {
+function BlogDetail({pageContext}) {
 
   const {blogItemInfo, blogs} = data;
 
@@ -12,6 +12,7 @@ function BlogDetail() {
     <HealthcareLayout
     bannerTitle={'Blog Title'}
     bannerContent={'Blog SemiTitle'}
+    pageContext={pageContext}
     >
         <BlogDetailContent
           title={blogItemInfo.title}

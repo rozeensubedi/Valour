@@ -404,7 +404,7 @@ export const data = {
   pricing: [
     {
       type: "lite",
-      price: "10",
+      price: {monthly:"10", yearly: "100"},
       description: "Lite Plan, Powerful Value, Unbeatable",
       features: [
         {
@@ -454,7 +454,7 @@ export const data = {
     {
       isPopular: true,
       type: "premium",
-      price: "25",
+      price: {monthly:"25", yearly: "250"},
       description: "Premium Plan, Optimal Balance, Enhanced Features",
       features: [
         {
@@ -504,7 +504,7 @@ export const data = {
       isPopular: false,
 
       type: "enterprise",
-      price: "100",
+      price: {monthly:"100", yearly: "1200"},
       description: "Enterprise Plan, Maximum Resources, Ultimate Performance",
       features: [
         {

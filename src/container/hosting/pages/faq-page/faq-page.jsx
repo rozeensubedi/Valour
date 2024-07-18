@@ -5,7 +5,7 @@ import { data } from "../../../../common/data/hosting"
 import ContactUs from "../../contact-us/contact-us"
 import PageImage from "../../../../common/assets/images/hosting/page-banner/faq-page-image.webp"
 
-function FaqPage() {
+function FaqPage({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function FaqPage() {
       buttonText="Ask a Question"
       bannerImage={PageImage}
       bannerImageAlt="Page Banner"
+      pageContext={pageContext}
     >
       <Faq faq={data.faq} />
       <ContactUs />

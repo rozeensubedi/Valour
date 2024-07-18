@@ -4,7 +4,7 @@ import Header from "../../header/header"
 import { data } from "../../../../common/data/Agency"
 import Banner from "../../banner/banner"
 import "../../../../common/assets/css/index.css"
-import { Helmet } from "react-helmet"
+import {Seo} from "../../../../common/components/seo";
 
 const About = lazy(() => import("../../about/about"))
 const Featured = lazy(() => import("../../featured/featured"))
@@ -17,24 +17,16 @@ const Team = lazy(() => import("../../team/team"))
 const Contact = lazy(() => import("../../contact-us/contact"))
 const Footer = lazy(() => import("../../footer/footer"))
 
-function Index() {
+function Index({pageContext}) {
+  const {siteMetadata} = pageContext;
   return (
     <>
       <GlobalStyle />
-      <Helmet>
-        <title>{"Valour"}</title>
-        <meta name="description" content="Valour Description" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Valour Title" />
-        <meta property="og:title" content="Valour Title" />
-        <meta property="og:description" content="Valour Description" />
-        <meta property="og:url" content="https://www.valour-netlify.com/" />
-        <link rel="canonical" href="https://www.valour-netlify.com/" />
-        <link
-          rel="icon"
-          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👤</text></svg>"
-        />
-      </Helmet>
+      <Seo
+        title={siteMetadata.title}
+        content={siteMetadata.content}
+        author={siteMetadata.author}
+      />
       <Header icons={data.icons[0]} navbarItems={data.navbar} />
       <Banner headerBanner={data.headerBanner} />
       <Suspense fallback={<></>}>

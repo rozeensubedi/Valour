@@ -7,7 +7,7 @@ import Cta from "../../../cta/cta"
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/reseller-page-image.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
-function ResellerHosting() {
+function ResellerHosting({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function ResellerHosting() {
       buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Reseller Hosting Page Banner Image"
+      pageContext={pageContext}
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

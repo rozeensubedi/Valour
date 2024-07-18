@@ -7,7 +7,7 @@ import Cta from "../../../cta/cta"
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/vps-page-image.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
-function VpsHosting() {
+function VpsHosting({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function VpsHosting() {
       buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="VPS Hosting Page Banner Image"
+      pageContext={pageContext}
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

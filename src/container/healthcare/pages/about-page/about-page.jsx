@@ -6,13 +6,13 @@ import Counter from "../../counter/counter"
 import ContactUs from "../../contact/contact"
 import { data } from "../../../../common/data/healthcare"
 
-function AboutPage() {
+function AboutPage({pageContext}) {
   return (
     <HealthcareLayout
     navItems={data.navItems}
     bannerSemiTitle={'About Us'}
     bannerTitle={'About Us'}
-   
+    pageContext={pageContext}
     >
       <About />
       <Team />

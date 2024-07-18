@@ -7,7 +7,6 @@ import blogImg from "../../../../common/assets/images/hosting/blog/blog-img-two.
 import Footer from "../../footer/footer"
 import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
-import Layout from "../../layout"
 
 
 function BlogPage() {
@@ -49,7 +48,10 @@ function BlogPage() {
         >
 {blogItemInfo.content}
         </BlogDetailContent>
-       
+       <Footer
+       navItems={data.navItems}
+       footerAcceptedPayments={data.footerAcceptedPayments}
+       />
       </BlogPageStyle>
     </>
   )

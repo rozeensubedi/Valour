@@ -7,7 +7,7 @@ import Cta from "../../../cta/cta"
 import PageImage from "../../../../../common/assets/images/hosting/page-banner/shared-page-image.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
-function SharedHosting() {
+function SharedHosting({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function SharedHosting() {
       buttonText="Get Started"
       bannerImage={PageImage}
       bannerImageAlt="Shared Hosting Page Banner Image"
+      pageContext={pageContext}
     >
       <Pricing pricing={data.pricing} />
       <Cta ctaItems={data.ctaItems} />

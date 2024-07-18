@@ -7,7 +7,7 @@ import Services from "../../services/services"
 import Testimonial from "../../testimonial/testimonial"
 import ContactUs from "../../contact-us/contact-us"
 
-function SupportPage() {
+function SupportPage({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -17,6 +17,7 @@ function SupportPage() {
       buttonText="Support"
       bannerImage={PageImage}
       bannerImageAlt="Page Banner Image"
+      pageContext={pageContext}
     >
       <About aboutFeatureItems={data.aboutFeatureItems} />
       <Services ourServices={data.ourServices} />

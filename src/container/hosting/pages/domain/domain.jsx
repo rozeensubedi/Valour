@@ -6,7 +6,7 @@ import Faq from "../../faq/faq"
 import { data } from "../../../../common/data/hosting"
 import PageImage from "../../../../common/assets/images/hosting/page-banner/domain-image.webp"
 
-function Domain() {
+function Domain({pageContext}) {
   return (
     <Layout
       navItems={data.navItems}
@@ -16,6 +16,7 @@ function Domain() {
       buttonText="Search Domains"
       bannerImage={PageImage}
       bannerImageAlt="Domain Page Banner"
+      pageContext={pageContext}
     >
       <SearchDomain domainList={data.domainList} />
       <RegisterNewDomain
