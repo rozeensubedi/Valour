@@ -23,7 +23,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
       <div className="site-section site-footer-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-40">
               <img src={footerLogo} alt="Footer logo" loading="lazy"></img>
               <p>
                 We are Hostco, a web hosting company with 24/7 customer support.
@@ -46,7 +46,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
             </div>
 
             <FooterList
-              footerClass="column column-2 column-sm-6 column-xs-12 mb-30"
+              footerClass="column column-2 column-sm-6 column-xs-12 mb-sm-40"
               titleClass="site-title site-title-medium"
               title={"Hosting"}
               childElement={
@@ -62,7 +62,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
               }
             />
             <FooterList
-              footerClass="column column-2 column-sm-6 column-xs-12 mb-30"
+              footerClass="column column-2 column-sm-6 column-xs-12 mb-sm-40"
               titleClass="site-title site-title-medium"
               title={"Company"}
               childElement={
@@ -77,14 +77,14 @@ function Footer({ navItems, footerAcceptedPayments }) {
                 </ul>
               }
             />
-            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12">
               <h2 className="site-title site-title-medium">Newsletter</h2>
               <p>
                 Signup for our newsletter to get the latest news in your inbox.
               </p>
               <form action="">
                 <div className="form-email-wrapper">
-                  <input type="email" placeholder="enter your email" />
+                  <input type="email" placeholder="Enter your email" />
                   <a className="button-subscribe" href="#header-wrapper">
                     Submit
                   </a>

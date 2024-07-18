@@ -130,7 +130,9 @@ export const HeaderWrapper = styled.div`
     padding-left: 7rem;
     padding-right: 7rem;
   }
-
+  .bottom-header-area .site-offcanvas  svg{
+    color: var(--site-text-color);
+  }
   @media (max-width: 991px) {
     .top-header-area {
       display: none !important;
@@ -145,6 +147,5 @@ export const HeaderWrapper = styled.div`
     .navbar-list-and-button {
       display: none !important;
     }
-  
   }
 `

@@ -16,14 +16,14 @@ function ContactFormArea() {
             <div className="column-row">
               <div className="column column-6">
                 <div className="form-group">
-                <label htmlFor="name">Name</label>
+                <label htmlFor="name"></label>
 
                   <input type="text" id="name" name="name" placeholder="Name" />
                 </div>
               </div>
               <div className="column column-6">
                 <div className="form-group">
-                <label htmlFor="email">Name</label>
+                <label htmlFor="email"></label>
 
                   <input
                     type="text"
@@ -36,7 +36,7 @@ function ContactFormArea() {
 
               <div className="column column-6">
                 <div className="form-group">
-                <label htmlFor="phone">Name</label>
+                <label htmlFor="phone"></label>
 
                   <input
                     type="number"
@@ -48,7 +48,7 @@ function ContactFormArea() {
               </div>
               <div className="column column-6">
                 <div className="form-group">
-                <label htmlFor="subject">Name</label>
+                <label htmlFor="subject"></label>
 
                   <input
                     type="text"
@@ -61,7 +61,7 @@ function ContactFormArea() {
 
               <div className="column column-12">
                 <div className="form-group">
-                <label htmlFor="message">Message</label>
+                <label htmlFor="message"></label>
                 <textarea id="message" name="message" placeholder="Message"></textarea>
                 </div>
               </div>
@@ -76,7 +76,7 @@ function ContactFormArea() {
       </div>
       <div className="column column-6 column-md-12 column-sm-12">
         <div className="column-row column-row-collapse">
-          <div className="column column-4">
+          <div className="column column-4 column-xs-12">
             <div className="content-right-info">
               <HiArrowLongRight />
               <div>
@@ -103,7 +103,7 @@ function ContactFormArea() {
               </span>
             </div>
           </div>
-          <div className="column column-8">
+          <div className="column column-8 column-xs-12">
             <div className="content-image">
               <img src={ContactImg} alt="Contact Us" loading="lazy"/>
             </div>

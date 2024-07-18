@@ -18,6 +18,7 @@ export const BannerStyle = styled.div`
   }
   .banner-button button {
     margin-right: 2rem;
+    margin-bottom: 2rem;
     box-shadow: -4px 4px 0px 0px #ededfd;
   }
   .banner-button button:last-child {
@@ -36,5 +37,10 @@ export const BannerStyle = styled.div`
   }
   .banner-featured h3 {
     font-weight: 400;
+  }
+  @media only screen and (max-width: 991px) {
+    .site-section.site-banner-section {
+      padding: 10rem 0;
+    }
   }
 `
