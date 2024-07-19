@@ -1,9 +1,14 @@
-import React from 'react'
+import React from "react"
+import Header from "../../header/hedaer"
+import HotelStyle from "../../hotel.style"
 
 function Home() {
   return (
-    <div id='home'>
-         hello this is hotel
+    <div id="home">
+      <>
+        <HotelStyle />
+        <Header />
+      </>
     </div>
   )
 }
