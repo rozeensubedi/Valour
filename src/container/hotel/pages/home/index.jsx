@@ -1,5 +1,4 @@
 import React from 'react'
-import React from "react"
 import HotelStyle from "../../hotel.style"
 import Header from "../../header/hedaer"
 import RoomWrapper from '../../room/room'
