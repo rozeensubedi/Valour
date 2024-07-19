@@ -1,6 +1,8 @@
+import React from 'react'
 import React from "react"
-import Header from "../../header/hedaer"
 import HotelStyle from "../../hotel.style"
+import Header from "../../header/hedaer"
+import RoomWrapper from '../../room/room'
 
 function Home() {
   return (
@@ -8,6 +10,7 @@ function Home() {
       <>
         <HotelStyle />
         <Header />
+        <RoomWrapper/>
       </>
     </div>
   )
