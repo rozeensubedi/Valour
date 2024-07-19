@@ -35,7 +35,7 @@ function RoomWrapper() {
               modules={[Navigation, Pagination, A11y]}
               loop={false}
               spaceBetween= {30}
-              slidesPerView={3.1}
+              slidesPerView={3.2}
               grabCursor={true}
               watchSlidesVisibility= {true}
               pagination={false}
