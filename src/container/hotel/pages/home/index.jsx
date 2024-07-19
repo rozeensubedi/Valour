@@ -1,13 +1,17 @@
 import React from 'react'
+import HotelStyle from "../../hotel.style"
+import Header from "../../header/hedaer"
 import RoomWrapper from '../../room/room'
-import HotelStyle from '../../hotel.style'
 
 function Home() {
   return (
-    <div id='home'>
-      <HotelStyle/>
-      <RoomWrapper/>
-      </div>
+    <div id="home">
+      <>
+        <HotelStyle />
+        <Header />
+        <RoomWrapper/>
+      </>
+    </div>
   )
 }
 
