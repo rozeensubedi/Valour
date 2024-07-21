@@ -1,18 +1,15 @@
 import styled from "styled-components"
 
 const RoomStyle = styled.section`
-.room-site-header{
-text-align: center;
-}
+  .room-site-header {
+    text-align: center;
+  }
   .room-card-image {
     width: 100%;
     height: 350px;
     display: block;
     box-sizing: border-box;
     object-fit: cover;
-  }
-  .room-wrapper-title {
-    color: var(--site-primary-color);
   }
   .room-card-content {
     width: 100%;
@@ -40,6 +37,9 @@ text-align: center;
     font-size: var(--site-font-size-medium) !important;
     font-weight: bolder;
     color: var(--swiper-theme-color);
+  }
+  .site-room-section .column-row:first-child .column-12{
+    padding: 0 12rem;
   }
 `
 export default RoomStyle

@@ -19,10 +19,21 @@ const HotelStyle = createGlobalStyle`
   --site-font-size-medium: 3rem;
   --site-font-size-big: 4rem;
   --site-font-size-large: 6rem;
+  --site-font-extra-large: 10rem;
   --swiper-navigation-size: 1rem !important;
-  --site-font-family-general: "Roboto", sans-serif;
-  --site-font-family-heading: "Poppins", sans-serif;
+  --site-font-family-general: "Jost", sans-serif;
+  --site-font-family-heading: "Marcellus", serif;
   --site-line-height-normal: 1.6;
+}
+.site-title-extra-large{
+  font-size: var(--site-font-extra-large);
+}
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400 !important;
+}
+.header-wrapper{
+  width: 74rem;
+  margin: 0 auto;
 }
 a{
 text-decoration: none; 

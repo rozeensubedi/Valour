@@ -1,5 +1,6 @@
 import React from 'react'
 import HeaderStyle from './header.style'
+import LogoImg from "../../../common/assets/images/hotel/header/logo.webp"
 
 function Header() {
   return (
@@ -8,20 +9,22 @@ function Header() {
         <div className="wrapper-fluid">
           <div className="section-header-wrapper">
             <div className="section-header header-left-section">
-                <ul>
-                    <li>Home</li>
-                    <li>Stay</li>
-                    <li>Pages</li>
-                    <li>News</li>
-                </ul>
+              <ul>
+                <li>Home</li>
+                <li>Stay</li>
+                <li>Pages</li>
+                <li>News</li>
+              </ul>
             </div>
             <div className="section-header header-center-section">
-                <h2 className='site-title site-title-big'>
-                    Valour Hotel
-                </h2>
+              <img src={LogoImg} alt="Logo Image" />
             </div>
             <div className="section-header header-right-section">
-
+              <ul>
+                <li>Tel:+41 22 345 67 88</li>
+                <li><a className="header-button" href="http://" target="_blank" rel="noopener noreferrer">Book Now</a></li>
+              </ul>
+              
             </div>
           </div>
         </div>

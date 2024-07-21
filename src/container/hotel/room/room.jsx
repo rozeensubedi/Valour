@@ -13,31 +13,32 @@ function RoomWrapper() {
     <RoomStyle>
       <div className="site-section site-room-section">
         <div className="wrapper">
-          <div className="column-row mb-20">
-            <div className="column-6 column-md-12 column-sm-12 room-site-header">
-              <h2 className="site-title site-title-big room-wrapper-title">
-                <strong>Accommodation At Hoteller Suites</strong>
-              </h2>
-              <p>
-                Indulge in elegance and relaxation as you step into our
-                beautifully appointed rooms and suites. Whether you’re here for
-                business or leisure, our accommodations offer the perfect blend
-                of modern amenities and classic charm. From cozy standard rooms
-                to spacious suites with breathtaking views, we have a space to
-                suit every traveler’s needs.
-              </p>
+          <div className="column-row mb-40">
+            <div className="column column-12">
+              <div className="header-wrapper text-center">
+                <h2 className="site-title site-title-large">
+                  Accommodation At Hoteller Suites
+                </h2>
+                <p>
+                  Indulge in elegance and relaxation as you step into our
+                  beautifully appointed rooms and suites. Whether you’re here
+                  for business or leisure, our accommodations offer the perfect
+                  blend of modern amenities and classic charm. From cozy
+                  standard rooms to spacious suites with breathtaking views, we
+                  have a space to suit every traveler’s needs.
+                </p>
+              </div>
             </div>
-            <div className="column-6"></div>
           </div>
           <div className="rooms-area">
             <Swiper
               // install Swiper modules
               modules={[Navigation, Pagination, A11y]}
               loop={false}
-              spaceBetween= {30}
+              spaceBetween={30}
               slidesPerView={3.6}
               grabCursor={true}
-              watchSlidesVisibility= {true}
+              watchSlidesVisibility={true}
               centeredSlides={true}
               pagination={false}
               scrollbar={{ draggable: true }}
@@ -50,33 +51,33 @@ function RoomWrapper() {
                 },
                 768: {
                   spaceBetween: 30,
-              slidesPerView: 3.6
-                }
+                  slidesPerView: 3.6,
+                },
               }}
             >
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
               <SwiperSlide>
-                <RoomCard/>
+                <RoomCard />
               </SwiperSlide>
             </Swiper>
           </div>
