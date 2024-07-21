@@ -35,11 +35,10 @@ function RoomWrapper() {
               // install Swiper modules
               modules={[Navigation, Pagination, A11y]}
               loop={false}
-              spaceBetween={30}
-              slidesPerView={3.6}
+              spaceBetween= {30}
+              slidesPerView={3.2}
               grabCursor={true}
-              watchSlidesVisibility={true}
-              centeredSlides={true}
+              watchSlidesVisibility= {true}
               pagination={false}
               scrollbar={{ draggable: true }}
               onSwiper={swiper => {}}
