@@ -1,0 +1,38 @@
+import styled from "styled-components"
+import BannerImg from "../../../common/assets/images/hotel/banner/banner-image.webp"
+
+const BannerStyle = styled.div`
+  .site-section.site-banner-section {
+    background-color: #000000;
+    background-image: url(${BannerImg});
+    position: relative;
+    color: var(--site-alt-text-color);
+    background-position: center center;
+    background-size: cover;
+    min-height: 84rem;
+    padding: 35rem 0 18rem;
+    margin-bottom: 5rem;
+  }
+  .site-section.site-banner-section:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    background-image: linear-gradient(180deg, #000000 0%, #000000a3 100%);
+    opacity: 0.5;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+  }
+  .banner-section-content {
+    width: 80rem;
+    margin: auto;
+    text-align: center;
+  }
+  .banner-section-content h1 {
+    font-weight: 400;
+  }
+`
+
+export default BannerStyle

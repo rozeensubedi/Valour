@@ -10,7 +10,7 @@
 module.exports = {
   siteMetadata: {
     title: `Valour | Gatsby.js Template - Agency, Hosting, Healthcare`,
-description: `Explore Valour, a versatile Gatsby.js template featuring demo templates for agency, hosting, and healthcare.`,
+    description: `Explore Valour, a versatile Gatsby.js template featuring demo templates for agency, hosting, and healthcare.`,
 
     author: ``,
     siteUrl: `https://gatsbystarterdefaultsource.gatsbyjs.io/`,
@@ -34,6 +34,8 @@ description: `Explore Valour, a versatile Gatsby.js template featuring demo temp
         fonts: [
           `Roboto\:300,400,500,600,700,800`, // Add Roboto font with specified weights
           `Poppins\:300,400,500,600,700,800,900,`, // Add Poppins font with specified weights
+          `Marcellus\:400`, // Add Marcellus font with specified weights
+          `Jost\:300,400,500,600,700,800,900`, // Add Jost font with specified weights
           // Add your custom font here similar to above fonts
         ],
         display: "swap",

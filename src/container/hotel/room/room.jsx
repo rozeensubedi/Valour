@@ -13,10 +13,10 @@ function RoomWrapper() {
     <RoomStyle>
       <div className="site-section site-room-section">
         <div className="wrapper">
-          <div className="column-row mb-20">
-            <div className="column-6 column-md-12 column-sm-12 room-site-header">
-              <h2 className="site-title site-title-big room-wrapper-title">
-                <strong>Accommodation At Hoteller Suites</strong>
+          <div className="column-row mb-30">
+            <div className="column column-7">
+              <h2 className="site-title site-title-large">
+                Accommodation At Hoteller Suites
               </h2>
               <p>
                 Indulge in elegance and relaxation as you step into our
@@ -27,58 +27,56 @@ function RoomWrapper() {
                 suit every traveler’s needs.
               </p>
             </div>
-            <div className="column-6"></div>
           </div>
-          <div className="rooms-area">
-            <Swiper
-              // install Swiper modules
-              modules={[Navigation, Pagination, A11y]}
-              loop={false}
-              spaceBetween= {30}
-              slidesPerView={3.2}
-              grabCursor={true}
-              watchSlidesVisibility= {true}
-              pagination={false}
-              scrollbar={{ draggable: true }}
-              onSwiper={swiper => {}}
-              onSlideChange={() => {}}
-              aria-live="polite"
-              breakpoints={{
-                0: {
-                  slidesPerView: 1.5,
-                },
-                768: {
-                  spaceBetween: 30,
-              slidesPerView: 3.6
-                }
-              }}
-            >
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-              <SwiperSlide>
-                <RoomCard/>
-              </SwiperSlide>
-            </Swiper>
-          </div>
+        </div>
+        <div className="rooms-area">
+          <Swiper
+            // install Swiper modules
+            modules={[Navigation, Pagination, A11y]}
+            loop={false}
+            spaceBetween={50}
+            slidesPerView={1}
+            grabCursor={true}
+            watchSlidesVisibility={true}
+            pagination={false}
+            scrollbar={{ draggable: true }}
+            onSwiper={swiper => {}}
+            onSlideChange={() => {}}
+            aria-live="polite"
+            breakpoints={{
+              991: {
+                slidesPerView: 1.5,
+              },
+              1200: {
+                slidesPerView: 2.3,
+              },
+            }}
+          >
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+            <SwiperSlide>
+              <RoomCard />
+            </SwiperSlide>
+          </Swiper>
         </div>
       </div>
     </RoomStyle>

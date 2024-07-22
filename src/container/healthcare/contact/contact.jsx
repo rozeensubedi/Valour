@@ -8,7 +8,10 @@ function ContactUs() {
       <div className="site-section site-contact-section">
         <div className="wrapper-fluid">
           <div className="column-row column-row-collapse">
-            <div className="column column-6 column-sm-12" data-aos="fade-down-right">
+            <div
+              className="column column-6 column-sm-12"
+              data-aos="fade-down-right"
+            >
               <div className="contact-left-content">
                 <span className="sub-title">Book With Us Now</span>
                 <h2 className="site-title site-title-big">
@@ -19,7 +22,7 @@ function ContactUs() {
                   <div className="column-row">
                     <div className="column column-6">
                       <div className="form-group">
-                      <label htmlFor="name"></label>
+                        <label htmlFor="name"></label>
 
                         <input
                           type="text"
@@ -32,7 +35,7 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
-                      <label htmlFor="email"></label>
+                        <label htmlFor="email"></label>
 
                         <input
                           type="text"
@@ -45,43 +48,43 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
-                      <label htmlFor="cars"></label>
+                        <label htmlFor="department"></label>
 
                         <select
-                          id="cars"
-                          name="cars"
+                          id="department"
+                          name="department"
                           className="from-items"
                           placeholder="Choose Your Department"
                         >
                           <option value="Choose Your Department">
                             Choose Your Department
                           </option>
-                          <option value="saab">Department 1</option>
-                          <option value="fiat">Department 2</option>
-                          <option value="audi">Department 3</option>
+                          <option value="Department 1">Department 1</option>
+                          <option value="Department 2">Department 2</option>
+                          <option value="Department 3">Department 3</option>
                         </select>
                       </div>
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
-                      <label htmlFor="cars"></label>
+                        <label htmlFor="doctor"></label>
 
                         <select
-                          id="cars"
-                          name="cars"
+                          id="doctor"
+                          name="doctor"
                           className="from-items"
-                          placeholder="Choose Your Department"
+                          placeholder="Choose Your Doctors"
                         >
                           <option value=" Choose Doctor">Choose doctor</option>
-                          <option value="saab">Doctor 1</option>
-                          <option value="fiat">Doctor 2</option>
-                          <option value="audi">Doctor 3</option>
+                          <option value="Doctor 1">Doctor 1</option>
+                          <option value="Doctor 2">Doctor 2</option>
+                          <option value="Doctor 3">Doctor 3</option>
                         </select>
                       </div>
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
-                      <label htmlFor="date"></label>
+                        <label htmlFor="date"></label>
 
                         <input
                           type="text"
@@ -94,7 +97,7 @@ function ContactUs() {
                     </div>
                     <div className="column column-6">
                       <div className="form-group">
-                      <label htmlFor="phone"></label>
+                        <label htmlFor="phone"></label>
 
                         <input
                           type="text"
@@ -106,10 +109,10 @@ function ContactUs() {
                       </div>
                     </div>
                     <div className="column column-12">
-                    <label htmlFor="send-message"></label>
+                      <label htmlFor="send-message"></label>
 
                       <input
-                      id="send-message"
+                        id="send-message"
                         className="send-message"
                         type="submit"
                         value="Send Message"
@@ -121,7 +124,12 @@ function ContactUs() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="contact-right-content">
-                <img src={ContactImg} alt="Contact us" data-aos="fade-left" loading="lazy"/>
+                <img
+                  src={ContactImg}
+                  alt="Contact us"
+                  data-aos="fade-left"
+                  loading="lazy"
+                />
               </div>
             </div>
           </div>
