@@ -7,6 +7,7 @@ import Banner from '../../banner/banner'
 import About from '../../about/about'
 import Events from '../../events/events'
 import Cta from '../../cta/cta'
+import Video from '../../video/video'
 
 function Home() {
   return (
@@ -18,6 +19,7 @@ function Home() {
         <About/>
         <RoomWrapper/>
         <Cta/>
+        <Video/>
         <Services/>
         <Events/>
       </>
