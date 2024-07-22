@@ -1,45 +1,75 @@
 import styled from "styled-components"
 
 const RoomStyle = styled.section`
-  .room-site-header {
-    text-align: center;
-  }
   .room-card-image {
+    position: relative;
+  }
+  .room-card-image img {
     width: 100%;
-    height: 350px;
-    display: block;
-    box-sizing: border-box;
+    height: 50rem;
     object-fit: cover;
   }
-  .room-card-content {
-    width: 100%;
-    margin-right: 0px !important;
-    margin-left: 0px !important;
-  }
-  .room-card-content h3 {
-    line-height: 1.2em;
-    text-transform: uppercase;
-    margin: 0;
-    color: var(--swiper-theme-color);
-  }
-  .room-card-content a {
-    color: var(--swiper-theme-color);
-  }
-  .room-card-content span {
-    font-size: var(--site-font-size-normal);
-  }
-  .card-price {
+  .room-card-image .card-price {
     display: flex;
-    flex-direction: column;
-    align-items: flex-end;
+    gap: 1.5rem;
+    align-items: center;
+    position: absolute;
+    bottom: 5rem;
+    right: 0;
+    background-color: var(--site-bg-color);
+    padding: 0.5rem 2rem;
+    transition: clip-path 0.55s cubic-bezier(0.51, 0.01, 0, 1.06);
+    clip-path: inset(0 0 0 100%);
   }
-  .price {
-    font-size: var(--site-font-size-medium) !important;
-    font-weight: bolder;
-    color: var(--swiper-theme-color);
+  .card-price span:first-child {
+    text-transform: uppercase;
+    font-weight: 400;
   }
-  .site-room-section .column-row:first-child .column-12{
-    padding: 0 12rem;
+  .room-info-details {
+    display: flex;
+    align-items: center;
+  }
+  .room-card-items {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    padding-right: 2rem;
+  }
+  .room-items-title {
+    display: block;
+    text-transform: uppercase;
+    padding-right: 2rem;
+    border-right: 0.1rem solid;
+  }
+  .room-items-image {
+    width: 2rem;
+    height: 2rem;
+  }
+  .swiper-slide-active .card-price,
+  .room-card-content:hover .card-price {
+    clip-path: inset(0 0 0 0);
+  }
+
+  .room-card-info {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.37s ease-in-out;
+    transition: opacity 0.37s ease-out,
+      transform 0.55s cubic-bezier(0.18, 0.79, 0.29, 0.93);
+  }
+  .swiper-slide-active .room-card-info,
+  .room-card-content:hover .room-card-info {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .rooms-area {
+    padding: 0 4rem;
+  }
+  @media only screen and (min-width: 1400px) {
+    .rooms-area {
+      padding-left: calc((100% - 130rem) / 2);
+      padding-right: 0;
+    }
   }
 `
 export default RoomStyle

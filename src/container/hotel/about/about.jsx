@@ -10,11 +10,14 @@ function About() {
         <div className="wrapper-fluid">
           <div className="column-row">
             <div className="column column-3">
-              <img src={AboutImgOne} alt="About section image" />
+              <div className="about-image about-left-image">
+                <img src={AboutImgOne} alt="About section image" />
+              </div>
             </div>
             <div className="column column-6">
-              <h2 className="site-title site-title-big">
-                YOUR COMFORTIS OUR PRIORITY
+              <div className="line-quote"></div>
+              <h2 className="site-title site-title-large text-color">
+                YOUR COMFORT IS OUR PRIORITY
               </h2>
               <p>
                 Tempora netus usus te vel eventus nec-clari ullo te dui minori
@@ -24,9 +27,12 @@ function About() {
                 aut viverra nam-nulla iste ut qui noctis id hic victum. Iure
                 abiuravi parabolas gestarum.
               </p>
+              <a className="about-button" href="">View More</a>
             </div>
             <div className="column column-3">
-              <img src={AboutImgTwo} alt="About section image" />
+              <div className="about-image about-right-image">
+                <img src={AboutImgTwo} alt="About section image" />
+              </div>
             </div>
           </div>
         </div>

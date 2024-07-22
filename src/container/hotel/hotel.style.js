@@ -8,7 +8,7 @@ const HotelStyle = createGlobalStyle`
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
   --site-primary-color: #C19870;
-  --site-secondary-color: #f4f2ed;
+  --site-secondary-color: #c0ad9a;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);
@@ -30,6 +30,9 @@ const HotelStyle = createGlobalStyle`
 }
 h1, h2, h3, h4, h5, h6 {
   font-weight: 400 !important;
+}
+.text-color{
+  color: var(--site-primary-color)
 }
 .header-wrapper{
   width: 74rem;
