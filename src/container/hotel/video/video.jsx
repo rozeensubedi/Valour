@@ -1,5 +1,6 @@
 import React from "react"
 import VideoStyle from "./video.style"
+import VideoOne from "../../../common/assets/images/hotel/video/video-one.mp4"
 
 function Video() {
   return (
@@ -40,7 +41,9 @@ function Video() {
             </div>
             <div className="column column-8">
               <div className="video-section-content">
-              <iframe width="560" height="315" src="https://www.youtube.com/embed/31zcWIDCRrE?autoplay=1&controls=0&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <video autoplay="true" loop>
+                  <source src={VideoOne} type="video/mp4" />
+                </video>
               </div>
             </div>
           </div>
