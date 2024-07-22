@@ -8,6 +8,9 @@ const ServicesStyle = styled.section`
     width: 704px;
     height: 100%;
   }
+    h2{
+    color: var(--site-primary-color);
+    }
   img {
     transform: scale(1.06) translateX(0) rotate(0.01deg);
     transition: transform 0.5s cubic-bezier(0.44, 0.81, 0.45, 0.96);

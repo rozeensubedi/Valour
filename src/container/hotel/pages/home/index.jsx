@@ -5,6 +5,7 @@ import RoomWrapper from '../../room/room'
 import Services from '../../services/services'
 import Banner from '../../banner/banner'
 import About from '../../about/about'
+import Events from '../../events/events'
 import Cta from '../../cta/cta'
 
 function Home() {
@@ -18,6 +19,7 @@ function Home() {
         <RoomWrapper/>
         <Cta/>
         <Services/>
+        <Events/>
       </>
     </div>
   )
