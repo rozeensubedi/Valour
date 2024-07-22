@@ -2,6 +2,7 @@ import styled from "styled-components"
 
 const FollowOnInstagramStyle = styled.section`
 text-align: center;
+padding-top: 5rem;
   .ig-detail {
     display: flex;
     flex-direction: column;

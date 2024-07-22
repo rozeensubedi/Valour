@@ -9,6 +9,7 @@ import Events from '../../events/events'
 import Cta from '../../cta/cta'
 import Video from '../../video/video'
 import FollowOnInstagram from '../../follow-on-instagram/follow-on-instagram'
+import Footer from '../../footer/footer'
 
 function Home() {
   return (
@@ -24,6 +25,7 @@ function Home() {
         <Services/>
         <Events/>
         <FollowOnInstagram/>
+        <Footer/>
       </>
     </div>
   )
