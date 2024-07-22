@@ -6,6 +6,8 @@ import Services from '../../services/services'
 import Banner from '../../banner/banner'
 import About from '../../about/about'
 import Events from '../../events/events'
+import Cta from '../../cta/cta'
+import Video from '../../video/video'
 import FollowOnInstagram from '../../follow-on-instagram/follow-on-instagram'
 
 function Home() {
@@ -17,6 +19,8 @@ function Home() {
         <Banner/>
         <About/>
         <RoomWrapper/>
+        <Cta/>
+        <Video/>
         <Services/>
         <Events/>
         <FollowOnInstagram/>
