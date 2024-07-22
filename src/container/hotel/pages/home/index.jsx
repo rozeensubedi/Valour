@@ -6,6 +6,7 @@ import Services from '../../services/services'
 import Banner from '../../banner/banner'
 import About from '../../about/about'
 import Events from '../../events/events'
+import FollowOnInstagram from '../../follow-on-instagram/follow-on-instagram'
 
 function Home() {
   return (
@@ -18,6 +19,7 @@ function Home() {
         <RoomWrapper/>
         <Services/>
         <Events/>
+        <FollowOnInstagram/>
       </>
     </div>
   )
