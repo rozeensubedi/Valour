@@ -1,10 +1,10 @@
 import styled from "styled-components"
 
 const EventItemBgImageWithLinkStyle = styled.div`
+
   .event-item-bg-image-with-link {
     position: relative;
     padding: 15px;
-    width: 33.33%;
   }
 
   img {
@@ -25,5 +25,6 @@ const EventItemBgImageWithLinkStyle = styled.div`
   a {
     color: #fff;
   }
+]
 `
 export default EventItemBgImageWithLinkStyle

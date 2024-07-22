@@ -8,7 +8,8 @@ import EventItemBgWithTitleDate from "./event-item-bg-with-title-date/event-item
 function Events() {
   return (
     <EventStyle>
-      <div className="events-header">
+     <div className="wrapper">
+     <div className="events-header">
         <h3 className="semi-title mb-20">Hotel News & Events</h3>
         <h2 className="site-title site-title-big event-title mb-20">
           Stay Tuned
@@ -23,6 +24,7 @@ function Events() {
         <EventItemBgImageWithLink/>
         <EventItemBgWithTitleDate/>
       </div>
+     </div>
     </EventStyle>
   )
 }

@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 const EventItemBgWithTitleDataStyle = styled.div`
-width: 33.33%;
   overflow: hidden;
   padding: 1.5rem;
 

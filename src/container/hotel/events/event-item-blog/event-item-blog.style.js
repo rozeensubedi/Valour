@@ -1,12 +1,12 @@
 import styled from "styled-components"
 
 const EventItemBlogStyle = styled.div`
+ 
   .event-item-blog{
     padding: 15px;
     line-height: 2.7rem;
     box-shadow: box-shadow: 0px 0px 30px 0px rgb(0 0 0 / 5%);
     background-color: #fff;
-    width: 33.33%;
   }
 .event-item-blog-content{
     padding: 40px;

@@ -3,6 +3,7 @@ import styled from "styled-components"
 const EventStyle = styled.section`
     line-height: 2.7rem;
 background-color: #F9F9F9;
+padding-top: 10rem;
   .semi-title {
     letter-spacing: 0.4rem;
     font-weight: 400;
@@ -23,6 +24,10 @@ background-color: #F9F9F9;
     width: 704px;
     height: 100%;
   }
+    .event-items{
+      display: flex;
+      }
+   
 
 `
 export default EventStyle
