@@ -11,7 +11,7 @@ import "swiper/css/pagination"
 function Services() {
   return (
     <ServicesStyle>
-      <div className="service-section">
+      <div className="site-section service-section">
         <div className="wrapper">
           <div className="services-header">
             <h2 className="site-title site-title-big services-title">

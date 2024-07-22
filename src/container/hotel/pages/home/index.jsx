@@ -5,6 +5,7 @@ import RoomWrapper from '../../room/room'
 import Services from '../../services/services'
 import Banner from '../../banner/banner'
 import About from '../../about/about'
+import Cta from '../../cta/cta'
 
 function Home() {
   return (
@@ -15,6 +16,7 @@ function Home() {
         <Banner/>
         <About/>
         <RoomWrapper/>
+        <Cta/>
         <Services/>
       </>
     </div>

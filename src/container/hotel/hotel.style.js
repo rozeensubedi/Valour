@@ -38,6 +38,12 @@ h1, h2, h3, h4, h5, h6 {
   width: 74rem;
   margin: 0 auto;
 }
+.sub-title:before{
+  display: none;
+}
+.sub-title{
+  padding: 0 !important;
+}
 a{
 text-decoration: none; 
 }
