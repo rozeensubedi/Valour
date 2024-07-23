@@ -2,8 +2,9 @@ import React from "react"
 import EventStyle from "./events.style"
 import SpaImage from "../../../common/assets/images/hotel/spa-service.jpg"
 import EventItemBlog from "./event-item-blog/event-item-blog"
-import EventItemBgImageWithLink from "./event-item-bg-image-with-link/event-item-bg-image-with-link"
 import EventItemBgWithTitleDate from "./event-item-bg-with-title-date/event-item-bg-with-title-date"
+import EventLinkContent from "./event-link-content/event-item-bg-image-with-link"
+import EventDateContent from "./event-item-bg-with-title-date/event-item-bg-with-title-date"
 
 function Events() {
   return (
@@ -24,20 +25,20 @@ function Events() {
                 <div className="mb-30">
                   <EventItemBlog />
                 </div>
-                <EventItemBgImageWithLink />
+                <EventLinkContent />
               </div>
               <div className="column column-4 column-sm-6 column-xs-12">
                 <div className="mb-30">
-                  <EventItemBgImageWithLink />
+                  <EventLinkContent />
                 </div>
                 <EventItemBlog />
               </div>
               <div className="column column-4 column-sm-6 column-xs-12">
                 <div className="first-section mb-30">
-                  <EventItemBgWithTitleDate />
+                  <EventDateContent />
                 </div>
                 <div className="second-section">
-                  <EventItemBgWithTitleDate />
+                  <EventDateContent />
                 </div>
               </div>
             </div>
