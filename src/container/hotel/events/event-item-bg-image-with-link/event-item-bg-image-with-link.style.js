@@ -1,30 +1,27 @@
 import styled from "styled-components"
 
 const EventItemBgImageWithLinkStyle = styled.div`
-
-  .event-item-bg-image-with-link {
+  .event-link-blog {
     position: relative;
-    padding: 15px;
   }
-
-  img {
-    height: 100%;
+  .event-link-image img {
     width: 100%;
-    filter: brightness(0.3);
+    height: 20rem;
+    object-fit: cover;
+    filter: brightness(0.5);
   }
-  .event-item-content {
+  .event-link-content {
+    display: inline-block;
     position: absolute;
-    top: 30px;
-    color: #fff;
-    padding: 40px;
-    height: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     width: 100%;
     text-align: center;
   }
-  h3,
-  a {
-    color: #fff;
+  .event-link-content a,
+  .event-link-content {
+    color: var(--site-alt-text-color);
   }
-]
 `
 export default EventItemBgImageWithLinkStyle

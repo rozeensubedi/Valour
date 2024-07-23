@@ -1,19 +1,22 @@
 import React from "react"
 import EventItemBgImageWithLinkStyle from "./event-item-bg-image-with-link.style"
 import SpaImage from "../../../../common/assets/images/hotel/spa-service.jpg"
-import { FaLink } from "react-icons/fa";
+import { FaLink } from "react-icons/fa"
 
 function EventItemBgImageWithLink() {
   return (
     <EventItemBgImageWithLinkStyle>
-       <div className="event-item-bg-image-with-link">
+      <div className="event-link-blog">
+        <div className="event-link-image">
           <img src={SpaImage} />
-          <div className="event-item-content">
-            <h3 className="site-title site-title-medium mb-20"><a href="#">www.nicdark.com</a></h3>
-           <FaLink color="#fff" size={30}/>
-          </div>
         </div>
-
+        <div className="event-link-content">
+          <h3 className="site-title site-title-medium">
+            <a href="#">www.nicdark.com</a>
+          </h3>
+          <FaLink color="#fff" size={30} />
+        </div>
+      </div>
     </EventItemBgImageWithLinkStyle>
   )
 }
