@@ -47,13 +47,6 @@ const AboutStyle = styled.div`
     padding: 0 20rem 18rem;
     text-align: center;
   }
-  .about-button{
-    text-transform: uppercase;
-    border-bottom: 0.1rem solid;
-    padding: 1rem 2rem;
-    margin-top: 2rem;
-    display: inline-block;
-  }
   @keyframes bounce-y {
     0% {
       -webkit-transform: translateY(0);
