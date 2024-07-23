@@ -1,5 +1,6 @@
 import React from "react"
 import CheckInStyled from "./check-date.style"
+import CheckItem from "./check-item/check-item"
 
 function CheckIn() {
   return (
@@ -8,16 +9,21 @@ function CheckIn() {
         <div className="wrapper">
           <div className="checkin-section-content">
             <form>
-              <div className="check-from-field">
-                <label htmlFor="hildren">Check in</label>
-                <input type="date"></input>
-              </div>
-              <div className="check-from-field">
-                <label htmlFor="hildren">Check out</label>
-                <input type="date"></input>
-              </div>
-              <div className="check-from-field">
-                <label htmlFor="">Adults</label>
+              <CheckItem labelName={"Check In"} htmlFor={"check-in-date"}>
+                <input
+                  type="date"
+                  id="check-in-date"
+                  name="check-in-date"
+                ></input>
+              </CheckItem>
+              <CheckItem labelName={"Check Out"} htmlFor={"check-out-date"}>
+                <input
+                  type="date"
+                  id="check-out-date"
+                  name="check-out-date"
+                ></input>
+              </CheckItem>
+              <CheckItem labelName={"Adults"} htmlFor={"adults"}>
                 <select
                   id="adults"
                   name="adults"
@@ -28,9 +34,8 @@ function CheckIn() {
                   <option value="2">2</option>
                   <option value="3">3</option>
                 </select>
-              </div>
-              <div className="check-from-field">
-                <label htmlFor="hildren">Children</label>
+              </CheckItem>
+              <CheckItem labelName={"Children"} htmlFor={"children"}>
                 <select
                   id="children"
                   name="children"
@@ -41,7 +46,8 @@ function CheckIn() {
                   <option value="2">2</option>
                   <option value="3">3</option>
                 </select>
-              </div>
+              </CheckItem>
+
               <div className="check-from-field">
                 <button>CHECK AVAILABILITY</button>
               </div>
