@@ -1,42 +1,36 @@
 import styled from "styled-components"
 
 const EventItemBgWithTitleDataStyle = styled.div`
-  overflow: hidden;
-  padding: 1.5rem;
-
- .event-item-bg-with-title-date{
-  width: 100%;
-  position: relative;
- }
-  .event-item-date {
-    font-size: 1.1rem;
-    border-left-color: #fff;
-    letter-spacing: 0.4rem;
-    color: #fff;
-    line-height: 1em;
-    text-transform: uppercase;
-    border-left-style: solid;
-    border-width: 2px;
-    padding-left: 15px;
-    margin: 0px !important;
+  .event-date-content {
+    position: relative;
   }
-    img{
-    height: auto;
+  .event-date-image img {
     width: 100%;
-    }
-  .event-item-content {
+    height: 43rem;
+    object-fit: cover;
+    filter: brightness(0.7);
+  }
+  .event-date-details {
+    display: inline-block;
     position: absolute;
-    background: -webkit-linear-gradient(top, #1c1c1c00 40%, #1c1c1ccc 100%);
-    width: 100%;
-    height: 100%;
     bottom: 0;
     left: 0;
-    padding: 40px;
-    color: #fff;
+    padding: 3rem;
+    width: 100%;
   }
-    .event-item-content-wrapper{
-      position: absolute;
-      bottom: 40px;
-    }
+  .event-item-date {
+    display: inline-block;
+    font-size: 1.1rem;
+    letter-spacing: 0.4rem;
+    line-height: 1em;
+    border-left: 0.2rem solid var(--site-bg-color);
+    text-transform: uppercase;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .event-date-details a,
+  .event-date-details {
+    color: var(--site-alt-text-color);
+  }
 `
 export default EventItemBgWithTitleDataStyle

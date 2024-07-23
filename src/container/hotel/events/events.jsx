@@ -8,23 +8,42 @@ import EventItemBgWithTitleDate from "./event-item-bg-with-title-date/event-item
 function Events() {
   return (
     <EventStyle>
-     <div className="wrapper">
-     <div className="events-header">
-        <h3 className="semi-title mb-20">Hotel News & Events</h3>
-        <h2 className="site-title site-title-big event-title mb-20">
-          Stay Tuned
-        </h2>
-        <p className="event-header-description mb-20">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc orci
-          nisl, tempus ut sem a, scelerisque sollicitudin arcu.
-        </p>
+      <div className="site-section site-event-section">
+        <div className="wrapper">
+          <div className="header-wrapper text-center mb-40">
+            <span className="sub-title">Hotel News & Events</span>
+            <h2 className="site-title site-title-large">Stay Tuned</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc orci
+              nisl, tempus ut sem a, scelerisque sollicitudin arcu.
+            </p>
+          </div>
+          <div className="event-section-content">
+            <div className="column-row">
+              <div className="column column-4 column-sm-6 column-xs-12">
+                <div className="mb-30">
+                  <EventItemBlog />
+                </div>
+                <EventItemBgImageWithLink />
+              </div>
+              <div className="column column-4 column-sm-6 column-xs-12">
+                <div className="mb-30">
+                  <EventItemBgImageWithLink />
+                </div>
+                <EventItemBlog />
+              </div>
+              <div className="column column-4 column-sm-6 column-xs-12">
+                <div className="first-section mb-30">
+                  <EventItemBgWithTitleDate />
+                </div>
+                <div className="second-section">
+                  <EventItemBgWithTitleDate />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div className="event-items">
-       <EventItemBlog/>
-        <EventItemBgImageWithLink/>
-        <EventItemBgWithTitleDate/>
-      </div>
-     </div>
     </EventStyle>
   )
 }
