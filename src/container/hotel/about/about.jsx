@@ -19,7 +19,7 @@ function About() {
               <h2 className="site-title site-title-large text-color">
                 YOUR COMFORT IS OUR PRIORITY
               </h2>
-              <p>
+              <p className="mb-40">
                 Tempora netus usus te vel eventus nec-clari ullo te dui minori
                 te vel fretus. Iure continue dynamicus colubros d delenit
                 propria, lacus modi vel mirum louor. Rem labore praesentes et
@@ -27,7 +27,7 @@ function About() {
                 aut viverra nam-nulla iste ut qui noctis id hic victum. Iure
                 abiuravi parabolas gestarum.
               </p>
-              <a className="about-button" href="">View More</a>
+              <a className="border-button" href="">View More</a>
             </div>
             <div className="column column-3">
               <div className="about-image about-right-image">

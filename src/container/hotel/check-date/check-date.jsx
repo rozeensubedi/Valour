@@ -10,11 +10,11 @@ function CheckIn() {
             <form>
               <div className="check-from-field">
                 <label htmlFor="hildren">Check in</label>
-                <input type="month"></input>
+                <input type="date"></input>
               </div>
               <div className="check-from-field">
                 <label htmlFor="hildren">Check out</label>
-                <input type="month"></input>
+                <input type="date"></input>
               </div>
               <div className="check-from-field">
                 <label htmlFor="">Adults</label>

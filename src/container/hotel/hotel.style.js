@@ -44,6 +44,12 @@ h1, h2, h3, h4, h5, h6 {
 .sub-title{
   padding: 0 !important;
 }
+.border-button{
+  text-transform: uppercase;
+  border-bottom: 0.1rem solid;
+  padding: 1rem 2rem;
+  display: inline-block;
+}
 a{
 text-decoration: none; 
 }
