@@ -41,7 +41,7 @@ function Video() {
             </div>
             <div className="column column-8">
               <div className="video-section-content">
-                <video autoplay="true" loop>
+                <video autoPlay loop muted>
                   <source src={VideoOne} type="video/mp4" />
                 </video>
               </div>

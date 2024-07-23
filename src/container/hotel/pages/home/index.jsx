@@ -10,6 +10,8 @@ import Cta from '../../cta/cta'
 import Video from '../../video/video'
 import FollowOnInstagram from '../../follow-on-instagram/follow-on-instagram'
 import Footer from '../../footer/footer'
+import NewsLetter from '../../newsletter/newsletter'
+import Testimonials from '../../testimonials/testimonial'
 
 function Home() {
   return (
@@ -24,7 +26,9 @@ function Home() {
         <Video/>
         <Services/>
         <Events/>
+        <Testimonials/>
         <FollowOnInstagram/>
+        <NewsLetter/>
         <Footer/>
       </>
     </div>
