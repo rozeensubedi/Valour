@@ -1,12 +1,9 @@
-import React from 'react'
-import CtaStyle from './cta.style'
-import { FaCcVisa } from "react-icons/fa6"
-import { FaCcPaypal } from "react-icons/fa6"
-import { FaCcMastercard } from "react-icons/fa6"
-import { FaCcStripe } from "react-icons/fa6"
+import React from "react"
+import CtaStyle from "./cta.style"
+
 import CtaImgOne from "../../../common/assets/images/hotel/cta/cta-image-one.webp"
 
-function Cta() {
+function Cta({ paymentOptions }) {
   return (
     <CtaStyle>
       <div className="site-section site-cta-section">
@@ -27,18 +24,15 @@ function Cta() {
               <div className="payment-option-info">
                 <span className="sub-title">Payment Options</span>
                 <ul>
-                  <li>
-                    <FaCcVisa />
-                  </li>
-                  <li>
-                    <FaCcPaypal />
-                  </li>
-                  <li>
-                    <FaCcMastercard />
-                  </li>
-                  <li>
-                    <FaCcStripe />
-                  </li>
+                  {paymentOptions.map((paymentOption, index) => {
+                    return (
+                      <li key={`paymentoption-${index}`}>
+                        {paymentOption}
+                      </li>
+                    )
+                  })}
+
+                 
                 </ul>
               </div>
             </div>

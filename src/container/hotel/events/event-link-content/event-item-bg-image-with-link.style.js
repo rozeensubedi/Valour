@@ -13,6 +13,7 @@ const EventLinkContentStyle = styled.div`
   .event-link-details {
     display: inline-block;
     position: absolute;
+    padding: 2rem;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);

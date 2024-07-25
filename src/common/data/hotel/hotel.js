@@ -2,6 +2,8 @@ import TestimonialImageOne from "../../assets/images/hotel/testimonials/testimon
 import TestimonialImageTwo from "../../assets/images/hotel/testimonials/testimonial-image-two.webp";
 import TestimonialImageThree from "../../assets/images/hotel/testimonials/testimonial-image-three.webp";
 import TestimonialImageFour from "../../assets/images/hotel/testimonials/testimonial-image-four.webp";
+import { FaCcVisa, FaCcPaypal, FaCcMastercard, FaCcStripe } from "react-icons/fa6"
+import React from "react";
 
 export const data = {
 testimonials: [
@@ -50,4 +52,11 @@ extraLinks:[
 ],
 address:"606-3727 Ullamcorper, Street Roseville NH 11523",
 number: "+1 (414) 968 - 320",
+paymentOptions: [<FaCcVisa />, <FaCcPaypal />, <FaCcMastercard />, <FaCcStripe />],
+rooms: [
+{title: 'River Suite', people: '1-5', beds:4,price:"840"},
+{title: 'Marble Apartment', people: "1-5", beds:4,price: "840"},
+{title: 'River Suite', people: "1-5", beds:4,price: "840"},
+{title: 'Family Penthouse', people: "1-5", beds:4,price: "840"},
+],
 };

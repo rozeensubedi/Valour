@@ -25,8 +25,10 @@ function Home() {
         <Banner/>
         <Suspense fallback={<></>}>
         <LazyAbout/>
-        <LazyRoomWrapper/>
-        <LazyCta/>
+        <LazyRoomWrapper
+        rooms={data.rooms}
+        />
+        <LazyCta paymentOptions={data.paymentOptions}/>
         <LazyVideo/>
         <LazyServices/>
         <LazyEvents/>
