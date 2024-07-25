@@ -8,7 +8,7 @@ const EventLinkContentStyle = styled.div`
     width: 100%;
     height: 20rem;
     object-fit: cover;
-    filter: brightness(0.5);
+    filter: brightness(0.7);
   }
   .event-link-details {
     display: inline-block;

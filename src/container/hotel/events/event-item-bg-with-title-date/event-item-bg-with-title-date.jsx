@@ -1,5 +1,5 @@
 import React from "react"
-import SpaImage from "../../../../common/assets/images/hotel/spa-service.jpg"
+import SpaImage from "../../../../common/assets/images/hotel/event/event-image-five.webp"
 import EventDateContentStyle from "./event-item-bg-with-title-date.style"
 
 function EventDateContent() {
