@@ -22,14 +22,14 @@ function Video() {
                   What are best about us
                 </h3>
                 <div className="column-row">
-                  <div className="column column-6">
+                  <div className="column column-6 column-xs-12">
                     <ul className="about-vacation-list">
                       <li>Best beach resort</li>
                       <li>Onsen pool on the rooftop</li>
                       <li>Tea as soulful as you</li>
                     </ul>
                   </div>
-                  <div className="column column-6">
+                  <div className="column column-6 column-xs-12">
                     <ul className="about-vacation-list">
                       <li>Give yourself space</li>
                       <li>Regional nature cuisine</li>
