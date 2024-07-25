@@ -4,7 +4,6 @@ import ServiceItemStyle from "./service-item.style"
 function ServiceItem({ title, content, icon, index }) {
   return (
     <ServiceItemStyle
-      key={`services${title}-${index}`}
       className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30"
     >
       <div className="service-section-detail text-center">

@@ -17,16 +17,12 @@ const Team = lazy(() => import("../../team/team"))
 const Contact = lazy(() => import("../../contact-us/contact"))
 const Footer = lazy(() => import("../../footer/footer"))
 
-function Index({pageContext}) {
-  const {siteMetadata} = pageContext;
+function Index() {
   return (
     <>
       <GlobalStyle />
-      <Seo
-        title={siteMetadata.title}
-        content={siteMetadata.content}
-        author={siteMetadata.author}
-      />
+      <Seo/>
+      
       <Header icons={data.icons[0]} navbarItems={data.navbar} />
       <Banner headerBanner={data.headerBanner} />
       <Suspense fallback={<></>}>

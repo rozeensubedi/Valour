@@ -14,6 +14,7 @@ function TestimonialContent({testimonialsList, testimonialSettings}) {
         {testimonialsList.map(item => {
           return (
             <TestimonialItem
+            key={`testimonials${item.id}`} 
             id={item.id}
             content={item.content}
             image={item.img}

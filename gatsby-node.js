@@ -11,33 +11,16 @@ exports.createPages = async ({ graphql, actions }) => {
   const { createPage } = actions
   let route = hotelRoutes
 
-  const result = await graphql(`
-    query MyQuery {
-      site {
-        siteMetadata {
-          author
-          description
-          siteUrl
-          title
-        }
-      }
-    }
-  `);
-  if (result.errors) {
-    throw result.errors;
-  }
-  const siteMetadata = result.data.site.siteMetadata;
+ 
   route.forEach(({ path, component }) => {
     createPage({
       path: path,
       component: component,
-      context: {siteMetadata}
     })
   })
   createPage({
     path: route[0].path,
     component: route[0].component, // Placeholder or redirect component
-    context: {siteMetadata}
   })
 
   // this code handles the undefined routes.

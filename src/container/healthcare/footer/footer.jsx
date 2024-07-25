@@ -87,6 +87,7 @@ function Footer() {
                     if (index < 2) {
                       return (
                         <FooterBlogItem
+                        key={`footerblog-${index}`}
                         index={index}
                         link={link}
                         image={image}

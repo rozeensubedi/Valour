@@ -1,9 +1,9 @@
 import React from 'react'
 import TestimonialItemStyle from './testimonial-item.style'
 
-function TestimonialItem({id, content, image, name, designation}) {
+function TestimonialItem({content, image, name, designation}) {
   return (
-    <TestimonialItemStyle key={`testimonials${id}`} className="item">
+    <TestimonialItemStyle className="item">
     <p className="testimonial-content">{content}</p>
     <div className="client-info">
       <img src={image} alt={`${name}`} loading="lazy" />

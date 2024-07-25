@@ -37,6 +37,8 @@ function LatestBlog() {
               ) => {
                 return (
                   <LatestPostItem
+                  key={`blog-item-${index}`}
+
                   index={index}
                   animationAttribute={animationAttribute}
                   image={image}

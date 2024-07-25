@@ -24,11 +24,7 @@ function Hosting({pageContext}) {
   return (
     <>
       <HostingStyle />
-     <Seo
-      title={siteMetadata.title}
-      description={siteMetadata.description}
-      author={siteMetadata.author}
-     />
+     <Seo/>
       <Header navItems={data.navItems} />
       <Banner bannerFeatureItems={data.bannerFeatureItems} />
 

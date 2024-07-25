@@ -20,6 +20,8 @@ function Service({ services }) {
             {services.map(({ title, content }, index) => {
               return (
                 <ServiceItem
+                key={`services${title}-${index}`}
+
                   title={title}
                   content={content}
                   index={index}

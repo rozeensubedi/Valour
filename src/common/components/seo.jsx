@@ -1,49 +1,51 @@
 import React from "react";
 import { Helmet } from "react-helmet";
+import { graphql, useStaticQuery } from 'gatsby';
 
-export const Seo = ({ title, description, author, lang = "en", meta = [] }) => {
+export const Seo = () => {
+  const lang = "en";
+  
+  const data = useStaticQuery(graphql`
+    query {
+      site {
+        siteMetadata {
+          title
+          description
+          author
+        }
+      }
+    }
+  `);
+  const {siteMetadata} = data.site;
+  console.log(siteMetadata);
+  
   const metaTags = [
     {
       name: "description",
-      content: description,
+      content: siteMetadata.description,
     },
     {
       property: "og:title",
-      content: title,
+      content: siteMetadata.title,
     },
     {
       property: "og:description",
-      content: description,
+      content: siteMetadata.description,
     },
     {
       property: "og:type",
       content: "website",
     },
-    {
-      name: "twitter:card",
-      content: "summary_large_image",
-    },
-    {
-      name: "twitter:creator",
-      content: author,
-    },
-    {
-      name: "twitter:title",
-      content: title,
-    },
-    {
-      name: "twitter:description",
-      content: description,
-    },
-  ].concat(meta);
+  
+  ]
 
   return (
     <Helmet
       htmlAttributes={{
         lang,
       }}
-      title={title}
-      titleTemplate={`%s | ${author}`}
+      title={siteMetadata.title}
+      titleTemplate={`%s | ${siteMetadata.author}`}
       meta={metaTags}
     />
   );
