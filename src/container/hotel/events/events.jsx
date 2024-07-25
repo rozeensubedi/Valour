@@ -21,13 +21,13 @@ function Events() {
           </div>
           <div className="event-section-content">
             <div className="column-row">
-              <div className="column column-4 column-sm-6 column-xs-12">
+              <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                 <div className="mb-30">
                   <EventItemBlog />
                 </div>
                 <EventLinkContent />
               </div>
-              <div className="column column-4 column-sm-6 column-xs-12">
+              <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                 <div className="mb-30">
                   <EventLinkContent />
                 </div>
