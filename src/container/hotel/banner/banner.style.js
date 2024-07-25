@@ -25,13 +25,14 @@ const BannerStyle = styled.div`
     opacity: 0.5;
     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
   }
-  .banner-section-content {
-    width: 80rem;
-    margin: auto;
-    text-align: center;
-  }
   .banner-section-content h1 {
     font-weight: 400;
+  }
+  @media only screen and (min-width: 992px) {
+    .banner-section-content {
+      width: 80rem;
+      margin: auto;
+    }
   }
 `
 

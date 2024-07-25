@@ -28,6 +28,7 @@ const HotelStyle = createGlobalStyle`
 .site-title-extra-large{
   font-size: var(--site-font-extra-large);
 }
+
 h1, h2, h3, h4, h5, h6 {
   font-weight: 400 !important;
 }
@@ -55,6 +56,11 @@ li {
   list-style-type: none;
   margin: 0 !important;
   padding: 0 !important;
+}
+@media only screen and (max-width: 991px) {
+  .site-title-extra-large{
+    font-size: 7rem;
+  }
 }
 @media only screen and (min-width: 768px) {
   .header-wrapper{

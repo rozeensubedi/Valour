@@ -33,8 +33,6 @@ const ServicesStyle = styled.section`
     justify-content: space-between;
     z-index: 2;
   }
-  
-
   .site-service-section .header-wrapper {
     position: relative;
     color: var(--site-alt-text-color);
@@ -54,9 +52,6 @@ const ServicesStyle = styled.section`
   .services-section-content .swiper {
     padding-top: 2rem;
     padding-left: 2rem;
-  }
-  .services-section-content .swiper-slide-next .service-content-details {
-    margin-top: 5rem;
   }
   .service-content-image:before {
     content: "";
@@ -78,6 +73,42 @@ const ServicesStyle = styled.section`
   .services-section-content {
     position: absolute;
     bottom: -43rem;
+  }
+  @media only screen and (min-width: 1101px) {
+    .services-section-content .swiper-slide-next .service-content-details {
+      margin-top: 5rem;
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .service-items-list {
+      padding: 0 10rem;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .service-items-list {
+      padding: 0 2rem;
+    }
+    .service-items-list ul {
+      gap: 2rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .service-items-list li {
+      -ms-flex: 0 0 33.333333%;
+      flex: 0 0 33.333333%;
+      max-width: 33.333333%;
+    }
+    .service-items-list ul {
+      flex-wrap: wrap;
+      gap: 0;
+      row-gap: 2rem;
+      text-align: center;
+    }
+  }
+  @media only screen and (max-width: 567px) {
+    .services-section-content .swiper-slide-active .service-content-details {
+      margin-top: 5rem;
+    }
   }
 `
 export default ServicesStyle

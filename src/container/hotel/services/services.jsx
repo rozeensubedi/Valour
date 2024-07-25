@@ -23,7 +23,7 @@ function Services() {
     <ServicesStyle>
       <div className="site-section site-service-section">
         <div className="wrapper">
-          <div className="header-wrapper text-center mb-50">
+          <div className="header-wrapper text-center mb-50 mb-xs-20">
             <span className="sub-title">Our Services & Activites</span>
             <h2 className="site-title site-title-large">
               One of the World's Most Desirable Locations
