@@ -1,8 +1,9 @@
 import React from "react"
 import { ServiceStyle } from "./service.style"
 import { IoIosArrowRoundForward } from "react-icons/io"
+import ServiceItem from "./service-item/service-item"
 
-function Service({services}) {
+function Service({ services }) {
   return (
     <ServiceStyle>
       <div className="site-section site-service-section">
@@ -16,20 +17,21 @@ function Service({services}) {
             </div>
           </div>
           <div className="column-row">
-            {services.map(({title, content}, index)=>{
-              return <div key={`services${title}-index`} className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
-              <div className="service-section-detail text-center">
-                <h3 className="site-title site-title-medium">{title}</h3>
-                <p>
-                  {content}
-                </p>
-                <div className="icons-button">
-                  <IoIosArrowRoundForward size={30} aria-label={`Navigate to ${title}`}/>
-                </div>
-              </div>
-            </div>
+            {services.map(({ title, content }, index) => {
+              return (
+                <ServiceItem
+                  title={title}
+                  content={content}
+                  index={index}
+                  icon={
+                    <IoIosArrowRoundForward
+                      size={30}
+                      aria-label={`Navigate to ${title}`}
+                    />
+                  }
+                />
+              )
             })}
-           
           </div>
         </div>
       </div>

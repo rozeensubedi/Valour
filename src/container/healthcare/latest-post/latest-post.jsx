@@ -1,9 +1,7 @@
 import React from "react"
 import LatestBlogStyle from "./latest-post.style"
-import { FaRegCalendarAlt } from "react-icons/fa"
-import { FaRegUserCircle } from "react-icons/fa"
 import { data } from "../../../common/data/healthcare"
-import { Link } from "gatsby"
+import LatestPostItem from "./latest-post-item/latest-post-item"
 
 function LatestBlog() {
   const { blogs } = data
@@ -38,37 +36,18 @@ function LatestBlog() {
                 index
               ) => {
                 return (
-                  <div
-                    key={`blog-item-${index}`}
-                    className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
-                    data-aos={animationAttribute}
-                  >
-                    <div className="blog-section-content">
-                      <div className="blog-content-image">
-                        <img src={image} alt="Blog Section"/>
-                        <div className="blog-content-category">
-                          <span>{tags}</span>
-                        </div>
-                      </div>
-                      <div className="blog-content-detail">
-                        <div className="blog-content-meta">
-                          <span>
-                            <FaRegUserCircle />
-                            {author}
-                          </span>
-                          <span>
-                            <FaRegCalendarAlt />
-                            {date}
-                          </span>
-                        </div>
-                        <h3 className="site-title site-title-medium">
-                          {title}
-                        </h3>
-                        <p>{content}</p>
-                        <Link href={link}>View Blog Post</Link>
-                      </div>
-                    </div>
-                  </div>
+                  <LatestPostItem
+                  index={index}
+                  animationAttribute={animationAttribute}
+                  image={image}
+                  tags={tags}
+                  author={author}
+                  date={date}
+                  title={title}
+                  content={content}
+                  link={link}
+                  />
+                 
                 )
               }
             )}

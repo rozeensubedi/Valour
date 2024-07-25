@@ -1,5 +1,5 @@
 import React from "react"
-import TestimonialItem from "./testimonial-item"
+import TestimonialItem from "./testimonial-item/testimonial-item"
 
 import { Navigation, Pagination, A11y } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"

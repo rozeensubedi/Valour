@@ -1,10 +1,10 @@
 import React from "react"
 import SpaImage from "../../../../common/assets/images/hotel/spa-service.jpg"
-import EventItemBgWithTitleDataStyle from "./event-item-bg-with-title-date.style"
+import EventDateContentStyle from "./event-item-bg-with-title-date.style"
 
-function EventItemBgWithTitleDate() {
+function EventDateContent() {
   return (
-    <EventItemBgWithTitleDataStyle>
+    <EventDateContentStyle>
       <div className="event-date-content">
         <div className="event-date-image">
           <img src={SpaImage} />
@@ -14,8 +14,8 @@ function EventItemBgWithTitleDate() {
             <h3 className="site-title site-title-medium">Daily Walk</h3>
         </div>
       </div>
-    </EventItemBgWithTitleDataStyle>
+    </EventDateContentStyle>
   )
 }
 
-export default EventItemBgWithTitleDate
+export default EventDateContent

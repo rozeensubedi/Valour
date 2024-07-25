@@ -4,9 +4,9 @@ import { IoLocationOutline } from "react-icons/io5"
 import { CiMail } from "react-icons/ci"
 import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
-import { SlCalender } from "react-icons/sl"
 import { data } from "../../../common/data/healthcare/index.js"
 import LogoImg from "../../../common/assets/images/healthcare/header/healthcare-logo.webp"
+import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"
 
 function Footer() {
   const { navbar, blogs, socialLinks } = data
@@ -30,7 +30,7 @@ function Footer() {
                   </li>
                   <li>
                     <CiMail color={"#04CE78"} />
-                    info@mediax.com
+                    no-reply@wpmotif.com
                   </li>
                   <li>
                     <FiPhone color={"#04CE78"} />
@@ -62,16 +62,16 @@ function Footer() {
                 </h3>
                 <ul>
                   <li>
-                    <IoIosArrowForward /> CArdiology Care
+                    <IoIosArrowForward /> Cardiology Care
                   </li>
                   <li>
-                    <IoIosArrowForward /> CArdiology Care
+                    <IoIosArrowForward /> Cardiology Care
                   </li>
                   <li>
-                    <IoIosArrowForward /> CArdiology Care
+                    <IoIosArrowForward /> Cardiology Care
                   </li>
                   <li>
-                    <IoIosArrowForward /> CArdiology Care
+                    <IoIosArrowForward /> Cardiology Care
                   </li>
                 </ul>
               </div>
@@ -86,24 +86,13 @@ function Footer() {
                   ) => {
                     if (index < 2) {
                       return (
-                        <div
-                          key={`footerblog-${index}`}
-                          className="post-wrapper"
-                        >
-                          <a href={link}>
-                            {" "}
-                            <img src={image} alt="footer blog item" />
-                          </a>
-                          <div className="post-title-wrapper">
-                            <h4>
-                              <a href={link}>{title}</a>
-                            </h4>
-                            <p className="post-date">
-                              <SlCalender color={"#04CE78"} />
-                              {date}
-                            </p>
-                          </div>
-                        </div>
+                        <FooterBlogItem
+                        index={index}
+                        link={link}
+                        image={image}
+                        title={title}
+                        date={date}
+                        />
                       )
                     }
                     else return <></>;

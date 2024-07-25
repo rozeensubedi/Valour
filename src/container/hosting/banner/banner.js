@@ -1,7 +1,7 @@
 import React from "react"
 import { BannerStyle } from "./banner.style"
 import bannerImage from "../../../common/assets/images/hosting/banner/banner-image.webp"
-import BannerFeatureItem from "./banner-feature-item"
+import BannerFeatureItem from "./banner-feature-item/banner-feature-item"
 
 function Banner({bannerFeatureItems}) {
   return (

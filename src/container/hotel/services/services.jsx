@@ -15,6 +15,8 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
+import ServiceItem from "./service-item/service-item"
+import ServiceContentItem from "./service-content-item/service-content-item"
 
 function Services() {
   return (
@@ -33,42 +35,15 @@ function Services() {
           </div>
           <div className="service-items-list">
             <ul>
-              <li>
-                <span>
-                  <img src={ServiceItemOne} alt="" />
-                </span>
-                <span className="service-items-title">POOL & SPA</span>
-              </li>
-              <li>
-                <span>
-                  <img src={ServiceItemTwo} alt="" />
-                </span>
-                <span className="service-items-title">LAUNDRY</span>
-              </li>
-              <li>
-                <span>
-                  <img src={ServiceItemThree} alt="" />
-                </span>
-                <span className="service-items-title">ROOM SERVICE</span>
-              </li>
-              <li>
-                <span>
-                  <img src={ServiceItemFour} alt="" />
-                </span>
-                <span className="service-items-title">TRANSPORT</span>
-              </li>
-              <li>
-                <span>
-                  <img src={ServiceItemFive} alt="" />
-                </span>
-                <span className="service-items-title">PORTER</span>
-              </li>
-              <li>
-                <span>
-                  <img src={ServiceItemSix} alt="" />
-                </span>
-                <span className="service-items-title">DINING</span>
-              </li>
+              <ServiceItem serviceImage={ServiceItemOne} text="POOL & SPAs" />
+              <ServiceItem serviceImage={ServiceItemTwo} text="LAUNDRY" />
+              <ServiceItem
+                serviceImage={ServiceItemThree}
+                text="ROOM SERVICE"
+              />
+              <ServiceItem serviceImage={ServiceItemFour} text="TRANSPORT" />
+              <ServiceItem serviceImage={ServiceItemFive} text="PORTER" />
+              <ServiceItem serviceImage={ServiceItemSix} text="DINING" />
             </ul>
           </div>
           <div className="services-section-content">
@@ -97,102 +72,44 @@ function Services() {
                 }}
               >
                 <SwiperSlide>
-                  <div className="service-content-details">
-                    <div className="service-content-image mb-30">
-                      <img src={ServiceImgOne} alt="Service image" />
-                    </div>
-                    <div className="service-content-info text-center">
-                      <h3 className="site-title site-title-medium">
-                        Gastronomic Dine
-                      </h3>
-                      <p>
-                        Our restaurants use fresh, organic ingredients that are
+                  <ServiceContentItem
+                    image={ServiceImgOne}
+                    title="Gastronomic Dine"
+                    content="Our restaurants use fresh, organic ingredients that are
                         locally produced and sourced. Delicious flavors and a
-                        warm atmosphere are the perfect way to unwind.
-                      </p>
-                      <a
-                        className="border-button"
-                        href="http://"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Discover More
-                      </a>
-                    </div>
-                  </div>
+                        warm atmosphere are the perfect way to unwind."
+                    link="http://"
+                  />
                 </SwiperSlide>
                 <SwiperSlide>
-                  <div className="service-content-details">
-                    <div className="service-content-image mb-30">
-                      <img src={ServiceImgTwo} alt="Service image" />
-                    </div>
-                    <div className="service-content-info text-center">
-                      <h3 className="site-title site-title-medium">
-                        Spa & Wellness
-                      </h3>
-                      <p>
-                        Set in lush jungle, our modern spa embodies the calm of
+                  <ServiceContentItem
+                    image={ServiceImgTwo}
+                    title="Spa & Wellness"
+                    content="Set in lush jungle, our modern spa embodies the calm of
                         nature, offering extraordinary visual and auditory
-                        experiences that pamper and heal.
-                      </p>
-                      <a
-                        className="border-button"
-                        href="http://"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Discover More
-                      </a>
-                    </div>
-                  </div>
+                        experiences that pamper and heal."
+                    link="http://"
+                  />
                 </SwiperSlide>
                 <SwiperSlide>
-                  <div className="service-content-details">
-                    <div className="service-content-image mb-30">
-                      <img src={ServiceImgThree} alt="Service image" />
-                    </div>
-                    <div className="service-content-info text-center">
-                      <h3 className="site-title site-title-medium">
-                        Island Activities
-                      </h3>
-                      <p>
-                        A playground for the over-and-underwater world
+                  <ServiceContentItem
+                    image={ServiceImgThree}
+                    title="Island Activities"
+                    content=" A playground for the over-and-underwater world
                         adventurers. Surfing, diving, snorkeling, fishing,
-                        sailing, nature trails & villages to explore.
-                      </p>
-                      <a
-                        className="border-button"
-                        href="http://"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Discover More
-                      </a>
-                    </div>
-                  </div>
+                        sailing, nature trails & villages to explore."
+                    link="http://"
+                  />
                 </SwiperSlide>
                 <SwiperSlide>
-                  <div className="service-content-details">
-                    <div className="service-content-image mb-30">
-                      <img src={ServiceImgFour} alt="Service image" />
-                    </div>
-                    <div className="service-content-info text-center">
-                      <h3 className="site-title site-title-medium">Yoga Day</h3>
-                      <p>
-                        Indulge in our holistic wellness experience with
+                  <ServiceContentItem
+                    image={ServiceImgFour}
+                    title="Yoga Day"
+                    content="Indulge in our holistic wellness experience with
                         expert-led yoga classes, serene outdoor sessions, and
-                        private instruction
-                      </p>
-                      <a
-                        className="border-button"
-                        href="http://"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Discover More
-                      </a>
-                    </div>
-                  </div>
+                        private instruction"
+                    link="http://"
+                  />
                 </SwiperSlide>
               </Swiper>
             </div>

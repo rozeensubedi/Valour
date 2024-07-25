@@ -1,7 +1,8 @@
 import React, {memo} from "react"
 import { FeaturedStyle } from "./featured.style"
 import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.webp"
-import FeaturedItem from "./featured-item"
+import FeaturedItem from "./featured-item/featured-item"
+import ClientSectionImage from "./client-section-image/client-section-image"
 
 const  Featured = memo(
   ({ featureList }) => {
@@ -29,22 +30,12 @@ const  Featured = memo(
                   </div>
                 </div>
               </div>
-              <div className="column column-4 column-md-6 column-sm-12 column-xs-12">
-                <div className="featured-right-content">
-                  <div className="client-section-image">
-                    <img src={featuredImageTwo} alt="Satisfied Clients" loading="lazy"/>
-                  </div>
-                  <div className="client-info">
-                    <h3 className="site-title site-title-big">4200+</h3>
-                    <span>Satisfied Clients</span>
-                  </div>
-                  <div className="featured-button-area">
-                    <div className="featured-button">
-                      <button>View All Service</button>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <ClientSectionImage
+              image={featuredImageTwo}
+              clientNo="4200+"
+              text="Satisfied Clients"
+              buttonText="View All Service"
+              />
             </div>
           </div>
         </div>

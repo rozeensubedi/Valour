@@ -1,7 +1,7 @@
 import styled from "styled-components"
 
-const EventItemBgImageWithLinkStyle = styled.div`
-  .event-link-blog {
+const EventLinkContentStyle = styled.div`
+  .event-link-content {
     position: relative;
   }
   .event-link-image img {
@@ -10,7 +10,7 @@ const EventItemBgImageWithLinkStyle = styled.div`
     object-fit: cover;
     filter: brightness(0.5);
   }
-  .event-link-content {
+  .event-link-details {
     display: inline-block;
     position: absolute;
     top: 50%;
@@ -19,9 +19,9 @@ const EventItemBgImageWithLinkStyle = styled.div`
     width: 100%;
     text-align: center;
   }
-  .event-link-content a,
-  .event-link-content {
+  .event-link-details a,
+  .event-link-details {
     color: var(--site-alt-text-color);
   }
 `
-export default EventItemBgImageWithLinkStyle
+export default EventLinkContentStyle

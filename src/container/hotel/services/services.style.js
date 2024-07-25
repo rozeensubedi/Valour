@@ -33,18 +33,8 @@ const ServicesStyle = styled.section`
     justify-content: space-between;
     z-index: 2;
   }
-  .service-items-list img {
-    width: 5rem;
-    height: 5rem;
-    object-fit: cover;
-  }
-  .service-items-title {
-    display: block;
-    padding-top: 1rem;
-    color: var(--site-alt-text-color);
-    text-transform: uppercase;
-    font-weight: 400;
-  }
+  
+
   .site-service-section .header-wrapper {
     position: relative;
     color: var(--site-alt-text-color);

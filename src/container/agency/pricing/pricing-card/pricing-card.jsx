@@ -1,8 +1,9 @@
 import React from "react"
+import PricingCardStyle from "./pricing-card.style"
 
 function PricingCard({ price, pricingType, features }) {
   return (
-    <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
+    <PricingCardStyle className="column column-4 column-md-6 column-sm-6 column-xs-12">
       <div
         className={`pricing-card-with-border pricing-card-with-border-${pricingType.toLowerCase()}`}
       >
@@ -34,7 +35,7 @@ function PricingCard({ price, pricingType, features }) {
           </p>
         </div>
       </div>
-    </div>
+    </PricingCardStyle>
   )
 }
 

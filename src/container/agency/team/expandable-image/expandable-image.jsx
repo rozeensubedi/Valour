@@ -23,7 +23,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
     }
   }
   return (
-    <div
+     <div
       onMouseEnter={e => {
         e.preventDefault()
         changeExpandSetting(e.currentTarget)

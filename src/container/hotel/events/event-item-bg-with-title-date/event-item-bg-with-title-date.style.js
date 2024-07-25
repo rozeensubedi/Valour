@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const EventItemBgWithTitleDataStyle = styled.div`
+const EventDateContentStyle = styled.div`
   .event-date-content {
     position: relative;
   }
@@ -33,4 +33,4 @@ const EventItemBgWithTitleDataStyle = styled.div`
     color: var(--site-alt-text-color);
   }
 `
-export default EventItemBgWithTitleDataStyle
+export default EventDateContentStyle
