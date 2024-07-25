@@ -6,7 +6,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
-import TestimonialItem from "./testimonial-item"
+import TestimonialItem from "./testimonial-item/testimonial-item"
 import { TestimonialStyle } from "./testimonial.style"
 
 function Testimonial({ testimonialItems }) {

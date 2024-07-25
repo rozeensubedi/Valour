@@ -2,6 +2,7 @@ import React, { useState } from "react"
 import AccordianItem from "../../../common/components/faq-item"
 import FaqStyleWrapper from "./faq.style"
 import FaqImage from "../../../common/assets/images/hosting/faq/faq-img.webp"
+import ContentImage from "./content-image/content-image"
 
 function Faq({ faq }) {
   const [panel, changePanel] = useState("panel0")
@@ -11,13 +12,9 @@ function Faq({ faq }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12">
-              <div className="faq-content-image">
-                <img src={FaqImage} alt="FAQ Placeholder" loading="lazy"/>
-              </div>
-              <div className="experince-year">
-                <span className="experince-number">5+</span>
-                <span className="experince-title">Year Experince</span>
-              </div>
+             <ContentImage
+             image={FaqImage}
+             />
             </div>
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-wrapper">

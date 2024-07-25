@@ -6,6 +6,7 @@ import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
 import { Link } from "gatsby"
 import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
+import FooterForm from "./footer-form/footer-form"
 
 function Footer({ navItems, footerAcceptedPayments }) {
   const [hostingLinks, setHostingLinks] = useState([])
@@ -82,14 +83,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <p>
                 Signup for our newsletter to get the latest news in your inbox.
               </p>
-              <form action="">
-                <div className="form-email-wrapper">
-                  <input type="email" placeholder="Enter your email" />
-                  <a className="button-subscribe" href="#header-wrapper">
-                    Submit
-                  </a>
-                </div>
-              </form>
+             <FooterForm/>
               <p>Your email is safe with us. We don't spam.</p>
               <div className="social-link-wrapper">
                 <h3 className="site-title site-title-small">Follow Us on</h3>

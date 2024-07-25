@@ -1,8 +1,9 @@
 import React from "react"
+import BlogItemStyle from "./blog-item.style"
 
 function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonText}) {
   return (
-    <div className="column column-4 column-sm-6 column-xs-12">
+    <BlogItemStyle className="column column-4 column-sm-6 column-xs-12">
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
           <a href={link}>
@@ -22,7 +23,7 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
         </p>
         <a className="view-post" href={link}>{buttonText}</a>
       </div>
-    </div>
+    </BlogItemStyle>
   )
 }
 
