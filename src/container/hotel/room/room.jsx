@@ -1,7 +1,7 @@
 import React from "react"
 import RoomStyle from "./room.style"
 
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import { Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
@@ -14,7 +14,7 @@ function RoomWrapper() {
       <div className="site-section site-room-section">
         <div className="wrapper">
           <div className="column-row mb-30">
-            <div className="column column-7">
+            <div className="column column-7 column-sm-12">
               <h2 className="site-title site-title-large">
                 Accommodation At Hoteller Suites
               </h2>
@@ -32,8 +32,8 @@ function RoomWrapper() {
         <div className="rooms-area">
           <Swiper
             // install Swiper modules
-            modules={[Navigation, Pagination, A11y]}
-            loop={false}
+            modules={[Navigation, Pagination]}
+            loop={true}
             spaceBetween={50}
             slidesPerView={1}
             grabCursor={true}
@@ -51,18 +51,6 @@ function RoomWrapper() {
               },
             }}
           >
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
             <SwiperSlide>
               <RoomCard />
             </SwiperSlide>
