@@ -1,24 +1,57 @@
-import styled from "styled-components";
+import styled from "styled-components"
+import NewsLetterImg from "../../../common/assets/images/hotel/newsletters/newsletter-bg.webp"
 
 const NewsletterStyle = styled.section`
-padding: 4rem;
-    .newsletter-content{
+  .site-section.site-newsletter-section {
+    position: relative;
+    background-image: url(${NewsLetterImg});
+    background-position: top center;
+    background-size: cover;
+    color: var(--site-alt-text-color);
+    z-index: 1;
+  }
+  .site-section.site-newsletter-section:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0.4;
+    z-index: -1;
+  }
+  .newsletter-left-content,
+  .newsletter-right-content {
+    display: flex;
+    gap: 2rem;
     align-items: center;
-    }
-    form{
-    align-items: flex-end;
-    }
-    input[type="email"]{
+  }
+  .newsletter-right-content label {
+    width: 72%;
+    margin: 0;
+  }
+  .site-newsletter-section .column-6{
+    align-self: center;
+  } 
+  
+  input[type="email"],
+  input[type="email"]:focus {
     outline: none;
     border: none;
+    background-color: transparent;
     font-size: var(--site-font-size-small);
-    border-top: none;
-    border-left: none;
-    border-right: none;
-    border-bottom: 1px solid #333;
-    border-radius: 0px ;
+    border-radius: 0;
+    border-bottom: 1px solid var(--site-bg-color);
     padding: 1rem 0;
-    }
-`;
+  }
+  input::placeholder,
+  input {
+    color: var(--site-alt-text-color);
+  }
+  input[type="submit"]{
+    padding: 1.6rem 2rem;
+  }
+`
 
-export default NewsletterStyle;
+export default NewsletterStyle

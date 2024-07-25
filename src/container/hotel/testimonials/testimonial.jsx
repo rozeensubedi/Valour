@@ -1,88 +1,160 @@
 import React from "react"
 import TestimonialStyle from "./testimonial.style"
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import {Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
-import TestimonialImage1 from "../../../common/assets/images/hotel/testimonials/testimonial-1.jpg"
 import "swiper/css"
-import "swiper/css/navigation"
 import "swiper/css/pagination"
+import TestimonialImgOne from "../../../common/assets/images/hotel/testimonials/testimonial-image-one.webp"
+import TestimonialImgTwo from "../../../common/assets/images/hotel/testimonials/testimonial-image-two.webp"
+import TestimonialImgThree from "../../../common/assets/images/hotel/testimonials/testimonial-image-three.webp"
+import TestimonialImgFour from "../../../common/assets/images/hotel/testimonials/testimonial-image-four.webp"
 
 function Testimonials() {
   return (
     <TestimonialStyle>
-      <div className="wrapper">
-        <span>Testimonials</span>
-        <h2>What Clients Says</h2>
-        <div className="swiper-wrapper">
-          <Swiper
-            // install Swiper modules
-            modules={[Navigation, Pagination, A11y]}
-            spaceBetween={20}
-            loop={true}
-            slidesPerView={1}
-            navigation
-            show
-            pagination={{ clickable: true }}
-            scrollbar={{ draggable: true }}
-            onSwiper={swiper => {}}
-            onSlideChange={() => {}}
-            aria-live="polite"
-          >
-            <SwiperSlide>
-              <div className="swiper-item column-row">
-                <div className="column column-3 image-wrapper column-row">
-                  <img
-                    className="column-6"
-                    src={TestimonialImage1}
-                    alt="Testimonial Portrait"
-                  />
-                  <h4 className="column-6">
-                    Roberto <small> 23 July</small>
-                  </h4>
+      <div className="site-section site-testimonial-section">
+        <div className="wrapper">
+          <div className="header-wrapper text-center mb-40">
+            <span className="sub-title">Testimonials</span>
+            <h2 className="site-title site-title-large">What Clients Says</h2>
+          </div>
+          <div className="testimonial-section-content">
+            <Swiper
+              // install Swiper modules
+              modules={[Pagination]}
+              spaceBetween={30}
+              loop={true}
+              slidesPerView={1}
+              pagination={{ clickable: true }}
+              onSwiper={swiper => console.log(swiper)}
+              onSlideChange={() => console.log("slide change")}
+            >
+              <SwiperSlide>
+                <div className="testimonial-content-details">
+                  <div className="column-row">
+                    <div className="column column-5">
+                      <div className="testimonial-left-details">
+                        <div className="testimonial-image">
+                          <img
+                            src={TestimonialImgOne}
+                            alt="Testimonial section image"
+                          />
+                        </div>
+                        <div className="testimonial-person-detail">
+                          <h3 className="site-title site-title-medium">
+                            Lula C. Davila
+                          </h3>
+                          <span>14 July</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="column column-7">
+                      <div className="testimonial-right-details">
+                        <p>
+                          "Urna ornare conubia tincidunt cras pellentesque dui
+                          dictum mattis morbi pede penatibus facilisis dignissim
+                          suspendisse montes. Enim facilisis pulvinar platea."
+                        </p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div className="column column-8">
-                  "This is one the best hotel I've ever stayed in. The
-                  experience was surreal."
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="testimonial-content-details">
+                  <div className="column-row">
+                    <div className="column column-5">
+                      <div className="testimonial-left-details">
+                        <div className="testimonial-image">
+                          <img
+                            src={TestimonialImgTwo}
+                            alt="Testimonial section image"
+                          />
+                        </div>
+                        <div className="testimonial-person-detail">
+                          <h3 className="site-title site-title-medium">
+                            Robert Williams
+                          </h3>
+                          <span>20 July </span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="column column-7">
+                      <div className="testimonial-right-details">
+                        <p>
+                          "Etiam massa fusce. Orci auctor sollicitudin duis
+                          sodales nam sapien varius id purus purus commodo
+                          senectus curabitur duis. Mus fringilla."
+                        </p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </SwiperSlide>
-            <SwiperSlide>
-              <div className="swiper-item column-row">
-                <div className="column column-3 image-wrapper column-row">
-                  <img
-                    className="column-6"
-                    src={TestimonialImage1}
-                    alt="Testimonial Portrait"
-                  />
-                  <h4 className="column-6 site-title site-tile-small">
-                    Roberto <small> 23 July</small>
-                  </h4>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="testimonial-content-details">
+                  <div className="column-row">
+                    <div className="column column-5">
+                      <div className="testimonial-left-details">
+                        <div className="testimonial-image">
+                          <img
+                            src={TestimonialImgThree}
+                            alt="Testimonial section image"
+                          />
+                        </div>
+                        <div className="testimonial-person-detail">
+                          <h3 className="site-title site-title-medium">
+                            Mary Callahan
+                          </h3>
+                          <span> 05 August</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="column column-7">
+                      <div className="testimonial-right-details">
+                        <p>
+                          "Duis neque. Suscipit at non lorem taciti convallis
+                          placerat dictumst sagittis dis molestie pellentesque
+                          nunc interdum litora. Purus curae; volutpat."
+                        </p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div className="column column-8 testimonial-content">
-                  "This is one the best hotel I've ever stayed in. The
-                  experience was surreal."
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="testimonial-content-details">
+                  <div className="column-row">
+                    <div className="column column-5">
+                      <div className="testimonial-left-details">
+                        <div className="testimonial-image">
+                          <img
+                            src={TestimonialImgFour}
+                            alt="Testimonial section image"
+                          />
+                        </div>
+                        <div className="testimonial-person-detail">
+                          <h3 className="site-title site-title-medium">
+                            Bobby Chapman
+                          </h3>
+                          <span>19 August</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="column column-7">
+                      <div className="testimonial-right-details">
+                        <p>
+                          "Nullam per suscipit praesent, tincidunt id faucibus
+                          auctor nisl dapibus metus erat bibendum. Ornare sit
+                          vulputate vehicula accumsan volutpat litora."
+                        </p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </SwiperSlide>
-            <SwiperSlide>
-              <div className="swiper-item column-row">
-                <div className="column column-3 image-wrapper column-row">
-                  <img
-                    className="column-6"
-                    src={TestimonialImage1}
-                    alt="Testimonial Portrait"
-                  />
-                  <h4 className="column-6">
-                    Roberto <small> 23 July</small>
-                  </h4>
-                </div>
-                <div className="testimonial-content column column-8">
-                  "This is one the best hotel I've ever stayed in. The
-                  experience was surreal."
-                </div>
-              </div>
-            </SwiperSlide>
-          </Swiper>
+              </SwiperSlide>
+            </Swiper>
+          </div>
         </div>
       </div>
     </TestimonialStyle>

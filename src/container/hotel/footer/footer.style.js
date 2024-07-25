@@ -1,19 +1,27 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const FooterStyle = styled.footer`
-background-color: #f3f1f1;
-padding-top: 5rem;
-.footer-section{
-padding-bottom: 3rem;
-}
-.footer-bottom{
-background: #53624e;
-padding: .3rem 0;
-text-align: center;
-font-size: var(--site-font-size-small);
-color: #fff;
-}
+  .footer-top {
+    padding: 8rem 0;
+  }
+  .footer-top p {
+    padding-right: 4rem;
+    margin-bottom: 0;
+  }
+  .footer-top span{
+    display: block;
+  }
+  
+  .footer-bottom {
+    background: var(--site-primary-color);
+    padding: 2rem 0;
+    text-align: center;
+    font-size: var(--site-font-size-small);
+    color: var(--site-alt-text-color);
+  }
+  .footer-bottom p {
+    margin: 0;
+  }
+`
 
-`;
-
-export default FooterStyle;
+export default FooterStyle

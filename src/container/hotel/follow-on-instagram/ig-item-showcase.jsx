@@ -11,8 +11,6 @@ function IgItemShowcase() {
       <IgImageWrapper/>
       <IgImageWrapper/>
       <IgImageWrapper/>
-     
-      
     </div>
    </IgItemShowcaseStyle>
   )

@@ -1,7 +1,7 @@
 import React from "react"
 import { IoLogoInstagram } from "react-icons/io5"
 import { IoIosHeartEmpty } from "react-icons/io"
-import IgShowcaseImage1 from "../../../../common/assets/images/hotel/instagram/ig-img-1.jpg"
+import IgShowcaseImage1 from "../../../../common/assets/images/hotel/instagram/instagram-image-one.webp"
 import IgImageWrapperStyle from "./ig-image-wrapper.style"
 
 function IgImageWrapper() {
@@ -15,7 +15,7 @@ function IgImageWrapper() {
           120 <IoIosHeartEmpty size={20}/>
         </span>
         <span className="ig-logo">
-          <IoLogoInstagram size={30} />
+          <IoLogoInstagram size={25} />
         </span>
       </div>
     </IgImageWrapperStyle>
