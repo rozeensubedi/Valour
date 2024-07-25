@@ -1,8 +1,9 @@
 import React from "react"
+import PricingCardStyle from "./pricing-card.style";
 
 function PricingCard({ type, price, description, features, link, isPopular, selectedPricingType }) {
   return (
-    <div className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
+    <PricingCardStyle className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
       <div
         className={`pricing-package-wrapper pricing-package-wrapper-${type}`}
       >
@@ -35,7 +36,7 @@ function PricingCard({ type, price, description, features, link, isPopular, sele
         </a>
         {isPopular && <div className="pricing-feature">Popular</div>}{" "}
       </div>
-    </div>
+    </PricingCardStyle>
   )
 }
 

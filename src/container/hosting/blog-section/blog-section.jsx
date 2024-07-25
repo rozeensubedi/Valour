@@ -1,6 +1,6 @@
 import React from "react"
 import { BlogStyleWrapper } from "./blog-section.style"
-import BlogItem from "./blog-item"
+import BlogItem from "./blog-item/blog-item"
 
 function BlogSection({blogItems}) {
   return (

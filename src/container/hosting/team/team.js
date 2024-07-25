@@ -1,6 +1,6 @@
 import React from "react"
 import TeamSectionWrapper from "./team.style"
-import TeamCard from "./team-card"
+import TeamCard from "./team-card/team-card"
 import { IoShareSocialSharp } from "react-icons/io5"
 
 function TeamSection({ teamList }) {
