@@ -4,6 +4,10 @@ import TestimonialImageThree from "../../assets/images/hotel/testimonials/testim
 import TestimonialImageFour from "../../assets/images/hotel/testimonials/testimonial-image-four.webp";
 import { FaCcVisa, FaCcPaypal, FaCcMastercard, FaCcStripe } from "react-icons/fa6"
 import React from "react";
+import RoomImageOne from "../../assets/images/hotel/rooms/room-image-one.webp";
+import RoomImageTwo from "../../assets/images/hotel/rooms/room-image-two.webp";
+import RoomImageThree from "../../assets/images/hotel/rooms/room-image-three.webp";
+import RoomImageFour from "../../assets/images/hotel/rooms/room-image-four.webp";
 
 export const data = {
 testimonials: [
@@ -54,9 +58,9 @@ address:"606-3727 Ullamcorper, Street Roseville NH 11523",
 number: "+1 (414) 968 - 320",
 paymentOptions: [<FaCcVisa />, <FaCcPaypal />, <FaCcMastercard />, <FaCcStripe />],
 rooms: [
-{title: 'River Suite', people: '1-5', beds:4,price:"840"},
-{title: 'Marble Apartment', people: "1-5", beds:4,price: "840"},
-{title: 'River Suite', people: "1-5", beds:4,price: "840"},
-{title: 'Family Penthouse', people: "1-5", beds:4,price: "840"},
+{title: 'River Suite', people: '1-5', beds:4,price:"$840", image: RoomImageOne},
+{title: 'Marble Apartment', people: "1-5", beds:4,price: "$840", image: RoomImageTwo},
+{title: 'River Suite', people: "1-5", beds:4,price: "$840", image: RoomImageThree},
+{title: 'Family Penthouse', people: "1-5", beds:4,price: "$840", image: RoomImageFour},
 ],
 };

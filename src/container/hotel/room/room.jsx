@@ -1,20 +1,20 @@
 import React from "react"
 import RoomStyle from "./room.style"
 
-import { Navigation, Pagination } from "swiper/modules"
+import { Navigation, Pagination, A11y } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 import RoomCard from "./room-card/room-card.jsx"
 
-function RoomWrapper() {
+function RoomWrapper({ rooms }) {
   return (
     <RoomStyle>
       <div className="site-section site-room-section">
         <div className="wrapper">
           <div className="column-row mb-30">
-            <div className="column column-7 column-sm-12">
+            <div className="column column-7">
               <h2 className="site-title site-title-large">
                 Accommodation At Hoteller Suites
               </h2>
@@ -32,7 +32,7 @@ function RoomWrapper() {
         <div className="rooms-area">
           <Swiper
             // install Swiper modules
-            modules={[Navigation, Pagination]}
+            modules={[Navigation, Pagination, A11y]}
             loop={true}
             spaceBetween={50}
             slidesPerView={1}
@@ -51,18 +51,20 @@ function RoomWrapper() {
               },
             }}
           >
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
-            <SwiperSlide>
-              <RoomCard />
-            </SwiperSlide>
+            {rooms.map(({title, people, beds, price, image}, index) => {
+            
+              return <SwiperSlide key={`${title}-${index}`}>
+                <RoomCard 
+                title={title}
+                people={people}
+                beds={beds}
+                price={price}
+                image={image}
+                />
+              </SwiperSlide>
+            })}
+
+          
           </Swiper>
         </div>
       </div>
