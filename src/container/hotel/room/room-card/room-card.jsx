@@ -1,5 +1,5 @@
 import React from "react"
-import RoomOneImage from "../../../../common/assets/images/hotel/room-1.jpg"
+import RoomOneImage from "../../../../common/assets/images/hotel/rooms/room-image-one.webp"
 import { TbBed } from "react-icons/tb"
 import { BsPerson } from "react-icons/bs"
 import { BiRectangle } from "react-icons/bi"

@@ -7,7 +7,12 @@ const RoomStyle = styled.section`
   @media only screen and (min-width: 1400px) {
     .rooms-area {
       padding-left: calc((100% - 130rem) / 2);
+    }
+  }
+  @media only screen and (min-width: 991px) {
+    .rooms-area {
       padding-right: 0;
+      overflow: hidden;
     }
   }
 `
