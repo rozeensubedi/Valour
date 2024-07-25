@@ -1,103 +1,98 @@
 import styled from "styled-components"
+import TestimonialImg from "../../../common/assets/images/hotel/testimonials/testimonial-bg.webp"
 
 const TestimonialStyle = styled.section`
-
-  .swiper{
-    height: 200px;
-  }
-    .swiper-slide{
-    height: 80%;
-    }
-  text-align: center;
-  padding: 4rem 0;
- 
-    .swiper-slide{
-        border-radius: 10px;
-    color: #fff;
-    background: #5e5e5e;
-
-    }
-  .swiper-item {
-    padding: 45px;
-  }
-  .column-row {
-    align-items: center;
-  }
-  img {
-    height: 80px;
-    width: 80px;
-    object-fit: cover;
-    border-radius: 100%;
-  }
-  .image-wrapper {
-    border-right: 1px solid rgba(255, 255, 255, 0.3);;
-  }
-  .swiper-item h4{
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 2;
-  }
-    .swiper-button-next, .swiper-button-prev{
-        display: none;
-    }
-    small{
-    display: block;
-    color" #fff;
-    margin-top: 3px;
-    }
-    .testimonial-content{
-        padding-left: 30px;
-        font-size: var(--site-font-size-big);
-        text-align: left;
-        font-style: italic;
-    }
-        .swiper-pagination{
-            bottom: -35px !important;
-        }
-  .swiper-pagination{
-  margin-top: 20px !important;
-  width: 100%;
-  position: static;
-  text-align: center;
-  transform: translateY(-50%);
-  }
-  .swiper-pagination-bullet{
-    zoom: 1;
-    margin: 0 5px;
+  .site-section.site-testimonial-section {
     position: relative;
-    width:16px;
-    height: 16px;
-    background: 0 0 !important;
-    transition: 0.3s;
-    border: 2px solid #333;   
+    background-image: url(${TestimonialImg});
+    background-position: center center;
+    background-size: cover;
+    padding: 15rem 0;
+    color: var(--site-alt-text-color);
+    z-index: 1;
   }
-    .swiper-pagination-bullet:after{
+  .site-section.site-testimonial-section:before {
     content: "";
-    background: #fff;
-    border-radius: 50%;
-    width: 8px;
-    height: 8px;
     position: absolute;
-    left: 50%;
-    top:50%;
-    margin-top: -4px;
-    margin-left: -4px;
-    opacity: 0;
-    visibility: hidden;
-    transform: scale(0);
-    transition: 0.3s ease-in-out;
-    }
-  .swiper-pagination-bullet-active{
-    background: 0 0 !important;
-    border: 2px solid #fff;
-    transition: 0.3s ease-in-out;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0.6;
+    z-index: -1;
   }
-    .swiper-pagination-bullet-active:after{
-      transform: scale(1);
-      opacity: 1;
-      visibility: visible;
-
-    }
+  .testimonial-left-details {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    padding-right: 2rem;
+    border-right: 0.2rem solid var(--site-bg-color);
+  }
+  .testimonial-content-details {
+    padding: 6rem 4rem;
+    background-color: var(--site-primary-color);
+    width: 100rem;
+    margin: 0 auto;
+  }
+  .testimonial-image {
+    width: 30%;
+  }
+  .testimonial-person-detail {
+    width: 70%;
+    position: relative;
+  }
+  .testimonial-image img {
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .testimonial-right-details p {
+    font-size: var(--site-font-size-small);
+    padding-left: rem;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .testimonial-section-content .swiper-wrapper {
+    box-sizing: inherit;
+  }
+  .testimonial-section-content .swiper {
+    padding-bottom: 7rem;
+  }
+  .testimonial-section-content .swiper-pagination-bullet {
+    width: 1.5rem;
+    height: 1.5rem;
+    background: transparent;
+    border: 0.2rem solid var(--site-alt-text-color);
+    opacity: 0.6;
+  }
+  .testimonial-section-content .swiper-pagination-bullet.swiper-pagination-bullet-active:after {
+    width: 0.7rem;
+    height: 0.7rem;
+    background-color: var(--site-bg-color);
+    left: 0.2rem;
+    top: 0.2rem;
+    opacity: 1;
+    display: block;
+  }
+  .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    box-shadow: none;
+    opacity: 1;
+  }
+  .swiper-pagination-bullet:after {
+    opacity: 0;
+  }
+  .swiper-horizontal > .swiper-pagination-bullets,
+  .swiper-pagination-bullets.swiper-pagination-horizontal {
+    bottom: 15px;
+    top: auto;
+    left: 0;
+    width: 100%;
+  }
 `
 
 export default TestimonialStyle

@@ -1,32 +1,50 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const IgImageWrapperStyle = styled.div`
-.ig-image-wrapper {
+  .ig-image-wrapper {
     position: relative;
-  }
-  .ig-image-wrapper:hover .image-likes {
-    top: 5px;
-  }
-  .ig-image-wrapper:hover .ig-logo {
-    bottom: 5px;
+    opacity: 1;
+    overflow: hidden;
+    transition: all 0.5s ease;
   }
   .image-likes {
     display: flex;
     align-items: center;
-    gap: 5px;
-    font-size: var(--site-font-size-normal);
+    gap: 0.6rem;
     position: absolute;
-    top: -50px;
-    left: 10px;
+    top: -5rem;
+    left: 2rem;
     color: #fff;
     transition: 0.3s top ease-in-out;
   }
+  .ig-image-wrapper:hover .image-likes {
+    top: 1.5rem;
+  }
+  .ig-image-wrapper img {
+    width: 100%;
+    height: 20.5rem;
+    object-fit: cover;
+  }
+  .ig-image-wrapper a:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--site-text-color);
+    opacity: 0.2;
+  }
   .ig-logo {
     position: absolute;
-    bottom: -50px;
-    right: 10px;
+    bottom: -5rem;
+    right: 2rem;
     color: #fff;
     transition: 0.3s bottom ease-in-out;
-  }`;
+  }
+  .ig-image-wrapper:hover .ig-logo {
+    bottom: 1rem;
+  }
+`
 
-export default IgImageWrapperStyle;
+export default IgImageWrapperStyle
