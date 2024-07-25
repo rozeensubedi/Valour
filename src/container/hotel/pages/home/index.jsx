@@ -2,6 +2,8 @@ import React, {Suspense} from 'react'
 import HotelStyle from "../../hotel.style"
 import Header from "../../header/hedaer"
 import Banner from '../../banner/banner'
+import { data } from '../../../../common/data/hotel/hotel';
+
 const LazyAbout = React.lazy(() => import('../../about/about'));
 const LazyEvents = React.lazy(() => import('../../events/events'));
 const LazyCta = React.lazy(() => import('../../cta/cta'));
@@ -14,6 +16,7 @@ const LazyRoomWrapper = React.lazy(() => import('../../room/room'));
 const LazyServices = React.lazy(() => import('../../services/services'));
 
 function Home() {
+  console.log(data);
   return (
     <div id="home">
       <>
@@ -27,10 +30,10 @@ function Home() {
         <LazyVideo/>
         <LazyServices/>
         <LazyEvents/>
-        <LazyTestimonials/>
+        <LazyTestimonials testimonials={data.testimonials}/>
         <LazyFollowOnInstagram/>
         <LazyNewsLetter/>
-        <LazyFooter/>
+        <LazyFooter quickLinks={data.quickLinks} extraLinks={data.quickLinks} address={data.address} number={data.number}/>
         </Suspense>
       </>
     </div>

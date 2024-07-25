@@ -37,7 +37,6 @@ function RoomWrapper() {
             spaceBetween={50}
             slidesPerView={1}
             grabCursor={true}
-            watchSlidesVisibility={true}
             pagination={false}
             scrollbar={{ draggable: true }}
             onSwiper={swiper => {}}
