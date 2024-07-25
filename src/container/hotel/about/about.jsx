@@ -9,27 +9,31 @@ function About() {
       <div className="site-section site-about-section">
         <div className="wrapper-fluid">
           <div className="column-row">
-            <div className="column column-3">
+            <div className="column column-3 column-sm-12 mb-sm-50">
               <div className="about-image about-left-image">
                 <img src={AboutImgOne} alt="About section image" />
               </div>
             </div>
-            <div className="column column-6">
-              <div className="line-quote"></div>
-              <h2 className="site-title site-title-large text-color">
-                YOUR COMFORT IS OUR PRIORITY
-              </h2>
-              <p className="mb-40">
-                Tempora netus usus te vel eventus nec-clari ullo te dui minori
-                te vel fretus. Iure continue dynamicus colubros d delenit
-                propria, lacus modi vel mirum louor. Rem labore praesentes et
-                Eiusdem Mirum Arcu te se aequitate sem. Gaudere lorem vero ut
-                aut viverra nam-nulla iste ut qui noctis id hic victum. Iure
-                abiuravi parabolas gestarum.
-              </p>
-              <a className="border-button" href="">View More</a>
+            <div className="column column-6 column-sm-12 mb-sm-30">
+              <div className="about-content-detail">
+                <div className="line-quote"></div>
+                <h2 className="site-title site-title-large text-color">
+                  YOUR COMFORT IS OUR PRIORITY
+                </h2>
+                <p className="mb-40">
+                  Tempora netus usus te vel eventus nec-clari ullo te dui minori
+                  te vel fretus. Iure continue dynamicus colubros d delenit
+                  propria, lacus modi vel mirum louor. Rem labore praesentes et
+                  Eiusdem Mirum Arcu te se aequitate sem. Gaudere lorem vero ut
+                  aut viverra nam-nulla iste ut qui noctis id hic victum. Iure
+                  abiuravi parabolas gestarum.
+                </p>
+                <a className="border-button" href="">
+                  View More
+                </a>
+              </div>
             </div>
-            <div className="column column-3">
+            <div className="column column-3 column-sm-12">
               <div className="about-image about-right-image">
                 <img src={AboutImgTwo} alt="About section image" />
               </div>
