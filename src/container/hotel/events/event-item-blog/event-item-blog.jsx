@@ -1,6 +1,6 @@
 import React from "react"
 import EventItemBlogStyle from "./event-item-blog.style"
-import SpaImage from "../../../../common/assets/images/hotel/spa-service.jpg"
+import SpaImage from "../../../../common/assets/images/hotel/event/event-image-one.webp"
 
 function EventItemBlog() {
   return (

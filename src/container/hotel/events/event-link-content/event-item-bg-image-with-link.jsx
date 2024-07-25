@@ -1,5 +1,5 @@
 import React from "react"
-import SpaImage from "../../../../common/assets/images/hotel/spa-service.jpg"
+import SpaImage from "../../../../common/assets/images/hotel/event/event-image-two.webp"
 import { FaLink } from "react-icons/fa"
 import EventLinkContentStyle from "./event-item-bg-image-with-link.style"
 

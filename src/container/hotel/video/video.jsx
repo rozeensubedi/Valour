@@ -8,7 +8,7 @@ function Video() {
       <div className="site-section site-video-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-4">
+            <div className="column column-4 column-sm-12 mb-sm-30">
               <span className="sub-title">See travellers video</span>
               <h2 className="site-title site-title-large">
                 Best Summer Vacation For The Travellers
@@ -22,14 +22,14 @@ function Video() {
                   What are best about us
                 </h3>
                 <div className="column-row">
-                  <div className="column column-6">
+                  <div className="column column-6 column-xs-12">
                     <ul className="about-vacation-list">
                       <li>Best beach resort</li>
                       <li>Onsen pool on the rooftop</li>
                       <li>Tea as soulful as you</li>
                     </ul>
                   </div>
-                  <div className="column column-6">
+                  <div className="column column-6 column-xs-12">
                     <ul className="about-vacation-list">
                       <li>Give yourself space</li>
                       <li>Regional nature cuisine</li>
@@ -39,7 +39,7 @@ function Video() {
                 </div>
               </div>
             </div>
-            <div className="column column-8">
+            <div className="column column-8 column-sm-12">
               <div className="video-section-content">
                 <video autoPlay loop muted>
                   <source src={VideoOne} type="video/mp4" />

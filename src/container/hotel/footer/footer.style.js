@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const FooterStyle = styled.footer`
   .footer-top {
-    padding: 8rem 0;
+    padding: 10rem 0;
   }
   .footer-top p {
     padding-right: 4rem;

@@ -1,7 +1,7 @@
 import styled from "styled-components"
 
 const VideoStyle = styled.div`
-  .video-section-content video{
+  .video-section-content video {
     position: relative;
     width: 100%;
     height: 55rem;
@@ -40,6 +40,19 @@ const VideoStyle = styled.div`
     width: 2rem;
     border-radius: 1rem;
     background-color: var(--site-alt-text-color);
+  }
+  @media only screen and (max-width: 991px) {
+    .about-vacation {
+      margin-right: 0;
+    }
+    .video-section-content video {
+      height: 40rem;
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .about-vacation {
+      padding: 3rem;
+    }
   }
 `
 export default VideoStyle
