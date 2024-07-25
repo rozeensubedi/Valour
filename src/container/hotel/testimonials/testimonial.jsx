@@ -32,7 +32,7 @@ function Testimonials() {
               <SwiperSlide>
                 <div className="testimonial-content-details">
                   <div className="column-row">
-                    <div className="column column-5">
+                    <div className="column column-5 column-md-6 column-sm-12">
                       <div className="testimonial-left-details">
                         <div className="testimonial-image">
                           <img
@@ -48,7 +48,7 @@ function Testimonials() {
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7">
+                    <div className="column column-7 column-md-6 column-sm-12">
                       <div className="testimonial-right-details">
                         <p>
                           "Urna ornare conubia tincidunt cras pellentesque dui
@@ -63,7 +63,7 @@ function Testimonials() {
               <SwiperSlide>
                 <div className="testimonial-content-details">
                   <div className="column-row">
-                    <div className="column column-5">
+                    <div className="column column-5 column-md-6 column-sm-12">
                       <div className="testimonial-left-details">
                         <div className="testimonial-image">
                           <img
@@ -79,7 +79,7 @@ function Testimonials() {
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7">
+                    <div className="column column-7 column-md-6 column-sm-12">
                       <div className="testimonial-right-details">
                         <p>
                           "Etiam massa fusce. Orci auctor sollicitudin duis
@@ -94,7 +94,7 @@ function Testimonials() {
               <SwiperSlide>
                 <div className="testimonial-content-details">
                   <div className="column-row">
-                    <div className="column column-5">
+                    <div className="column column-5 column-md-6 column-sm-12">
                       <div className="testimonial-left-details">
                         <div className="testimonial-image">
                           <img
@@ -110,7 +110,7 @@ function Testimonials() {
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7">
+                    <div className="column column-7 column-md-6 column-sm-12">
                       <div className="testimonial-right-details">
                         <p>
                           "Duis neque. Suscipit at non lorem taciti convallis
@@ -125,7 +125,7 @@ function Testimonials() {
               <SwiperSlide>
                 <div className="testimonial-content-details">
                   <div className="column-row">
-                    <div className="column column-5">
+                    <div className="column column-5 column-md-6 column-sm-12">
                       <div className="testimonial-left-details">
                         <div className="testimonial-image">
                           <img
@@ -141,7 +141,7 @@ function Testimonials() {
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7">
+                    <div className="column column-7 column-md-6 column-sm-12">
                       <div className="testimonial-right-details">
                         <p>
                           "Nullam per suscipit praesent, tincidunt id faucibus
