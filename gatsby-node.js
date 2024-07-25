@@ -9,7 +9,7 @@ const path = require("path")
 
 exports.createPages = async ({ graphql, actions }) => {
   const { createPage } = actions
-  let route = hostingRoutes
+  let route = hotelRoutes
 
   const result = await graphql(`
     query MyQuery {

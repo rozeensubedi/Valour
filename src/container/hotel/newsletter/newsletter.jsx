@@ -8,7 +8,7 @@ function NewsLetter() {
       <div className="site-section site-newsletter-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="newsletter-left-content">
                 <span>
                   <IoIosMail size={40} />

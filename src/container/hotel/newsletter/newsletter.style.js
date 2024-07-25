@@ -29,8 +29,9 @@ const NewsletterStyle = styled.section`
   }
   .newsletter-right-content label {
     width: 72%;
+    margin: 0;
   }
-  .site-newsletter-section .column-6:first-child{
+  .site-newsletter-section .column-6{
     align-self: center;
   } 
   
@@ -47,6 +48,9 @@ const NewsletterStyle = styled.section`
   input::placeholder,
   input {
     color: var(--site-alt-text-color);
+  }
+  input[type="submit"]{
+    padding: 1.6rem 2rem;
   }
 `
 

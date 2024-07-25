@@ -2,8 +2,16 @@ import styled from "styled-components"
 
 const FooterStyle = styled.footer`
   .footer-top {
-    padding: 10rem 0;
+    padding: 8rem 0;
   }
+  .footer-top p {
+    padding-right: 4rem;
+    margin-bottom: 0;
+  }
+  .footer-top span{
+    display: block;
+  }
+  
   .footer-bottom {
     background: var(--site-primary-color);
     padding: 2rem 0;
