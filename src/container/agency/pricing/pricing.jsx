@@ -1,6 +1,6 @@
 import React from "react"
 import { PricingStyleWrapper } from "./pricing.style"
-import PricingCard from "./pricing-card"
+import PricingCard from "./pricing-card/pricing-card"
 
 function Pricing({pricingList}) {
   return (

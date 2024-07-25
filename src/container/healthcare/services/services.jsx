@@ -1,6 +1,7 @@
 import React from "react"
 import ServiceStyle from "./services.style"
 import { data } from "../../../common/data/healthcare"
+import ServiceItem from "./service-item/service-item"
 
 function Service() {
   const { services } = data
@@ -26,24 +27,16 @@ function Service() {
                 index
               ) => {
                 return (
-                  <div key={`services-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30" data-aos={animationAttribute}>
-                    <div className="service-section-content">
-                      <div className="service-shape-box">
-                        <img src={shapeImage} alt="Shape"/>
-                      </div>
-                      <div className="service-content-image">
-                        <img src={image} alt="Service Section"/>
-                      </div>
-                      <div className="service-content-detail">
-                        <span>{name}</span>
-                        <h3 className="site-title site-title-medium">
-                          {title}
-                        </h3>
-                        <p>{content}</p>
-                        <button>{buttonText}</button>
-                      </div>
-                    </div>
-                  </div>
+                  <ServiceItem
+                  index={index}
+                  animationAttribute={animationAttribute}
+                  shapeImage={shapeImage}
+                  image={image}
+                  name={name}
+                  title={title}
+                  content={content}
+                  buttonText={buttonText}
+                  />
                 )
               }
             )}

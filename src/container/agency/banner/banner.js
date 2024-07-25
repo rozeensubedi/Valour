@@ -7,6 +7,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
+import BannerItem from "./banner-item/banner-item"
 
 const Banner = memo(({ headerBanner }) => {
   return (
@@ -32,30 +33,13 @@ const Banner = memo(({ headerBanner }) => {
                   ({ semiTitle, title, content, image }, idx) => {
                     return (
                       <SwiperSlide key={`swiperslide${idx}`}>
-                        <div className="slider-image">
-                          {idx < 1 ? <img src={image} alt={`slide ${idx}`}/>: <img src={image} alt={`slide ${idx}`} loading="lazy"/>}
-                        </div>
-                        <div className="slider-details">
-                          <div className="wrapper">
-                            <div className="column-row">
-                              <div className="column column-12">
-                                <span className="sub-title mb-30">
-                                  {semiTitle}
-                                </span>
-                                <h2
-                                  className="site-title site-title-large mb-30"
-                                  dangerouslySetInnerHTML={{ __html: title }}
-                                ></h2>
-                                <p
-                                  dangerouslySetInnerHTML={{ __html: content }}
-                                ></p>
-                                <button className="banner-button">
-                                  Discover more
-                                </button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
+                        <BannerItem
+                          idx={idx}
+                          image={image}
+                          semiTitle={semiTitle}
+                          title={title}
+                          content={content}
+                        />
                       </SwiperSlide>
                     )
                   }

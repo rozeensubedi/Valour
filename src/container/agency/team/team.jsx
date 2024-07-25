@@ -1,7 +1,7 @@
 import React from "react"
 import { TeamStyle } from "./team.style"
 
-import ExpandableImage from "./expandable-image"
+import ExpandableImage from "./expandable-image/expandable-image"
 
 function Team({expandableImages}) {
   return (

@@ -1,5 +1,6 @@
 import React from "react"
 import { IoIosArrowRoundForward } from "react-icons/io"
+import ServiceCardStyle from "./service-card.style"
 
 function ServiceCard({
   title,
@@ -12,7 +13,7 @@ function ServiceCard({
   buttonLink,
 }) {
   return (
-    <div className={classes}>
+   <ServiceCardStyle className={classes}>
       <div className="service-section-content">
         {title && <h3 className="site-title site-title-medium">{title}</h3>}
         <div className="service-content-details">
@@ -41,7 +42,7 @@ function ServiceCard({
           </div>
         </div>
       </div>
-    </div>
+   </ServiceCardStyle>
   )
 }
 

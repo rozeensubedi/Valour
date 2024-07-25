@@ -1,7 +1,7 @@
 import React from "react"
 import CategoriesStyle from "./categories.style"
 import { data } from "../../../common/data/healthcare/index"
-import CategoryItem from "./category-item"
+import CategoryItem from "./category-item/category-item"
 
 function Categories() {
   const { category } = data

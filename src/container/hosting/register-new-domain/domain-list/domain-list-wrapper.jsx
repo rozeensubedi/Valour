@@ -1,10 +1,12 @@
 import { Link } from "gatsby"
 import React from "react"
+import DomainListStyle from "./domain-list.style"
 
 function DomainListWrapper({ domainList }) {
 
   return (
-    <div className="domain-section-content">
+   <DomainListStyle>
+     <div className="domain-section-content">
       <h3>
         New domains <span>available</span>
       </h3>
@@ -19,6 +21,7 @@ function DomainListWrapper({ domainList }) {
         })}
       </ul>
     </div>
+   </DomainListStyle>
   )
 }
 

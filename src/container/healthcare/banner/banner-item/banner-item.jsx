@@ -1,8 +1,10 @@
 import React from 'react'
+import BannerItemStyle from './banner-item.style'
 
 function BannerItem({title, link, buttonText ,image, content}) {
   return (
-    <div className="slider-content">
+  <BannerItemStyle>
+      <div className="slider-content">
       <div className="column-row">
         <div className="column column-6 column-sm-12 mb-sm-40">
           <div className="banner-left-content">
@@ -22,6 +24,7 @@ function BannerItem({title, link, buttonText ,image, content}) {
         </div>
       </div>
     </div>
+  </BannerItemStyle>
   )
 }
 

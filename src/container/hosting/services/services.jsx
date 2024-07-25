@@ -1,6 +1,6 @@
 import React from "react"
 import HostingServicesStyle from "./services.style"
-import ServiceCard from "./service-card"
+import ServiceCard from "./service-card/service-card"
 
 function Services({ ourServices }) {
   return (

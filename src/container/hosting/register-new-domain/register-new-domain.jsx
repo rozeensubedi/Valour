@@ -1,6 +1,6 @@
 import React from "react"
 import RegisterNewDomainWrapper from "./register-new-domain.style"
-import DomainListWrapper from "./domain-list-wrapper"
+import DomainListWrapper from "./domain-list/domain-list-wrapper"
 
 function RegisterNewDomain({domainListOne, domainListTwo}) {
   return (

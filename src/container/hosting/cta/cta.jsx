@@ -1,6 +1,6 @@
 import React from "react"
 import { CtaStyle } from "./cta.style"
-import CtaItem from "./cta-item"
+import CtaItem from "./cta-item/cta-item"
 
 function Cta({ ctaItems }) {
   return (

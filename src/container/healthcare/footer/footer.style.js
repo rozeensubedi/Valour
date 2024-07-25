@@ -41,18 +41,7 @@ const FooterStyleWrapper = styled.section`
     color: #969eb2;
     font-size: var(--site-font-size-normal);
   }
-  .post-wrapper {
-    display: flex;
-    gap: 2rem;
-  }
-  .post-wrapper .post-title-wrapper {
-    color: var(--site-alt-text-color);
-    font-weight: 500;
-    font-size: var(--site-font-size-normal);
-    line-height: 26px;
-    margin: 0 0 8px 0;
-    text-transform: capitalize;
-  }
+  
   h3::after {
     border-radius: 10px;
     height: 2px;
@@ -64,17 +53,7 @@ const FooterStyleWrapper = styled.section`
     top: 61px;
     left: 17px;
   }
-  .post-wrapper img {
-    object-fit: cover;
-    border-radius: 1rem;
-    width: 8rem;
-    height: 8rem;
-  }
-  .post-date {
-    display: flex;
-    gap: 1.5rem;
-    align-items: center;
-  }
+ 
   .footer-bottom-area {
     display: flex;
     justify-content: space-between;
@@ -111,19 +90,13 @@ const FooterStyleWrapper = styled.section`
   .recent-posts {
     padding-bottom: 5rem;
   }
-  @media only screen and (max-width: 767px) {
+ @media only screen and (max-width: 767px) {
     .footer-bottom-area {
       align-items: start;
       flex-direction: column;
     }
   }
-  .post-wrapper img {
-    height: 85px;
-    width: auto;
-  }
-  .post-wrapper a {
-    color: var(--site-alt-text-color);
-  }
+  
 `
 
 export default FooterStyleWrapper

@@ -1,10 +1,7 @@
 import styled from "styled-components"
 import BannerShape from "../../../common/assets/images/healthcare/banner/map-bg.webp"
 const BannerStyle = styled.div`
-  .slider-content {
-    position: relative;
-    width: 100%;
-  }
+
   .site-banner-section {
     position: relative;
     padding: 15rem 0 6rem;
@@ -16,21 +13,8 @@ const BannerStyle = styled.div`
   .site-banner-section .column-6:first-child {
     align-self: center;
   }
-  .banner-right-content img {
-    width: 100%;
-    height: 50rem;
-    border-radius: 3rem;
-    object-fit: cover;
-  }
-  .banner-left-content h2 {
-    transform: translateY(-172px);
-  }
-  .banner-left-content p {
-    transform: translateY(130px);
-  }
-  .banner-left-content button {
-    transform: translateY(140px);
-  }
+ 
+
   .swiper-slide-visible .banner-left-content h2,
   .swiper-slide-visible .banner-left-content p,
   .swiper-slide-visible .banner-left-content button {
@@ -48,12 +32,6 @@ const BannerStyle = styled.div`
     padding-bottom: 6rem;
   }
   @media only screen and (min-width: 992px) {
-    .banner-right-content {
-      padding-left: 6rem;
-    }
-    .banner-left-content {
-      padding-right: 6rem;
-    }
     .site-banner-section: before {
       content: "";
       position: absolute;
@@ -78,15 +56,11 @@ const BannerStyle = styled.div`
     }
   }
   @media only screen and (max-width: 767px) {
-    .banner-right-content img {
-      height: 40rem;
-    }
+  
     .site-banner-section {
       padding: 8rem 0 5rem;
     }
-    .banner-left-content h2 {
-      -webkit-line-clamp: 2;
-    }
+    
   }
 `
 export default BannerStyle

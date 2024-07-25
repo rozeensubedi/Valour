@@ -10,7 +10,7 @@ import "swiper/css"
 import "swiper/css/effect-fade"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
-import BannerItem from "./banner-item"
+import BannerItem from "./banner-item/banner-item"
 
 function Banner() {
   const { bannerContent } = data
