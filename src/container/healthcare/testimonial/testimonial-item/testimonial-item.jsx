@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react"
+import React, { Fragment, useEffect, useState } from "react"
 
 import { IoIosStar, IoIosStarHalf, IoIosStarOutline } from "react-icons/io"
 import TestimonialItemStyle from "./testimonial-item.style"
@@ -29,8 +29,8 @@ function TestimonialItem(
     <TestimonialItemStyle data-aos={animationAttribute}>
       <div className="testimonial-content-detail" >
         <div className="review-stars mb-20">
-          {starArray.map(starItem => {
-            return <>{starItem}</>
+          {starArray.map((starItem, idx) => {
+            return <Fragment key={`testimonial-starArray-${idx}`}>{starItem}</Fragment>
           })}
         </div>
         <p className="review-text">{content}</p>

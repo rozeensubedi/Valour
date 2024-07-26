@@ -10,7 +10,7 @@ function SubMenu({ subMenuList }) {
             return (
               <div className="column column-6" key={`subMenuList${index}`}>
                 <SubMenuItem
-                key={`subMenuList${index}`}
+             
                   subMenuClass="sub-menu-item"
                   subMenuTitleWrapperClass="sub-menu-title-wrapper"
                   img={image}

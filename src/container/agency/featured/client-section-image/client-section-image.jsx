@@ -1,5 +1,6 @@
 import React from 'react'
 import ClientSectionStyle from './client-section.style'
+import { Link } from 'gatsby'
 
 function ClientSectionImage({image, clientNo, text, buttonText}) {
   return (
@@ -14,7 +15,7 @@ function ClientSectionImage({image, clientNo, text, buttonText}) {
                   </div>
                   <div className="featured-button-area">
                     <div className="featured-button">
-                      <button>{buttonText}</button>
+                      <Link to="/" className="button">{buttonText}</Link>
                     </div>
                   </div>
                 </div>

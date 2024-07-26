@@ -2,6 +2,7 @@ import React from "react"
 import { BannerStyle } from "./banner.style"
 import bannerImage from "../../../common/assets/images/hosting/banner/banner-image.webp"
 import BannerFeatureItem from "./banner-feature-item/banner-feature-item"
+import { Link } from "gatsby"
 
 function Banner({bannerFeatureItems}) {
   return (
@@ -20,8 +21,8 @@ function Banner({bannerFeatureItems}) {
                 customers today!
               </p>
               <div className="banner-button">
-                <button aria-label="Choose A Plan">Choose A Plan</button>
-                <button aria-label="Get More Power">Get More Power</button>
+                <Link to="/" aria-label="Choose A Plan">Choose A Plan</Link>
+                <Link to="/" aria-label="Get More Power">Get More Power</Link>
               </div>
               <div className="banner-featured">
                 {bannerFeatureItems.map(({bannerSpan, bannerTitle}, index)=>{

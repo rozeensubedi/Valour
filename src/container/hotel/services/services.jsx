@@ -51,8 +51,8 @@ function Services() {
               <Swiper
                 modules={[Navigation, Pagination, A11y]}
                 loop={true}
-                nextButton={".swiper-button-next"}
-                prevButton={".swiper-button-prev"}
+                nextbutton={".swiper-button-next"}
+                prevbutton={".swiper-button-prev"}
                 spaceBetween={50}
                 grabCursor={true}
                 navigation={true}

@@ -4,10 +4,9 @@ import { FaRegCalendarAlt } from "react-icons/fa"
 import { FaRegUserCircle } from "react-icons/fa"
 import LatestPostItemStyle from './latest-post-item.style'
 
-function LatestPostItem({index, animationAttribute, image, tags, author, date, title, content, link}) {
+function LatestPostItem({animationAttribute, image, tags, author, date, title, content, link}) {
   return (
     <LatestPostItemStyle
-    key={`blog-item-${index}`}
     className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
     data-aos={animationAttribute}
   >

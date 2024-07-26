@@ -66,9 +66,13 @@ const ServicesStyle = styled.section`
   }
   .service-content-details:hover .service-content-image:before {
     transform: translate(0, 0);
-    width: calc(100% - 10px);
-    height: calc(100% - 10px);
+    width: calc(100% - 30px);
+    height: calc(100% - 30px);
     margin: 5px;
+    top: 1rem;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
   }
   .services-section-content {
     position: absolute;

@@ -2,6 +2,7 @@ import React, { memo } from "react"
 import aboutImageOne from "../../../common/assets/images/agency/about-us/about-image-one.webp"
 import aboutImageTwo from "../../../common/assets/images/agency/about-us/about-image-two.webp"
 import { AboutStyle } from "./about.style"
+import { Link } from "gatsby"
 
 const About = memo(() => {
   return (
@@ -21,7 +22,7 @@ const About = memo(() => {
                 well-crafted sites. We want to inspire and support you in the
                 process of creating your own unique website projects.
               </p>
-              <button type="button">Read Our Story</button>
+              <Link to="/" className="button">Read Our Story</Link>
             </div>
 
             <div className="column column-6 column-sm-12">

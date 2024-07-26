@@ -1,20 +1,18 @@
 import React from "react"
-import SpaImage from "../../../../common/assets/images/hotel/event/event-image-two.webp"
-import { FaLink } from "react-icons/fa"
 import EventLinkContentStyle from "./event-item-bg-image-with-link.style"
 
-function EventLinkContent() {
+function EventLinkContent({image, text, icon, link}) {
   return (
     <EventLinkContentStyle>
       <div className="event-link-content">
         <div className="event-link-image">
-          <img src={SpaImage} />
+          <img src={image} />
         </div>
         <div className="event-link-details">
           <h3 className="site-title site-title-medium">
-            <a href="#">www.nicdark.com</a>
+            <a href={link}>{text}</a>
           </h3>
-          <FaLink color="#fff" size={30} />
+          {icon}
         </div>
       </div>
     </EventLinkContentStyle>

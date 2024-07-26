@@ -1,10 +1,18 @@
 import React from "react"
 import EventStyle from "./events.style"
-import SpaImage from "../../../common/assets/images/hotel/spa-service.jpg"
 import EventItemBlog from "./event-item-blog/event-item-blog"
-import EventItemBgWithTitleDate from "./event-item-bg-with-title-date/event-item-bg-with-title-date"
 import EventLinkContent from "./event-link-content/event-item-bg-image-with-link"
 import EventDateContent from "./event-item-bg-with-title-date/event-item-bg-with-title-date"
+
+// Images
+import EventImageOne from "../../../common/assets/images/hotel/event/event-image-one.webp"
+import EventImageTwo from "../../../common/assets/images/hotel/event/event-image-two.webp"
+import EventImageThree from "../../../common/assets/images/hotel/event/event-image-three.webp"
+import EventImageFour from "../../../common/assets/images/hotel/event/event-image-four.webp"
+import EventImageFive from "../../../common/assets/images/hotel/event/event-image-five.webp"
+import EventImageSix from "../../../common/assets/images/hotel/event/event-image-six.webp"
+import { FaLink } from "react-icons/fa"
+import { RiDoubleQuotesL } from "react-icons/ri"
 
 function Events() {
   return (
@@ -23,22 +31,52 @@ function Events() {
             <div className="column-row">
               <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                 <div className="mb-30">
-                  <EventItemBlog />
+                  <EventItemBlog
+                    image={EventImageOne}
+                    date="March 14, 2022"
+                    title="Benefits of Swimming"
+                    content={`Phasellus enim libero, blandit vel sapien vitae, condimentum
+            ultricies magna et. Quisque euismod orci utet.`}
+                  />
                 </div>
-                <EventLinkContent />
+                <EventLinkContent
+                  image={EventImageTwo}
+                  text="www.example.com"
+                  icon={<FaLink color="#fff" size={30} />}
+                  link="#"
+                />
               </div>
               <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                 <div className="mb-30">
-                  <EventLinkContent />
+                  <EventLinkContent
+                    image={EventImageThree}
+                    text="Follow our Resort Luxury Hotels"
+                    link={"#"}
+                    icon={<RiDoubleQuotesL size={30} />}
+                  />
                 </div>
-                <EventItemBlog />
+                <EventItemBlog
+                  image={EventImageFour}
+                  date="March 14, 2022"
+                  title="Around Us"
+                  content={`Phasellus enim libero, blandit vel sapien vitae, condimentum
+            ultricies magna et. Quisque euismod orci utet.`}
+                />
               </div>
               <div className="column column-4 column-sm-6 column-xs-12">
                 <div className="first-section mb-30">
-                  <EventDateContent />
+                  <EventDateContent
+                    date="March 14, 2022"
+                    title="Relax Zone"
+                    image={EventImageFive}
+                  />
                 </div>
                 <div className="second-section">
-                  <EventDateContent />
+                  <EventDateContent
+                    date="March 14, 2022"
+                    title="Daily Walk"
+                    image={EventImageSix}
+                  />
                 </div>
               </div>
             </div>

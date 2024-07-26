@@ -9,15 +9,10 @@ import { Seo } from "../../common/components/seo"
 
 function Layout({ children,bannerSemiTitle, navItems,buttonText, bannerTitle, bannerContent, bannerImage, pageContext}) {
   const {siteMetadata} = pageContext;
-  console.log(siteMetadata);
   return (
     <>
       <HostingStyle />
-      <Seo
-      title={siteMetadata.title}
-      description={siteMetadata.description}
-      author={siteMetadata.author}
-     />
+      <Seo/>
       <div className="page-layout">
         <PageBanner
           navItems={navItems}

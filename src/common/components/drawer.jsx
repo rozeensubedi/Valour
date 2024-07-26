@@ -3,36 +3,37 @@ import SwipeableDrawer from "@mui/material/SwipeableDrawer";
 import { RxHamburgerMenu } from "react-icons/rx";
 import { RxCross1 } from "react-icons/rx";
 
-export default function SwipeableTemporaryDrawer({ children }) {
-  const [isDrawerOpen, setDrawerOpen] = useState(false);
+export default function SwipeableTemporaryDrawer({ children, offsetDirection="right" }) {
+  const [isDrawerOpen, setDrawerOpen] = useState({top: false, left: false, bottom: false, right: false});
+  console.log(isDrawerOpen)
 
   const toggleDrawer = useCallback(
-    (open) => (event) => {
-      if (
-        event?.type === "keydown" &&
-        (event.key === "Tab" || event.key === "Shift")
-      ) {
-        return;
-      }
-      setDrawerOpen(open);
+    (anchor, open) => (event) => {
+      // if (event &&
+      //   event.type === "keydown" &&
+      //   (event.key === "Tab" || event.key === "Shift")
+      // ) {
+      //   return;
+      // }
+      setDrawerOpen({...isDrawerOpen, [anchor]:open});
     },
     []
   );
 
   return (
     <div className="site-offcanvas">
-      <button onClick={toggleDrawer(!isDrawerOpen)} className="hamburger-menu" aria-label="Open Menu"
+      <button onClick={toggleDrawer(offsetDirection, true)} className="hamburger-menu" aria-label="Open Menu"
       >
         <RxHamburgerMenu size={25} />
       </button>
       <SwipeableDrawer
-        anchor="right"
-        open={isDrawerOpen}
-        onClose={toggleDrawer(false)}
-        onOpen={toggleDrawer(true)}
+        anchor={offsetDirection}
+        open={isDrawerOpen[offsetDirection]}
+        onClose={toggleDrawer(offsetDirection, false)}
+        onOpen={toggleDrawer(offsetDirection, true)}
       >
         <div className="drawer-wrapper">
-          <button onClick={toggleDrawer(false)} aria-label="Close Menu">
+          <button onClick={toggleDrawer(offsetDirection,false)} aria-label="Close Menu">
             <RxCross1 size={20} />
           </button>
           {children}

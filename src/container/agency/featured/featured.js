@@ -21,6 +21,7 @@ const  Featured = memo(
                     {featureList.map(({ img, title, content }, index) => {
                       return (
                        <FeaturedItem
+                       key={`${title}-${index}`}
                        title={title}
                        img={img}
                        content={content}

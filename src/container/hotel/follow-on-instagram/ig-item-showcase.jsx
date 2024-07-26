@@ -3,14 +3,15 @@ import IgItemShowcaseStyle from "./ig-item-showcase.style"
 
 import IgImageWrapper from "./ig-image-wrapper/ig-image-wrapper";
 
-function IgItemShowcase() {
+function IgItemShowcase({images}) {
   return (
    <IgItemShowcaseStyle>
      <div className="ig-item-showcase">
-      <IgImageWrapper/>
-      <IgImageWrapper/>
-      <IgImageWrapper/>
-      <IgImageWrapper/>
+      {images && images.map((image, index)=>{
+return <IgImageWrapper key={`ig-item-image-${index}`} image={image}/>
+
+      })}
+    
     </div>
    </IgItemShowcaseStyle>
   )

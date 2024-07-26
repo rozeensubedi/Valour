@@ -28,6 +28,7 @@ function Service() {
               ) => {
                 return (
                   <ServiceItem
+                  key={`services-${index}`}
                   index={index}
                   animationAttribute={animationAttribute}
                   shapeImage={shapeImage}

@@ -19,7 +19,7 @@ const HotelStyle = createGlobalStyle`
   --site-font-size-medium: 3rem;
   --site-font-size-big: 4rem;
   --site-font-size-large: 6rem;
-  --site-font-extra-large: 10rem;
+  --site-font-extra-large: 9rem;
   --swiper-navigation-size: 1rem !important;
   --site-font-family-general: "Jost", sans-serif;
   --site-font-family-heading: "Marcellus", serif;
@@ -53,8 +53,8 @@ text-decoration: none;
 ul,
 li {
   list-style-type: none;
-  margin: 0 !important;
-  padding: 0 !important;
+  margin: 0;
+  padding: 0 ;
 }
 @media only screen and (max-width: 991px) {
   .site-title-extra-large{

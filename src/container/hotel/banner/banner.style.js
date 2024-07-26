@@ -10,7 +10,7 @@ const BannerStyle = styled.div`
     background-position: center center;
     background-size: cover;
     min-height: 84rem;
-    padding: 35rem 0 18rem;
+    padding: 30rem 0 18rem;
     margin-bottom: 5.5rem;
   }
   .site-section.site-banner-section:before {
@@ -34,9 +34,15 @@ const BannerStyle = styled.div`
       margin: auto;
     }
   }
-  @media only screen and (max-width: 1200px) {
+  @media only screen and (min-width: 768px) and (max-width: 1200px) {
     .site-section.site-banner-section {
       margin-bottom: 13rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .site-section.site-banner-section {
+      min-height: 80rem;
+      padding: 20rem 0 10rem;
     }
   }
 `

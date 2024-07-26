@@ -29,11 +29,7 @@ function Index({pageContext}) {
   return (
     <>
         <HealthcareStyle/>
-        <Seo
-        title={siteMetadata.title}
-        description={siteMetadata.description}
-        author={siteMetadata.author}
-        />
+        <Seo/>
         <Header/>
       <Suspense fallback={<></>}>
       <Banner/>

@@ -20,15 +20,10 @@ const LazyContactUs = React.lazy(() => import('../../contact-us/contact-us'));
 const LazyFooter = React.lazy(() => import('../../footer/footer'));
 
 function Hosting({pageContext}) {
-  const {siteMetadata} = pageContext;
   return (
     <>
       <HostingStyle />
-     <Seo
-      title={siteMetadata.title}
-      description={siteMetadata.description}
-      author={siteMetadata.author}
-     />
+     <Seo/>
       <Header navItems={data.navItems} />
       <Banner bannerFeatureItems={data.bannerFeatureItems} />
 

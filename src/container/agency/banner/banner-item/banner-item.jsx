@@ -1,5 +1,6 @@
 import React from "react"
 import BannerItemStyle from "./banner-item.style"
+import { Link } from "gatsby"
 
 function BannerItem({idx, image, semiTitle, title, content}) {
   return (
@@ -21,7 +22,7 @@ function BannerItem({idx, image, semiTitle, title, content}) {
                 dangerouslySetInnerHTML={{ __html: title }}
               ></h2>
               <p dangerouslySetInnerHTML={{ __html: content }}></p>
-              <button className="banner-button">Discover more</button>
+              <Link  to="/" className="button banner-button">Discover more</Link>
             </div>
           </div>
         </div>

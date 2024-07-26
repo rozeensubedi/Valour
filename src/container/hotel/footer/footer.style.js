@@ -12,6 +12,9 @@ const FooterStyle = styled.footer`
     padding-bottom: 0.5rem !important;
     margin-bottom: 0.5rem !important;
   }
+  .footer-top ul {
+    margin: 0;
+  }
   .footer-top span {
     display: block;
   }

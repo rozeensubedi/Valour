@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react"
 import SearchDomainStylingWrapper from "./search-domain.style"
-import { Link } from "gatsby"
 import DomainSearchBar from "./domain-search-bar/domain-search-bar";
 
 function SearchDomain({ domainList }) {

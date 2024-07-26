@@ -293,7 +293,7 @@ export const data = {
       title: "Days money back guarantee",
       content:
         "Share processes an data secure lona need to know basis without the need.",
-      buttonText: "Know More",
+      buttonText: "We don't compromise",
     },
     {
       image: ctaImgTwo,

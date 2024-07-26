@@ -1,10 +1,10 @@
 import React from "react"
 import ServiceItemStyle from "./service-item.style"
 
-function ServiceItem({index, animationAttribute, shapeImage, image, name, title, content, buttonText}) {
+function ServiceItem({animationAttribute, shapeImage, image, name, title, content, buttonText}) {
   return (
     <ServiceItemStyle
-      key={`services-${index}`}
+      
       className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
       data-aos={animationAttribute}
     >

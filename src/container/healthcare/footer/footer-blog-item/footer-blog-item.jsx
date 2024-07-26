@@ -2,11 +2,11 @@ import React from 'react'
 import { SlCalender } from "react-icons/sl"
 import FooterBlogItemStyle from './footer-blog-item.style'
 
-function FooterBlogItem({index, link, image, title,date}) {
+function FooterBlogItem({link, image, title,date}) {
   return (
    <FooterBlogItemStyle>
      <div
-    key={`footerblog-${index}`}
+    
     className="post-wrapper"
   >
     <a href={link}>

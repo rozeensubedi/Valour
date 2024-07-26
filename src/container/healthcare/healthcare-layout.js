@@ -16,11 +16,7 @@ function HealthcareLayout({children, navItems, bannerSemiTitle, bannerTitle,bann
   return (
     <>
       <HealthcareStyle />
-      <Seo
-      title={siteMetadata.title}
-      content={siteMetadata.content}
-      author={siteMetadata.author}
-      />
+      <Seo/>
       <Header />
       <PageBanner 
       navItems={navItems}

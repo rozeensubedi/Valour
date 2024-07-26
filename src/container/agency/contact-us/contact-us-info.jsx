@@ -3,7 +3,7 @@ import ContactUsImg from "../../../common/assets/images/agency/contact-us/contac
 import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
 import SocialIconComponent from "./social-icon-component/social-icon-component"
 
-function ContactUsInfo() {
+function ContactUsInfo({socialLinks}) {
   return (
     <div className="column column-5 column-sm-12">
       <div className="contact-right-content">
@@ -21,19 +21,23 @@ function ContactUsInfo() {
           </div>
           <div className="contact-social-links">
             <div className="social-links">
-              <SocialIconComponent
-                ariaLabel="facebook-icon"
-                href="#header-wrapper"
-                icon={<FaFacebookF />}
+              {socialLinks && socialLinks.map(({icon, link, text}, index)=>{
+                return <SocialIconComponent
+                key={index}
+                ariaLabel={text}
+                href={link}
+                icon={icon}
               />
+              })}
+              
               <SocialIconComponent
                 ariaLabel="twitter-icon"
-                href="#header-wrapper"
+                href="www.twitter.icon"
                 icon={<FaTwitter />}
               />
               <SocialIconComponent
                 ariaLabel="linkedin-icon"
-                href="#header-wrapper"
+                href="www.linkedin.com"
                 icon={<FaLinkedinIn />}
               />
             </div>

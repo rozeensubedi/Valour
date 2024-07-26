@@ -33,7 +33,7 @@ const CheckInStyled = styled.div`
   .checkin-section-content {
     padding: 3rem;
     color: var(--site-alt-text-color);
-    background: #53624e;
+    background: #4e6255;
   }
   @media only screen and (max-width: 1200px) {
     .check-from-field {
