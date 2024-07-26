@@ -195,7 +195,7 @@ const CategoryItemStyle = styled.div`
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-    .categories-detail-info button {
+    .categories-detail-info a {
     border: 0.1rem solid #fff;
     border-radius: 5rem;
     font-size: 1.6rem;

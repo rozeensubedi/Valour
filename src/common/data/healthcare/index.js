@@ -34,6 +34,7 @@ import {
   FaInstagram,
   FaLinkedinIn,
 } from "react-icons/fa6"
+import { Link } from "gatsby"
 export const data = {
   socialLinks: [
     { link: "https://www.facebook.com", icon: <FaFacebookF /> },
@@ -108,7 +109,7 @@ export const data = {
             Search our locations to find the one nearest you Get the answers and
             assurance you deserve with accuracy you can trust.
           </p>
-          <button>Get DIRECTIONS</button>
+          <Link className="button" to="/">Get DIRECTIONS</Link>
         </>
       ),
       icon: <FaLocationDot />,

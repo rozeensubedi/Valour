@@ -55,6 +55,9 @@ const AboutStyle = styled.section`
     padding-bottom: 1rem;
     font-size: var(--site-font-size-normal);
   }
+    .about-section-feature .button{
+      border-radius: 0.4rem;
+    }
   @media only screen and (max-width: 991px) {
     .about-right-content {
       padding-left: 0;

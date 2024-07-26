@@ -4,6 +4,7 @@ import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-tw
 import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.webp"
 import AboutStyle from "./about.style"
 import { data } from "../../../common/data/healthcare"
+import { Link } from "gatsby"
 
 function About() {
   const { aboutSectionFeatures } = data
@@ -48,7 +49,7 @@ function About() {
                   </ul>
                 </div>
 
-                <button>Read More</button>
+                <Link className="button" to="/about">Read More</Link>
               </div>
             </div>
           </div>

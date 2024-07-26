@@ -30,7 +30,7 @@ list-style-type: none;
 a{
 text-decoration: none; 
 }
-button{
+button, .button{
  border-radius: 0.4rem;
 }
  ul {
@@ -38,7 +38,7 @@ button{
   margin: 0;
   padding: 0;
 }
-button{
+button, .button{
  padding: 1.6rem 2rem;
  font-size: 1.6rem;
  font-weight: 500;
