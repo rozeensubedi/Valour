@@ -40,6 +40,15 @@ const HeaderStyle = styled.div`
     border: 0.1rem solid var(--site-alt-text-color);
     padding: 1rem 1.5rem;
   }
+  @media screen and (max-width: 1100px) {
+  .header-offcanvas-nav{
+  display: flex;
+  justify-content: space-between;
+  }
+  .section-header > ul{
+  display: none;
+  }
+}
 `
 
 export default HeaderStyle

@@ -1,12 +1,22 @@
 import React from 'react'
 import HeaderStyle from './header.style'
 import LogoImg from "../../../common/assets/images/hotel/header/logo.webp"
+import SwipeableTemporaryDrawer from '../../../common/components/drawer'
 
 function Header({phoneNumber}) {
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
-        <div className="wrapper-fluid">
+        <div className="wrapper-fluid ">
+       <div className="header-offcanvas-nav">
+       <SwipeableTemporaryDrawer offsetDirection='left'>
+          <ul className="drawer-list">
+            <li><a href=''>Home</a></li>
+            <li><a href=''>Stay</a></li>
+            <li><a href=''>Pages</a></li>
+            <li><a href=''>News</a></li>
+        </ul>
+          </SwipeableTemporaryDrawer>
           <div className="section-header-wrapper">
             <div className="section-header header-left-section">
               <ul>
@@ -27,6 +37,8 @@ function Header({phoneNumber}) {
               
             </div>
           </div>
+       </div>
+        
         </div>
       </div>
     </HeaderStyle>
