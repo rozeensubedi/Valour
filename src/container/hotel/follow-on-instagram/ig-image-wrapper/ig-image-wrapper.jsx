@@ -3,11 +3,12 @@ import { IoLogoInstagram } from "react-icons/io5"
 import { IoIosHeartEmpty } from "react-icons/io"
 import IgImageWrapperStyle from "./ig-image-wrapper.style"
 
-function IgImageWrapper({image}) {
+function IgImageWrapper({image, alt}) {
   return (
     <IgImageWrapperStyle>
       <div className="ig-image-wrapper">
-        <a href="https://www.instagram.com" target="_blank">
+        <a href="https://www.instagram.com" target="_blank"
+          rel="noopener noreferrer">
           <img src={image} alt="instagram showcase" loading="lazy" />
         </a>
         <span className="image-likes">

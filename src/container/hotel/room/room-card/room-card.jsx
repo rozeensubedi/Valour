@@ -11,7 +11,7 @@ function RoomCard({title, people, beds,price, image}) {
     <RoomCardStyle>
       <div className="room-card-content">
         <div className="room-card-image mb-20">
-          <img src={image} alt="Hotel Room" />
+          <img src={image} alt={`Room: ${title}`} loading="lazy" />
           <div className="card-price">
             <span>from</span>
             <span className="site-title site-title-medium">{price}</span>

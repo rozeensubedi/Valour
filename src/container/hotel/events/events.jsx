@@ -16,8 +16,8 @@ import { RiDoubleQuotesL } from "react-icons/ri"
 
 function Events() {
   return (
-    <EventStyle>
-      <div className="site-section site-event-section">
+    <EventStyle aria-labelledby="events-heading">
+      <div id="events" className="site-section site-event-section">
         <div className="wrapper">
           <div className="header-wrapper text-center mb-40">
             <span className="sub-title">Hotel News & Events</span>

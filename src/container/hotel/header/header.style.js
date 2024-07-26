@@ -48,6 +48,9 @@ const HeaderStyle = styled.div`
     margin: 0;
     display: block;
   }
+    a{
+    color: #fff !important; 
+    }
   @media screen and (max-width: 991px) {
     .header-offcanvas-nav {
       display: flex;

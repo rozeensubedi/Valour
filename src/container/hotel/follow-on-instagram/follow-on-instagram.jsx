@@ -7,19 +7,10 @@ function FollowOnInstagram({ instagramImages }) {
   const [instaImages, setInstaImages] = useState({})
 
   useEffect(() => {
-    let sideAImages = []
-    let sideBImages = []
     if (instagramImages) {
-      instagramImages.forEach((instagramImage, index) => {
-        if (index <= 3) {
-          sideAImages.push(instagramImage)
-        } else {
-          if (index <= 7) {
-            sideBImages.push(instagramImage)
-          }
-        }
-        setInstaImages({ sideA: sideAImages, sideB: sideBImages })
-      })
+      const sideAImages = instagramImages.slice(0, 4);
+      const sideBImages = instagramImages.slice(4, 8);
+      setInstaImages({ sideA: sideAImages, sideB: sideBImages });
     }
   }, [instagramImages])
 
@@ -33,7 +24,7 @@ function FollowOnInstagram({ instagramImages }) {
             </div>
             <div className="column column-4 column-sm-12">
               <div className="instagram-section-details text-center">
-                <img src={InstagramImage} alt="Instagram official" />
+                <img src={InstagramImage} alt="Instagram official" loading="lazy"/>
                 <h3 className="site-title site-title-medium">
                   Follow Us On Instagram
                 </h3>

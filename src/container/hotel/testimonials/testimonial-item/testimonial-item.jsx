@@ -7,7 +7,11 @@ function TestimonialItem({image, date, name, content}) {
         <div className="column column-5 column-md-6 column-sm-12">
           <div className="testimonial-left-details">
             <div className="testimonial-image">
-              <img src={image} alt="Testimonial section image" />
+            <img
+                src={image}
+                alt={`${name}'s testimonial image`}
+                loading="lazy"
+              />
             </div>
             <div className="testimonial-person-detail">
               <h3 className="site-title site-title-medium">{name}</h3>

@@ -8,12 +8,14 @@ function CheckIn() {
       <div className="site-section site-checkin-section">
         <div className="wrapper">
           <div className="checkin-section-content">
-            <form>
+            <form aria-label="Check-in form">
               <CheckItem labelName={"Check In"} htmlFor={"check-in-date"}>
                 <input
                   type="date"
                   id="check-in-date"
                   name="check-in-date"
+                  aria-required="true"
+
                 ></input>
               </CheckItem>
               <CheckItem labelName={"Check Out"} htmlFor={"check-out-date"}>
@@ -21,6 +23,8 @@ function CheckIn() {
                   type="date"
                   id="check-out-date"
                   name="check-out-date"
+                  aria-required="true"
+
                 ></input>
               </CheckItem>
               <CheckItem labelName={"Adults"} htmlFor={"adults"}>
@@ -29,6 +33,8 @@ function CheckIn() {
                   name="adults"
                   className="from-items"
                   placeholder="Adults"
+                  aria-required="true"
+
                 >
                   <option value="1">1</option>
                   <option value="2">2</option>
@@ -43,6 +49,8 @@ function CheckIn() {
                   name="children"
                   className="from-items"
                   placeholder="childern"
+                  aria-required="true"
+
                 >
                   <option value="1">1</option>
                   <option value="2">2</option>
@@ -53,7 +61,7 @@ function CheckIn() {
               </CheckItem>
 
               <div className="check-from-field">
-                <button>CHECK AVAILABILITY</button>
+                <button type="submit" aria-label="Check availability">CHECK AVAILABILITY</button>
               </div>
             </form>
           </div>

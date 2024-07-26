@@ -1,5 +1,4 @@
 import React from "react"
-import SpaImage from "../../../../common/assets/images/hotel/event/event-image-five.webp"
 import EventDateContentStyle from "./event-item-bg-with-title-date.style"
 
 function EventDateContent({image, title, date}) {
@@ -7,7 +6,7 @@ function EventDateContent({image, title, date}) {
     <EventDateContentStyle>
       <div className="event-date-content">
         <div className="event-date-image">
-          <img src={image} />
+          <img src={image} alt={`Event: ${title}`} loading="lazy"/>
         </div>
         <div className="event-date-details">
             <span className="event-item-date">{date}</span>
