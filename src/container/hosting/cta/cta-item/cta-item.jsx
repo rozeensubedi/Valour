@@ -15,7 +15,7 @@ function CtaItem({itemClass, imageWrapperClass, image, imageAlt, ctaDetailClass,
           {content}
         </p>
         <div className={buttonClass}>
-          <Link to="/" aria-label={buttonText}>{buttonText}</Link>
+          <Link className="button" to="/" aria-label={buttonText}>{buttonText}</Link>
         </div>
       </div>
     </div>

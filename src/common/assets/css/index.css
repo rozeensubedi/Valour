@@ -575,6 +575,10 @@ button,
 .button {
   line-height: 1;
 }
+a.button:hover{
+  color: #fff;
+
+}
 
 input,
 textarea {

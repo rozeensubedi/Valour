@@ -4,7 +4,7 @@ import React from "react"
 function ButtonWrapper({wrapperClass, text}) {
   return (
     <div className={wrapperClass}>
-      <button aria-label={text}>{text}</button>
+      <Link to="/" aria-label={text}>{text}</Link>
     </div>
   )
 }

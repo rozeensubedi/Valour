@@ -26,6 +26,7 @@ function Layout({ children,bannerSemiTitle, navItems,buttonText, bannerTitle, ba
         <Footer
           navItems={data.navItems}
           footerAcceptedPayments={data.footerAcceptedPayments}
+          socialLinks={data.socialLinks}
         />
       </div>
     </>

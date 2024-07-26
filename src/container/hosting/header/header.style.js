@@ -46,7 +46,7 @@ const HeaderStyleWrapper = styled.header`
     font-weight: 500;
     color: var(--site-alt-text-color);
   }
-  .navbar-button-wrapper button {
+  .navbar-button-wrapper a {
     display: inline-flex;
     background-color: transparent;
     color: var(--site-alt-text-color);
@@ -62,7 +62,7 @@ const HeaderStyleWrapper = styled.header`
     text-transform: capitalize;
     transition: all 0.4s ease;
   }
-  .navbar-button-wrapper button:hover {
+  .navbar-button-wrapper a:hover {
     background-color: var(--site-secondary-color);
     border: 0.1rem solid transparent;
   }

@@ -47,9 +47,9 @@ function Header({ navItems }) {
                           )}
                         {subMenu.length > 0 && subMenuType === "simple" && (
                           <ul className="simple-sub-menu">
-                            {subMenu.map(({ title, link }) => {
+                            {subMenu.map(({ title, link }, iddx) => {
                               return (
-                                <li key={`simpleSubMenu${index}`}>
+                                <li key={`simpleSubMenu-${iddx}`}>
                                   <Link to={link}>{title}</Link>
                                 </li>
                               )

@@ -21,8 +21,8 @@ function Banner({bannerFeatureItems}) {
                 customers today!
               </p>
               <div className="banner-button">
-                <Link to="/" aria-label="Choose A Plan">Choose A Plan</Link>
-                <Link to="/" aria-label="Get More Power">Get More Power</Link>
+                <Link className="button" to="/" aria-label="Choose A Plan">Choose A Plan</Link>
+                <Link className="button" to="/" aria-label="Get More Power">Get More Power</Link>
               </div>
               <div className="banner-featured">
                 {bannerFeatureItems.map(({bannerSpan, bannerTitle}, index)=>{
