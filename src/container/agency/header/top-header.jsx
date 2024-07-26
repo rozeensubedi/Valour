@@ -21,7 +21,7 @@ const TopHeader = React.memo(({ icons, socialLinks }) => {
         />
       </div>
       <div className="top-header-area-section-two">
-        {socialLinks.map(({icon, link, text}, index) => {
+        {socialLinks && socialLinks.map(({icon, link, text}, index) => {
           return (
             <a
               key={`keys${index}`}

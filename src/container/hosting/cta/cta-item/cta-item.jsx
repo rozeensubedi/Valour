@@ -1,3 +1,4 @@
+import { Link } from "gatsby"
 import React from "react"
 
 function CtaItem({itemClass, imageWrapperClass, image, imageAlt, ctaDetailClass, titleClass, title, content, buttonClass, buttonText}) {
@@ -14,7 +15,7 @@ function CtaItem({itemClass, imageWrapperClass, image, imageAlt, ctaDetailClass,
           {content}
         </p>
         <div className={buttonClass}>
-          <button aria-label={buttonText}>{buttonText}</button>
+          <Link to="/" aria-label={buttonText}>{buttonText}</Link>
         </div>
       </div>
     </div>
