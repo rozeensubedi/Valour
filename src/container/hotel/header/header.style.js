@@ -40,6 +40,12 @@ const HeaderStyle = styled.div`
     border: 0.1rem solid var(--site-alt-text-color);
     padding: 1rem 1.5rem;
   }
+  @media only screen and (max-width: 991px) {
+    .header-right-section li:first-child,
+    .header-left-section li {
+      display: none;
+    }
+  }
 `
 
 export default HeaderStyle

@@ -54,6 +54,8 @@ const CheckInStyled = styled.div`
       position: relative;
       bottom: 0;
     }
+  }
+  @media only screen and (max-width: 567px) {
     .check-from-field {
       width: 100%;
     }
