@@ -8,10 +8,13 @@ const FooterStyle = styled.footer`
     padding-right: 4rem;
     margin-bottom: 0;
   }
-  .footer-top span{
+  .footer-top li {
+    padding-bottom: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+  .footer-top span {
     display: block;
   }
-  
   .footer-bottom {
     background: var(--site-primary-color);
     padding: 2rem 0;

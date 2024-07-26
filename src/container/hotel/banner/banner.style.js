@@ -11,7 +11,7 @@ const BannerStyle = styled.div`
     background-size: cover;
     min-height: 84rem;
     padding: 35rem 0 18rem;
-    margin-bottom: 5rem;
+    margin-bottom: 5.5rem;
   }
   .site-section.site-banner-section:before {
     content: "";
@@ -25,13 +25,19 @@ const BannerStyle = styled.div`
     opacity: 0.5;
     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
   }
-  .banner-section-content {
-    width: 80rem;
-    margin: auto;
-    text-align: center;
-  }
   .banner-section-content h1 {
     font-weight: 400;
+  }
+  @media only screen and (min-width: 992px) {
+    .banner-section-content {
+      width: 80rem;
+      margin: auto;
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .site-section.site-banner-section {
+      margin-bottom: 13rem;
+    }
   }
 `
 

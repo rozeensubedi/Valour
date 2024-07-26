@@ -20,6 +20,7 @@ const ServiceContentItemStyle = styled.div`
     height: 60rem;
     object-fit: cover;
   }
+
 `
 
 export default ServiceContentItemStyle
