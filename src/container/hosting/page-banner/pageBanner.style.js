@@ -43,12 +43,12 @@ const PageBannerStyle = styled.section`
   .page-banner-image {
     text-align: right;
   }
-  .site-page-banner button,
-  .page-banner-content .navbar-button-wrapper button:hover {
+  .site-page-banner a,
+  .page-banner-content .navbar-button-wrapper a:hover {
     background-color: #ffc107;
     color: var(--site-text-color);
   }
-  .site-page-banner button:hover {
+  .site-page-banner a:hover {
     background-color: #0c0c5f;
     color: #ffc107;
     border-color: #0c0c5f;

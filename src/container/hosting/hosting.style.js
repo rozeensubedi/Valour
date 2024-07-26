@@ -30,7 +30,7 @@ list-style-type: none;
 a{
 text-decoration: none; 
 }
-button{
+button, .button{
  border-radius: 0.4rem;
 }
  ul {

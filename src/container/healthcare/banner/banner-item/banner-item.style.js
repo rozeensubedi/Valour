@@ -17,7 +17,7 @@ const BannerItemStyle = styled.div`
   .banner-left-content p {
     transform: translateY(130px);
   }
-  .banner-left-content button {
+  .banner-left-content a {
     transform: translateY(140px);
   }
     @media only screen and (min-width: 992px) {

@@ -5,6 +5,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import { data } from "../../../common/data/healthcare"
 
 import TeamStyle from "./team.style"
+import { Link } from "gatsby"
 
 function Team() {
   const { ourDoctors} = data
@@ -22,7 +23,7 @@ function Team() {
               </header>
             </div>
             <div className="column column-4 column-xs-12">
-              <button>See All Doctors</button>
+              <Link className="button" to="/">See All Doctors</Link>
             </div>
           </div>
           <div className="team-section-slider">

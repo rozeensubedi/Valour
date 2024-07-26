@@ -1,5 +1,6 @@
 import React from "react"
 import ServiceItemStyle from "./service-item.style"
+import { Link } from "gatsby"
 
 function ServiceItem({animationAttribute, shapeImage, image, name, title, content, buttonText}) {
   return (
@@ -19,7 +20,7 @@ function ServiceItem({animationAttribute, shapeImage, image, name, title, conten
           <span>{name}</span>
           <h3 className="site-title site-title-medium">{title}</h3>
           <p>{content}</p>
-          <button>{buttonText}</button>
+          <Link className="button" to="/service">{buttonText}</Link>
         </div>
       </div>
     </ServiceItemStyle>

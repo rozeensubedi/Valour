@@ -16,16 +16,19 @@ export const BannerStyle = styled.div`
     align-self: center;
     padding-right: 3rem;
   }
-  .banner-button button {
+  .banner-button a {
     margin-right: 2rem;
     margin-bottom: 2rem;
     box-shadow: -4px 4px 0px 0px #ededfd;
   }
-  .banner-button button:last-child {
+  .banner-button a:last-child {
     background-color: #ffffff;
     color: #0e2954;
     border-color: #e3e9ed;
   }
+    .banner-button a:first-child:hover{
+    color:#fff;
+    }
   .banner-featured {
     display: flex;
     gap: 4rem;

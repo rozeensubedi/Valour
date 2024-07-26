@@ -20,6 +20,7 @@ const LazyContactUs = React.lazy(() => import('../../contact-us/contact-us'));
 const LazyFooter = React.lazy(() => import('../../footer/footer'));
 
 function Hosting({pageContext}) {
+  console.log(data);
   return (
     <>
       <HostingStyle />
@@ -43,6 +44,7 @@ function Hosting({pageContext}) {
         <LazyContactUs />
         <LazyBlogSection blogItems={data.blogItems} />
         <LazyFooter
+        socialLinks={data.socialLinks}
           navItems={data.navItems}
           footerAcceptedPayments={data.footerAcceptedPayments}
         />

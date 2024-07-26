@@ -128,7 +128,7 @@ function Header() {
                 >
                   <CiSearch color={"#333"} />
                 </button>
-                <button>Appointment</button>
+                <Link to="/contact" className="button">Appointment</Link>
                 <div className="hamburger-wrapper">
                   {/*  */}
                   <SwipeableTemporaryDrawer>

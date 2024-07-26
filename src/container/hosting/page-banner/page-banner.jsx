@@ -1,6 +1,7 @@
 import React from "react"
 import Header from "../header/header"
 import PageBannerStyle from "./pageBanner.style"
+import { Link } from "gatsby"
 
 function PageBanner({semiTitle, title, content, buttonText, image, imageAlt, navItems}) {
   return (
@@ -15,7 +16,7 @@ function PageBanner({semiTitle, title, content, buttonText, image, imageAlt, nav
                   <span className="banner-sub-title">{semiTitle}</span>
                   <h2 className="site-title site-title-big mb-20">{title}</h2>
                   <p className="mb-20">{content}</p>
-                  <button>{buttonText}</button>
+                  <Link className="button" to="/">{buttonText}</Link>
                 </div>
                 <div className="column column-6 column-sm-6">
                   <div className="page-banner-image">

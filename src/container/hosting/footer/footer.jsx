@@ -1,20 +1,20 @@
 import React, { useEffect, useState } from "react"
 import FooterList from "../../../common/components/footer-list"
 import FooterStyleWrapper from "./footer.style"
-import { FaFacebookF } from "react-icons/fa"
 import { LiaLinkedinIn } from "react-icons/lia"
 import { BsTwitterX } from "react-icons/bs"
 import { Link } from "gatsby"
 import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
 import FooterForm from "./footer-form/footer-form"
 
-function Footer({ navItems, footerAcceptedPayments }) {
+function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
+  console.log(socialLinks)
   const [hostingLinks, setHostingLinks] = useState([])
   useEffect(() => {
     let subMenu = []
     navItems.forEach((element, index) => {
       if (element.text === "Hosting") {
-        subMenu=element.subMenu;
+        subMenu = element.subMenu
       }
     })
     setHostingLinks(subMenu)
@@ -38,8 +38,17 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <div className="column-row column-row-small">
                 {footerAcceptedPayments.map((item, index) => {
                   return (
-                    <div key={`footerAcceptedPayments${index}`} className="column column-3">
-                    <img src={item} alt={`Accepted Payment ${index + 1}`} loading="lazy" />
+                    <div
+                      key={`footerAcceptedPayments${index}`}
+                      className="column column-3"
+                    >
+                      <Link to="/">
+                        <img
+                          src={item}
+                          alt={`Accepted Payment ${index + 1}`}
+                          loading="lazy"
+                        />
+                      </Link>
                     </div>
                   )
                 })}
@@ -52,7 +61,7 @@ function Footer({ navItems, footerAcceptedPayments }) {
               title={"Hosting"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingLinks.map(({title, link}, index) => {
+                  {hostingLinks.map(({ title, link }, index) => {
                     return (
                       <li key={`hostingLinks${index}`}>
                         <Link to={link}>{title}</Link>
@@ -83,20 +92,24 @@ function Footer({ navItems, footerAcceptedPayments }) {
               <p>
                 Signup for our newsletter to get the latest news in your inbox.
               </p>
-             <FooterForm/>
+              <FooterForm />
               <p>Your email is safe with us. We don't spam.</p>
               <div className="social-link-wrapper">
                 <h3 className="site-title site-title-small">Follow Us on</h3>
                 <div className="social-links">
-                  <a href="#header-wrapper" aria-label="facebook-icon">
-                    <FaFacebookF />
-                  </a>
-                  <a href="#header-wrapper" aria-label="facebook-icon">
-                    <LiaLinkedinIn />
-                  </a>
-                  <a href="#header-wrapper" aria-label="facebook-icon">
-                    <BsTwitterX />
-                  </a>
+                  {socialLinks &&
+                    socialLinks.map(({ icon, link }, index) => {
+                      console.log(link)
+                      return (
+                        <a
+                          key={`${link}-index`}
+                          href={link}
+                          aria-label="social-icon"
+                        >
+                          {icon}
+                        </a>
+                      )
+                    })}
                 </div>
               </div>
             </div>
