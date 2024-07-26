@@ -34,6 +34,11 @@ const BannerStyle = styled.div`
       margin: auto;
     }
   }
+  @media only screen and (max-width: 1200px) {
+    .site-section.site-banner-section {
+      margin-bottom: 13rem;
+    }
+  }
 `
 
 export default BannerStyle
