@@ -23,7 +23,7 @@ function Index() {
       <GlobalStyle />
       <Seo/>
       
-      <Header icons={data.icons[0]} navbarItems={data.navbar} />
+      <Header icons={data.icons[0]} navbarItems={data.navbar} socialLinks={data.socialLinks}/>
       <Banner headerBanner={data.headerBanner} />
       <Suspense fallback={<></>}>
         <About />
@@ -34,7 +34,7 @@ function Index() {
         <Pricing pricingList={data.pricing} />
         <Faq faqs={data.faqs} />
         <Team expandableImages={data.expandableImages} />
-        <Contact />
+        <Contact socialLinks={data.socialLinks}/>
         <Footer
           socialLinks={data.socialLinks}
           quickLinks={data.navbar[1].navItems}

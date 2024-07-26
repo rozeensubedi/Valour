@@ -17,7 +17,6 @@ export const Seo = () => {
     }
   `);
   const {siteMetadata} = data.site;
-  console.log(siteMetadata);
   
   const metaTags = [
     {

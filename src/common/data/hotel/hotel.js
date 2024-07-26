@@ -9,6 +9,15 @@ import RoomImageTwo from "../../assets/images/hotel/rooms/room-image-two.webp";
 import RoomImageThree from "../../assets/images/hotel/rooms/room-image-three.webp";
 import RoomImageFour from "../../assets/images/hotel/rooms/room-image-four.webp";
 
+import InstagramImageOne from "../../assets/images/hotel/instagram/instagram-image-one.webp";
+import InstagramImageTwo from "../../assets/images/hotel/instagram/instagram-image-two.webp";
+import InstagramImageThree from "../../assets/images/hotel/instagram/instagram-image-three.webp";
+import InstagramImageFour from "../../assets/images/hotel/instagram/instagram-image-four.webp";
+import InstagramImageFive from "../../assets/images/hotel/instagram/instagram-image-five.webp";
+import InstagramImageSix from "../../assets/images/hotel/instagram/instagram-image-six.webp";
+import InstagramImageSeven from "../../assets/images/hotel/instagram/instagram-image-seven.webp";
+import InstagramImageEight from "../../assets/images/hotel/instagram/instagram-image-eight.webp";
+
 export const data = {
 testimonials: [
     {
@@ -63,4 +72,14 @@ rooms: [
 {title: 'River Suite', people: "1-5", beds:4,price: "$840", image: RoomImageThree},
 {title: 'Family Penthouse', people: "1-5", beds:4,price: "$840", image: RoomImageFour},
 ],
+instagramImages: [
+InstagramImageOne,
+InstagramImageTwo,
+InstagramImageThree,
+InstagramImageFour,
+InstagramImageFive,
+InstagramImageSix,
+InstagramImageSeven,
+InstagramImageEight,
+]
 };

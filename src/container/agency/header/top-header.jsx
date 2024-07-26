@@ -4,7 +4,7 @@ import { IoMdCall } from "react-icons/io"
 import { SiMinutemailer } from "react-icons/si"
 import ContactSpan from "./contact-span/contact-span"
 
-const TopHeader = React.memo(({ icons }) => {
+const TopHeader = React.memo(({ icons, socialLinks }) => {
   let keys = ["facebook", "twitter", "gplus"]
   return (
     <div className="header-area top-header-area">
@@ -21,19 +21,18 @@ const TopHeader = React.memo(({ icons }) => {
         />
       </div>
       <div className="top-header-area-section-two">
-        {keys.map((key, index) => {
-          let IconComponent = icons[key]
+        {socialLinks.map(({icon, link, text}, index) => {
           return (
-            <Link
+            <a
               key={`keys${index}`}
-              to="/"
+              href={link}
               className="header-icon-wrapper"
               tabIndex="0"
-              arial-label={key + "-icon"}
+              arial-label={index + "-icon"}
               rel="noopener noreferrer"
             >
-              {IconComponent}
-            </Link>
+              {icon}
+            </a>
           )
         })}
       </div>

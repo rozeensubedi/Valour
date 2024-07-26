@@ -5,8 +5,7 @@ import { BiRectangle } from "react-icons/bi"
 import RoomCardStyle from "./room-card.style"
 
 function RoomCard({title, people, beds,price, image}) {
-  console.log(title)
-  console.log(people)
+
   
   return (
     <RoomCardStyle>

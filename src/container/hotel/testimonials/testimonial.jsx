@@ -28,9 +28,11 @@ function Testimonials({ testimonials }) {
             >
               {testimonials.length > 0 && testimonials.map(({name, image, date, content}, index)=>{
                 console.log(name);
-                return<SwiperSlide>
-                   <TestimonialItem 
+                return<SwiperSlide
                 key={`${name}-${index}`}
+
+                >
+                   <TestimonialItem 
                 image={image}
                 date={date}
                 name={name}

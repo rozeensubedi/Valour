@@ -2,7 +2,7 @@ import React from 'react'
 import HeaderStyle from './header.style'
 import LogoImg from "../../../common/assets/images/hotel/header/logo.webp"
 
-function Header() {
+function Header({phoneNumber}) {
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
@@ -21,7 +21,7 @@ function Header() {
             </div>
             <div className="section-header header-right-section">
               <ul>
-                <li>Tel:+41 22 345 67 88</li>
+                <li>Tel:{phoneNumber}</li>
                 <li><a className="header-button" href="http://" target="_blank" rel="noopener noreferrer">Book Now</a></li>
               </ul>
               

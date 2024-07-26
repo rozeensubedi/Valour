@@ -16,12 +16,11 @@ const LazyRoomWrapper = React.lazy(() => import('../../room/room'));
 const LazyServices = React.lazy(() => import('../../services/services'));
 
 function Home() {
-  console.log(data);
   return (
     <div id="home">
       <>
         <HotelStyle />
-        <Header />
+        <Header phoneNumber={data.number}/>
         <Banner/>
         <Suspense fallback={<></>}>
         <LazyAbout/>
@@ -33,7 +32,7 @@ function Home() {
         <LazyServices/>
         <LazyEvents/>
         <LazyTestimonials testimonials={data.testimonials}/>
-        <LazyFollowOnInstagram/>
+        <LazyFollowOnInstagram instagramImages={data.instagramImages}/>
         <LazyNewsLetter/>
         <LazyFooter quickLinks={data.quickLinks} extraLinks={data.quickLinks} address={data.address} number={data.number}/>
         </Suspense>

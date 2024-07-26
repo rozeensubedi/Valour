@@ -7,9 +7,9 @@ const { hotelRoutes } = require("./src/routes/hotel")
 
 const path = require("path")
 
-exports.createPages = async ({ graphql, actions }) => {
+exports.createPages = async ({ actions }) => {
   const { createPage } = actions
-  let route = hotelRoutes
+  let route = agencyRoutes
 
  
   route.forEach(({ path, component }) => {
