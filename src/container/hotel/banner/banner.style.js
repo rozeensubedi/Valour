@@ -11,7 +11,7 @@ const BannerStyle = styled.div`
     background-size: cover;
     min-height: 84rem;
     padding: 35rem 0 18rem;
-    margin-bottom: 5rem;
+    margin-bottom: 5.5rem;
   }
   .site-section.site-banner-section:before {
     content: "";

@@ -10,7 +10,7 @@ const ServicesStyle = styled.section`
     margin-top: 0px;
     padding: 10rem 0;
     height: 100rem;
-    margin-bottom: 50rem;
+    margin-bottom: 45rem;
   }
   .site-section.site-service-section:before {
     content: "";

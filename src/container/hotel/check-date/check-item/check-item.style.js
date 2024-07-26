@@ -8,10 +8,11 @@ const CheckItemStyle = styled.div`
   justify-content: space-between;
   padding: 1.3rem 2rem;
   border: 0.1rem solid var(--site-primary-color);
+  //
   label,
   input,
   select:not(:hover) {
-    width: 50%;
+    width: 50% !important;
     border: none;
     padding: 0;
     background: transparent;
