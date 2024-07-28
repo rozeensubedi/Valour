@@ -1,7 +1,7 @@
 import React from "react"
 import RoomStyle from "./room.style"
 
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import { Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
@@ -32,7 +32,7 @@ function RoomWrapper({ rooms }) {
         <div className="rooms-area">
           <Swiper
             // install Swiper modules
-            modules={[Navigation, Pagination, A11y]}
+            modules={[Navigation, Pagination]}
             loop={true}
             spaceBetween={50}
             slidesPerView={1}

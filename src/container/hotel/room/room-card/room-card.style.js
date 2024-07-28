@@ -15,7 +15,7 @@ const RoomCardStyle = styled.div`
     align-items: center;
     position: absolute;
     bottom: 5rem;
-    right: 0;
+    right: -0.1rem;
     background-color: var(--site-bg-color);
     padding: 0.5rem 2rem;
     transition: clip-path 0.55s cubic-bezier(0.51, 0.01, 0, 1.06);
@@ -35,7 +35,7 @@ const RoomCardStyle = styled.div`
     align-items: center;
     padding-right: 2rem;
   }
-  .room-items-title {
+  .room-card-items:not(:last-child) .room-items-title {
     display: block;
     text-transform: uppercase;
     padding-right: 2rem;
@@ -52,15 +52,25 @@ const RoomCardStyle = styled.div`
     transition: opacity 0.37s ease-out,
       transform 0.55s cubic-bezier(0.18, 0.79, 0.29, 0.93);
   }
-  .swiper-slide-active .card-price,
-  .room-card-content:hover .card-price {
-    clip-path: inset(0 0 0 0);
+  @media only screen and (max-width: 767px) {
+    .room-card-items,
+    .room-items-title {
+      padding-right: 1rem;
+    }
+    .room-card-image img {
+      height: 30rem;
   }
-
-  .swiper-slide-active .room-card-info,
-  .room-card-content:hover .room-card-info {
-    opacity: 1;
-    transform: translateY(0);
+  @media only screen and (max-width: 467px) {
+    .room-info-details {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .room-card-items:not(:last-child) .room-items-title{
+      border-right: none;
+    }
+    .rooms-area {
+    padding: 0 1.5rem;
+}
   }
 `
 
