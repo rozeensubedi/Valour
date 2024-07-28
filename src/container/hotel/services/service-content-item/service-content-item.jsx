@@ -1,5 +1,6 @@
 import React from "react"
 import ServiceContentItemStyle from "./service-content-item.style"
+import { Link } from "gatsby"
 
 function ServiceContentItem({image, title, content, link}) {
   return (
@@ -12,14 +13,14 @@ function ServiceContentItem({image, title, content, link}) {
         <p>
           {content}
         </p>
-        <a
+        <Link
           className="border-button"
-          href={link}
+          to={link}
           target="_blank"
           rel="noopener noreferrer"
         >
           Discover More
-        </a>
+        </Link>
       </div>
       </ServiceContentItemStyle>
   )

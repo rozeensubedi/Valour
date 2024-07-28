@@ -147,7 +147,7 @@ export const data = {
       content: `Our restaurants use fresh, organic ingredients that are
                         locally produced and sourced. Delicious flavors and a
                         warm atmosphere are the perfect way to unwind.`,
-      link: "http://",
+      link: "/",
     },
     {
       image:  ServiceImageTwo ,
@@ -155,7 +155,7 @@ export const data = {
       content: `Set in lush jungle, our modern spa embodies the calm of
         nature, offering extraordinary visual and auditory
         experiences that pamper and heal.`,
-      link: "http://",
+      link: "/",
     },
     {
       image: ServiceImageThree ,
@@ -163,13 +163,13 @@ export const data = {
       content: ` A playground for the over-and-underwater world
         adventurers. Surfing, diving, snorkeling, fishing,
         sailing, nature trails & villages to explore.`,
-      link: "http://",
+      link: "/",
     },
     {image:ServiceImageFour,
     title:"Yoga Day",
     content:`Indulge in our holistic wellness experience with
         expert-led yoga classes, serene outdoor sessions, and
         private instruction`,
-    link:"http://"},
+    link:"/"},
   ],
 }
