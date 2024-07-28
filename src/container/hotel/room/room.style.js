@@ -15,5 +15,14 @@ const RoomStyle = styled.section`
       overflow: hidden;
     }
   }
+  .swiper-slide-active .room-card-info,
+  .room-card-content:hover .room-card-info {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .swiper-slide-active .card-price,
+  .room-card-content:hover .card-price {
+    clip-path: inset(0 0 0 0);
+  }
 `
 export default RoomStyle
