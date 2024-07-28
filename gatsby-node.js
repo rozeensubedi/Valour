@@ -4,12 +4,13 @@ const { healthCareRoutes } = require("./src/routes/healthcare")
 const { hostingRoutes } = require("./src/routes/hosting")
 const { agencyRoutes } = require("./src/routes/agency")
 const { hotelRoutes } = require("./src/routes/hotel")
+const { travelRoutes } = require("./src/routes/travel")
 
 const path = require("path")
 
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
-  let route = hotelRoutes
+  let route = travelRoutes
 
  
   route.forEach(({ path, component }) => {

@@ -1,4 +1,5 @@
 import React, {Suspense} from 'react'
+import "../../../../common/assets/css/index.css";
 import HotelStyle from "../../hotel.style"
 import Header from "../../header/header"
 import Banner from '../../banner/banner'
@@ -18,7 +19,6 @@ const LazyServices = React.lazy(() => import('../../services/services'));
 
 function Home() {
   return (
-    <div id="home">
       <>
         <HotelStyle />
         <Seo/>
@@ -39,7 +39,6 @@ function Home() {
         <LazyFooter quickLinks={data.quickLinks} extraLinks={data.quickLinks} address={data.address} number={data.number}/>
         </Suspense>
       </>
-    </div>
   )
 }
 

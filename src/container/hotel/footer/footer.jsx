@@ -15,7 +15,7 @@ function Footer({quickLinks, extraLinks, address, number}) {
                   Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
                   voluptas sit aspernaturaut odit aut fugit, sed quia.
                 </p>
-                <p>Social Links</p>
+                {/* <p>Social Links</p> */}
               </div>
               <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
                 <h2 className="site-title site-title-medium mb-10">

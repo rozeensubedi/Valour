@@ -1,4 +1,4 @@
-.drawer-wrapper {
+/* .drawer-wrapper {
     position: relative;
     width: 40rem;
     height: 100%;
@@ -40,54 +40,6 @@
     font-weight: 400;
     text-transform: capitalize;
   }
-   .site-offcanvas {
-      display: none;
-      justify-content: center;
-      align-items: center;
-      padding: 8px;
-      cursor: pointer;
-    }
-  @media (max-width: 991px) {
-    .hamburger-menu {
-      display: flex;
-    }
-    .site-offcanvas{
 
-      display: flex;
-    }
-   .responsive-sub-menu > ul{
-    margin: 0;
-    padding: 0;
-   }
-   .responsive-sub-menu {
-    display: none;
-   }
-   .nav-item{
-    display: flex !important;
-    align-items: center;
-   }
-   .nav-item svg{
-    height: 100%;
-   }
-   .sub-nav-item{
-    display: flex !important;
-    align-items: center;
-   }
-   .submenu-item{
-    display: flex !important;
-        align-items: center;
-        justify-content: flex-start;
-        gap: 10px;
-        line-height: 0.2rem !important;
-   }
-   .submenu-list{
-    display: none;
-   }
-   .submenu-show{
-display: block;
-   }
-   .drawer-list li > a{
-    padding: 0.5rem 0 !important;
-   }
-  }
   
+   */
