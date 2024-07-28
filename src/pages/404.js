@@ -1,7 +1,5 @@
 import React from "react"
 import { Link } from "gatsby"
-import '../common/assets/css/index.css';
-
 import '../common/assets/css/404.css.js';
 import ErrorPageStyleWrapper from "../common/assets/css/404.css.js";
 
