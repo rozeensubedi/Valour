@@ -3,7 +3,7 @@ import HeaderStyle from "./header.style"
 import LogoImg from "../../../common/assets/images/hotel/header/logo.webp"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 
-function Header({ phoneNumber }) {
+function Header({ phoneNumber, navbarItems }) {
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
@@ -13,26 +13,24 @@ function Header({ phoneNumber }) {
               <div className="header-offcanvas-nav">
                 <SwipeableTemporaryDrawer offsetDirection="left">
                   <ul className="drawer-list">
-                    <li>
-                      <a href="">Home</a>
-                    </li>
-                    <li>
-                      <a href="">Stay</a>
-                    </li>
-                    <li>
-                      <a href="">Pages</a>
-                    </li>
-                    <li>
-                      <a href="">News</a>
-                    </li>
+                  {navbarItems && navbarItems.map(({title, link}, index)=>{
+                  return <li key={`${title}-index`}>
+                  <a href={link} aria-label="Home">
+                    {title}
+                  </a>
+                </li>
+                })}
                   </ul>
                 </SwipeableTemporaryDrawer>
               </div>
               <ul className="menu-items">
-                <li>Home</li>
-                <li>Stay</li>
-                <li>Pages</li>
-                <li>News</li>
+                {navbarItems && navbarItems.map(({title, link}, index)=>{
+                  return <li key={`${title}-index`}>
+                  <a href={link} aria-label="Home">
+                    {title}
+                  </a>
+                </li>
+                })}
               </ul>
             </div>
             <div className="section-header header-center-section">
@@ -44,7 +42,7 @@ function Header({ phoneNumber }) {
                 <li>
                   <a
                     className="header-button"
-                    href="http://"
+                    href="#"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

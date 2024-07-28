@@ -41,7 +41,8 @@ function Video() {
             </div>
             <div className="column column-8 column-sm-12">
               <div className="video-section-content">
-                <video autoPlay loop muted>
+                <video autoPlay loop muted preload="metadata" aria-label="Video showcasing summer vacation at our resort"
+                  aria-live="polite">
                   <source src={VideoOne} type="video/mp4" />
                 </video>
               </div>

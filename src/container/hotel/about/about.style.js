@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const AboutStyle = styled.div`
+const AboutStyle = styled.section`
   .site-section.site-about-section {
     padding-top: 0;
   }

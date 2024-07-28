@@ -11,12 +11,12 @@ function About() {
           <div className="column-row">
             <div className="column column-3 column-sm-12 mb-sm-50">
               <div className="about-image about-left-image">
-                <img src={AboutImgOne} alt="About section image" />
+                <img src={AboutImgOne} alt="About section image" loading="lazy"/>
               </div>
             </div>
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="about-content-detail">
-                <div className="line-quote"></div>
+                <div className="line-quote" aria-hidden="true"></div>
                 <h2 className="site-title site-title-large text-color">
                   YOUR COMFORT IS OUR PRIORITY
                 </h2>
@@ -28,14 +28,14 @@ function About() {
                   aut viverra nam-nulla iste ut qui noctis id hic victum. Iure
                   abiuravi parabolas gestarum.
                 </p>
-                <a className="border-button" href="">
+                <a className="border-button" href="#" aria-label="View more about our services">
                   View More
                 </a>
               </div>
             </div>
             <div className="column column-3 column-sm-12">
               <div className="about-image about-right-image">
-                <img src={AboutImgTwo} alt="About section image" />
+                <img src={AboutImgTwo} alt="About section" loading="lazy"/>
               </div>
             </div>
           </div>

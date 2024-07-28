@@ -10,7 +10,7 @@ function Banner() {
           <div className="column-row">
             <div className="column column-12">
               <div className="banner-section-content text-center">
-                <h1 className="site-title site-title-extra-large">
+                <h1 id='home' className="site-title site-title-extra-large">
                   Boutique Private Island Resort
                 </h1>
                 <p>The seaside haven of warmth, tranquility and restoration</p>

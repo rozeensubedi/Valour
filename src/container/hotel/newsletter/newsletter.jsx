@@ -19,18 +19,25 @@ function NewsLetter() {
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <form action="" className="newsletter-right-content">
+              <form
+                action="#"
+                method="post"
+                className="newsletter-right-content"
+                aria-label="Newsletter Signup Form"
+              >
                 <label>
                   <input
                     type="email"
                     id="email"
                     name="email"
                     placeholder="Email Address"
+                    aria-required="true"
                   />
                 </label>
                 <input
                   type="submit"
                   id="submit"
+                  aria-label="Submit form" 
                   className="submit column column-3"
                 />
               </form>

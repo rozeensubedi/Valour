@@ -6,11 +6,11 @@ function EventLinkContent({image, text, icon, link}) {
     <EventLinkContentStyle>
       <div className="event-link-content">
         <div className="event-link-image">
-          <img src={image} />
+          <img src={image} alt={`Events: ${text}`} loading="lazy"/>
         </div>
         <div className="event-link-details">
           <h3 className="site-title site-title-medium">
-            <a href={link}>{text}</a>
+            <a href={link} aria-label={`View full post: ${text}`}>{text}</a>
           </h3>
           {icon}
         </div>

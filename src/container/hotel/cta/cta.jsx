@@ -5,7 +5,7 @@ import CtaImgOne from "../../../common/assets/images/hotel/cta/cta-image-one.web
 
 function Cta({ paymentOptions }) {
   return (
-    <CtaStyle>
+    <CtaStyle aria-labelledby="cta-heading">
       <div className="site-section site-cta-section">
         <div className="wrapper">
           <div className="column-row">
@@ -23,7 +23,7 @@ function Cta({ paymentOptions }) {
               </p>
               <div className="payment-option-info">
                 <span className="sub-title">Payment Options</span>
-                <ul>
+                <ul aria-label="Available payment options">
                   {paymentOptions.map((paymentOption, index) => {
                     return (
                       <li key={`paymentoption-${index}`}>
@@ -38,12 +38,13 @@ function Cta({ paymentOptions }) {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="discount-option-info">
-                <span>up to</span>
+                <span aria-hidden="true">up to</span>
+
                 <h3 className="site-title site-title-large">50%</h3>
-                <span>on selected rooms</span>
+                <span aria-hidden="true">on selected rooms</span>
               </div>
               <div className="cta-section-image">
-                <img src={CtaImgOne} alt="Cta image section" />
+                <img src={CtaImgOne} alt="Cta image section" loading="lazy"/>
               </div>
             </div>
           </div>

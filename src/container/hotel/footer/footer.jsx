@@ -10,7 +10,7 @@ function Footer({quickLinks, extraLinks, address, number}) {
           <div className="wrapper">
             <div className="column-row">
               <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
-                <img className="mb-10" src={Logo} alt="Footer Logo" />
+                <img className="mb-10" src={Logo} alt="Footer Logo" loading="lazy"/>
                 <p>
                   Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
                   voluptas sit aspernaturaut odit aut fugit, sed quia.
@@ -23,7 +23,7 @@ function Footer({quickLinks, extraLinks, address, number}) {
                 </h2>
                 <ul>
                   {quickLinks.length > 0 && quickLinks.map(({title, link}, index)=>{
-                    return <li key={`${title}-${index}`}><a href={link}>{title}</a></li>
+                    return <li key={`${title}-${index}`}><a href={link} rel="noopener noreferrer" target="_blank">{title}</a></li>
                   })}
                 </ul>
               </div>
@@ -31,7 +31,7 @@ function Footer({quickLinks, extraLinks, address, number}) {
                 <h2 className="site-title site-title-medium mb-10">Extras</h2>
                 <ul>
                 {extraLinks.length > 0 && extraLinks.map(({title, link}, index)=>{
-                    return <li key={`${title}-${index}`}><a href={link}>{title}</a></li>
+                    return <li key={`${title}-${index}`}><a href={link} rel="noopener noreferrer" target="_blank">{title}</a></li>
                   })}
                   
                 </ul>

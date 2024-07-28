@@ -22,24 +22,25 @@ function Testimonials({ testimonials }) {
               spaceBetween={30}
               loop={true}
               slidesPerView={1}
+              aria-live="polite"
               pagination={{ clickable: true }}
               onSwiper={swiper => console.log(swiper)}
               onSlideChange={() => console.log("slide change")}
             >
-              {testimonials.length > 0 && testimonials.map(({name, image, date, content}, index)=>{
-                console.log(name);
-                return<SwiperSlide
-                key={`${name}-${index}`}
-
-                >
-                   <TestimonialItem 
-                image={image}
-                date={date}
-                name={name}
-                content={content}
-                />
-                </SwiperSlide>
-              })}
+              {testimonials.length > 0 &&
+                testimonials.map(({ name, image, date, content }, index) => {
+                  console.log(name)
+                  return (
+                    <SwiperSlide key={`${name}-${index}`}>
+                      <TestimonialItem
+                        image={image}
+                        date={date}
+                        name={name}
+                        content={content}
+                      />
+                    </SwiperSlide>
+                  )
+                })}
             </Swiper>
           </div>
         </div>

@@ -1,8 +1,9 @@
 import React, {Suspense} from 'react'
 import HotelStyle from "../../hotel.style"
-import Header from "../../header/hedaer"
+import Header from "../../header/header"
 import Banner from '../../banner/banner'
 import { data } from '../../../../common/data/hotel/hotel';
+import {Seo} from "../../../../common/components/seo";
 
 const LazyAbout = React.lazy(() => import('../../about/about'));
 const LazyEvents = React.lazy(() => import('../../events/events'));
@@ -20,7 +21,8 @@ function Home() {
     <div id="home">
       <>
         <HotelStyle />
-        <Header phoneNumber={data.number}/>
+        <Seo/>
+        <Header phoneNumber={data.number} navbarItems={data.navbarItems}/>
         <Banner/>
         <Suspense fallback={<></>}>
         <LazyAbout/>
@@ -29,7 +31,7 @@ function Home() {
         />
         <LazyCta paymentOptions={data.paymentOptions}/>
         <LazyVideo/>
-        <LazyServices/>
+        <LazyServices services={data.services} activities={data.activites}/>
         <LazyEvents/>
         <LazyTestimonials testimonials={data.testimonials}/>
         <LazyFollowOnInstagram instagramImages={data.instagramImages}/>

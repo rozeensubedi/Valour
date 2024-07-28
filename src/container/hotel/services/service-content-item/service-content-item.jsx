@@ -5,7 +5,7 @@ function ServiceContentItem({image, title, content, link}) {
   return (
       <ServiceContentItemStyle className="service-content-details">
       <div className="service-content-image mb-30">
-        <img src={image} alt="Service image" />
+        <img src={image} alt={`${title}`}  loading="lazy"/>
       </div>
       <div className="service-content-info text-center">
         <h3 className="site-title site-title-medium">{title}</h3>

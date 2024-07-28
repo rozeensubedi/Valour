@@ -1,7 +1,7 @@
 import styled from "styled-components"
 import CtaImg from "../../../common/assets/images/hotel/cta/cta-image.webp"
 
-const CtaStyle = styled.div`
+const CtaStyle = styled.section`
   .site-section.site-cta-section {
     position: relative;
     background-image: url(${CtaImg});

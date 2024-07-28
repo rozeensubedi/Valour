@@ -8,7 +8,7 @@ function IgItemShowcase({images}) {
    <IgItemShowcaseStyle>
      <div className="ig-item-showcase">
       {images && images.map((image, index)=>{
-return <IgImageWrapper key={`ig-item-image-${index}`} image={image}/>
+return <IgImageWrapper key={`ig-item-image-${index}`} image={image} loading="lazy" alt={`Instagram ${index+1}`}/>
 
       })}
     

@@ -5,7 +5,7 @@ function ServiceItem({ serviceImage, text }) {
   return (
     <ServiceItemStyle>
       <span>
-        <img src={serviceImage} alt={text} />
+        <img src={serviceImage} alt={`${text} service`} loading="lazy"/>
       </span>
       <span className="service-items-title">{text}</span>
     </ServiceItemStyle>

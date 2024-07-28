@@ -41,7 +41,7 @@ function RoomWrapper({ rooms }) {
             scrollbar={{ draggable: true }}
             onSwiper={swiper => {}}
             onSlideChange={() => {}}
-            aria-live="polite"
+            aria-label="Room Slider"
             breakpoints={{
               991: {
                 slidesPerView: 1.5,
