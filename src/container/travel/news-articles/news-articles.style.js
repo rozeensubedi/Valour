@@ -1,9 +1,10 @@
 import styled from "styled-components"
 
 const NewsArticlesSectionStyle = styled.section`
-a{
-color: #fff;
-}
+padding: 3rem 0;
+  a {
+    color: #fff;
+  }
   img {
     object-position: 5% 15%;
     height: 200px;
@@ -16,8 +17,11 @@ color: #fff;
     font-weight: 300;
     font-size: var(--site-font-size-small);
   }
-  
-
+  @media only screen and (max-width: 767px) {
+    .article-heading-paragraph {
+     margin: 2rem auto;
+    }
+  }
 `
 
 export default NewsArticlesSectionStyle

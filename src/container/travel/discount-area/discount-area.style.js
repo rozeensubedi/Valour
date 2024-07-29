@@ -7,11 +7,11 @@ const DiscountAreaStyle = styled.section`
   .section-one {
     text-align: left;
   }
-    .section-two-wrapper{
-        display: flex;
-        justify-content: flex-end;
-        width: 100%;
-    }
+  .section-two-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+  }
   .section-two {
     text-align: right;
     max-width: 450px;
@@ -76,22 +76,28 @@ const DiscountAreaStyle = styled.section`
     font-weight: 900;
     font-size: 4.2rem;
   }
-    ul li{
-        font-size: var(--site-font-size-small);
-        font-weight: 700;
-        position: relative;
-        display: flex;
-       align-items: center;
-       justify-content: flex-start;
-       gap: 1rem;
-
-    }
-        li > span{
-        margin-right: 1rem;
-
-        }
+  ul li {
+    font-size: var(--site-font-size-small);
+    font-weight: 700;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+  li > span {
+    margin-right: 1rem;
+  }
   .spin-animation {
     animation: spin 0.5s infinite;
   }
+    
+  @media only screen and (max-width: 767px) {
+  .section-two-wrapper{
+  justify-content: flex-start;
+  margin-top: 5rem;
+  }
+}
+  
 `
 export default DiscountAreaStyle
