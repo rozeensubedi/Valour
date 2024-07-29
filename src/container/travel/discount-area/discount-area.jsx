@@ -1,0 +1,53 @@
+import React from "react"
+import DiscountAreaStyle from "./discount-area.style"
+import { Link } from "gatsby"
+import { IoRibbonSharp } from "react-icons/io5"
+
+function DiscountArea() {
+  return (
+    <DiscountAreaStyle>
+      <div className="wrapper discount-section-wrapper">
+        <div className="column-row">
+          <div className="column column-6">
+            <div className="section-one">
+              <h3 className="site-title site-title-big mb-20">
+                Get Special Offer
+              </h3>
+              <p className="mb-30">
+                Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                <br />
+                Mauris nullam the Lorem ipsum dolor sit amet
+              </p>
+              <Link to="/" className="button start-booking">
+                Start Booking
+              </Link>
+            </div>
+          </div>
+          <div className="column column-6">
+            <div className="section-two-wrapper">
+              <div className="section-two">
+                <h3 className="mb-10">
+                  35
+                  <sup>%</sup>
+                  <sub>off</sub>
+                </h3>
+                <ul className="discount-items">
+                  <li className="mb-10">
+                      <IoRibbonSharp size={30} color="#2D8FC7"/>
+                    Unlimited Fonts
+                  </li>
+                  <li>
+                      <IoRibbonSharp size={30} color="#2D8FC7"/>
+                    Free Fixes & Updates
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </DiscountAreaStyle>
+  )
+}
+
+export default DiscountArea
