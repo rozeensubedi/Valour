@@ -24,6 +24,9 @@ const TravelStyle = createGlobalStyle`
   --site-font-family-heading: "Poppins", sans-serif;
   --site-line-height-normal: 1.6;
 }
+  html{
+  text-align: center;
+  }
 ul {
 list-style-type: none;
 }
