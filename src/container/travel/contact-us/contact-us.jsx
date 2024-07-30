@@ -1,9 +1,24 @@
 import React, { useState } from "react"
 import ContactUsStyle from "./contact-us.style"
 import AccordianItem from "../../../common/components/faq-item"
+import AccordianImage from "../../../common/assets/images/travel/accordian/accordian-image.jpg";
 
 function ContactUs() {
-  const [panel, setPanel] = useState("panel1");
+  const [panel, setPanel] = useState("panel1")
+
+  const accordianContent = (
+    <div className="column-row accordian-content-wrapper">
+      <div className="column column-4">
+        <img src={AccordianImage}/>
+      </div>
+      <div className="column column-8">
+        <p>Every pleasure is to be welcomed and every pain</p>
+        <div className="content-item">Icon Investment Strategy</div>
+        <div className="content-item">Icon Risk Management</div>
+      </div>
+    </div>
+  )
+
   return (
     <ContactUsStyle>
       <div className="wrapper contact-us-wrapper">
@@ -12,7 +27,7 @@ function ContactUs() {
             <div className="faq-area-wrapper">
               <AccordianItem
                 title={"Accordian Title"}
-                content={"Accordian Content"}
+                content={accordianContent}
                 expanded={panel}
                 handleChange={() => {
                   setPanel("panel1")
@@ -21,10 +36,10 @@ function ContactUs() {
               />
               <AccordianItem
                 title={"Accordian Title"}
-                content={"Accordian Content"}
+                content={accordianContent}
                 expanded={panel}
                 handleChange={() => {
-                  setPanel("panel2");
+                  setPanel("panel2")
                 }}
                 panel={`panel2`}
               />
