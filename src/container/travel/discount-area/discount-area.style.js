@@ -14,12 +14,16 @@ const DiscountAreaStyle = styled.section`
   }
   .section-two {
     text-align: right;
+    margin-top: -80px;
     max-width: 450px;
   }
-  .section-one > h3 {
-    font-weight: 900;
+  .section-one  h3 {
+    font-weight: 900 !important;
   }
   .section-one > p {
+  color: #363539;
+  font-weight: 400;
+  font-size: var(--site-font-size-small)
   }
   .start-booking {
     color: #fff;

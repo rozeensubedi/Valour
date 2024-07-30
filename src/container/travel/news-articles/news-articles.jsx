@@ -7,7 +7,7 @@ function NewsArticles() {
     <NewsArticlesSectionStyle>
       <div className="wrapper">
         <h3 className="site-title site-title-big">Latest News & Articles</h3>
-        <p className="article-heading-paragraph">
+        <p className="article-heading-paragraph mb-40">
           Stay informed with our latest news and articles, delivering
           up-to-the-minute updates and insightful content to keep you ahead in
           the world of travel and exploration

@@ -1,6 +1,7 @@
 import styled from "styled-components"
 
 const NewsArticleItemStyle = styled.article`
+
   .blog-item {
     padding: 2.5rem;
     overflow: hidden;
@@ -67,11 +68,13 @@ const NewsArticleItemStyle = styled.article`
     border: 4px solid #f4f5f6;
     display: flex;
     justify-content: space-between;
+
   }
   .author-and-date > a {
     display: flex;
     align-items: center;
     gap: 10px;
+    font-weight: 300;
   }
   .vertical-border {
     width: 1px;
@@ -80,6 +83,9 @@ const NewsArticleItemStyle = styled.article`
   .blog-item-description {
     text-align: left;
     line-height: 1.5;
+    color: 363539;
+    font-size: var(--site-font-size-normal);
+    font-weight: 400;
   }
   .curved-text-wrapper {
     top: 50%;

@@ -1,7 +1,9 @@
 import styled from "styled-components"
 
 const NewsArticlesSectionStyle = styled.section`
-padding: 3rem 0;
+padding-top: 6rem;
+padding-bottom: 3rem;
+background-color: #fff;
   a {
     color: #fff;
   }
