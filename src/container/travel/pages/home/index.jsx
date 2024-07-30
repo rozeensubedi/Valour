@@ -11,8 +11,8 @@ import NewsArticles from '../../news-articles/news-articles'
 import DiscountArea from '../../discount-area/discount-area'
 import SubscribeArea from '../../subscribe-area/subscrible-area'
 import AppInfo from '../../app-info/app-info'
-import ContactUsStyle from '../../contact-us/contact-us.style'
 import ContactUs from '../../contact-us/contact-us'
+import Testimonial from '../../testimonial/testimonial'
 
 function Index() {
   return (
@@ -26,9 +26,10 @@ function Index() {
     <AppInfo/>
     <PopularTours/>
     <DiscountArea/>
-    <NewsArticles/>
+    <Testimonial/>
     <SubscribeArea/>
     <ContactUs/>
+    <NewsArticles/>
     </>
   )
 }

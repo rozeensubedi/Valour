@@ -27,9 +27,9 @@ function About() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="about-right-content">
-                <span className="sub-title">Get To Know Us</span>
-                <h3 className="site-title site-title-big mb-30">
-                  Get the Best Travel Experience
+                <span className="sub-title">About our company</span>
+                <h3 className="site-title site-title-big mb-50">
+                  Experience the World with Our Company
                 </h3>
                 <div className="features-content-detail mb-30">
                   <div className="features-list-detail mb-20">
