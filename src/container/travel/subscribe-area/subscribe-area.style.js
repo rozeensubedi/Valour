@@ -11,6 +11,9 @@ const SubscribeAreaStyle = styled.section`
   }
   .discover-special-deals {
     margin: 20px;
+    background-image: url(${FamilyOnBeachImage});
+    background-size: cover;
+    background-position: center center;
     padding: 5rem 7rem 3rem 1rem;
     border-radius: 10px;
     border-radius: 10px 10px 10px 10px;
