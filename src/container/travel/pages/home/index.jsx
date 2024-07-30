@@ -10,6 +10,8 @@ import PopularTours from '../../popular-tours/popular-tours'
 import NewsArticles from '../../news-articles/news-articles'
 import DiscountArea from '../../discount-area/discount-area'
 import SubscribeArea from '../../subscribe-area/subscrible-area'
+import AppInfo from '../../app-info/app-info'
+import ContactUs from '../../contact-us/contact-us'
 import Testimonial from '../../testimonial/testimonial'
 
 function Index() {
@@ -21,10 +23,12 @@ function Index() {
     <BookingSearch/>
     <About/>
     <Destination/>
+    <AppInfo/>
     <PopularTours/>
     <DiscountArea/>
     <Testimonial/>
     <SubscribeArea/>
+    <ContactUs/>
     <NewsArticles/>
     </>
   )

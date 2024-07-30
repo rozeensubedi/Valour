@@ -72,6 +72,7 @@ const NewsArticleItemStyle = styled.article`
     display: flex;
     align-items: center;
     gap: 10px;
+    font-weight: 300;
   }
   .vertical-border {
     width: 1px;
@@ -80,6 +81,9 @@ const NewsArticleItemStyle = styled.article`
   .blog-item-description {
     text-align: left;
     line-height: 1.5;
+    color: 363539;
+    font-size: var(--site-font-size-normal);
+    font-weight: 400;
   }
   .curved-text-wrapper {
     top: 50%;
@@ -122,7 +126,7 @@ const NewsArticleItemStyle = styled.article`
     animation: spin 5000ms infinite linear;
   }
   .curved-text-wrapper:after {
-       top: 50%;
+    top: 50%;
     content: "";
     width: 190px;
     height: 190px;
@@ -132,9 +136,9 @@ const NewsArticleItemStyle = styled.article`
     -webkit-transform: translateY(-50%);
     transform: translateY(-50%);
   }
-    .external-link-svg{
+  .external-link-svg {
     position: absolute;
-    }
+  }
 `
 
 export default NewsArticleItemStyle

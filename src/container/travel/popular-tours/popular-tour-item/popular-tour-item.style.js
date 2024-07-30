@@ -1,19 +1,19 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const PopularTourItemStyle = styled.div`
- .popular-tour-item {
+  text-align: left;
+  .popular-tour-item {
     box-shadow: 0 0 23px rgba(10, 10, 10, 0.08);
     -moz-box-shadow: 0 0 23px rgba(10, 10, 10, 0.08);
     -webkit-box-shadow: 0 0 23px rgba(10, 10, 10, 0.08);
     border-radius: 3px;
     -moz-border-radius: 3px;
     -webkit-border-radius: 3px;
-    // padding: 0 !important;
   }
-      .popular-tour-content {
+  .popular-tour-content {
     background: #fff;
-    padding: 0.5rem;
-    padding-top: 2rem;
+    padding: 2rem;
+    padding-top: 3rem;
     position: relative;
     color: #8c8c8c;
   }
@@ -23,21 +23,24 @@ const PopularTourItemStyle = styled.div`
     text-transform: none;
     padding-right: 0;
     color: #383838;
+    font-size: var(--site-font-size-small);
   }
   .popular-tour-content-title a {
     color: #333;
     margin: 0;
-    display: flex !important;
-    justify-content: space-between;
-    gap: 8px;
+  }
+  .popular-tour-content-title svg {
+    margin-right: 0.8rem;
+    display: block;
   }
   .popular-tour-content-title span {
   }
-   .tour-info {
+  .tour-info {
     font-size: var(--site-font-size-normal);
-    font-weight: 500;
+    font-weight: 300;
     align-items: center;
     display: flex;
+    text-align: left;
   }
   .tour-info > svg {
     margin-right: 12px;
@@ -45,11 +48,7 @@ const PopularTourItemStyle = styled.div`
   .review-star {
     margin-right: 0.4rem;
   }
-  .review-text {
-    margin-left: 0.6rem;
-    font-size: 1.1rem;
-    font-weight: 400;
-  }
+
   .price-list {
     text-align: right;
   }
@@ -61,20 +60,20 @@ const PopularTourItemStyle = styled.div`
     text-decoration: line-through;
   }
   .new-price {
-    color: #f97150;
+    color: var(--site-secondary-color);
     font-size: var(--site-font-size-medium);
     line-height: 1;
     margin-top: 6px;
-    font-weight: 800;
+    font-weight: 600;
   }
   .item-ribbon {
     color: #fff;
-    background: #f97150;
-    padding: 1rem 1.7rem;
+    background: var(--site-primary-color);
+    padding: 1rem;
     line-height: 1;
     z-index: 2;
     position: absolute;
-    font-size: var(--site-font-size-small);
+    font-size: var(--site-font-size-normal);
     font-weight: 600;
     border-right-color: rgba(249, 113, 80, 0.5);
     border-width: 0 1rem 1rem 1rem;
@@ -82,9 +81,12 @@ const PopularTourItemStyle = styled.div`
     border-top-color: transparent;
     border-bottom-color: transparent;
     top: -20px;
+    font-weight: 400;
   }
-    .review-section{
-    text-align: left;
-    }
-`;
+  .review-section {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+  }
+`
 export default PopularTourItemStyle
