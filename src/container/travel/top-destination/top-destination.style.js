@@ -27,6 +27,7 @@ const DestinationStyle = styled.div`
   .top-destination-content {
     position: relative;
     overflow: hidden;
+    border-radius: 2rem;
   }
   .top-destination-details {
     position: absolute;

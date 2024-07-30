@@ -24,9 +24,6 @@ const TravelStyle = createGlobalStyle`
   --site-font-family-heading: "Playfair Display", serif;
   --site-line-height-normal: 1.6;
 }
-  html{
-  text-align: center;
-  }
 ul {
 list-style-type: none;
 }
@@ -35,7 +32,7 @@ text-decoration: none;
 }
 h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
-  margin: 0 !important;
+  margin: 0;
 }
 button, .button{
  border-radius: 0.4rem;
