@@ -32,7 +32,7 @@ text-decoration: none;
 }
 h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
-  margin: 0;
+  margin: 0 !important;
 }
 button, .button{
  border-radius: 0.4rem;
