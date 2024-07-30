@@ -60,7 +60,7 @@ const PopularTourItemStyle = styled.div`
     text-decoration: line-through;
   }
   .new-price {
-    color: #f97150;
+    color: var(--site-secondary-color);
     font-size: var(--site-font-size-medium);
     line-height: 1;
     margin-top: 6px;
@@ -68,7 +68,7 @@ const PopularTourItemStyle = styled.div`
   }
   .item-ribbon {
     color: #fff;
-    background: #f97150;
+    background: var(--site-primary-color);
     padding: 1rem;
     line-height: 1;
     z-index: 2;

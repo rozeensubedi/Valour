@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 const NewsArticleItemStyle = styled.article`
-
   .blog-item {
     padding: 2.5rem;
     overflow: hidden;
@@ -68,7 +67,6 @@ const NewsArticleItemStyle = styled.article`
     border: 4px solid #f4f5f6;
     display: flex;
     justify-content: space-between;
-
   }
   .author-and-date > a {
     display: flex;
@@ -128,7 +126,7 @@ const NewsArticleItemStyle = styled.article`
     animation: spin 5000ms infinite linear;
   }
   .curved-text-wrapper:after {
-       top: 50%;
+    top: 50%;
     content: "";
     width: 190px;
     height: 190px;
@@ -138,9 +136,9 @@ const NewsArticleItemStyle = styled.article`
     -webkit-transform: translateY(-50%);
     transform: translateY(-50%);
   }
-    .external-link-svg{
+  .external-link-svg {
     position: absolute;
-    }
+  }
 `
 
 export default NewsArticleItemStyle

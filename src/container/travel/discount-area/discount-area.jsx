@@ -33,11 +33,17 @@ function DiscountArea() {
                 </h3>
                 <ul className="discount-items">
                   <li className="mb-10">
-                      <IoRibbonSharp size={30} color="#2D8FC7"/>
+                    <IoRibbonSharp
+                      size={30}
+                      color="var(--site-primary-color)"
+                    />
                     Unlimited Fonts
                   </li>
                   <li>
-                      <IoRibbonSharp size={30} color="#2D8FC7"/>
+                    <IoRibbonSharp
+                      size={30}
+                      color="var(--site-primary-color)"
+                    />
                     Free Fixes & Updates
                   </li>
                 </ul>

@@ -18,12 +18,12 @@ function PopularTourItem() {
         <div className="popular-tour-content">
           <h3 className="site-title site-title-small popular-tour-content-title mb-30">
             <Link to="/">
-              <MdTour color="#e85e34" size={30} />
+              <MdTour color="var(--site-secondary-color)" size={30} />
               <span>Venice, Rome and Milan - 9 Days 8 Nights</span>
             </Link>
           </h3>
           <div className="tour-info mb-10">
-            <RxLapTimer size={18} color="#f97150" />
+            <RxLapTimer size={18} color="var(--site-secondary-color" />
             <span className="days-left">7 days</span>
           </div>
           <div className="column-row">

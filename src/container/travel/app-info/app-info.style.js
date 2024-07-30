@@ -40,11 +40,7 @@ const AppInfoStyle = styled.section`
     position: absolute;
     -webkit-transition: all 1000ms ease;
     transition: all 1000ms ease;
-    background: linear-gradient(
-      90deg,
-      rgb(67, 0, 231) 0%,
-      rgb(125, 0, 252) 100%
-    );
+    background: linear-gradient(194deg, rgba(162,176,91,1) 10%, rgba(0,155,19,1) 100%);;
     border-radius: 200px 200px 20px 20px;
   }
   ul {

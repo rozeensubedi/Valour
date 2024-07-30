@@ -3,7 +3,7 @@ import FamilyOnBeachImage from "../../../common/assets/images/travel/subscribe-a
 
 const SubscribeAreaStyle = styled.section`
   padding: 6rem 0;
-
+  background-color: #fff;
   .discover-special-deals,
   .newsletter-area {
     border-color: #e1e1e1;
