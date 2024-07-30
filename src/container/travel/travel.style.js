@@ -7,8 +7,8 @@ const TravelStyle = createGlobalStyle`
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
-  --site-primary-color: #4e4feb;
-  --site-secondary-color: #248ac5;
+  --site-primary-color: #009b13;
+  --site-secondary-color: #a2b05b;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);
@@ -17,11 +17,11 @@ const TravelStyle = createGlobalStyle`
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 2rem;
   --site-font-size-medium: 2.5rem;
-  --site-font-size-big: 5rem;
+  --site-font-size-big: 4rem;
   --site-font-size-large: 7rem;
   --swiper-navigation-size: 1rem !important;
   --site-font-family-general: "Roboto", sans-serif;
-  --site-font-family-heading: "Poppins", sans-serif;
+  --site-font-family-heading: "Playfair Display", serif;
   --site-line-height-normal: 1.6;
 }
   html{
@@ -33,6 +33,10 @@ list-style-type: none;
 a{
 text-decoration: none; 
 }
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600 !important;
+  margin: 0;
+}
 button, .button{
  border-radius: 0.4rem;
 }
@@ -41,11 +45,19 @@ button, .button{
   margin: 0;
   padding: 0;
 }
-button, .button{
- padding: 1.6rem 2rem;
- font-size: 1.6rem;
- font-weight: 500;
+.site-button {
+  display: inline-block;
+    font-size: var(--site-font-size-normal);
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    background: var(--site-secondary-color);
+    padding: 1.8rem 3rem;
+    border-radius: 1rem;
+    color: var(--site-alt-text-color);
 }
-
+body{
+background-color: #f8f4f1 !important;
+}
 `
 export default TravelStyle

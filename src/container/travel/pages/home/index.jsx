@@ -2,6 +2,10 @@ import React from 'react'
 import TravelStyle from '../../travel.style'
 import Banner from '../../banner/banner'
 import "../../../../common/assets/css/index.css"
+import Header from '../../header/header'
+import About from '../../about/about'
+import BookingSearch from '../../booking-search/booking-search'
+import Destination from '../../top-destination/top-destination'
 import PopularTours from '../../popular-tours/popular-tours'
 import NewsArticles from '../../news-articles/news-articles'
 import DiscountArea from '../../discount-area/discount-area'
@@ -11,7 +15,11 @@ function Index() {
   return (
     <>
     <TravelStyle/>
+    <Header/>
     <Banner/>
+    <BookingSearch/>
+    <About/>
+    <Destination/>
     <PopularTours/>
     <DiscountArea/>
     <NewsArticles/>
