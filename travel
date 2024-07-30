@@ -1,6 +1,4 @@
-main: https://themes.hibotheme.com/prala/
-
-header: https://tripptheme.com/tripp4/
+header: 
 
 banner: https://demo.goodlayers.com/traveltour/homepages/main5/
 https://themexriver.com/wp/goyto/home-3/
@@ -28,14 +26,6 @@ https://themexriver.com/wp/goyto/home-6/
 discount: https://demo.goodlayers.com/traveltour/main4/
 https://demo.goodlayers.com/traveltour/
 https://themexriver.com/wp/goyto/home-3/
-banner: https://preview.mizanthemes.com/tour-travel-package/
-        https://themepalacedemo.com/ultravel-pro/
-        https://preview.themeforest.net/item/travelosophy-a-new-point-of-view/full_screen_preview/34016329?_ga=2.234832217.678828179.1722139027-364636145.1722139027
-
-
-top destination:  https://tripptheme.com/tripp1/
-
-cta: https://tripptheme.com/tripp1/
 
 trip: https://travel.nicdark.com/city-tour/
 
@@ -49,6 +39,7 @@ why-choose-us:
 https://demo.goodlayers.com/traveltour/hiking/
 
 testimonials: https://travel.nicdark.com/travel-agency-wordpress-theme/
+https://themexriver.com/wp/goyto/home-7/
 
 adventure-travel: https://travel.nicdark.com/tourism-wordpress-theme/
 
@@ -56,3 +47,6 @@ contact-us: https://travel.nicdark.com/tourism-wordpress-theme/contact-us/
 
 
 pricing: https://travel.nicdark.com/city-tour/
+
+
+search-page: https://themexriver.com/wp/goyto/trip-search-result/

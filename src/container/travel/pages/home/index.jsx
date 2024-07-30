@@ -6,6 +6,10 @@ import Header from '../../header/header'
 import About from '../../about/about'
 import BookingSearch from '../../booking-search/booking-search'
 import Destination from '../../top-destination/top-destination'
+import PopularTours from '../../popular-tours/popular-tours'
+import NewsArticles from '../../news-articles/news-articles'
+import DiscountArea from '../../discount-area/discount-area'
+import SubscribeArea from '../../subscribe-area/subscrible-area'
 
 function Index() {
   return (
@@ -16,6 +20,10 @@ function Index() {
     <BookingSearch/>
     <About/>
     <Destination/>
+    <PopularTours/>
+    <DiscountArea/>
+    <NewsArticles/>
+    <SubscribeArea/>
     </>
   )
 }
