@@ -5,22 +5,33 @@ import NewsArticleItem from "./news-article-item/news-article-item"
 function NewsArticles() {
   return (
     <NewsArticlesSectionStyle>
-      <div className="wrapper">
-        <h3 className="site-title site-title-big">Latest News & Articles</h3>
-        <p className="article-heading-paragraph mb-40">
-          Stay informed with our latest news and articles, delivering
-          up-to-the-minute updates and insightful content to keep you ahead in
-          the world of travel and exploration
-        </p>
-        <div className="column-row news-and-articles">
-          <div className="column column-4 column-md-6 column-sm-12">
-           <NewsArticleItem/>
+      <div className="site-section site-blog-section">
+        <div className="wrapper">
+          <div className="column-row mb-50">
+            <div className="column column-5 column-sm-12">
+              <span className="sub-title">Blog & news</span>
+              <h3 className="site-title site-title-big">
+                Get More Update News and Blog
+              </h3>
+            </div>
+            <div className="column column-7 column-sm-12">
+              <p>
+                Stay informed with our latest news and articles, delivering
+                up-to-the-minute updates and insightful content to keep you
+                ahead in the world of travel and exploration
+              </p>
+            </div>
           </div>
-          <div className="column column-4 column-md-6 column-sm-12">
-           <NewsArticleItem/>
-          </div>
-          <div className="column column-4 column-md-6 column-sm-12">
-           <NewsArticleItem/>
+          <div className="column-row news-and-articles">
+            <div className="column column-4 column-md-6 column-sm-12">
+              <NewsArticleItem />
+            </div>
+            <div className="column column-4 column-md-6 column-sm-12">
+              <NewsArticleItem />
+            </div>
+            <div className="column column-4 column-md-6 column-sm-12">
+              <NewsArticleItem />
+            </div>
           </div>
         </div>
       </div>
