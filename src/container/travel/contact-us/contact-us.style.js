@@ -3,6 +3,7 @@ import styled from "styled-components"
 const ContactUsStyle = styled.section`
   text-align: left;
   color: #fff;
+  background-color: #fff;
   .contact-us-wrapper {
     -webkit-box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
     box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
@@ -60,14 +61,14 @@ const ContactUsStyle = styled.section`
       color: #000;
       font-size: var(--font-size-medium);
     }
-    .MuiPaper-root .accordian-item {
+    .contact-us-wrapper .MuiPaper-root .accordian-item {
       border: none;
       border-radius: 0px;
       margin-bottom: 30px;
       padding-bottom: 30px;
       border-bottom: 1px solid #182022;
     }
-    .MuiPaper-root .accordian-title {
+   .contact-us-wrapper .MuiPaper-root .accordian-title {
       font-size: 2rem;
       padding: 0;
       border: none;
@@ -78,7 +79,7 @@ const ContactUsStyle = styled.section`
       line-height: 1.738;
       display: inline-block;
     }
-     .MuiPaper-root .accordian-content{
+    .contact-us-wrapper .MuiPaper-root .accordian-content{
       font-size: 18px;
     line-height: 30px;
     line-height: 1.667;
