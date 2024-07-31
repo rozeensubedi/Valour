@@ -37,10 +37,8 @@ function NewsArticleItem() {
             />
           </Link>
         </div>
-        <h4 className="site-title blog-title">
-          <Link to="/">Island Hopping and Weather</Link>
-        </h4>
         <div className="author-date-image mb-20">
+          <img className="blog-image" src={BlogOneImage} loading="lazy" />
           <div className="author-and-date">
             <Link to="">
               <CgProfile />
@@ -52,12 +50,16 @@ function NewsArticleItem() {
               <span>July 24, 2024</span>
             </Link>
           </div>
-          <img className="blog-image" src={BlogOneImage} loading="lazy" />
         </div>
-        <p className="blog-item-description">
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veritatis,
-          quis reprehenderit quas, id recusandae ipsum earum placeat
-        </p>
+        <div className="blog-description-content">
+          <h3 className="site-title site-title-medium">
+            <Link to="/">Island Hopping and Weather</Link>
+          </h3>
+          <p className="blog-item-description">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veritatis,
+            quis reprehenderit quas, id recusandae ipsum earum placeat
+          </p>
+        </div>
       </div>
     </NewsArticleItemStyle>
   )
