@@ -1,7 +1,7 @@
 import React, { useState } from "react"
 import ContactUsStyle from "./contact-us.style"
 import AccordianItem from "../../../common/components/faq-item"
-import AccordianImage from "../../../common/assets/images/travel/accordian/accordian-image.jpg";
+import AccordianImage from "../../../common/assets/images/travel/accordian/accordian-image.jpg"
 
 function ContactUs() {
   const [panel, setPanel] = useState("panel1")
@@ -9,7 +9,7 @@ function ContactUs() {
   const accordianContent = (
     <div className="column-row accordian-content-wrapper">
       <div className="column column-4">
-        <img src={AccordianImage}/>
+        <img src={AccordianImage} />
       </div>
       <div className="column column-8">
         <p>Every pleasure is to be welcomed and every pain</p>
