@@ -26,13 +26,13 @@ function Index() {
     <About/>
     <Destination/>
     <AppInfo/>
-    <PopularTours/>
     <DiscountArea/>
+    <PopularTours/>
     <Testimonial/>
-    <SubscribeArea/>
     <PricingTable/>
-    <ContactUs/>
+    <SubscribeArea/>
     <NewsArticles/>
+    <ContactUs/>
     <Footer/>
     </>
   )

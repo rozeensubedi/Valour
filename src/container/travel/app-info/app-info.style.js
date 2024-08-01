@@ -1,102 +1,103 @@
 import styled from "styled-components"
 
 const AppInfoStyle = styled.section`
-  .info-section {
-    text-align: left;
-    padding: 0 1rem;
-  }
-  .info-section p {
-    font-size: var(--site-font-size-small);
-    color: #363539;
-    font-weight: 300;
-  }
-  .image-section-wrapper {
-    padding: 0 2rem;
-  }
-  .image-section {
-    position: relative;
-    height: 100%;
-    width: 90%;
-    margin: auto;
-  }
-  .image-section > * {
-    z-index: 5;
-  }
-  .image-ss {
-    height: 100%;
-  }
-  .placeholder-image {
-    position: absolute;
-    right: -10%;
-    bottom: -18%;
-  }
-  .image-section:before {
-    left:0;
-    bottom: 0;
-    z-index: -1;
-    content: "";
-    width: 100%;
-    height: 508px;
-    position: absolute;
-    -webkit-transition: all 1000ms ease;
-    transition: all 1000ms ease;
-    background: linear-gradient(194deg, rgba(162,176,91,1) 10%, rgba(0,155,19,1) 100%);;
-    border-radius: 200px 200px 20px 20px;
-  }
-  ul {
-    margin: 0;
-  }
-  li {
+  .app-features-list li {
     padding: 1rem 0;
     display: flex;
+    gap: 1rem;
     align-items: center;
   }
-  li > span {
-    font-weight: 800;
-    font-size: var(--site-font-size-small);
-    line-height: 1.5;
-  }
-  li > .icon-wrapper {
+  .tick-icon {
     height: 2.5rem;
     width: 2.5rem;
     background-color: var(--site-primary-color);
     padding: 0.7rem;
     border-radius: 2rem;
-    display: inline-flex;
+    display: flex;
     justify-content: center;
     align-items: center;
-    margin-right: 0.5rem;
   }
-    .links-wrapper{
+  .app-features-list span {
+    font-weight: 800;
+    font-size: 2.2rem;
+  }
+  .app-links-list {
     display: flex;
-    }
-  .links-wrapper > a {
+    gap: 3rem;
+    align-items: center;
+  }
+  .app-links-list a {
     background: #000;
     border: none;
-    padding: 1rem;
+    padding: 1.5rem;
     display: inline-block;
-    margin: 1rem;
-    width: 20rem;
+    width: 23rem;
   }
-    a > .column-row{
-    align-items: center;
-    }
-  .text-wrapper > * {
+  .app-links-list span {
     text-align: left;
-    color: #fff;
+    color: var(--site-alt-text-color);
     display: block;
-    margin-top: 0.3rem;
+    margin-top: 0.5rem;
   }
-  .store-icon {
-    height: 5rem;
-    width: 5rem;
-    fill: #fff;
+  .app-links-list svg {
+    height: 3.5rem;
+    width: 3.5rem;
+  }
+  .site-app-section .column-6:last-child {
+    align-self: center;
+    padding-left: 4rem;
+  }
+  .app-links-list .column-4 {
+    align-self: center;
   }
 
-  @media only screen and (max-width: 1200px) {
-    .image-section-wrapper {
-      margin-bottom: 8rem;
-    }
+  .app-image-area {
+    position: relative;
+    margin-right: 7rem;
+  }
+  .app-image-one {
+    width: 42rem;
+    height: 60rem;
+    margin: 0 auto;
+    border: 0.8rem solid var(--site-seconadary-bg-color);
+    border-bottom: none;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    overflow: hidden;
+  }
+  .app-image-two {
+    width: 30rem;
+    height: 30rem;
+    border-radius: 2rem;
+    overflow: hidden;
+  }
+  .app-image.app-image-two {
+    position: absolute;
+    bottom: -5rem;
+    right: -6rem;
+  }
+  .app-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .app-image-area:before {
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    z-index: -1;
+    content: "";
+    width: 100%;
+    height: 50rem;
+    position: absolute;
+    -webkit-transition: all 1000ms ease;
+    transition: all 1000ms ease;
+    background: linear-gradient(
+      180deg,
+      rgba(162, 176, 91, 1) 10%,
+      rgba(0, 155, 19, 1) 100%
+    );
+    border-radius: 20rem 20rem 2rem 2rem;
   }
 `
 export default AppInfoStyle

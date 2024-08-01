@@ -9,6 +9,7 @@ import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 import { Link } from "gatsby"
 import hostingLogo from "../../../common/assets/images/hosting/header/hosting-logo.webp"
+import BasicModal from "../../../common/components/login-register-form.jsx"
 
 function Header({ navItems }) {
   const changeSubMenuSetting = div => {
@@ -21,9 +22,14 @@ function Header({ navItems }) {
         <div className="wrapper">
           <div className="site-header-wrapper">
             <div className="header-section header-section-left">
-               <Link to="/" aria-label="Valour Hosting Home"><img src={hostingLogo} alt="Hosting Site Logo" loading="lazy"/></Link>
+              <Link to="/" aria-label="Valour Hosting Home">
+                <img src={hostingLogo} alt="Hosting Site Logo" loading="lazy" />
+              </Link>
             </div>
-            <nav className="header-section header-section-middle" aria-label="Main Navigation">
+            <nav
+              className="header-section header-section-middle"
+              aria-label="Main Navigation"
+            >
               <ul className="nav-list">
                 {navItems.map(
                   ({ text, link, subMenu = [], subMenuType = "" }, index) => {
@@ -63,6 +69,11 @@ function Header({ navItems }) {
               </ul>
             </nav>
             <div className="section-header section-header-right">
+              {/* <ButtonWrapper
+                wrapperClass="navbar-button-wrapper"
+                text="Log In"
+              /> */}
+              <BasicModal/>
               <ButtonWrapper
                 wrapperClass="navbar-button-wrapper"
                 text="Client Area"
@@ -73,9 +84,9 @@ function Header({ navItems }) {
                     return (
                       <div key={`swipeableNavItem${index}`} className="">
                         <li
-                        onKeyDown={e => {
-                          changeSubMenuSetting(e.currentTarget)
-                        }}
+                          onKeyDown={e => {
+                            changeSubMenuSetting(e.currentTarget)
+                          }}
                           onClick={e => {
                             changeSubMenuSetting(e.currentTarget)
                           }}
@@ -88,14 +99,16 @@ function Header({ navItems }) {
                           <ul className="submenu-list">
                             {item.subMenu.map((subMenuItem, index) => {
                               return (
-                                <li
-                                  key={`itemSubMenu${index}`}
-                                >
+                                <li key={`itemSubMenu${index}`}>
                                   <Link
                                     to={subMenuItem.link}
                                     className="submenu-item"
                                   >
-                                    <img src={subMenuItem.image} alt={subMenuItem.title} loading="lazy" />
+                                    <img
+                                      src={subMenuItem.image}
+                                      alt={subMenuItem.title}
+                                      loading="lazy"
+                                    />
                                     <div className="submenu-content">
                                       <p>{subMenuItem.title}</p>
                                     </div>

@@ -1,26 +1,28 @@
 import styled from "styled-components"
 
 const PricingTableStyling = styled.section`
-  background-color: #fff;
-  padding: 6rem 0 3rem 0;
-  text-align: center;
-  .pricing-table-item {
+  .site-pricing-section .site-header {
+    width: 70rem;
+    margin: 0 auto 5rem;
+  }
+  .pricing-content {
     padding: 7rem 5rem;
     border-radius: 2rem;
+    text-align: center;
+    color: var(--site-alt-text-color);
   }
-  .pricing-table-item-half-board {
-    background: #f9f4f0;
+  .pricing-left-content {
+    background: var(--site-bg-color);
+    color: var(--site-text-color);
+    transform: scale(0.97);
   }
-  .pricing-table-item-all-inclusive {
+  .pricing-center-content {
     background: var(--site-primary-color);
-    color: #fff;
   }
-  .pricing-table-item-excursions-included {
+  .pricing-right-content {
     background: #cc976c;
-        color: #fff;
-
+    transform: scale(0.97);
   }
-
   .pricing-area {
     display: flex;
     align-items: flex-end;
@@ -37,18 +39,17 @@ const PricingTableStyling = styled.section`
   .button {
     background: #000;
     color: #fff;
-    padding: 1.5rem 3rem;
-    border-radius: 1.2rem;
+    font-weight: 500;
+    padding: 2rem 4rem;
+    border-radius: 0.4rem;
     border: none;
   }
   .button:hover {
     background: #000;
     transform: scale(1.1);
   }
-    p{
+  .site-pricing-section p {
     color: #6e6e6e;
-    line-height: 1.5;
-    font-size: var(--site-font-size-small);
-    }
+  }
 `
 export default PricingTableStyling

@@ -22,7 +22,7 @@ function NewsArticles() {
               </p>
             </div>
           </div>
-          <div className="column-row news-and-articles">
+          <div className="column-row">
             <div className="column column-4 column-md-6 column-sm-12">
               <NewsArticleItem />
             </div>

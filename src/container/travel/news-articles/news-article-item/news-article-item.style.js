@@ -26,17 +26,10 @@ const NewsArticleItemStyle = styled.article`
     background: #333;
   }
   .blog-item-image-hover img {
-    opacity: 0.6;
+    opacity: 0.7;
     height: 100%;
     width: 100%;
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
-  }
-  .blog-title a {
-    color: inherit;
-    font-weight: 700;
-  }
-  .blog-image {
-    overflow: hidden;
   }
   .blog-image img {
     width: 100%;
@@ -74,7 +67,6 @@ const NewsArticleItemStyle = styled.article`
   .blog-description-content {
     color: var(--site-text-color);
   }
-
   .vertical-border {
     border: 0.05rem solid #fff;
   }
@@ -82,8 +74,8 @@ const NewsArticleItemStyle = styled.article`
     top: 50%;
     left: 0;
     right: 0;
-    width: 190px;
-    height: 190px;
+    width: 19rem;
+    height: 19rem;
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
@@ -96,7 +88,7 @@ const NewsArticleItemStyle = styled.article`
     -webkit-box-pack: center;
     -ms-flex-pack: center;
     justify-content: center;
-    border: 2px dashed #fff;
+    border: 0.2rem dashed var(--site-bg-color);
     -webkit-transform: translateY(-50%);
     transform: translateY(-50%);
     -webkit-transition: all 500ms ease;
@@ -105,11 +97,11 @@ const NewsArticleItemStyle = styled.article`
   .curved-text-wrapper:before {
     top: 50%;
     content: "";
-    width: 126px;
-    height: 126px;
+    width: 12.6rem;
+    height: 12.6rem;
     position: absolute;
     border-radius: 100%;
-    border: 2px dashed #fff;
+    border: 0.2rem dashed var(--site-bg-color);
     -webkit-transform: translateY(-50%);
     transform: translateY(-50%);
   }
@@ -121,11 +113,11 @@ const NewsArticleItemStyle = styled.article`
   .curved-text-wrapper:after {
     top: 50%;
     content: "";
-    width: 190px;
-    height: 190px;
+    width: 19rem;
+    height: 19rem;
     position: absolute;
     border-radius: 100%;
-    border: 32px solid rgba(255, 255, 255, 0.2);
+    border: 3.2rem solid rgba(255, 255, 255, 0.2);
     -webkit-transform: translateY(-50%);
     transform: translateY(-50%);
   }

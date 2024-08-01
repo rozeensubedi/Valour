@@ -1,57 +1,66 @@
 import React, { useState } from "react"
 import ContactUsStyle from "./contact-us.style"
 import AccordianItem from "../../../common/components/faq-item"
-import AccordianImage from "../../../common/assets/images/travel/accordian/accordian-image.jpg"
+import { FaLongArrowAltRight } from "react-icons/fa"
+import AccordianImgOne from "../../../common/assets/images/travel/accordian/accordian-image-one.webp"
 
 function ContactUs() {
   const [panel, setPanel] = useState("panel1")
 
   const accordianContent = (
-    <div className="column-row accordian-content-wrapper">
+    <div className="column-row">
       <div className="column column-4">
-        <img src={AccordianImage} />
+        <img src={AccordianImgOne} />
       </div>
       <div className="column column-8">
-        <p>Every pleasure is to be welcomed and every pain</p>
-        <div className="content-item">Icon Investment Strategy</div>
-        <div className="content-item">Icon Risk Management</div>
+        <h3 className="site-title site-title-small mb-10">
+          Every h3leasure is to be welcomed and every pain
+        </h3>
+        <span>
+          <FaLongArrowAltRight size={30} color="var(--site-primary-color)" />
+          Icon Investment Strategy
+        </span>
+        <span>
+          <FaLongArrowAltRight size={30} color="var(--site-primary-color)" />
+          Icon Risk Management
+        </span>
       </div>
     </div>
   )
 
   return (
     <ContactUsStyle>
-      <div className="wrapper contact-us-wrapper">
-        <div className="column-row">
-          <div className="column column-6 faq-area">
-            <div className="faq-area-wrapper">
-              <AccordianItem
-                title={"Accordian Title"}
-                content={accordianContent}
-                expanded={panel}
-                handleChange={() => {
-                  setPanel("panel1")
-                }}
-                panel={`panel1`}
-              />
-              <AccordianItem
-                title={"Accordian Title"}
-                content={accordianContent}
-                expanded={panel}
-                handleChange={() => {
-                  setPanel("panel2")
-                }}
-                panel={`panel2`}
-              />
+      <div className="site-section site-contact-section">
+        <div className="wrapper">
+          <div className="column-row column-row-collapse">
+            <div className="column column-6">
+              <div className="contact-content contact-left-content">
+                <AccordianItem
+                  title={"Accordian Title"}
+                  content={accordianContent}
+                  expanded={panel}
+                  handleChange={() => {
+                    setPanel("panel1")
+                  }}
+                  panel={`panel1`}
+                />
+                <AccordianItem
+                  title={"Accordian Title"}
+                  content={accordianContent}
+                  expanded={panel}
+                  handleChange={() => {
+                    setPanel("panel2")
+                  }}
+                  panel={`panel2`}
+                />
+              </div>
             </div>
-          </div>
-          <div className="column column-6 form-area">
-            <div className="form-area-wrapper">
-              <h3 className="site-title site-title-big mb-20">Keep In Touch</h3>
-              <form action="">
-                <div className="column-row">
-                  <div className="column-6">
-                    <div className="input-wrapper">
+            <div className="column column-6">
+              <div className="contact-content contact-right-content">
+                <h3 className="site-title site-title-big">Keep In Touch</h3>
+                <form action="">
+                  <div className="column-row">
+                    <div className="column column-6">
                       <input
                         type="text"
                         id="firstName"
@@ -70,10 +79,13 @@ function ContactUs() {
                         name="query"
                         placeholder="How Can I Help you?"
                       />
+                      <input
+                        type="submit"
+                        className="button contact-submit"
+                        value={"Booking"}
+                      />
                     </div>
-                  </div>
-                  <div className="column-6">
-                    <div className="input-wrapper">
+                    <div className="column column-6">
                       <input
                         type="text"
                         id="query"
@@ -95,13 +107,8 @@ function ContactUs() {
                       />
                     </div>
                   </div>
-                  <input
-                    type="submit"
-                    className="button contact-submit"
-                    value={"Booking"}
-                  />
-                </div>
-              </form>
+                </form>
+              </div>
             </div>
           </div>
         </div>

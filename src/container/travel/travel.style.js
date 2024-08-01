@@ -24,9 +24,6 @@ const TravelStyle = createGlobalStyle`
   --site-font-family-heading: "Playfair Display", serif;
   --site-line-height-normal: 1.6;
 }
-ul {
-list-style-type: none;
-}
 a{
 text-decoration: none; 
 }
@@ -37,21 +34,30 @@ h1, h2, h3, h4, h5, h6 {
 button, .button{
  border-radius: 0.4rem;
 }
- ul {
+ul {
   list-style-type: none;
-  margin: 0;
+  margin: 0 !important;
   padding: 0;
 }
 .site-button {
   display: inline-block;
-    font-size: var(--site-font-size-normal);
-    text-transform: uppercase;
-    font-weight: 800;
-    letter-spacing: 0.1rem;
-    background: var(--site-secondary-color);
-    padding: 1.8rem 3rem;
-    border-radius: 1rem;
-    color: var(--site-alt-text-color);
+  font-size: var(--site-font-size-normal);
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0.1rem;
+  background: var(--site-secondary-color);
+  padding: 1.5rem 3rem;
+  border-radius: 0.4rem;
+  color: var(--site-alt-text-color);
+}
+.site-button:hover,
+.site-button:focus, 
+.site-button:active{
+ color: var(--site-alt-text-color) !important;
+}
+p{
+  font-size: 1.8rem;
+  margin: 1.5rem 0 !important;
 }
 body{
 background-color: #f8f4f1 !important;

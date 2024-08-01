@@ -1,23 +1,55 @@
 import React from "react"
 import PopularToursStyle from "./popular-tours.style"
 import { Link } from "gatsby"
-import { FaArrowRightLong } from "react-icons/fa6";
+import { FaArrowRightLong } from "react-icons/fa6"
 import PopularTourItem from "./popular-tour-item/popular-tour-item"
+import { Navigation } from "swiper/modules"
+import { Swiper, SwiperSlide } from "swiper/react"
+import "swiper/css"
+import "swiper/css/navigation"
 
 function PopularTours() {
   return (
     <PopularToursStyle>
-      <div className="wrapper popular-tours-wrapper">
-        <h3 className="site-title site-title-big mb-10">Popular Tours</h3>
-        <Link to="/">
-          <span className="link-text">View All Popular Tours</span>
-          <FaArrowRightLong />
-
-        </Link>
-        <div className="popular-tours-wrapper column-row">
-          <PopularTourItem/>
-          <PopularTourItem/>
-          <PopularTourItem/>
+      <div className="site-section site-popular-section">
+        <div className="wrapper">
+          <header className="text-center mb-40">
+            <h2 className="site-title site-title-big">Popular Tours</h2>
+            <Link to="/">
+              <span className="link-text">View All Popular Tours</span>
+              <FaArrowRightLong />
+            </Link>
+          </header>
+          <div className="popular-tour-swiper">
+            <Swiper
+              modules={[Navigation]}
+              spaceBetween={30}
+              slidesPerView={3}
+              loop={true}
+              navigation
+              onSwiper={swiper => console.log(swiper)}
+              onSlideChange={() => console.log("slide change")}
+            >
+              <SwiperSlide>
+                <PopularTourItem />
+              </SwiperSlide>
+              <SwiperSlide>
+                <PopularTourItem />
+              </SwiperSlide>
+              <SwiperSlide>
+                <PopularTourItem />
+              </SwiperSlide>
+              <SwiperSlide>
+                <PopularTourItem />
+              </SwiperSlide>
+              <SwiperSlide>
+                <PopularTourItem />
+              </SwiperSlide>
+              <SwiperSlide>
+                <PopularTourItem />
+              </SwiperSlide>
+            </Swiper>
+          </div>
         </div>
       </div>
     </PopularToursStyle>
