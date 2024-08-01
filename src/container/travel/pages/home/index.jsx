@@ -13,6 +13,7 @@ import SubscribeArea from '../../subscribe-area/subscrible-area'
 import AppInfo from '../../app-info/app-info'
 import ContactUs from '../../contact-us/contact-us'
 import Testimonial from '../../testimonial/testimonial'
+import PricingTable from '../../pricing-table/pricing-table'
 
 function Index() {
   return (
@@ -28,6 +29,7 @@ function Index() {
     <PopularTours/>
     <Testimonial/>
     <SubscribeArea/>
+    <PricingTable/>
     <ContactUs/>
     <NewsArticles/>
     </>
