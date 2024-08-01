@@ -10,14 +10,17 @@ const PricingTableStyling = styled.section`
   }
   .pricing-table-item-half-board {
     background: #f9f4f0;
+    transform: scale(0.97);
   }
+ 
   .pricing-table-item-all-inclusive {
     background: var(--site-primary-color);
     color: #fff;
   }
   .pricing-table-item-excursions-included {
     background: #cc976c;
-        color: #fff;
+    color: #fff;
+        transform: scale(0.97);
 
   }
 
@@ -45,10 +48,10 @@ const PricingTableStyling = styled.section`
     background: #000;
     transform: scale(1.1);
   }
-    p{
+  p {
     color: #6e6e6e;
     line-height: 1.5;
     font-size: var(--site-font-size-small);
-    }
+  }
 `
 export default PricingTableStyling

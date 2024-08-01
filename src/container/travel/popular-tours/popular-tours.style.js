@@ -9,5 +9,6 @@ const PopularToursStyle = styled.section`
     justify-content: center;
     margin-top: 1.5rem;
   }
+    .
 `
 export default PopularToursStyle

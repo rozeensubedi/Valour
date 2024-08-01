@@ -20,13 +20,35 @@ const PopularTourItemStyle = styled.div`
     position: absolute;
     top: 3rem;
     right: 3rem;
+    z-index: 2;
     border-radius: 0.5rem;
+  }
+  .popular-tour-image > a {
+    position: relative;
+    height: 100%;
+    widht: 100%;
+    display: block;
+    transition: 0.3s all ease-in-out;
+  }
+  .popular-tour-image > a:hover::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  .popular-tour-image > a:hover{
+    transform: scale(1.2);
   }
   .popular-tour-image img {
     width: 100%;
     height: 28rem;
     object-fit: cover;
   }
+
   .popular-tour-content {
     background: var(--site-bg-color);
     padding: 2rem 3rem;
@@ -44,7 +66,7 @@ const PopularTourItemStyle = styled.div`
     height: 7rem;
     color: var(--site-primary-color);
   }
-  .popular-price-rate .column-8{
+  .popular-price-rate .column-8 {
     align-self: center;
   }
   .review-section {
