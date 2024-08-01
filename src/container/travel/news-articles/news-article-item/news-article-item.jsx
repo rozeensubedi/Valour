@@ -1,6 +1,6 @@
 import React from "react"
 import NewsArticleItemStyle from "./news-article-item.style"
-import BlogOneImage from "../../../../common/assets/images/travel/news-articles/blog-1.jpg"
+import BlogOneImage from "../../../../common/assets/images/travel/news-articles/blog-image-one.webp"
 import { Link } from "gatsby"
 import { CgProfile } from "react-icons/cg"
 import { MdCalendarMonth } from "react-icons/md"
@@ -10,7 +10,7 @@ import { FaExternalLinkAlt } from "react-icons/fa"
 function NewsArticleItem() {
   return (
     <NewsArticleItemStyle>
-      <div className="blog-item mb-30">
+      <div className="blog-item">
         <div className="blog-item-image-hover">
           <img src={BlogOneImage} loading="lazy" />
           <Link to="/" className="curved-text-wrapper">
@@ -25,14 +25,14 @@ function NewsArticleItem() {
               reversed={false}
               text="Read More - - - - Read More - - - - Read More - - - -"
               svgProps={{ className: "rotating-curved-text" }}
-              textProps={{ style: { fontSize: 24 } }}
+              textProps={{ style: { fontSize: 22 } }}
               textPathProps={null}
               tspanProps={null}
               ellipseProps={null}
             />
             <FaExternalLinkAlt
               className="external-link-svg"
-              size={50}
+              size={35}
               color="#fff"
             />
           </Link>
@@ -55,7 +55,7 @@ function NewsArticleItem() {
           <h3 className="site-title site-title-medium">
             <Link to="/">Island Hopping and Weather</Link>
           </h3>
-          <p className="blog-item-description">
+          <p>
             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veritatis,
             quis reprehenderit quas, id recusandae ipsum earum placeat
           </p>

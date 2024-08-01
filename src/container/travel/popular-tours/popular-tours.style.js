@@ -1,25 +1,13 @@
 import styled from "styled-components"
 
 const PopularToursStyle = styled.section`
-  text-align: center;
-  img {
-    min-width: 100%;
-    object-fit: cover;
-  }
-    .site-title{
-      font-weight: 800 !important;
-    }
-
-  .popular-tours-wrapper {
-    padding-top: 6rem;
-    padding-bottom: 3rem;
-  }
-  .popular-tours-wrapper > a {
-    color: #e66836;
+  header a {
+    color: var(--site-primary-color);
     display: flex;
-    justify-content: center;
     align-items: center;
     gap: 1rem;
+    justify-content: center;
+    margin-top: 1.5rem;
   }
 `
 export default PopularToursStyle

@@ -24,8 +24,8 @@ function Index() {
     <About/>
     <Destination/>
     <AppInfo/>
-    <PopularTours/>
     <DiscountArea/>
+    <PopularTours/>
     <Testimonial/>
     <SubscribeArea/>
     <ContactUs/>
