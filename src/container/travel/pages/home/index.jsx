@@ -28,10 +28,10 @@ function Index() {
     <DiscountArea/>
     <PopularTours/>
     <Testimonial/>
-    <SubscribeArea/>
     <PricingTable/>
-    <ContactUs/>
+    <SubscribeArea/>
     <NewsArticles/>
+    <ContactUs/>
     </>
   )
 }
