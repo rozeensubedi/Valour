@@ -17,9 +17,6 @@ const DiscountAreaStyle = styled.section`
     width: 100%;
     object-fit: cover;
   }
-  .section-one {
-    text-align: left;
-  }
   .section-two-wrapper {
     display: flex;
     justify-content: flex-end;
