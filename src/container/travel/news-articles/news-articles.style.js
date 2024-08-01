@@ -1,19 +1,18 @@
 import styled from "styled-components"
 
 const NewsArticlesSectionStyle = styled.section`
-  a {
+  .site-blog-section a {
     color: #fff;
   }
   img {
-    object-position: 5% 15%;
+    object-position: 5% 40%;
     height: 26rem;
     min-width: 100%;
     object-fit: cover;
   }
   .site-blog-section .column-7 p {
     padding-left: 18rem;
-    padding-top: 4px;
-    font-size: 1.8rem
+    font-size: 1.8rem;
   }
 `
 
