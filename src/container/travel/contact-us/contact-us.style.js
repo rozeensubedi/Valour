@@ -1,96 +1,90 @@
 import styled from "styled-components"
 
 const ContactUsStyle = styled.section`
-  text-align: left;
-  color: #fff;
-  background-color: #fff;
-  .contact-us-wrapper {
+  .site-section.site-contact-section {
+    padding: 0;
+  }
+  .site-contact-section .wrapper {
     -webkit-box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
     box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
-    border-radius: 15px;
+    border-radius: 2rem;
     backgroud: #fff;
+    overflow: hidden;
   }
-  .faq-area-wrapper,
-  .form-area-wrapper {
-    padding: 7.5rem 5rem;
+  .contact-content {
+    padding: 6rem 5rem;
   }
-  .form-area-wrapper {
+  .contact-right-content {
     background: linear-gradient(
       90deg,
       rgba(0, 155, 19, 1) 0%,
       rgba(0, 255, 100, 1) 100%
     );
-    .faq-area-wrapper {
-      background-color: #fff;
-    }
-    h3 {
-      font-weight: 900;
-    }
-    .input-wrapper {
-      margin: 0.5rem !important;
-      padding: 0.5rem !important;
-    }
-    input[type="text"],
-    input[type="number"],
-    input[type="email"] {
-      background: transparent !important;
-      border: none !important;
-      border-bottom: 2px solid #fff !important;
-      outline: none;
-      border-radius: 0px !important;
-      padding: 3rem 1rem 1.5rem !important;
-      font-size: var(--site-font-size-small) !important;
-      color: #fff !important;
-      font-weight: 600;
-    }
-    ::placeholder {
-      /* Edge 12-18 */
-      color: #fff !important;
-      font-size: var(--site-font-size-normal) !important;
-      font-weight: 600;
-    }
-    .contact-submit {
-      background-color: #000;
-      display: block;
-      border-radius: 5rem;
-      margin: 5rem 0.5rem 0;
-      padding: 2rem 5rem;
-    }
-    .contact-submit:hover {
-      background-color: #fff;
-      color: #000;
-      font-size: var(--font-size-medium);
-    }
-    .contact-us-wrapper .MuiPaper-root .accordian-item {
-      border: none;
-      border-radius: 0px;
-      margin-bottom: 30px;
-      padding-bottom: 30px;
-      border-bottom: 1px solid #182022;
-    }
-   .contact-us-wrapper .MuiPaper-root .accordian-title {
-      font-size: 2rem;
-      padding: 0;
-      border: none;
-      color: #182022;
-      font-size: 22px;
-      font-weight: 800;
-      max-width: 85%;
-      line-height: 1.738;
-      display: inline-block;
-    }
-    .contact-us-wrapper .MuiPaper-root .accordian-content{
-      font-size: 18px;
-    line-height: 30px;
-    line-height: 1.667;
-    padding: 14px 0px 0px;
-
-      }
-    .accordian-content-wrapper img{
-        height: 100%;
-        border-radius: 15px;
-
-    }
+    color: var(--site-alt-text-color);
+  }
+  input[type="text"],
+  input[type="number"],
+  input[type="email"] {
+    background: transparent;
+    border: none !important;
+    border-bottom: 0.2rem solid var(--site-bg-color) !important;
+    outline: none;
+    border-radius: 0;
+    font-size: var(--site-font-size-normal);
+    padding: 5rem 1rem 1rem 0 !important;
+    margin: 0 !important;
+  }
+  ::placeholder {
+    color: var(--site-alt-text-color);
+    font-weight: 500;
+  }
+  .contact-submit {
+    background-color: var(--site-seconadary-bg-color);
+    display: inline-block;
+    border: none;
+    border-radius: 0.4rem;
+    margin-top: 4rem;
+    padding: 2rem 4rem;
+  }
+  .contact-left-content img {
+    width: 100%;
+    height: 14rem;
+    object-fit: cover;
+    border-radius: 2rem;
+  }
+  .contact-left-content .column-8 span{
+     display: flex;
+     gap: 1.5rem;
+     align-items: center;
+     padding: 0.5rem 0;
+     font-size: 1.8rem;
+     font-weight: 500;
+  }
+  
+  .contact-left-content .title-content {
+    font-size: var(--site-font-size-medium) !important;
+    font-weight: 600;
+    font-family: var(--site-font-family-heading);
+  }
+  .contact-left-content .MuiAccordion-root {
+    border: none;
+    border-bottom: 0.1rem solid;
+    background: transparent;
+  }
+  .contact-left-content .MuiAccordion-root:last-child {
+    border: none;
+  }
+  .contact-left-content .MuiAccordionSummary-root {
+    padding: 0 !important;
+    background: transparent;
+  }
+  .contact-left-content .MuiAccordionSummary-content {
+    margin-left: 0;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+  .contact-left-content .MuiAccordionDetails-root {
+    padding: 0 0 3rem;
   }
 `
 

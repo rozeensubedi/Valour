@@ -23,32 +23,21 @@ const PopularTourItemStyle = styled.div`
     z-index: 2;
     border-radius: 0.5rem;
   }
-  .popular-tour-image > a {
+  .popular-tour-image a {
     position: relative;
     height: 100%;
     widht: 100%;
     display: block;
-    transition: 0.3s all ease-in-out;
-  }
-  .popular-tour-image > a:hover::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
-    z-index: 1;
-    background: rgba(0, 0, 0, 0.5);
-  }
-  .popular-tour-image > a:hover{
-    transform: scale(1.2);
   }
   .popular-tour-image img {
     width: 100%;
     height: 28rem;
     object-fit: cover;
+    transition: 0.3s all ease-in-out;
   }
-
+  .popular-tour-item:hover .popular-tour-image img {
+    transform: scale(1.1);
+  }
   .popular-tour-content {
     background: var(--site-bg-color);
     padding: 2rem 3rem;
