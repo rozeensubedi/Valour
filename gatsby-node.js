@@ -10,7 +10,7 @@ const path = require("path")
 
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
-  let route = travelRoutes
+  let route = healthCareRoutes
 
  
   route.forEach(({ path, component }) => {

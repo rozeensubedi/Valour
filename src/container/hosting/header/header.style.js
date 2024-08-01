@@ -154,7 +154,12 @@ const HeaderStyleWrapper = styled.header`
   .simple-sub-menu > li:hover {
     cursor: pointer;
   }
-
+    
+.section-header-right{
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
   @media only screen and (max-width: 1100px) {
     .nav-list {
       display: none;
