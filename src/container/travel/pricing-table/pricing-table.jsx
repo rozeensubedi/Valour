@@ -19,7 +19,7 @@ function PricingTable() {
             </p>
           </header>
           <div className=" column-row">
-            <div className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
               <div className="pricing-content pricing-left-content">
                 <h4 className="site-title site-title-medium">Half Board</h4>
                 <h2 className="pricing-area mb-30">
@@ -50,7 +50,7 @@ function PricingTable() {
                 </Link>
               </div>
             </div>
-            <div className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
               <div className="pricing-content pricing-center-content">
                 <h4 className="site-title site-title-medium">All Inclusive</h4>
                 <h2 className="pricing-area mb-30">
@@ -81,7 +81,7 @@ function PricingTable() {
                 </Link>
               </div>
             </div>
-            <div className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
               <div className="pricing-content pricing-right-content">
                 <h4 className="site-title site-title-medium">
                   Excursions Included

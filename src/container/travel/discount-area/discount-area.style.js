@@ -71,10 +71,26 @@ const DiscountAreaStyle = styled.section`
       transform: translateY(0);
     }
   }
+  @media only screen and (max-width: 991px) {
+    .discount-image {
+      display: none;
+    }
+    .site-section.site-discount-section {
+      margin: 0;
+    }
+  }
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .discount-left-content {
+      padding-right: 8rem;
+    }
+  }
   @media only screen and (max-width: 767px) {
     .discount-right-content {
-      justify-content: flex-start;
-      margin-top: 5rem;
+      justify-content: center;
+      margin-top: 0;
+    }
+    .discount-left-content {
+      text-align: center;
     }
   }
 `

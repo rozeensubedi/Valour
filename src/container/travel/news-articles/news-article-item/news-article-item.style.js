@@ -43,8 +43,8 @@ const NewsArticleItemStyle = styled.article`
     position: absolute;
     bottom: -2.5rem;
     left: 50%;
-    width: 70%;
-    padding: 1rem 2rem;
+    width: 72%;
+    padding: 1rem;
     font-size: 1.4rem;
     border-radius: 6rem;
     background: #626166;
@@ -56,7 +56,7 @@ const NewsArticleItemStyle = styled.article`
   .author-and-date > a {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 1rem;
     font-weight: 300;
   }
   .blog-description-content {
@@ -123,6 +123,22 @@ const NewsArticleItemStyle = styled.article`
   }
   .external-link-svg {
     position: absolute;
+  }
+  @media only screen and (min-width: 768px) and (max-width: 1200px) {
+    .author-and-date {
+      width: 90%;
+    }
+    .blog-description-content{
+      padding: 2rem;
+    }
+  }
+  @media only screen and (max-width: 767px){
+    .author-and-date {
+      width: 65%;
+    }
+    .blog-description-content{
+      padding: 4rem 3rem;
+    }
   }
 `
 

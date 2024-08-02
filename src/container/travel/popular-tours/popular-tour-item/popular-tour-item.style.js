@@ -60,10 +60,9 @@ const PopularTourItemStyle = styled.div`
   }
   .review-section {
     display: flex;
-    align-items: center;
     gap: 0.7rem;
   }
-  .price-list {
+  .popular-price-rate .column-4 {
     text-align: right;
   }
   .prev-price {
@@ -79,6 +78,9 @@ const PopularTourItemStyle = styled.div`
     line-height: 1;
     margin-top: 6px;
     font-weight: 600;
+  }
+  .review-text{
+    font-size: 1.4rem;
   }
 `
 export default PopularTourItemStyle
