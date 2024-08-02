@@ -1,6 +1,9 @@
 import styled from "styled-components"
 
 const DestinationStyle = styled.div`
+  .site-section.site-top-destination{
+    padding: 0;
+  }
   .top-destination-image img {
     width: 100%;
     height: 50rem;

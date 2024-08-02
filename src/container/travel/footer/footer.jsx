@@ -362,11 +362,11 @@ function Footer() {
           </div>
 
           <div className="column column-4 column-md-12 column-sm-12">
-            <div className="footer-list">
+            <div className="footer-list-second">
               <h2 className="site-title site-title-medium">
                 Keep Up to Date with the Most Important News
               </h2>
-              <p>By pressing the Subscribe button, you confirm that you have read and are agreeing to our Privacy Policy and Terms of Use</p>
+              <p>By pressing the Subscribe button, you confirm that you have read and are agreeing to our <a href="https://www.facebook.com">Privacy Policy</a> and <a href="https://www.facebook.com">Terms of Use</a></p>
             </div>
           </div>
         </div>
@@ -375,27 +375,29 @@ function Footer() {
           <hr />
         </div>
 
-        <div className="footer-bottom-area">
-          <div className="column-row">
-            <div className="column column-2">
-              <p>valour</p>
-            </div>
-            <div className="column column-2">
-              <p>© 2024 Newsreader. All Rights Reserved.</p>
-            </div>
-            <div className="column column-2">
-              <a href="https://www.facebook.com">Terms of Use</a>
-            </div>
-            <div className="column column-2">
-              <a href="https://www.facebook.com">Privacy Policy</a>
-            </div>
-            <div className="column column-2">
-              <a href="https://www.facebook.com">Buy Now</a>
-            </div>
-            <div className="column column-2">
-              <p>Social Icons</p>
-            </div>
-          </div>
+        <div className="footer-bottom">
+          <div className="footer-bottom-container">
+          <div className="footer-bottom-area">
+               <span><p>valour</p></span> 
+                <p>© 2024 Newsreader. All Rights Reserved.</p>
+                <a href="https://www.facebook.com">Terms of Use</a>
+
+                <a href="https://www.facebook.com">Privacy Policy</a>
+                <a href="https://www.facebook.com">Buy Now</a>
+
+
+              {/* <div className="column column-2">
+                
+              </div>
+              <div className="column column-2">
+                
+              </div> */}
+              
+              {/* <div className="column column-2">
+                <p>Social Icons</p>
+              </div> */}
+        </div>
+              </div>
         </div>
       </div>
       

@@ -1,5 +1,5 @@
 import React from "react"
-import { Navigation, Pagination } from "swiper/modules"
+import { Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import BannerImgOne from "../../../common/assets/images/travel/banner/banner-image-one.webp"
 import BannerImgTwo from "../../../common/assets/images/travel/banner/banner-image-two.webp"
@@ -8,9 +8,7 @@ import BannerImgFour from "../../../common/assets/images/travel/banner/banner-im
 
 // Import Swiper styles
 import "swiper/css"
-import "swiper/css/navigation"
 import "swiper/css/pagination"
-import "swiper/css/scrollbar"
 import BannerStyle from "./banner.style"
 
 function Banner() {
@@ -19,7 +17,7 @@ function Banner() {
       <div className="site-section site-banner-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-4">
+            <div className="column column-4 column-xs-12 mb-xs-30">
               <span className="banner-sub-title">Book With Us!</span>
               <h2 className="site-title site-title-large">
                 Find Next Place To <span>Visit</span>
@@ -29,14 +27,22 @@ function Banner() {
                 interesting places around the world.
               </p>
             </div>
-            <div className="column column-8">
+            <div className="column column-8 column-xs-12">
               <div className="swiper-banner-section">
                 <Swiper
                   // install Swiper modules
-                  modules={[Navigation, Pagination]}
+                  modules={[Pagination]}
                   spaceBetween={20}
-                  slidesPerView={3}
+                  slidesPerView={1}
                   loop={true}
+                  breakpoints={{
+                    900: {
+                      slidesPerView: 2,
+                    },
+                    1400: {
+                      slidesPerView: 3,
+                    },
+                  }}
                   pagination={{ clickable: true }}
                   onSwiper={swiper => console.log(swiper)}
                   onSlideChange={() => console.log("slide change")}

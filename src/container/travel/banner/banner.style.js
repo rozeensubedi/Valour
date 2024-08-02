@@ -15,10 +15,12 @@ const BannerStyle = styled.div`
     color: var(--site-secondary-color);
     margin-bottom: 2rem;
   }
-  .site-banner-section h2 span{
+  .site-banner-section h2 span {
     color: var(--site-primary-color);
-  } 
-  
+  }
+  .swiper-banner-section .swiper {
+    padding-bottom: 5rem;
+  }
   .site-banner-section .column-4 {
     align-self: center;
   }
@@ -26,22 +28,6 @@ const BannerStyle = styled.div`
     width: 100%;
     height: 65rem;
     object-fit: cover;
-  }
-  .swiper-banner-section .swiper {
-    padding-bottom: 5rem;
-  }
-  .swiper-slide swiper-slide-active {
-    width: 60rem;
-  }
-  .swiper-slide {
-    width: 13.4rem !important;
-    border-radius: 2rem;
-  }
-  .swiper-slide.swiper-slide-active {
-    width: 55rem !important;
-  }
-  .swiper-slide.swiper-slide-prev {
-    margin-right: 15.8rem !important;
   }
   .banner-content-detail {
     position: absolute;
@@ -107,6 +93,27 @@ const BannerStyle = styled.div`
       rgba(0, 0, 0, 0.4) 70%,
       rgba(0, 0, 0, 0.9) 100%
     );
+  }
+  @media only screen and (max-width: 900px) {
+    .banner-image img {
+      height: 55rem;
+    }
+    .site-section.site-banner-section{
+      padding-top: 5rem;
+    }
+    
+  }
+  @media only screen and (min-width: 1401px) {
+    .swiper-slide {
+      width: 13.4rem !important;
+      border-radius: 2rem;
+    }
+    .swiper-slide.swiper-slide-active {
+      width: 55rem !important;
+    }
+    .swiper-slide.swiper-slide-prev {
+      margin-right: 15.8rem !important;
+    }
   }
 `
 

@@ -6,13 +6,7 @@ background-color: #161616;
   color: #fff;
   padding: 50px 20px 20px 20px;
 
-  
-  .column-row {
-    
-    
-    justify-content: space-between;
-    color: #fff;
-  }
+
 
   .footer-list {
     margin-bottom: 20px;
@@ -23,21 +17,32 @@ background-color: #161616;
     text-transform: uppercase;
   }
 
-  .column {
-    
-    padding: 10px;
-  }
+
 
   
 
   .list-item {
     padding: 10px 0;
     color: #fff;
-    display: block;
+ 
+    font-size: 1.2rem;
   }
 
   .list-item:hover {
     color: #fff;
+  }
+
+  .footer-list-second {
+    text-align: start;
+    
+  }
+
+  .footer-list-second p {
+  font-size: 1.2rem;
+  }
+
+  .footer-list-second p a{
+   text-decoration: underline;
   }
 
   .footer-divider {
@@ -46,27 +51,36 @@ background-color: #161616;
     margin: 10px 0;
   }
 
+ 
   .footer-bottom-area {
     
-    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    gap:1.5rem;
+    font-size: 1.2rem;
     
   }
+  .footer-bottom-area a{
+   text-decoration: underline;
+  }
 
-  .footer-bottom-area .column {
+  .footer-bottom-area p{
+    font-size: 1.2rem;
+  }
+.footer-bottom-area span p{
+    font-size: 2rem;
     
-    text-align: center;
-    padding: 10px;
   }
+  
 
-  .footer-list {
-    text-align: center;
-  }
-
+  
 
 
   a {
     color: #fff;
   }
+
+  
 
 
 
@@ -76,11 +90,7 @@ background-color: #161616;
   
  }
   .acrd-container {
-  width: 90%;
-  margin: auto;
-  background-color: #161616;
-  color: #fff;
-  padding: 20px;
+  
   display: none;
   }
 
@@ -95,7 +105,7 @@ background-color: #161616;
   }
 
   .acrd-list-item {
-    padding: 10px;
+    padding: 10px 0px 10px 0px;
     
   }
 
@@ -106,6 +116,11 @@ background-color: #161616;
  boarder-radius: none;
 //  margin-bottom: 2rem;
  }
+
+ 
+
+
+  
 
 @media (max-width: 1200px){
   .detail-rowcolumn {
@@ -122,15 +137,8 @@ background-color: #161616;
       display: block;
     }
 
-  .column column-2  {
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .footer-bottom-area {
-      padding: 10px 20px;
-      margin: 10px 20px;
-    }
+ 
+    
     
     
 

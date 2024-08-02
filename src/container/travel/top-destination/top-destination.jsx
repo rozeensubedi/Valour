@@ -15,7 +15,7 @@ function Destination() {
             <h2 className="site-title site-title-big">Top Destination</h2>
           </header>
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-xs-12">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="top-destination-content">
                 <div className="top-destination-image">
                   <img src={DestinationImgOne} alt="" />
@@ -34,7 +34,7 @@ function Destination() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-6 column-xs-12">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="top-destination-content">
                 <div className="top-destination-image">
                   <img src={DestinationImgTwo} alt="" />

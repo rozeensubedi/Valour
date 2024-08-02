@@ -1,20 +1,22 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const HeaderStyle = styled.div`
   .site-header.site-header-section {
-    padding: 3rem 15rem 4rem;
+    padding: 3rem 10rem 4rem;
   }
   .section-header.header-center-section ul,
   .section-header.header-right-section ul {
     display: flex;
     gap: 3rem;
+    row-gap: 1rem;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    font-weight: 500;
     margin: 0;
   }
   .section-header-wrapper {
     display: grid;
-    gap: 2rem;
+    gap: 5rem;
     align-items: center;
     grid-template-columns: auto auto auto;
   }
@@ -30,6 +32,21 @@ const HeaderStyle = styled.div`
   }
   .section-header.header-right-section {
     justify-content: right;
+  }
+  @media only screen and (max-width: 1600px) {
+    .site-header.site-header-section {
+      padding-left: 4rem;
+      padding-right: 4rem;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .section-header.header-center-section,
+    .section-header.header-right-section ul {
+      display: none;
+    }
+    .section-header-wrapper {
+      grid-template-columns: auto auto;
+    }
   }
 `
 
