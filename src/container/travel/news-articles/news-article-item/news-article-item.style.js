@@ -65,7 +65,7 @@ const NewsArticleItemStyle = styled.article`
   }
   .blog-description-content a,
   .blog-description-content {
-    color: var(--site-text-color);
+    color: var(--site-text-color) !important;
   }
   .vertical-border {
     border: 0.05rem solid #fff;

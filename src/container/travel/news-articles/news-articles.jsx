@@ -23,10 +23,10 @@ function NewsArticles() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-md-6 column-sm-12">
+            <div className="column column-4 column-md-6 column-sm-12 mb-md-30 mb-sm-30">
               <NewsArticleItem />
             </div>
-            <div className="column column-4 column-md-6 column-sm-12">
+            <div className="column column-4 column-md-6 column-sm-12 mb-sm-30">
               <NewsArticleItem />
             </div>
             <div className="column column-4 column-md-6 column-sm-12">

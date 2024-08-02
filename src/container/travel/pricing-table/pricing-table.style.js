@@ -1,10 +1,6 @@
 import styled from "styled-components"
 
 const PricingTableStyling = styled.section`
-  .site-pricing-section .site-header {
-    width: 70rem;
-    margin: 0 auto 5rem;
-  }
   .pricing-content {
     padding: 7rem 5rem;
     border-radius: 2rem;
@@ -50,6 +46,21 @@ const PricingTableStyling = styled.section`
   }
   .site-pricing-section p {
     color: #6e6e6e;
+  }
+  @media only screen and (min-width: 768px) {
+    .site-pricing-section .site-header {
+      width: 70rem;
+      margin: 0 auto 5rem;
+    }
+  }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .pricing-content {
+      padding: 4rem 0;
+    }
+    .pricing-left-content,
+    .pricing-left-content {
+      transform: none;
+    }
   }
 `
 export default PricingTableStyling
