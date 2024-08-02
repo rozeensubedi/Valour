@@ -6,6 +6,8 @@ import WhyUs from '../../why-us/why-us';
 import GetStarted from '../../get-started/get-started';
 import SaleCountdown from '../../sale-countdown/sale-countdown';
 import OurPartners from '../../our-partners/our-partners';
+import OurApp from '../../our-app/our-app';
+import Events from '../../events/events';
 function Home() {
   return (
    <>
@@ -15,7 +17,9 @@ function Home() {
    <OurPartners/>
    <SaleCountdown/>
    <WhyUs/>
+   <OurApp/>
    <GetStarted/>
+   <Events/>
    </>
   )
 }
