@@ -14,6 +14,7 @@ import AppInfo from '../../app-info/app-info'
 import ContactUs from '../../contact-us/contact-us'
 import Testimonial from '../../testimonial/testimonial'
 import PricingTable from '../../pricing-table/pricing-table'
+import Footer from '../../footer/footer'
 
 function Index() {
   return (
@@ -28,10 +29,11 @@ function Index() {
     <DiscountArea/>
     <PopularTours/>
     <Testimonial/>
-    <SubscribeArea/>
     <PricingTable/>
-    <ContactUs/>
+    <SubscribeArea/>
     <NewsArticles/>
+    <ContactUs/>
+    <Footer/>
     </>
   )
 }

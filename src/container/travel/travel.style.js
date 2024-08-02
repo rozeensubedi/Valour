@@ -43,11 +43,11 @@ ul {
   display: inline-block;
   font-size: var(--site-font-size-normal);
   text-transform: uppercase;
-  font-weight: 800;
+  font-weight: 500;
   letter-spacing: 0.1rem;
   background: var(--site-secondary-color);
-  padding: 1.8rem 3rem;
-  border-radius: 1rem;
+  padding: 1.5rem 3rem;
+  border-radius: 0.4rem;
   color: var(--site-alt-text-color);
 }
 .site-button:hover,

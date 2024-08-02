@@ -112,7 +112,6 @@ const AboutStyle = styled.section`
       transform: translateY(0);
     }
   }
-  }
 `
 
 export default AboutStyle

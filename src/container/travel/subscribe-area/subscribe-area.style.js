@@ -1,135 +1,64 @@
 import styled from "styled-components"
-import FamilyOnBeachImage from "../../../common/assets/images/travel/subscribe-area/family-on-beach.jpg"
+import SubscribeImg from "../../../common/assets/images/travel/subscribe-area/subscribe-image.webp"
 
 const SubscribeAreaStyle = styled.section`
-  padding: 6rem 0;
-  background-color: #fff;
-  .discover-special-deals,
-  .newsletter-area {
-    border-color: #e1e1e1;
-    position: relative;
+  .site-section.site-subscribe-section {
+    padding: 0;
+    background-color: #e6e9e4;
   }
-  .discover-special-deals {
-    margin: 20px;
-    background-image: url(${FamilyOnBeachImage});
+  .subscribe-left-content {
+    background-image: url(${SubscribeImg});
     background-size: cover;
-    background-position: center center;
-    padding: 5rem 7rem 3rem 1rem;
-    border-radius: 10px;
-    border-radius: 10px 10px 10px 10px;
-    -moz-border-radius: 10px 10px 10px 10px;
-    -webkit-border-radius: 10px 10px 10px 10px;
-    overflow: hidden;
-    transition: border-color 300ms, border-width 100ms;
-    -moz-transition: border-color 300ms, border-width 100ms;
-    -o-transition: border-color 300ms, border-width 100ms;
-    -webkit-transition: border-color 300ms, border-width 100ms;
-    text-align: left;
+    background-position: top center;
+    position: relative;
     z-index: 1;
   }
-  .discover-special-deals > *:not(:first-child) {
-    position: relative;
-    z-index: 5;
-  }
-  .discover-special-deals > h3,
-  .newsletter-area > h3 {
-    padding-left: 2rem;
-    padding-right: 2rem;
-    font-size: 3.8rem;
-    font-weight: 400;
-    letter-spacing: 0rem;
-    text-transform: none;
-    color: #fff;
-    display: inline-block;
-  }
-  .discover-special-deals p,
-  .newsletter-area p {
-    font-size: 1.8rem;
-    font-weight: 400;
-    padding-left: 2rem;
-    padding-right: 2rem;
-
-    text-transform: none;
-    color: #fff;
-  }
-  .discover-special-deals > a {
-    padding-bottom: 0;
-    border-color: #e1e1e1;
-    margin-left: 2rem;
-    margin-right: 2rem;
-    text-align: left;
-    font-style: normal;
-    font-weight: 700;
-    letter-spacing: 0px;
-    color: #fff;
-    padding: 1.3rem 3.3rem;
-    border-radius: 10px;
-    -moz-border-radius: 10px;
-    -webkit-border-radius: 10px;
-    background: #5c98f2;
-    display: inline-block;
-  }
-  .image-bg-overlay {
+  .subscribe-left-content:before {
+    content: "";
     position: absolute;
     top: 0;
-    right: 0;
+    left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.4);
-    z-index: 1;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
   }
-  //
-
-  .newsletter-area,
-  .discover-special-deals {
-    margin: 20px;
-    padding: 5rem 7rem 3rem 1rem;
-    border-radius: 10px;
-    height: 345.54px;
-    border-radius: 10px 10px 10px 10px;
-    -moz-border-radius: 10px 10px 10px 10px;
-    -webkit-border-radius: 10px 10px 10px 10px;
-    overflow: hidden;
-    transition: border-color 300ms, border-width 100ms;
-    -moz-transition: border-color 300ms, border-width 100ms;
-    -o-transition: border-color 300ms, border-width 100ms;
-    -webkit-transition: border-color 300ms, border-width 100ms;
-    text-align: left;
-    z-index: 1;
+  .subscribe-content {
+    padding-top: 14rem;
+    padding-bottom: 14rem;
+    min-height: 48rem;
   }
-  .newsletter-area {
-    background-color: #f4f4f4;
+  .subscribe-content.subscribe-left-content {
+    color: var(--site-alt-text-color);
+    padding-left: 30rem;
   }
-  .newsletter-area h3 {
-    color: #333;
+  .subscribe-content.subscribe-right-content {
+    padding-right: 30rem;
+    padding-left: 8rem;
   }
-  .newsletter-area p {
-    color: #857575;
-    padding-bottom: 0;
-    // margin-bottom: 0;
-    padding-top: 0;
-    margin-top: 0;
+  .subscribe-form {
+    display: flex;
+    align-items: end;
+    gap: 2rem;
   }
-  .subscribe-area {
-    margin: 0px 2rem !important;
-    align-items: center;
-    background-color: #fff;
-    border-radius: 2rem;
-  }
-  input {
-    border: 0px none !important;
+  .subscribe-form input[type="email"] {
     outline: none;
-    font-size: var(--site-font-size-normal) !important;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1.8rem !important;
+    padding: 1.2rem 0 !important;
+    margin: 0 !important;
+    border-bottom: 0.1rem solid #c3c3c3 !important;
   }
   input[type="submit"] {
-    border-radius: 2rem;
+    border-radius: 0.4rem;
   }
-@media only screen and (max-width: 1200px) {
-    .newsletter-area, .discover-special-deals {
-    height: 400px;
-    padding: 5rem 2rem;
+  @media only screen and (max-width: 1200px) {
+    .subscribe-right-content,
+    .subscribe-left-content {
+      height: 400px;
+      padding: 5rem 2rem;
     }
   }
-
 `
 export default SubscribeAreaStyle
