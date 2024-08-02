@@ -56,7 +56,7 @@ const ContactUsStyle = styled.section`
      display: flex;
      gap: 1.5rem;
      align-items: center;
-     padding: 0.5rem 0;
+     padding: 0.4rem 0;
      font-size: 1.8rem;
      font-weight: 500;
   }

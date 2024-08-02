@@ -10,9 +10,10 @@ const NewsArticlesSectionStyle = styled.section`
     min-width: 100%;
     object-fit: cover;
   }
-  .site-blog-section .column-7 p {
-    padding-left: 18rem;
-    font-size: 1.8rem;
+  @media only screen and (min-width: 992px) {
+    .site-blog-section .column-7 p {
+      padding-left: 18rem;
+    }
   }
 `
 

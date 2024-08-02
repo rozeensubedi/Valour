@@ -17,16 +17,24 @@ function PopularTours() {
             <h2 className="site-title site-title-big">Popular Tours</h2>
             <Link to="/">
               <span className="link-text">View All Popular Tours</span>
-              <FaArrowRightLong />
+              <FaArrowRightLong size={16} />
             </Link>
           </header>
           <div className="popular-tour-swiper">
             <Swiper
               modules={[Navigation]}
               spaceBetween={30}
-              slidesPerView={3}
+              slidesPerView={1}
               loop={true}
               navigation
+              breakpoints={{
+                800: {
+                  slidesPerView: 2,
+                },
+                1200: {
+                  slidesPerView: 3,
+                },
+              }}
               onSwiper={swiper => console.log(swiper)}
               onSlideChange={() => console.log("slide change")}
             >

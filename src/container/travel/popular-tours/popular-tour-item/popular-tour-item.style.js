@@ -31,7 +31,7 @@ const PopularTourItemStyle = styled.div`
   }
   .popular-tour-image img {
     width: 100%;
-    height: 28rem;
+    height: 32rem;
     object-fit: cover;
     transition: 0.3s all ease-in-out;
   }
