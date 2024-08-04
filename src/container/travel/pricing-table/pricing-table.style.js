@@ -13,10 +13,10 @@ const PricingTableStyling = styled.section`
     transform: scale(0.97);
   }
   .pricing-center-content {
-    background: var(--site-primary-color);
+    background: var(--site-secondary-color);
   }
   .pricing-right-content {
-    background: #cc976c;
+    background: var(--site-primary-color);
     transform: scale(0.97);
   }
   .pricing-area {

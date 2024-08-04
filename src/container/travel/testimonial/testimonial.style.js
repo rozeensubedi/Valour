@@ -68,7 +68,7 @@ const TestimonialStyle = styled.div`
   .quote-icon svg {
     width: 6rem;
     height: 6rem;
-    color: var(--site-primary-color);
+    color: var(--site-secondary-color);
   }
   .testimonial-right-content {
     opacity: 0;
