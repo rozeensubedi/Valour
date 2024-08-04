@@ -2,7 +2,10 @@ import styled from "styled-components"
 
 const ContactUsStyle = styled.section`
   .site-section.site-contact-section {
-    padding: 0;
+    padding: 0 0 10rem;
+  }
+  .contact-content.contact-left-content{
+    background-color: #f8f4f1;
   }
   .site-contact-section .wrapper {
     -webkit-box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
@@ -87,7 +90,7 @@ const ContactUsStyle = styled.section`
   }
   @media only screen and (min-width: 992px) {
     .contact-content {
-      padding: 6rem 5rem;
+      padding: 10rem 5rem;
     }
     input[type="text"],
     input[type="number"],
