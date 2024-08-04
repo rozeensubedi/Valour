@@ -7,13 +7,13 @@ import { MdCalendarMonth } from "react-icons/md"
 import ReactCurvedText from "react-curved-text"
 import { FaExternalLinkAlt } from "react-icons/fa"
 
-function NewsArticleItem() {
+function NewsArticleItem({title, content, date, author, image, link}) {
   return (
     <NewsArticleItemStyle>
       <div className="blog-item">
         <div className="blog-item-image-hover">
-          <img src={BlogOneImage} loading="lazy" />
-          <Link to="/" className="curved-text-wrapper">
+          <img src={image} alt={title} loading="lazy" />
+          <Link to={link} className="curved-text-wrapper">
             <ReactCurvedText
               width={170}
               height={170}
@@ -38,26 +38,25 @@ function NewsArticleItem() {
           </Link>
         </div>
         <div className="author-date-image mb-20">
-          <img className="blog-image" src={BlogOneImage} loading="lazy" />
+          <img className="blog-image" src={image} alt={title} loading="lazy" />
           <div className="author-and-date">
             <Link to="">
               <CgProfile />
-              <span>Emma Mark</span>
+              <span>{author}</span>
             </Link>
             <div className="vertical-border"></div>
-            <Link to="/">
+            <Link to={link}>
               <MdCalendarMonth />
-              <span>July 24, 2024</span>
+              <span>{date}</span>
             </Link>
           </div>
         </div>
         <div className="blog-description-content">
           <h3 className="site-title site-title-medium">
-            <Link to="/">Island Hopping and Weather</Link>
+            <Link to={link}>{title}</Link>
           </h3>
           <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veritatis,
-            quis reprehenderit quas, id recusandae ipsum earum placeat
+            {content}
           </p>
         </div>
       </div>

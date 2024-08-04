@@ -73,6 +73,31 @@ const FooterStyle = styled.footer`
     boarder-radius: none;
   }
 
+  .accordian-title > div{
+  align-items: center;
+  justify-content: space-between;
+  }
+  .social-links-wrapper{
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  }
+  .social-links-wrapper > a{
+  height: 50px;
+  width: 50px;
+  background-color: #eaeaea;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+
+  .social-links-wrapper > a > svg{
+  fill: #000 !important;
+  height: 2rem;
+  width: 2rem;
+  }
+
   @media (max-width: 1200px) {
     .detail-rowcolumn {
       display: none;

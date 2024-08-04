@@ -2,11 +2,10 @@ import React from "react"
 import AboutStyle from "./about.style"
 import AboutImgOne from "../../../common/assets/images/travel/about/about-image-one.webp"
 import AboutImgTwo from "../../../common/assets/images/travel/about/about-image-two.webp"
-import AboutIconOne from "../../../common/assets/images/travel/about/about-icon-one.webp"
-import AboutIconTwo from "../../../common/assets/images/travel/about/about-icon-two.webp"
 import AboutIcon from "../../../common/assets/images/travel/about/about-icon-three.webp"
+import AboutItem from "./about-item/about-item"
 
-function About() {
+function About({ aboutItems }) {
   return (
     <AboutStyle>
       <div className="site-section site-about-section">
@@ -32,42 +31,17 @@ function About() {
                   Experience the World with Our Company
                 </h3>
                 <div className="features-content-detail mb-30">
-                  <div className="column-row mb-20">
-                    <div className="column column-3 column-md-2 column-xs-12 mb-xs-10">
-                      <div className="features-image">
-                        <img src={AboutIconOne} alt="About icon image" />
-                      </div>
-                    </div>
-                    <div className="column column-9 column-md-10 column-xs-12">
-                      <div className="features-details">
-                        <h4 className="site-title site-title-medium">
-                          Best of Hotel
-                        </h4>
-                        <p>
-                          We don’t just work with concrete and steel. We work We
-                          are Approachable, with even our highest
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="column-row">
-                    <div className="column column-3 column-md-2 column-xs-12 mb-xs-10">
-                      <div className="features-image">
-                        <img src={AboutIconTwo} alt="About icon image" />
-                      </div>
-                    </div>
-                    <div className="column column-9 column-md-10 column-xs-12">
-                      <div className="features-details">
-                        <h4 className="site-title site-title-medium">
-                          Friendly price
-                        </h4>
-                        <p>
-                          We don’t just work with concrete and steel. We work We
-                          are Approachable, with even our highest
-                        </p>
-                      </div>
-                    </div>
-                  </div>
+                  {aboutItems &&
+                    aboutItems.map(({ image, title, content }, index) => {
+                      return (
+                        <AboutItem
+                          key={`${title}- ${index}`}
+                          image={image}
+                          title={title}
+                          content={content}
+                        />
+                      )
+                    })}
                 </div>
                 <a className="site-button" href="">
                   {" "}

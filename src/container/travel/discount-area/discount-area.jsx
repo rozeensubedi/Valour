@@ -3,6 +3,7 @@ import DiscountAreaStyle from "./discount-area.style"
 import { Link } from "gatsby"
 import { IoRibbonSharp } from "react-icons/io5"
 import DiscountImg from "../../../common/assets/images/travel/discount/discount-image.webp"
+import DiscountItem from "./discount-item/discount-item"
 
 function DiscountArea() {
   return (
@@ -34,20 +35,16 @@ function DiscountArea() {
                     <sub>off</sub>
                   </h3>
                   <ul className="discount-items">
-                    <li className="mb-10">
-                      <IoRibbonSharp
-                        size={30}
-                        color="var(--site-primary-color)"
-                      />
-                      Unlimited Fonts
-                    </li>
-                    <li>
-                      <IoRibbonSharp
-                        size={30}
-                        color="var(--site-primary-color)"
-                      />
-                      Free Fixes & Updates
-                    </li>
+                    <DiscountItem
+                    icon={<IoRibbonSharp size={30} color="var(--site-primary-color"/> }
+                    text="Unlimited Fonts"
+                    />
+                    <DiscountItem
+                    icon={<IoRibbonSharp size={30} color="var(--site-primary-color"/> }
+                    text="Free Fixes & Updates"
+                    />
+                    
+                  
                   </ul>
                 </div>
               </div>

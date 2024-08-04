@@ -26,16 +26,16 @@ function Events() {
                         </div>
                       </div>
                       <div className="column column-6">
-                      <div className="event-time-wrapper">
-                      <div className=" event-time event-date">
-                          <MdOutlineDateRange />
-                          <span>24/08/2024</span>
+                        <div className="event-time-wrapper">
+                          <div className=" event-time event-date">
+                            <MdOutlineDateRange />
+                            <span>24/08/2024</span>
+                          </div>
+                          <div className="event-time event-hours">
+                            <IoTimeOutline />
+                            <span>9:00 AM </span>
+                          </div>
                         </div>
-                        <div className="event-time event-hours">
-                          <IoTimeOutline />
-                          <span>9:00 AM </span>
-                        </div>
-                      </div>
                       </div>
                     </div>
                     <h4 className="event-title">
@@ -44,8 +44,6 @@ function Events() {
                       </Link>
                     </h4>
                     <div className="column-row">
-                     
-                     
                       <Link to="/" className="button find-out-more">
                         <span date-text="Find our more">Find out more</span>{" "}
                         <GoArrowUpRight size={25} />

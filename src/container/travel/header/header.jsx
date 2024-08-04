@@ -1,9 +1,9 @@
 import React from "react"
 import LogoImg from "../../../common/assets/images/travel/header/logo.webp"
 import HeaderStyle from "./header.style"
-import { FaFacebookF, FaXTwitter, FaInstagram, FaPinterestP } from "react-icons/fa6"
+import { Link } from "gatsby"
 
-function Header() {
+function Header({ navLinks, socialLinks }) {
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
@@ -13,23 +13,28 @@ function Header() {
               <img src={LogoImg} alt="Logo Image" />
             </div>
             <div className="section-header header-center-section">
-                <ul>
-                    <li>Home</li>
-                    <li>Explore</li>
-                    <li>Destination</li>
-                    <li>Home</li>
-                    <li>Top Places</li>
-                    <li>About</li>
-                    <li>Contact</li>
-                </ul>
+              <ul>
+                {navLinks &&
+                  navLinks.map(({ title, link }, index) => {
+                    return (
+                      <li key={`${title}-${index}`}>
+                        <Link to={link}>{title}</Link>
+                      </li>
+                    )
+                  })}
+              </ul>
             </div>
             <div className="section-header header-right-section">
-                <ul>
-                    <li><a href=""><FaFacebookF /></a></li>
-                    <li><a href=""><FaXTwitter /></a></li>
-                    <li><a href=""><FaInstagram /></a></li>
-                    <li><a href=""><FaPinterestP /></a></li>
-                </ul>
+              <ul>
+                {socialLinks &&
+                  socialLinks.map(({ link, icon }, index) => {
+                    return (
+                      <li key={`link-${index}`}>
+                        <a href={link}>{icon}</a>
+                      </li>
+                    )
+                  })}
+              </ul>
             </div>
           </div>
         </div>

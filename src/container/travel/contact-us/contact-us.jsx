@@ -2,31 +2,9 @@ import React, { useState } from "react"
 import ContactUsStyle from "./contact-us.style"
 import AccordianItem from "../../../common/components/faq-item"
 import { FaLongArrowAltRight } from "react-icons/fa"
-import AccordianImgOne from "../../../common/assets/images/travel/accordian/accordian-image-one.webp"
 
-function ContactUs() {
+function ContactUs({ accordianList }) {
   const [panel, setPanel] = useState("panel1")
-
-  const accordianContent = (
-    <div className="column-row">
-      <div className="column column-4">
-        <img src={AccordianImgOne} />
-      </div>
-      <div className="column column-8">
-        <h3 className="site-title site-title-small mb-10">
-          Every h3leasure is to be welcomed and every pain
-        </h3>
-        <span>
-          <FaLongArrowAltRight size={30} color="var(--site-primary-color)" />
-          Icon Investment Strategy
-        </span>
-        <span>
-          <FaLongArrowAltRight size={30} color="var(--site-primary-color)" />
-          Icon Risk Management
-        </span>
-      </div>
-    </div>
-  )
 
   return (
     <ContactUsStyle>
@@ -35,24 +13,47 @@ function ContactUs() {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-sm-12">
               <div className="contact-content contact-left-content">
-                <AccordianItem
-                  title={"Accordian Title"}
-                  content={accordianContent}
-                  expanded={panel}
-                  handleChange={() => {
-                    setPanel("panel1")
-                  }}
-                  panel={`panel1`}
-                />
-                <AccordianItem
-                  title={"Accordian Title"}
-                  content={accordianContent}
-                  expanded={panel}
-                  handleChange={() => {
-                    setPanel("panel2")
-                  }}
-                  panel={`panel2`}
-                />
+                {accordianList &&
+                  accordianList.map(
+                    ({ title, image, content, contentList }, index) => {
+                      return (
+                        <AccordianItem
+                          key={`${title}-${index}`}
+                          title={title}
+                          content={
+                            <div className="column-row">
+                              <div className="column column-4">
+                                <img src={image} />
+                              </div>
+                              <div className="column column-8">
+                                <h3 className="site-title site-title-small mb-10">
+                                  {content}{" "}
+                                </h3>
+                                {contentList &&
+                                  contentList.map((contentItem, index) => {
+                                    return (
+                                      <span key={`${contentItem}-${index}`}>
+                                        <FaLongArrowAltRight
+                                          size={30}
+                                          color="var(--site-primary-color)"
+                                        />
+                                        {contentItem}
+                                      </span>
+                                    )
+                                  })}
+                              
+                              </div>
+                            </div>
+                          }
+                          expanded={panel}
+                          handleChange={() => {
+                            setPanel(`panel${index}`)
+                          }}
+                          panel={`panel${index}`}
+                        />
+                      )
+                    }
+                  )}
               </div>
             </div>
             <div className="column column-6 column-sm-12">
@@ -102,11 +103,11 @@ function ContactUs() {
                       />
                     </div>
                     <div className="column column-6 column-xs-12">
-                    <input
-                      type="submit"
-                      className="button contact-submit"
-                      value={"Booking"}
-                    />
+                      <input
+                        type="submit"
+                        className="button contact-submit"
+                        value={"Booking"}
+                      />
                     </div>
                   </div>
                 </form>

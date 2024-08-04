@@ -1,8 +1,9 @@
-import React from 'react'
-import BookingSearchStyle from './booking-search.style'
+import React from "react"
+import BookingSearchStyle from "./booking-search.style"
 import { FaLocationDot, FaPersonSwimming } from "react-icons/fa6"
 import { MdDateRange, MdOutlineFlight } from "react-icons/md"
 import { RiSearch2Line } from "react-icons/ri"
+import BookingSearchItem from "./booking-search-item/booking-search-item"
 
 function BookingSearch() {
   return (
@@ -11,11 +12,10 @@ function BookingSearch() {
         <div className="wrapper">
           <div className="booking-search-content">
             <form action="" className="booking-search-info">
-              <div className="booking-search-items">
-                <h3 className="site-title site-title-medium">Location</h3>
-                <span className="booking-icons">
-                  <FaLocationDot size={20} />
-                </span>
+              <BookingSearchItem
+                title="Location"
+                icon={<FaLocationDot size={20} />}
+              >
                 <select>
                   <option value="">Where To Next?</option>
                   <option value="canada">Canada</option>
@@ -26,12 +26,11 @@ function BookingSearch() {
                   <option value="italty">Italty</option>
                   <option value="new-york">New York</option>
                 </select>
-              </div>
-              <div className="booking-search-items">
-                <h3 className="site-title site-title-medium">Activity</h3>
-                <span className="booking-icons">
-                  <FaPersonSwimming size={20} />
-                </span>
+              </BookingSearchItem>
+              <BookingSearchItem
+                title="Activity"
+                icon={<FaPersonSwimming size={20} />}
+              >
                 <select>
                   <option value="">Select Activity</option>
                   <option value="boating">Boating</option>
@@ -39,26 +38,25 @@ function BookingSearch() {
                   <option value="kayaking">Kayaking</option>
                   <option value="nayagra-falls">Nayagra Falls</option>
                 </select>
-              </div>
-              <div className="booking-search-items">
-                <h3 className="site-title site-title-medium">Date Form</h3>
-                <span className="booking-icons">
-                  <MdDateRange size={20} />
-                </span>
+              </BookingSearchItem>
+              <BookingSearchItem
+                title="Date From"
+                icon={<MdDateRange size={20} />}
+              >
                 <input type="date" placeholder="Select Date" value=""></input>
-              </div>
-              <div className="booking-search-items">
-                <h3 className="site-title site-title-medium">Tour</h3>
-                <span className="booking-icons">
-                  <MdOutlineFlight size={25} />
-                </span>
+              </BookingSearchItem>
+              <BookingSearchItem
+                title="Tour"
+                icon={<MdOutlineFlight size={25} />}
+              >
                 <select>
                   <option value="">Select Type</option>
                   <option value="luxury">Luxury</option>
                   <option value="premium">Premium</option>
                   <option value="standard">Standard</option>
                 </select>
-              </div>
+              </BookingSearchItem>
+
               <div className="booking-search-items">
                 <button type="submit">
                   <RiSearch2Line size={25} />
