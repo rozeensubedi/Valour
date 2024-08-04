@@ -2,7 +2,7 @@ import React from "react"
 import OurPartnersStyle from "./our-partners.style"
 import { Navigation, Pagination, A11y } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
-import { BiSolidLeftArrow, BiSolidRightArrow  } from "react-icons/bi";
+import { BiSolidLeftArrow, BiSolidRightArrow } from "react-icons/bi"
 
 import PartnerOne from "../../../common/assets/images/crypto/partners/partner_01.png"
 
@@ -16,12 +16,7 @@ function OurPartners() {
     <OurPartnersStyle>
       <div className="site-section">
         <div className="wrapper">
-          <h4 className="mb-50">
-            <BiSolidLeftArrow/>
-            OUR TOP PARTNERS
-            <BiSolidRightArrow/>
-
-            </h4>
+          <h4 className="site-title site-title-big mb-50">OUR TOP PARTNERS</h4>
         </div>
         <div className="partners-wrapper">
           <Swiper
@@ -35,14 +30,13 @@ function OurPartners() {
             onSlideChange={() => {}}
             aria-live="polite"
             breakpoints={{
-                0: {
-                    slidesPerView: 2,
-                  },
-                  768: {
-                    slidesPerView: 4,
-                  },
-                 
-              }}
+              0: {
+                slidesPerView: 2,
+              },
+              768: {
+                slidesPerView: 4,
+              },
+            }}
           >
             <SwiperSlide>
               <div className="our-partner-item">
