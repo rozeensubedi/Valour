@@ -40,7 +40,7 @@ function PopularTourItem() {
                   <span className="review-text">(1 Review)</span>
                 </div>
               </div>
-              <div className="column column-4 price-list">
+              <div className="column column-4">
                 <span className="prev-price">$4300</span>
                 <br />
                 <span className="new-price">$3500</span>

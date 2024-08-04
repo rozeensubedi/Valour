@@ -33,7 +33,7 @@ function ContactUs() {
       <div className="site-section site-contact-section">
         <div className="wrapper">
           <div className="column-row column-row-collapse">
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <div className="contact-content contact-left-content">
                 <AccordianItem
                   title={"Accordian Title"}
@@ -55,12 +55,12 @@ function ContactUs() {
                 />
               </div>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <div className="contact-content contact-right-content">
                 <h3 className="site-title site-title-big">Keep In Touch</h3>
                 <form action="">
                   <div className="column-row">
-                    <div className="column column-6">
+                    <div className="column column-6 column-xs-12">
                       <input
                         type="text"
                         id="firstName"
@@ -79,13 +79,8 @@ function ContactUs() {
                         name="query"
                         placeholder="How Can I Help you?"
                       />
-                      <input
-                        type="submit"
-                        className="button contact-submit"
-                        value={"Booking"}
-                      />
                     </div>
-                    <div className="column column-6">
+                    <div className="column column-6 column-xs-12">
                       <input
                         type="text"
                         id="query"
@@ -105,6 +100,13 @@ function ContactUs() {
                         name="messages"
                         placeholder="Your Messages"
                       />
+                    </div>
+                    <div className="column column-6 column-xs-12">
+                    <input
+                      type="submit"
+                      className="button contact-submit"
+                      value={"Booking"}
+                    />
                     </div>
                   </div>
                 </form>

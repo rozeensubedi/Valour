@@ -9,12 +9,12 @@ function IntroToUs() {
       <div className="site-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <div className="intro-to-us-section-one">
                 <img src={IntroImage} alt="Intro Section" />
               </div>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <div className="intro-to-us-section-two">
                 <h3 className="site-title site-title-big mb-20">
                   What is Valour Crypto

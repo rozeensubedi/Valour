@@ -13,10 +13,10 @@ const PricingTableStyling = styled.section`
     transform: scale(0.97);
   }
   .pricing-center-content {
-    background: var(--site-primary-color);
+    background: var(--site-secondary-color);
   }
   .pricing-right-content {
-    background: #cc976c;
+    background: var(--site-primary-color);
     transform: scale(0.97);
   }
   .pricing-area {
@@ -53,9 +53,9 @@ const PricingTableStyling = styled.section`
       margin: 0 auto 5rem;
     }
   }
-  @media only screen and (min-width: 768px) and (max-width: 991px) {
+  @media only screen and (max-width: 1200px) {
     .pricing-content {
-      padding: 4rem 0;
+      padding: 5rem 2rem;
     }
     .pricing-left-content,
     .pricing-left-content {

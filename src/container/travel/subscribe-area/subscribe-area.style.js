@@ -53,11 +53,23 @@ const SubscribeAreaStyle = styled.section`
   input[type="submit"] {
     border-radius: 0.4rem;
   }
-  @media only screen and (max-width: 1200px) {
-    .subscribe-right-content,
-    .subscribe-left-content {
-      height: 400px;
-      padding: 5rem 2rem;
+  @media only screen and (max-width: 991px) {
+    .subscribe-content {
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+      min-height: 100%;
+    }
+    .subscribe-content.subscribe-right-content,
+    .subscribe-content.subscribe-left-content {
+      padding-left: 4rem;
+      padding-right: 5rem;
+    }
+  }
+  @media only screen and (min-width: 992px) and (max-width:1500px){
+    .subscribe-content.subscribe-right-content,
+    .subscribe-content.subscribe-left-content {
+      padding-left: 8rem;
+      padding-right: 8rem;
     }
   }
 `

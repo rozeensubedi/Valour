@@ -2,7 +2,10 @@ import styled from "styled-components"
 
 const ContactUsStyle = styled.section`
   .site-section.site-contact-section {
-    padding: 0;
+    padding: 0 0 10rem;
+  }
+  .contact-content.contact-left-content{
+    background-color: #f8f4f1;
   }
   .site-contact-section .wrapper {
     -webkit-box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
@@ -12,9 +15,9 @@ const ContactUsStyle = styled.section`
     overflow: hidden;
   }
   .contact-content {
-    padding: 6rem 5rem;
+    padding: 3rem;
   }
-  .contact-right-content {
+  .site-contact-section  .column-row-collapse > .column-6:last-child {
     background: linear-gradient(
       90deg,
       rgba(0, 155, 19, 1) 0%,
@@ -31,7 +34,7 @@ const ContactUsStyle = styled.section`
     outline: none;
     border-radius: 0;
     font-size: var(--site-font-size-normal);
-    padding: 5rem 1rem 1rem 0 !important;
+    padding: 3rem 1rem 1rem 0 !important;
     margin: 0 !important;
   }
   ::placeholder {
@@ -52,15 +55,14 @@ const ContactUsStyle = styled.section`
     object-fit: cover;
     border-radius: 2rem;
   }
-  .contact-left-content .column-8 span{
-     display: flex;
-     gap: 1.5rem;
-     align-items: center;
-     padding: 0.4rem 0;
-     font-size: 1.8rem;
-     font-weight: 500;
+  .contact-left-content .column-8 span {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 0.4rem 0;
+    font-size: 1.8rem;
+    font-weight: 500;
   }
-  
   .contact-left-content .title-content {
     font-size: var(--site-font-size-medium) !important;
     font-weight: 600;
@@ -85,6 +87,15 @@ const ContactUsStyle = styled.section`
   }
   .contact-left-content .MuiAccordionDetails-root {
     padding: 0 0 3rem;
+  }
+  @media only screen and (min-width: 992px) {
+    .contact-content {
+      padding: 10rem 5rem;
+    }
+    input[type="text"],
+    input[type="number"],
+    input[type="email"] {
+    padding-top: 5rem;
   }
 `
 

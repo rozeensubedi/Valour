@@ -8,7 +8,7 @@ function SubscribeArea() {
       <div className="site-section site-subscribe-section">
         <div className="wrapper-fluid">
           <div className="column-row column-row-collapse">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-xs-12">
               <div className="subscribe-content subscribe-left-content">
                 <h3 className="site-title site-title-big">
                   Discover Special Deals!
@@ -21,7 +21,7 @@ function SubscribeArea() {
                 </Link>
               </div>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-xs-12">
               <div className="subscribe-content subscribe-right-content">
                 <h3 className="site-title site-title-big">
                   Don't miss a thing

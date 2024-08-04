@@ -11,7 +11,7 @@ function AppInfo() {
       <div className="site-section site-app-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-md-12 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="app-image-area mb-50">
                 <div className="app-image app-image-one">
                   <img src={AppImgOne} />
@@ -21,7 +21,7 @@ function AppInfo() {
                 </div>
               </div>
             </div>
-            <div className="column column-6 column-md-12 column-sm-12">
+            <div className="column column-6 column-sm-12">
               <div className="app-right-content">
                 <h3 className="site-title site-title-large mb-20">
                   Get 5% off on your First app booking Travel with us

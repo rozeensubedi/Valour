@@ -39,14 +39,14 @@ function Testimonial() {
               <SwiperSlide>
                 <div className="testimonial-content-detail">
                   <div className="column-row">
-                    <div className="column column-5">
+                    <div className="column column-5 column-sm-12 mb-sm-20">
                       <div className="testimonial-left-content">
                         <div className="testimonial-content-image">
                           <img src={TestimonialImgOne} alt="" />
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7">
+                    <div className="column column-7 column-sm-12">
                       <div className="testimonial-right-content">
                         <div className="quote-icon">
                           <FaQuoteLeft />
@@ -97,14 +97,14 @@ function Testimonial() {
               <SwiperSlide>
                 <div className="testimonial-content-detail">
                   <div className="column-row">
-                    <div className="column column-5">
+                    <div className="column column-5 column-sm-12">
                       <div className="testimonial-left-content">
                         <div className="testimonial-content-image">
                           <img src={TestimonialImgOne} alt="" />
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7">
+                    <div className="column column-7 column-sm-12">
                       <div className="testimonial-right-content">
                         <div className="quote-icon">
                           <FaQuoteLeft />

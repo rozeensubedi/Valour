@@ -28,7 +28,7 @@ function PopularTours() {
               loop={true}
               navigation
               breakpoints={{
-                800: {
+                767: {
                   slidesPerView: 2,
                 },
                 1200: {

@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 const IntroToUsStyle = styled.section`
-  padding: 6rem 0 3rem;
 
   .intro-content {
     font-size: var(--site-font-size-small);

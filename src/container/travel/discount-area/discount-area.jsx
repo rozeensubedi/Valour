@@ -10,7 +10,7 @@ function DiscountArea() {
       <div className="site-section site-discount-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-xs-12">
               <div className="discount-left-content">
                 <h3 className="site-title site-title-big mb-20">
                   Get Special Offer
@@ -25,7 +25,7 @@ function DiscountArea() {
                 </Link>
               </div>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-xs-12">
               <div className="discount-right-content">
                 <div className="discount-percentage">
                   <h3 className="site-title site-title-large">

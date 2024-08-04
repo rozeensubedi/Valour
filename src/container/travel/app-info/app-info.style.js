@@ -43,10 +43,6 @@ const AppInfoStyle = styled.section`
     height: 3.5rem;
     width: 3.5rem;
   }
-  .site-app-section .column-6:last-child {
-    align-self: center;
-    padding-left: 4rem;
-  }
   .app-links-list .column-4 {
     align-self: center;
   }
@@ -98,6 +94,27 @@ const AppInfoStyle = styled.section`
       rgba(0, 155, 19, 1) 100%
     );
     border-radius: 20rem 20rem 2rem 2rem;
+  }
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .app-image-area: before {
+      display: none;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .app-image-area: before {
+      display: none;
+    }
+  }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .app-image-area: before {
+      width: 85%;
+    }
+  }
+  @media only screen and (min-width: 992px) {
+    .site-app-section .wrapper > .column-row > .column-6:last-child {
+      align-self: center;
+      padding-left: 4rem;
+    }
   }
 `
 export default AppInfoStyle
