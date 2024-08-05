@@ -11,6 +11,8 @@ import Events from '../../events/events';
 import Banner from '../../banner/banner';
 import Header from '../../header/header';
 import About from '../../about/about';
+import Faq from '../../faq/faq';
+import Team from '../../team/team';
 function Home() {
   return (
    <>
@@ -25,6 +27,8 @@ function Home() {
    <OurApp/>
    <GetStarted/>
    <Events/>
+   <Faq/>
+   <Team/>
    </>
   )
 }
