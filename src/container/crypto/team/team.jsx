@@ -12,7 +12,7 @@ function Team() {
           <p>Always ready our team to help you</p>
           <div className="team-containers-wrapper">
            <div className="column-row">
-            <div className="column column-3">
+            <div className="column column-3 column-md-12 column-sm-12 mb-20">
             <div className="team-item">
               <img src={TeamOne} alt="Team Memeber" />
               <div className="content">
@@ -45,7 +45,7 @@ function Team() {
               </div>
             </div>
             </div>
-            <div className="column column-3">
+            <div className="column column-3 column-md-12 column-sm-12 mb-20">
             <div className="team-item">
               <img src={TeamOne} alt="Team Memeber" />
               <div className="content">
@@ -78,7 +78,7 @@ function Team() {
               </div>
             </div>
             </div>
-            <div className="column column-3">
+            <div className="column column-3 column-md-12 column-sm-12 mb-20">
             <div className="team-item">
               <img src={TeamOne} alt="Team Memeber" />
               <div className="content">
@@ -114,7 +114,7 @@ function Team() {
               </div>
             </div>
             </div>
-            <div className="column column-3">
+            <div className="column column-3 column-md-12 column-sm-12 mb-20">
             <div className="team-item">
               <img src={TeamOne} alt="Team Memeber" />
               <div className="content">

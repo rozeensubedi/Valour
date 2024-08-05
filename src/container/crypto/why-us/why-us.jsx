@@ -10,12 +10,12 @@ function WhyUs() {
     <WhyUsStyle>
       <div className="site-section">
         <div className="wrapper">
-          <h3 className="site-title site-title-big">Why Choose Delft?</h3>
+          <h3 className="site-title site-title-big mb-40">Why Choose Delft?</h3>
           <div className="why-us-containers ">
             <div className="column-row ">
-              <div className="column column-6">
+              <div className="column column-6 column-md-12 column-sm-12 mb-30">
                 <div className="why-us-details-1">
-                  <h4>Low Fees & High Profits</h4>
+                  <h4 className="site-title site-title-medium mb-20">Low Fees & High Profits</h4>
                   <p>
                     Unlock your financial potential with our platform's low fees
                     and high-profit opportunities. Experience the power of
@@ -28,12 +28,12 @@ function WhyUs() {
                 </div>
               </div>
 
-              <div className="column column-3">
+              <div className="column column-3 column-md-12 column-sm-12 mb-30">
                 <div className=" why-us-details-2">
-                  <div className="icon">
-                    <FiSun />
+                  <div className="icon mb-10">
+                    <FiSun size={50} color="#FFBF31"/>
                   </div>
-                  <h4>Exposure</h4>
+                  <h4 className="site-title site-title-medium">Exposure</h4>
                   <p>
                     Diversify your portfolio effortlessly with our platform's
                     extensive exposure options.
@@ -41,12 +41,12 @@ function WhyUs() {
                 </div>
               </div>
 
-              <div className="column column-3">
+              <div className="column column-3 column-md-12 column-sm-12">
                 <div className="why-us-details-2 ">
                   <div className="icon">
-                    <MdDeck />
+                    <MdDeck size={50}/>
                   </div>
-                  <h4>Token Distribution</h4>
+                  <h4 className="site-title site-title-medium">Token Distribution</h4>
                   <p>
                     Enable fair access and equal opportunity with our
                     transparent token distribution.
@@ -60,8 +60,8 @@ function WhyUs() {
             <div className="why-us-details-3">
                     <div className="why-us-details-container">
                     <div className="column-row">
-                      <div className="column column-10">
-                            <h4>World Class Security System</h4>
+                      <div className="column column-9">
+                            <h4 className="site-title site-title-medium mb-10">World Class Security System</h4>
                             <p>
                               Safeguard your assets with our world-class security system,
                               employing cutting-edge technology and robust protocols. Rest
@@ -70,9 +70,9 @@ function WhyUs() {
                               users.
                             </p>
                       </div>
-                      <div className="column column-2">
+                      <div className="column column-3">
                         <div className="why-us-details-3-icon">
-                        <GiTargetPoster />
+                        <GiTargetPoster size={100}/>
                         </div>
                       </div>
                     </div>

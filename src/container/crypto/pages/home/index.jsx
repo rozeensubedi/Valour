@@ -13,6 +13,7 @@ import Header from '../../header/header';
 import About from '../../about/about';
 import Faq from '../../faq/faq';
 import Team from '../../team/team';
+import Footer from '../../footer/footer';
 function Home() {
   return (
    <>
@@ -29,6 +30,7 @@ function Home() {
    <Events/>
    <Faq/>
    <Team/>
+   <Footer/>
    </>
   )
 }
