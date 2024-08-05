@@ -8,11 +8,16 @@ import SaleCountdown from '../../sale-countdown/sale-countdown';
 import OurPartners from '../../our-partners/our-partners';
 import OurApp from '../../our-app/our-app';
 import Events from '../../events/events';
+import Banner from '../../banner/banner';
+import Header from '../../header/header';
+import About from '../../about/about';
 function Home() {
   return (
    <>
    <CryptoGlobalStyle/>
-   
+   <Header/>
+   <Banner/>
+   <About/>
    <IntroToUs/>
    <OurPartners/>
    <SaleCountdown/>

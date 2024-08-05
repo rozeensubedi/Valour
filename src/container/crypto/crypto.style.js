@@ -2,13 +2,13 @@ import { createGlobalStyle } from "styled-components"
 
 const CryptoGlobalStyle = createGlobalStyle`
   :root {
-  --site-bg-color: #fff;
+  --site-bg-color: #0b1822;
   --site-seconadary-bg-color: #000;
-  --site-text-color: #212529;
-  --site-alt-text-color: #fff;
-  --site-link-color: #020617;
-  --site-primary-color: #4e4feb;
-  --site-secondary-color: #248ac5;
+  --site-text-color: #fff;
+  --site-alt-text-color: #212529;
+  --site-link-color: #888e9e;
+  --site-primary-color: #3068fe;
+  --site-secondary-color: #a55dff;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);
@@ -16,8 +16,8 @@ const CryptoGlobalStyle = createGlobalStyle`
   --site-alt-rgb-color: 255, 255, 255;
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 2rem;
-  --site-font-size-medium: 2.5rem;
-  --site-font-size-big: 5rem;
+  --site-font-size-medium: 3rem;
+  --site-font-size-big: 4.5rem;
   --site-font-size-large: 7rem;
   --swiper-navigation-size: 1rem !important;
   --site-font-family-general: "Roboto", sans-serif;
@@ -38,10 +38,23 @@ button, .button{
   margin: 0;
   padding: 0;
 }
-button, .button{
- padding: 1.6rem 2rem;
- font-size: 1.6rem;
- font-weight: 500;
+.site-button {
+  display: inline-block;
+  border: 0;
+  font-weight: 500;
+  border-radius: 5rem;
+  padding: 1.3rem 4rem;
+  color: var(--site-text-color);
+  outline: none;
+  text-transform: uppercase;
+  z-index: 2;
+  transition: all 0.5s ease 0s;
+  background-image: linear-gradient(to right, #2e64fe, #4184fc);
+  margin-right: 2rem;
+}
+.site-button:hover {
+  background-image: linear-gradient(to right, #933eff, #8f5eff);
+  color: var(--site-text-color);
 }
 
 `
