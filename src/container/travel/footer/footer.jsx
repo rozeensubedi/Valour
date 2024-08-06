@@ -28,7 +28,7 @@ function Footer({ footerList, socialLinks }) {
                     panel={`panel${index}`}
                     title={title}
                     content={
-                      <>
+                      <ul>
                         {contentItems &&
                           contentItems.map(({ text, link }, index) => {
                             return (
@@ -39,7 +39,7 @@ function Footer({ footerList, socialLinks }) {
                               />
                             )
                           })}
-                      </>
+                      </ul>
                     }
                   />
                 </div>
@@ -107,7 +107,9 @@ function Footer({ footerList, socialLinks }) {
 
           <div className="footer-bottom-content">
             <div className="footer-bottom-details">
-              <img src={FooterLogoImg} alt="" />
+              <img src={FooterLogoImg} alt="site-logo" 
+               height={"100%"} width={"100%"}
+              />
               <div className="footer-bottom-area">
                 <p>© 2024 Valour. All Rights Reserved.</p>
                 <Link to="/">Terms of Use</Link>

@@ -28,7 +28,7 @@ function ContactUs({ accordianList }) {
                           content={
                             <div className="column-row">
                               <div className="column column-4">
-                              <img src={image} alt={title} />
+                              <img src={image} alt={title}  height={"100%"} width={"100%"}/>
                               </div>
                               <div className="column column-8">
                                 <h3 className="site-title site-title-small mb-10">

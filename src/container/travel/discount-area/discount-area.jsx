@@ -52,7 +52,7 @@ function DiscountArea() {
           </div>
         </div>
         <div className="discount-image">
-          <img src={DiscountImg}  alt="Special discount offer"/>
+          <img src={DiscountImg}  alt="Special discount offer"  height={"100%"} width={"100%"}/>
         </div>
       </div>
     </DiscountAreaStyle>

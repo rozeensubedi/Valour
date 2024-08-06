@@ -61,6 +61,7 @@ function Testimonial({ testimonials }) {
                           <img
                             src={TestimonialImgOne}
                             alt="Example Testimonial"
+                            height={"100%"} width={"100%"}
                           />
                         </div>
                       </div>
@@ -102,6 +103,7 @@ function Testimonial({ testimonials }) {
                             <img
                               src={AuthorImgOne}
                               alt="Author Profile"
+                              height={"100%"} width={"100%"}
                             />
                           </div>
                           <div className="testimonial-author-detail">

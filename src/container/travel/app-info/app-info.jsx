@@ -16,10 +16,10 @@ function AppInfo() {
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="app-image-area mb-50">
                 <div className="app-image app-image-one">
-                <img src={AppImgOne} alt="App feature 1" />
+                <img src={AppImgOne} alt="App feature 1"  height={"100%"} width={"100%"}/>
                 </div>
                 <div className="app-image app-image-two">
-                <img src={AppImgTwo} alt="App feature 2" />
+                <img src={AppImgTwo} alt="App feature 2" height={"100%"} width={"100%"} />
                 </div>
               </div>
             </div>
