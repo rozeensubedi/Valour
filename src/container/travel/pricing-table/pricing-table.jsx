@@ -1,8 +1,8 @@
 import React from "react"
 import PricingTableStyling from "./pricing-table.style"
-import { Link } from "gatsby"
+import PricingTableItem from "./pricing-table-item/pricing-table-item"
 
-function PricingTable() {
+function PricingTable({ pricingTable }) {
   return (
     <PricingTableStyling>
       <div className="site-section site-pricing-section">
@@ -19,101 +19,18 @@ function PricingTable() {
             </p>
           </header>
           <div className=" column-row">
-            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
-              <div className="pricing-content pricing-left-content">
-                <h4 className="site-title site-title-medium">Half Board</h4>
-                <h2 className="pricing-area mb-30">
-                  <strong className="site-title site-title-large">$50</strong> /
-                  Day
-                </h2>
-                <div className="pricing-features-wrapper mb-20">
-                  <ul className="pricing-features">
-                    <li>
-                      <span>Transfers from Airport</span>
-                    </li>
-                    <li>
-                      <span>Minimum 3 Star Hotel</span>
-                    </li>
-                    <li>
-                      <span>Alcohol beverages</span>
-                    </li>
-                    <li>
-                      <span>Incl. Museum Tickets</span>
-                    </li>
-                    <li>
-                      <span>Meals in Restaurants</span>
-                    </li>
-                  </ul>
-                </div>
-                <Link to="/" className="button">
-                  View Trips
-                </Link>
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
-              <div className="pricing-content pricing-center-content">
-                <h4 className="site-title site-title-medium">All Inclusive</h4>
-                <h2 className="pricing-area mb-30">
-                  <strong className="site-title site-title-large">$50</strong> /
-                  Day
-                </h2>
-                <div className="pricing-features-wrapper mb-20">
-                  <ul className="pricing-features">
-                    <li>
-                      <span>Transfers from Airport</span>
-                    </li>
-                    <li>
-                      <span>Minimum 3 Star Hotel</span>
-                    </li>
-                    <li>
-                      <span>Alcohol beverages</span>
-                    </li>
-                    <li>
-                      <span>Incl. Museum Tickets</span>
-                    </li>
-                    <li>
-                      <span>Meals in Restaurants</span>
-                    </li>
-                  </ul>
-                </div>
-                <Link to="/" className="button">
-                  View Trips
-                </Link>
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
-              <div className="pricing-content pricing-right-content">
-                <h4 className="site-title site-title-medium">
-                  Excursions Included
-                </h4>
-                <h2 className="pricing-area mb-30">
-                  <strong className="site-title site-title-large">$50</strong> /
-                  Day
-                </h2>
-                <div className="pricing-features-wrapper mb-20">
-                  <ul className="pricing-features">
-                    <li>
-                      <span>Transfers from Airport</span>
-                    </li>
-                    <li>
-                      <span>Minimum 3 Star Hotel</span>
-                    </li>
-                    <li>
-                      <span>Alcohol beverages</span>
-                    </li>
-                    <li>
-                      <span>Incl. Museum Tickets</span>
-                    </li>
-                    <li>
-                      <span>Meals in Restaurants</span>
-                    </li>
-                  </ul>
-                </div>
-                <Link to="/" className="button">
-                  View Trips
-                </Link>
-              </div>
-            </div>
+            {pricingTable &&
+              pricingTable.map(({ title, align, pricing, features }, index) => {
+                return (
+                  <PricingTableItem
+                  key={`${title}-${index}`}
+                  title={title}
+                  align={align}
+                  pricing={pricing}
+                  features={features}
+                  />
+                )
+              })}
           </div>
           <p className="text-center">* All trips include medical insurance *</p>
         </div>

@@ -7,26 +7,26 @@ import { MdTour } from "react-icons/md"
 import { Link } from "gatsby"
 import PopularTourItemStyle from "./popular-tour-item.style"
 
-function PopularTourItem() {
+function PopularTourItem({image, title, duration, reviewCount, previousPrice, currentPrice, link, ribbon}) {
   return (
     <PopularTourItemStyle>
       <div className="popular-tour-item">
         <div className="popular-tour-image">
-          <a href="#">
-            <img src={TourImgOne} loading="lazy" />
-          </a>{" "}
-          <div className="item-tags">Best Seller</div>
+          <Link to={link}>
+            <img src={image} loading="lazy" />
+          </Link>{" "}
+          <div className="item-tags">{ribbon}</div>
         </div>
         <div className="popular-tour-content">
           <h3 className="site-title site-title-medium mb-20">
             <Link to="/">
               <MdTour />
-              Venice, Rome and Milan - 9 Days 8 Nights
+              {title}
             </Link>
           </h3>
           <div className="popular-tour-info mb-10">
             <RxLapTimer size={18} color="var(--site-secondary-color" />
-            <span className="days-left">7 days</span>
+            <span className="days-left">{duration} days</span>
           </div>
           <div className="popular-price-rate">
             <div className="column-row">
@@ -37,13 +37,13 @@ function PopularTourItem() {
                   <FaStar size={17} className="review-star" color="#ffa11a" />
                   <FaStar size={17} className="review-star" color="#ffa11a" />
                   <FaStar size={17} className="review-star" color="#ffa11a" />
-                  <span className="review-text">(1 Review)</span>
+                  <span className="review-text">({reviewCount} Review)</span>
                 </div>
               </div>
               <div className="column column-4">
-                <span className="prev-price">$4300</span>
+                <span className="prev-price">${previousPrice}</span>
                 <br />
-                <span className="new-price">$3500</span>
+                <span className="new-price">${currentPrice}</span>
               </div>
             </div>
           </div>

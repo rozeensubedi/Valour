@@ -8,7 +8,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 
-function PopularTours() {
+function PopularTours({ popularTours }) {
   return (
     <PopularToursStyle>
       <div className="site-section site-popular-section">
@@ -38,24 +38,37 @@ function PopularTours() {
               onSwiper={swiper => console.log(swiper)}
               onSlideChange={() => console.log("slide change")}
             >
-              <SwiperSlide>
-                <PopularTourItem />
-              </SwiperSlide>
-              <SwiperSlide>
-                <PopularTourItem />
-              </SwiperSlide>
-              <SwiperSlide>
-                <PopularTourItem />
-              </SwiperSlide>
-              <SwiperSlide>
-                <PopularTourItem />
-              </SwiperSlide>
-              <SwiperSlide>
-                <PopularTourItem />
-              </SwiperSlide>
-              <SwiperSlide>
-                <PopularTourItem />
-              </SwiperSlide>
+              {popularTours &&
+                popularTours.map(
+                  (
+                    {
+                      image,
+                      title,
+                      duration,
+                      reviewCount,
+                      previousPrice,
+                      currentPrice,
+                      link,
+                      ribbon
+                    },
+                    index
+                  ) => {
+                    return (
+                      <SwiperSlide key={`${title}-${index}`}>
+                        <PopularTourItem
+                        ribbon={ribbon}
+                          image={image}
+                          title={title}
+                          duration={duration}
+                          reviewCount={reviewCount}
+                          previousPrice={previousPrice}
+                          currentPrice={currentPrice}
+                          link={link}
+                        />
+                      </SwiperSlide>
+                    )
+                  }
+                )}
             </Swiper>
           </div>
         </div>

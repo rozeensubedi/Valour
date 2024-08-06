@@ -1,110 +1,78 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const WhyUsStyle = styled.section`
-padding: 6rem 0 3rem;
-text-align: center;
-background-color: #E7EDFF;
-
-
- .wrapper {
-    margin-bottom: 45px;
-    
-  }
-
-  .site-title {
-    color: #000;
-    margin-bottom: 45px;
-    
-    margin-right: auto;
-    margin-left: auto;
-  }
-
+  text-align: center;
+  color: #fff;
   .why-us-containers {
     position: relative;
-
   }
-   
-
-  .why-us-details-1{
-    background-color: #D1DBEF; 
+  .column{
+  align-self: flex-start;
+  }
+  .why-us-details-1 {
+    background-color: var(--site-seconadary-bg-color);
     border-radius: 20px;
-    text-align: start;
-    padding: 50px 0px 0px 50px;
+    text-align: left;
+    padding: 5rem 0 0 5rem;
+    color: #fff;
   }
-    
-
-h4 {
-    color: #000;
-    margin-bottom: 10px;
+  h4 {
+    color: #fff;
     padding: 0;
-
-  }
-
-  p {
-    color: #666;
-    margin: 0 0 10px 0;
-
   }
 
   img {
     width: 100%;
-    border-radius: 20px 0;
-    margin-top: 10px;
-    
+    border-radius: 2rem 0;
+    margin-top: 1rem;
   }
 
-
-   .why-us-details-2 {
-
-    height: 200px;
-    background-color: #C1E6F0; 
-    border-radius: 20px;
+  .why-us-details-2 {
+    min-height: 20rem;
+    background-color: var(--site-seconadary-bg-color);
+    border-radius: 2rem;
     text-align: start;
-    padding: 20px;
-  }
+    padding: 2rem;
 
-  .why-us-details-2 div{
-    padding: 0px;
-    margin-bottom: 10px;
   }
-    
-
-  .icon {
-  color: red;
-  padding: 0px;
-  }
- 
-    .why-us-details-3{
-    position: relavire;
+    .why-us-details-2 > p{
+    color: #fff;
     }
 
-  .why-us-details-container {
 
-    width: 50%;
-    background-color: #0A0A11; 
-    border: 10px solid #fff;
+  .why-us-details-3 {
+     position: absolute;
+    width: 100%;
+    right: -25rem;
+    bottom: -6rem;
+
+  }
+
+  .why-us-details-container {
+    width: 55%;
+    background-color: #0a0a11;
+    border: 10px solid var(--site-bg-color);
     border-radius: 20px;
     text-align: start;
     padding: 20px;
-    position: absolute;
   }
 
-  .why-us-details-container  h4{
-  color: #fff;
-  margin-bottom: 12px;
+  .why-us-details-container h4 {
+    color: #fff;
   }
+    @media only screen and (max-width: 1100px) {
+    .why-us-details-3{
+    position: relative;
+    right: 0;
+    bottom :0;
+    width: 100%;
+    }
+    .why-us-details-container{
+    min-width: 100%;
+    padding: 2rem;
+    }
+    }
+  
+`
 
-  .why-us-details-container p {
-   color: #888e9e;
-  }
-
-
-
-
-
-   
-
-
-`;
-
-export default WhyUsStyle;
+export default WhyUsStyle

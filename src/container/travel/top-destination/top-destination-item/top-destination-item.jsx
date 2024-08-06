@@ -1,0 +1,25 @@
+import React from "react"
+import { TiLocationArrow } from "react-icons/ti"
+import TopDestinationItemStyle from "./top-destination-item.style"
+
+function TopDestinationItem({image, destination, days, price}) {
+  return (
+    <TopDestinationItemStyle className="top-destination-content">
+      <div className="top-destination-image">
+        <img src={image} alt={destination} />
+      </div>
+      <div className="top-destination-details">
+        <div className="destination-title-price">
+          <h3 className="site-title site-title-medium">{destination}</h3>
+          <span className="site-title site-title-medium">${price}</span>
+        </div>
+        <div className="destination-trip-time">
+          <TiLocationArrow />
+          {days} days Trip
+        </div>
+      </div>
+    </TopDestinationItemStyle>
+  )
+}
+
+export default TopDestinationItem

@@ -2,7 +2,7 @@ import React from "react"
 import NewsArticlesSectionStyle from "./news-articles.style"
 import NewsArticleItem from "./news-article-item/news-article-item"
 
-function NewsArticles() {
+function NewsArticles({blogs}) {
   return (
     <NewsArticlesSectionStyle>
       <div className="site-section site-blog-section">
@@ -23,15 +23,20 @@ function NewsArticles() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-              <NewsArticleItem />
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-              <NewsArticleItem />
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12">
-              <NewsArticleItem />
-            </div>
+            {blogs && blogs.map(({title, content, date, author, image}, index)=>{
+                return  <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+
+                <NewsArticleItem
+                title={title}
+                content={content}
+                date={date}
+                author={author}
+                image={image}
+                />
+                            </div>
+
+            })}
+             
           </div>
         </div>
       </div>

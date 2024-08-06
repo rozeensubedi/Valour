@@ -2,6 +2,7 @@ import React from "react"
 import OurPartnersStyle from "./our-partners.style"
 import { Swiper, SwiperSlide } from "swiper/react"
 import { BiSolidLeftArrow, BiSolidRightArrow } from "react-icons/bi"
+import { BiSolidLeftArrow, BiSolidRightArrow } from "react-icons/bi"
 
 import PartnerImgOne from "../../../common/assets/images/crypto/partners/partner-image-one.webp"
 
