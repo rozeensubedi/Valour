@@ -11,6 +11,8 @@ import Events from '../../events/events';
 import Banner from '../../banner/banner';
 import Header from '../../header/header';
 import About from '../../about/about';
+import MarketUpdate from '../../market-update/market-update';
+import Roadmap from '../../roadmap/roadmap';
 function Home() {
   return (
    <>
@@ -18,8 +20,10 @@ function Home() {
    <Header/>
    <Banner/>
    <About/>
-   <IntroToUs/>
+   <MarketUpdate/>
+   <Roadmap/>
    <OurPartners/>
+   <IntroToUs/>
    <SaleCountdown/>
    <WhyUs/>
    <OurApp/>
