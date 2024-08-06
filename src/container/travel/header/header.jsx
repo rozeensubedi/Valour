@@ -10,7 +10,7 @@ function Header({ navLinks, socialLinks }) {
         <div className="wrapper-fluid">
           <div className="section-header-wrapper">
             <div className="section-header header-left-section">
-              <img src={LogoImg} alt="Logo Image" />
+              <img src={LogoImg} alt="Site Logo" height={"100%"} width={"100%"}/>
             </div>
             <div className="section-header header-center-section">
               <ul>
@@ -30,7 +30,7 @@ function Header({ navLinks, socialLinks }) {
                   socialLinks.map(({ link, icon }, index) => {
                     return (
                       <li key={`link-${index}`}>
-                        <a href={link}>{icon}</a>
+                        <a href={link} aria-label="social-link">{icon}</a>
                       </li>
                     )
                   })}

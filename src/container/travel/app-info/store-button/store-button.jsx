@@ -2,7 +2,8 @@ import React from "react"
 
 function StoreButton({link, icon, storeName}) {
   return (
-    <a className="button" href={link}>
+    <a className="button" href={link}  aria-label={`Get ${storeName}`} 
+    role="button">
       <div className="column-row">
         <div className="column column-4">
          {icon}

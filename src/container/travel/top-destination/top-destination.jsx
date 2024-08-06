@@ -4,7 +4,7 @@ import TopDestinationItem from "./top-destination-item/top-destination-item"
 
 function Destination({ topDestinations }) {
   return (
-    <DestinationStyle>
+    <DestinationStyle aria-label="top-destination">
       <div className="site-section site-top-destination">
         <div className="wrapper">
           <header className="text-center mb-40">

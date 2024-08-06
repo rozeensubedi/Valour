@@ -21,7 +21,7 @@ function DiscountArea() {
                   <br />
                   Mauris nullam the Lorem ipsum dolor sit amet
                 </p>
-                <Link to="/" className="site-button">
+                <Link to="/booking" className="site-button" aria-label="Start booking">
                   Start Booking
                 </Link>
               </div>
@@ -52,7 +52,7 @@ function DiscountArea() {
           </div>
         </div>
         <div className="discount-image">
-          <img src={DiscountImg} alt="" />
+          <img src={DiscountImg}  alt="Special discount offer"/>
         </div>
       </div>
     </DiscountAreaStyle>

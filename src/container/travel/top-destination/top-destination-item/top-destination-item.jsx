@@ -14,7 +14,7 @@ function TopDestinationItem({image, destination, days, price}) {
           <span className="site-title site-title-medium">${price}</span>
         </div>
         <div className="destination-trip-time">
-          <TiLocationArrow />
+          <TiLocationArrow aria-hidden="true" />
           {days} days Trip
         </div>
       </div>

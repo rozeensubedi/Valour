@@ -10,14 +10,14 @@ import "swiper/css/navigation"
 
 function PopularTours({ popularTours }) {
   return (
-    <PopularToursStyle>
+    <PopularToursStyle  aria-label="Popular Tours">
       <div className="site-section site-popular-section">
         <div className="wrapper">
           <header className="text-center mb-40">
             <h2 className="site-title site-title-big">Popular Tours</h2>
             <Link to="/">
               <span className="link-text">View All Popular Tours</span>
-              <FaArrowRightLong size={16} />
+              <FaArrowRightLong size={16} aria-hidden="true"/>
             </Link>
           </header>
           <div className="popular-tour-swiper">

@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const DestinationStyle = styled.div`
+const DestinationStyle = styled.section`
   .site-section.site-top-destination{
     padding: 0;
   }

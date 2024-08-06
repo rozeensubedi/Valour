@@ -38,25 +38,30 @@ function Testimonial({ testimonials }) {
               modules={[EffectFade, Autoplay]}
             >
               {testimonials &&
-                testimonials.map(({image, content, name, designation}, index) => {
-                  return (
-                    <SwiperSlide key={`${name}-${index}`}>
-                      <TestimonialItem 
-                        image={image}
-                        content={content}
-                        name={name}
-                        designation={designation}
-                      />
-                    </SwiperSlide>
-                  )
-                })}
+                testimonials.map(
+                  ({ image, content, name, designation }, index) => {
+                    return (
+                      <SwiperSlide key={`${name}-${index}`}>
+                        <TestimonialItem
+                          image={image}
+                          content={content}
+                          name={name}
+                          designation={designation}
+                        />
+                      </SwiperSlide>
+                    )
+                  }
+                )}
               <SwiperSlide>
                 <div className="testimonial-content-detail">
                   <div className="column-row">
                     <div className="column column-5 column-sm-12">
                       <div className="testimonial-left-content">
                         <div className="testimonial-content-image">
-                          <img src={TestimonialImgOne} alt="" />
+                          <img
+                            src={TestimonialImgOne}
+                            alt="Example Testimonial"
+                          />
                         </div>
                       </div>
                     </div>
@@ -94,7 +99,10 @@ function Testimonial({ testimonials }) {
                         </div>
                         <div className="testimonial-author">
                           <div className="testimonial-author-image">
-                            <img src={AuthorImgOne} alt="" />
+                            <img
+                              src={AuthorImgOne}
+                              alt="Author Profile"
+                            />
                           </div>
                           <div className="testimonial-author-detail">
                             <h3 className="site-title site-title-medium">

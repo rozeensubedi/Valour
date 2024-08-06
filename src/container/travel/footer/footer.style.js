@@ -59,7 +59,7 @@ const FooterStyle = styled.footer`
     background-color: #161616;
     color: #fff;
   }
-  .acrd-list a {
+  .acrd-list-item a {
     width: 100%;
     color: #fff;
   }

@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const HeaderStyle = styled.div`
+const HeaderStyle = styled.header`
   .site-header.site-header-section {
     padding: 3rem 10rem 4rem;
   }

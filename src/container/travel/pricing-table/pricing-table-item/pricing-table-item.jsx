@@ -24,8 +24,8 @@ function PricingTableItem({ title, align, pricing, features }) {
             })}
         </ul>
       </div>
-      <Link to="/" className="button">
-        View Trips
+      <Link to='/' className="button" aria-label={`View trips for ${title}`}>
+      View Trips
       </Link>
     </div>
   </div>
