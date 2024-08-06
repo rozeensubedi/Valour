@@ -5,6 +5,7 @@ import ListItem from "../../../common/components/list-item"
 import AccordianItem from "../../../common/components/faq-item"
 import FooterLogoImg from "../../../common/assets/images/travel/header/logo.webp"
 import { MdKeyboardArrowDown, MdKeyboardArrowUp  } from "react-icons/md";
+import { Link } from "gatsby"
 
 function Footer({ footerList , socialLinks}) {
   const [panel, setPanel] = useState("panel1")
@@ -104,10 +105,10 @@ function Footer({ footerList , socialLinks}) {
               <img src={FooterLogoImg} alt="" />
               <div className="footer-bottom-area">
                 <p>© 2024 Valour. All Rights Reserved.</p>
-                <a href="https://www.facebook.com">Terms of Use</a>
+                <Link to="/">Terms of Use</Link>
 
-                <a href="https://www.facebook.com">Privacy Policy</a>
-                <a href="https://www.facebook.com">Buy Now</a>
+                <Link to="/">Privacy Policy</Link>
+                <Link to="/">Buy Now</Link>
               </div>
             </div>
             <div className="footer-social-menu">facebook</div>
