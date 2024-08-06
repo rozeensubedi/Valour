@@ -36,6 +36,11 @@ const EventStyle = styled.section`
     display: flex;
     align-items: center;
   }
+    .event-time-wrapper {
+        display: flex;
+    flex-direction: column;
+    align-items: end;
+    }
   .event-location span {
     padding-left: 1.2rem;
   }

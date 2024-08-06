@@ -14,7 +14,7 @@ function Events() {
           <h3 className="site-title site-title-big mb-50">Upcoming Events</h3>
           <div className="events-wrapper">
             <div className="column-row">
-              <div className="column column-4">
+              <div className="column column-4 column-md-6 column-sm-12">
                 <div className="event-item">
                   <img src={EventOne} />
                   <div className="event-content">
