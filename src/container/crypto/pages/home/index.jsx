@@ -14,6 +14,7 @@ import About from '../../about/about';
 import Faq from '../../faq/faq';
 import Team from '../../team/team';
 import Footer from '../../footer/footer';
+import ContactUs from '../../contact-us/contact-us';
 function Home() {
   return (
    <>
@@ -30,6 +31,7 @@ function Home() {
    <Events/>
    <Faq/>
    <Team/>
+   <ContactUs/>
    <Footer/>
    </>
   )
