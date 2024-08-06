@@ -1,7 +1,6 @@
 import styled from "styled-components"
 
 const IntroToUsStyle = styled.section`
-
   .intro-content {
     font-size: var(--site-font-size-small);
     letter-spacing: -0.2px;
@@ -16,11 +15,7 @@ const IntroToUsStyle = styled.section`
     line-height: 1.2;
     gap: 1rem;
   }
-  .intro-section p {
-    letter-spacing: -0.3px;
-    color: #777e90;
-  }
-.intro-section span{
+  .intro-section span {
     background-color: var(--site-primary-color);
     height: 3rem;
     width: 3rem;
@@ -28,21 +23,21 @@ const IntroToUsStyle = styled.section`
     justify-content: center;
     align-items: center;
     border-radius: 1.5rem;
-}
-    .intro-to-us-section-one{
+  }
+  .intro-to-us-section-one {
     height: 100%;
     width: 100%;
     padding: 1rem;
-    }
-    .intro-to-us-section-one > img{
-    box-shadow: 0 14px 64px -48px hsla(0, 0%, 6%, .1);
+  }
+  .intro-to-us-section-one > img {
+    box-shadow: 0 14px 64px -48px hsla(0, 0%, 6%, 0.1);
     height: 100%;
     width: 100%;
-    object-fit:contain;
-}
-    .explore-more{
+    object-fit: contain;
+  }
+  .explore-more {
     border-radius: 9rem;
-    }
+  }
 `
 
 export default IntroToUsStyle

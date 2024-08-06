@@ -1,0 +1,92 @@
+import styled from "styled-components"
+
+const MarketUpdateStyle = styled.section`
+  .market-tables-detail ul {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin: 3rem 0 5rem;
+  }
+  .market-tables-detail li {
+    padding: 0.6rem 2rem;
+    border-radius: 2.4rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(to right, #2e64fe, #4184fc);
+  }
+  .market-tables-detail li a {
+    color: var(--site-text-color);
+  }
+  .site-market-section .column-4 {
+    text-align: right;
+    align-self: center;
+  }
+  .site-market-section .column-4 a {
+    text-decoration: underline;
+  }
+  .table-name a {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    color: var(--site-text-color);
+    line-height: 1;
+  }
+  .table-sub-name {
+    font-size: 1.4rem;
+    color: #777e90;
+    text-transform: uppercase;
+  }
+  .table-name span {
+    display: inline-block;
+  }
+  .market-table tbody tr {
+    height: 9rem;
+    vertical-align: middle;
+    border-bottom: 0.1rem solid #fff;
+  }
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+  .market-table td {
+    padding: 0.5rem;
+    font-weight: 700;
+    font-size: 1.8rem;
+  }
+  .market-table thead th {
+    font-size: var(--site-font-size-small);
+    color: #777e90;
+    padding: 0 0.5rem 1.5rem;
+    text-align: left;
+    border-bottom: 0.2rem solid #fff;
+  }
+  .table-percentage-up,
+  .table-graph-up {
+    font-weight: 400 !important;
+    color: #58bd7d;
+  }
+  .table-percentage-down,
+  .table-graph-down {
+    font-weight: 400 !important;
+    color: #d33535;
+  }
+  .table-button a {
+    padding: 0.8rem 3rem;
+    border: 0.2rem solid #2e64fe;
+    border-radius: 2.4rem;
+    font-size: 1.4rem;
+    color: var(--site-text-color);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.5s ease-out;
+  }
+  .table-button a:hover {
+    border-color: var(--site-secondary-color);
+  }
+  .table-button {
+    text-align: center;
+  }
+`
+
+export default MarketUpdateStyle

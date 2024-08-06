@@ -14,6 +14,8 @@ import About from '../../about/about';
 import Faq from '../../faq/faq';
 import Team from '../../team/team';
 import Footer from '../../footer/footer';
+import MarketUpdate from '../../market-update/market-update';
+import Roadmap from '../../roadmap/roadmap';
 import ContactUs from '../../contact-us/contact-us';
 function Home() {
   return (
@@ -22,8 +24,10 @@ function Home() {
    <Header/>
    <Banner/>
    <About/>
-   <IntroToUs/>
+   <MarketUpdate/>
+   <Roadmap/>
    <OurPartners/>
+   <IntroToUs/>
    <SaleCountdown/>
    <WhyUs/>
    <OurApp/>
