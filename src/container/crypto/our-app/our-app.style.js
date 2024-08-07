@@ -1,17 +1,25 @@
 import styled from "styled-components"
 
 const OurAppStyle = styled.section`
-  background: #0a0a11;
-  text-align: center;
+  .app-section-content {
+    position: relative;
+    padding-top: 6rem;
+  }
+  .app-screenshot-image {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 5;
+  }
   .content-area {
     width: 65%;
   }
-  .wrapper > p {
-    padding-bottom: 3rem;
+  .store-item-wrapper p {
+    margin-bottom: 0;
   }
-
   .store-section {
-    padding: 3.5rem 6.8rem 3.5rem 4.5rem;
+    padding: 6rem;
     margin: 4rem 0;
     background: linear-gradient(
       113deg,
@@ -20,41 +28,11 @@ const OurAppStyle = styled.section`
       #233542
     );
     border: 1px solid rgba(255, 255, 255, 0.15);
-    margin-right: -0.5rem;
     display: flex;
     gap: 10rem;
     align-items: center;
     text-align: center;
   }
-  h4,
-  h3 {
-    color: #fff;
-  }
-  .container-wrapper {
-    position: relative;
-    padding-top: 5rem;
-  }
-  .container-wrapper .column-row {
-    align-items: center;
-  }
-  .app-screenshot {
-    position: absolute;
-    left: 35%;
-    z-index: 5;
-  }
-
-  .content-area-left {
-    margin-right: auto;
-    text-align: left;
-  }
-  .content-area-right {
-    margin-left: auto;
-    text-align: right;
-  }
-  .content-wrapper-right {
-    text-align: right;
-  }
-
   .store-section-left {
     justify-content: flex-start;
     border-radius: 1.5rem 0 0 1.5rem;
@@ -63,11 +41,14 @@ const OurAppStyle = styled.section`
     justify-content: flex-end;
     border-radius: 0 1.5rem 1.5rem 0;
   }
+  .content-area-right {
+    margin-left: auto;
+  }
   .store-item-wrapper > p {
     color: #fff;
+    font-weight: 500;
     font-size: var(--site-font-size-small);
   }
-
   @media only screen and (max-width: 1200px) {
     .app-screenshot {
       position: relative;

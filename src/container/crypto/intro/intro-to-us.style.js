@@ -1,43 +1,36 @@
 import styled from "styled-components"
 
 const IntroToUsStyle = styled.section`
-  .intro-content {
-    font-size: var(--site-font-size-small);
-    letter-spacing: -0.2px;
-    color: #777e90;
-  }
-  .intro-section h4 {
-    text-transform: none;
-    display: flex;
-    align-items: center;
-    font-weight: 400;
-    font-style: normal;
-    line-height: 1.2;
-    gap: 1rem;
-  }
-  .intro-section span {
-    background-color: var(--site-primary-color);
-    height: 3rem;
-    width: 3rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 1.5rem;
-  }
-  .intro-to-us-section-one {
-    height: 100%;
-    width: 100%;
-    padding: 1rem;
-  }
-  .intro-to-us-section-one > img {
-    box-shadow: 0 14px 64px -48px hsla(0, 0%, 6%, 0.1);
-    height: 100%;
-    width: 100%;
-    object-fit: contain;
-  }
-  .explore-more {
-    border-radius: 9rem;
-  }
+
+.intro-left-content > p{
+  font-size: 2rem;
+}
+.intro-feature-list h4{
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+.intro-feature-list svg{
+  background: var(--site-primary-color);
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  padding: 0.5rem;
+  border-radius: 50%;
+}
+.intro-feature-content{
+  padding: 1rem 0 1rem 2rem;
+}
+.intro-feature-content p{
+  padding-left: 3rem;
+}
+.intro-image-content{
+  text-align: right;
+  margin-right: -1rem;
+}
+
 `
 
 export default IntroToUsStyle

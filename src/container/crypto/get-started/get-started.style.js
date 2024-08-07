@@ -1,55 +1,46 @@
 import styled from "styled-components"
 
 const GetStartedStyling = styled.section`
-  background: #0a0a11;
-  color: #fff;
-  padding: 6rem 0 3rem;
-  text-align: left;
-  .starting-container-1,
-  .starting-container-2 {
+  .started-detail-one,
+  .started-content-info {
     background: transparent;
-    padding: 3rem;
-    border-radius: 2.5rem;
+    padding: 4rem 2rem;
+    border-radius: 2rem;
     border: 0.1rem solid #262933;
   }
-  .starting-container-2 {
-    border: 1px solid #262933;
-    background-color: #14141b;
-    border-radius: 20px;
-    padding: 0 !important;
+  .started-content-info {
+    border: 0.1rem solid #262933;
+    background-color: #0b1426;
+    border-radius: 2rem;
+    padding: 0;
+    overflow: hidden;
   }
-  .starting-container-2 img {
+  .started-content-info img {
     width: 100%;
-    border-top-right-radius: 2rem;
-    border-top-left-radius: 2rem;
-    object-fit: contain;
+    height: 16rem;
+    object-fit: cover;
   }
-    .starting-steps .column-row{
-    align-items: center;
-    }
-    .starting-container-2 p{
-    margin-bottom: 0;
-    }
-  .container-content {
-    padding: 2.5rem;
+  .started-content-detail {
+    padding: 2rem 1.8rem;
   }
-  h3 {
-    text-align: center;
-  }
-  .starting-steps h4 {
+  .started-content-detail h3 {
     font-weight: 600;
-    line-height: 1.2;
   }
-  .starting-steps p {
-    color: #888e9e;
-    line-height: 1.7;
-    font-weight: 300;
-    font-size: var(--site-font-size-small);
+  .started-section-content .column-3 {
+    align-self: center;
+  }
+  .started-section-content p {
+    font-size: 1.8rem;
+    margin-bottom: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .link-wrapper {
     text-align: center;
   }
-  .icon-wrapper {
+  .started-icon {
     height: 10rem;
     width: 10rem;
     border: 0.1rem solid #262933;
@@ -59,26 +50,16 @@ const GetStartedStyling = styled.section`
     padding: 1rem;
     border-radius: 9rem;
   }
-  .starting-steps a {
-    margin-top: 0.8rem;
-    color: #fff;
-    background: transparent;
-    border-radius: 0.5rem;
-    font-weight: 600;
-    transition: all ease 0.5s;
-    padding: 1.4rem 4rem;
+  .started-section-content a {
+    margin-top: 2rem;
   }
-
-//   Responsive
-
-@media only screen and (max-width: 1200px) {
-  .starting-container-1{
-    border: none;
-    
-  }
-    .link-wrapper{
-    text-align: left;
+  @media only screen and (max-width: 1200px) {
+    .started-detail-one {
+      border: none;
     }
-}
+    .link-wrapper {
+      text-align: left;
+    }
+  }
 `
 export default GetStartedStyling

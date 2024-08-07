@@ -25,12 +25,12 @@ function Home() {
    <About/>
    <MarketUpdate/>
    <Roadmap/>
-   <OurPartners/>
    <IntroToUs/>
+   <OurPartners/>
    <SaleCountdown/>
-   <WhyUs/>
    <OurApp/>
    <GetStarted/>
+   <WhyUs/>
    <Events/>
    <Faq/>
    <Team/>

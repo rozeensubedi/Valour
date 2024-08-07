@@ -2,6 +2,7 @@ import React from "react"
 import EventStyle from "./events.style"
 import EventOne from "../../../common/assets/images/crypto/events/event-1.jpg"
 import { Link } from "gatsby"
+import { FaMapLocationDot } from "react-icons/fa6"
 import { IoLocationOutline, IoTimeOutline } from "react-icons/io5"
 import { MdOutlineDateRange } from "react-icons/md"
 import { GoArrowUpRight } from "react-icons/go"
@@ -9,44 +10,98 @@ import { GoArrowUpRight } from "react-icons/go"
 function Events() {
   return (
     <EventStyle>
-      <div className="site-section">
+      <div className="site-section site-events-section">
         <div className="wrapper">
-          <h3 className="site-title site-title-big mb-50">Upcoming Events</h3>
-          <div className="events-wrapper">
+          <header className="site-header text-center mb-40">
+            <h2 className="site-title site-title-big mb-50">Upcoming Events</h2>
+          </header>
+          <div className="events-content-wrapper">
             <div className="column-row">
               <div className="column column-4 column-md-6 column-sm-12">
-                <div className="event-item">
+                <div className="event-section-content">
                   <img src={EventOne} />
-                  <div className="event-content">
-                    <div className="column-row">
-                      <div className="column column-6">
-                        <div className="event-location">
-                          <IoLocationOutline size={20} color="#c1c7de" />
-                          <span>New York, USA</span>
-                        </div>
-                      </div>
-                      <div className="column column-6">
-                        <div className="event-time-wrapper">
-                          <div className=" event-time event-date">
-                            <MdOutlineDateRange />
-                            <span>24/08/2024</span>
-                          </div>
-                          <div className="event-time event-hours">
-                            <IoTimeOutline />
-                            <span>9:00 AM </span>
-                          </div>
-                        </div>
-                      </div>
+                  <div className="event-content-detail">
+                    <div className="event-location mb-20">
+                      <FaMapLocationDot size={20} color="#c1c7de" />
+                      <span>New York, USA</span>
                     </div>
-                    <h4 className="event-title">
-                      <Link to="/">
-                        Token Launch 202X Unveiling the Future of Finance
-                      </Link>
-                    </h4>
-                    <div className="column-row">
-                      <Link to="/" className="button find-out-more">
+                    <h3 className="site-title site-title-xs-small mb-20">
+                      Token Launch 202X Unveiling the Future of Finance
+                    </h3>
+                    <div className="event-time-date mb-30">
+                      <span>
+                        <MdOutlineDateRange />
+                        24/08/2024
+                      </span>
+                      <span>
+                        <IoTimeOutline />
+                        9:00 AM
+                      </span>
+                    </div>
+                    <div className="event-content-button">
+                      <Link to="/" className="site-button">
                         <span date-text="Find our more">Find out more</span>{" "}
-                        <GoArrowUpRight size={25} />
+                        <GoArrowUpRight size={20} />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="column column-4 column-md-6 column-sm-12">
+                <div className="event-section-content">
+                  <img src={EventOne} />
+                  <div className="event-content-detail">
+                    <div className="event-location mb-20">
+                      <FaMapLocationDot size={20} color="#c1c7de" />
+                      <span>New York, USA</span>
+                    </div>
+                    <h3 className="site-title site-title-xs-small mb-20">
+                      Token Launch 202X Unveiling the Future of Finance
+                    </h3>
+                    <div className="event-time-date mb-30">
+                      <span>
+                        <MdOutlineDateRange />
+                        24/08/2024
+                      </span>
+                      <span>
+                        <IoTimeOutline />
+                        9:00 AM
+                      </span>
+                    </div>
+                    <div className="event-content-button">
+                      <Link to="/" className="site-button">
+                        <span date-text="Find our more">Find out more</span>{" "}
+                        <GoArrowUpRight size={20} />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="column column-4 column-md-6 column-sm-12">
+                <div className="event-section-content">
+                  <img src={EventOne} />
+                  <div className="event-content-detail">
+                    <div className="event-location mb-20">
+                      <FaMapLocationDot size={20} color="#c1c7de" />
+                      <span>New York, USA</span>
+                    </div>
+                    <h3 className="site-title site-title-xs-small mb-20">
+                      Token Launch 202X Unveiling the Future of Finance
+                    </h3>
+                    <div className="event-time-date mb-30">
+                      <span>
+                        <MdOutlineDateRange />
+                        24/08/2024
+                      </span>
+                      <span>
+                        <IoTimeOutline />
+                        9:00 AM
+                      </span>
+                    </div>
+                    <div className="event-content-button">
+                      <Link to="/" className="site-button">
+                        <span date-text="Find our more">Find out more</span>{" "}
+                        <GoArrowUpRight size={20} />
                       </Link>
                     </div>
                   </div>
