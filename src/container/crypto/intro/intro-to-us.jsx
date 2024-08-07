@@ -9,50 +9,51 @@ function IntroToUs() {
       <div className="site-section site-intro-section">
         <div className="wrapper">
           <div className="column-row">
-           
             <div className="column column-6 column-sm-12">
-              <div className="intro-to-us-section-two">
+              <div className="intro-left-content">
                 <h3 className="site-title site-title-big mb-20">
-                  What is Valour Crypto
+                  What is Valour Crypto ?
                 </h3>
-                <p className="intro-content">
+                <p>
                   Experience a variety of trading on Bitcost. You can use
                   various types of coin transactions such as Spot Trade, Futures
                   Trade, P2P, Staking, Mining, and margin.
                 </p>
-                <div className="intro-section">
-                  <h4 className="site-title site-title-medium mb-10">
-                    <span>
-                      <FaCheck color="#fff" size={20} />
-                    </span>
-                    <strong>View on real-time cryptocurrecy prices</strong>
-                  </h4>
-                  <p className="intro-section-content">
-                    Experience a variety of trading on Bitcost. You can use
-                    various types of coin transactions such as Spot Trade,
-                    Futures Trade, P2P, Staking, Mining, and margin.
-                  </p>
+                <div className="intro-feature-content">
+                  <div className="intro-feature-list">
+                    <h4 className="site-title site-title-small">
+                      <span>
+                        <FaCheck color="#fff" />
+                      </span>
+                      View on real-time cryptocurrecy prices
+                    </h4>
+                    <p>
+                      Experience a variety of trading on Bitcost. You can use
+                      various types of coin transactions such as Spot Trade,
+                      Futures Trade, P2P, Staking, Mining, and margin.
+                    </p>
+                  </div>
+                  <div className="intro-feature-list">
+                    <h4 className="site-title site-title-small">
+                      <span>
+                        <FaCheck color="#fff" />
+                      </span>
+                      View on real-time cryptocurrecy prices
+                    </h4>
+                    <p>
+                      Experience a variety of trading on Bitcost. You can use
+                      various types of coin transactions such as Spot Trade,
+                      Futures Trade, P2P, Staking, Mining, and margin.
+                    </p>
+                  </div>
                 </div>
-                <div className="intro-section">
-                  <h4 className="site-title site-title-medium mb-10">
-                    <span>
-                      <FaCheck color="#fff" size={20} />
-                    </span>
-                    <strong>View on real-time cryptocurrecy prices</strong>
-                  </h4>
-                  <p className="intro-section-content">
-                    Experience a variety of trading on Bitcost. You can use
-                    various types of coin transactions such as Spot Trade,
-                    Futures Trade, P2P, Staking, Mining, and margin.
-                  </p>
-                </div>
-                <a href="/" className="button explore-more">
+                <a href="/" className="site-button">
                   Explore More
                 </a>
               </div>
             </div>
-             <div className="column column-6 column-sm-12">
-              <div className="intro-to-us-section-one">
+            <div className="column column-6 column-sm-12">
+              <div className="intro-image-content">
                 <img src={IntroImage} alt="Intro Section" />
               </div>
             </div>

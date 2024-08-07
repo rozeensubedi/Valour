@@ -43,7 +43,10 @@ const MarketUpdateStyle = styled.section`
   .market-table tbody tr {
     height: 9rem;
     vertical-align: middle;
-    border-bottom: 0.1rem solid #fff;
+    border-bottom: 0.1rem solid rgba(255, 255, 255, 0.2);
+  }
+  .market-table tbody tr:hover {
+    background: rgba(55, 114, 255, 0.1);
   }
   table {
     border-collapse: collapse;
@@ -59,7 +62,7 @@ const MarketUpdateStyle = styled.section`
     color: #777e90;
     padding: 0 0.5rem 1.5rem;
     text-align: left;
-    border-bottom: 0.2rem solid #fff;
+    border-bottom: 0.2rem solid rgba(255, 255, 255, 0.3);
   }
   .table-percentage-up,
   .table-graph-up {

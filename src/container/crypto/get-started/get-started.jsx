@@ -7,39 +7,44 @@ import ContainerOne from "../../../common/assets/images/crypto/get-started/conta
 function GetStarted() {
   return (
     <GetStartedStyling>
-      <div className="site-section">
+      <div className="site-section site-started-section">
         <div className="wrapper">
-          <h3 className="site-title site-title-big mb-40">
-            How to Get Started
-          </h3>
-          <div className="starting-steps">
+          <header className="site-header text-center mb-40">
+            <span className="sub-title">Get Started</span>
+            <h2 className="site-title site-title-big ">Step by Step Process</h2>
+            <p>
+              Can’t wait to try ICO Crypto? You don’t have to! Getting started
+              is a matter of minutes.
+            </p>
+          </header>
+          <div className="started-section-content">
             <div className="column-row">
               <div className="column column-3 column-md-6 column-sm-12">
-                <div className="starting-container-1 mb-20">
-                  <div className="icon-wrapper mb-20">
+                <div className="started-detail-one">
+                  <div className="started-icon mb-20">
                     <FiUserPlus size={50} color="var(--site-primary-color)" />
                   </div>
-                  <h4 className="site-title site-title-medium mb-20">
+                  <h3 className="site-title site-title-medium mb-20">
                     Create Account
-                  </h4>
+                  </h3>
                   <p className="mb-20">
                     Create your account today to unlock a world of possibilities
                     in the cryptocurrency and decentralized finance space.
                   </p>
                   <div className="link-wrapper">
-                    <Link to="/" className="button">
+                    <Link to="/" className="site-button">
                       Signup
                     </Link>
                   </div>
                 </div>
               </div>
               <div className="column column-3 column-md-6 column-sm-12">
-                <div className="starting-container-2 mb-50">
+                <div className="started-content-info">
                   <img src={ContainerOne} />
-                  <div className="container-content">
-                    <h4 className="site-title site-title-medium mb-20">
+                  <div className="started-content-detail">
+                    <h3 className="site-title site-title-xs-small mb-10">
                       Verify Your Identity
-                    </h4>
+                    </h3>
                     <p>
                       Complete the identity verification process to ensure
                       compliance and unlock full access to our platform's
@@ -49,12 +54,12 @@ function GetStarted() {
                 </div>
               </div>
               <div className="column column-3 column-md-6 column-sm-12">
-                <div className="starting-container-2 mb-50">
+                <div className="started-content-info">
                   <img src={ContainerOne} />
-                  <div className="container-content">
-                    <h4 className="site-title site-title-medium mb-20">
+                  <div className="started-content-detail">
+                    <h3 className="site-title site-title-xs-small mb-10">
                       Verify Your Identity
-                    </h4>
+                    </h3>
                     <p>
                       Complete the identity verification process to ensure
                       compliance and unlock full access to our platform's
@@ -64,12 +69,12 @@ function GetStarted() {
                 </div>
               </div>
               <div className="column column-3 column-md-6 column-sm-12">
-                <div className="starting-container-2 mb-50">
+                <div className="started-content-info">
                   <img src={ContainerOne} />
-                  <div className="container-content">
-                    <h4 className="site-title site-title-medium mb-20">
+                  <div className="started-content-detail">
+                    <h3 className="site-title site-title-xs-small mb-10">
                       Verify Your Identity
-                    </h4>
+                    </h3>
                     <p>
                       Complete the identity verification process to ensure
                       compliance and unlock full access to our platform's

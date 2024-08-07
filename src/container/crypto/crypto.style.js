@@ -16,6 +16,7 @@ const CryptoGlobalStyle = createGlobalStyle`
   --site-alt-rgb-color: 255, 255, 255;
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 2rem;
+  --site-font-size-xssmall: 2.5rem;
   --site-font-size-medium: 3rem;
   --site-font-size-big: 4.5rem;
   --site-font-size-large: 7rem;
@@ -24,8 +25,15 @@ const CryptoGlobalStyle = createGlobalStyle`
   --site-font-family-heading: "Poppins", sans-serif;
   --site-line-height-normal: 1.6;
 }
+.site-title-xs-small{
+  font-size: var(--site-font-size-xssmall);
+}
 ul {
 list-style-type: none;
+}
+p{
+  margin: 1rem 0;
+  color: #888E9E;
 }
 a{
 text-decoration: none; 
@@ -56,7 +64,13 @@ button, .button{
   background-image: linear-gradient(to right, #933eff, #8f5eff);
   color: var(--site-text-color);
 }
-
+@media only screen and (min-width: 768px) {
+  .site-header{
+    width: 70rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 `
 
 export default CryptoGlobalStyle

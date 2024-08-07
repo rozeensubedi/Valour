@@ -1,8 +1,13 @@
 import React from "react"
 import OurPartnersStyle from "./our-partners.style"
 import { Swiper, SwiperSlide } from "swiper/react"
-
+import { Autoplay } from "swiper/modules"
 import PartnerImgOne from "../../../common/assets/images/crypto/partners/partner-image-one.webp"
+import PartnerImgTwo from "../../../common/assets/images/crypto/partners/partner-image-two.webp"
+import PartnerImgThree from "../../../common/assets/images/crypto/partners/partner-image-three.webp"
+import PartnerImgFour from "../../../common/assets/images/crypto/partners/partner-image-four.webp"
+import PartnerImgFive from "../../../common/assets/images/crypto/partners/partner-image-five.webp"
+
 
 // Import Swiper styles
 import "swiper/css"
@@ -16,24 +21,64 @@ function OurPartners() {
             <Swiper
               // install Swiper modules
               loop={true}
-              slidesPerView={5}
-              pagination={{ clickable: true }}
-              scrollbar={{ draggable: true }}
+              slidesPerView={2}
+              autoplay={{
+                delay: 6000,
+                disableOnInteraction: false,
+              }}
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
-              aria-live="polite"
+              modules={[Autoplay]}
               breakpoints={{
-                0: {
-                  slidesPerView: 2,
+                767: {
+                  slidesPerView: 3,
                 },
-                768: {
+                991: {
                   slidesPerView: 4,
+                },
+                1200: {
+                  slidesPerView: 5,
                 },
               }}
             >
               <SwiperSlide>
                 <div className="partner-content-image">
                   <img src={PartnerImgOne} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgTwo} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgThree} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgFour} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgFive} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgThree} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgTwo} alt="Partner image" />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide>
+                <div className="partner-content-image">
+                  <img src={PartnerImgFour} alt="Partner image" />
                 </div>
               </SwiperSlide>
             </Swiper>
