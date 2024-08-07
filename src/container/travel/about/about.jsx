@@ -7,7 +7,7 @@ import AboutItem from "./about-item/about-item"
 
 function About({ aboutItems }) {
   return (
-    <AboutStyle aria-label="About Our Company"> 
+    <AboutStyle id="about" aria-label="About Our Company"> 
       <div className="site-section site-about-section">
         <div className="wrapper">
           <div className="column-row">

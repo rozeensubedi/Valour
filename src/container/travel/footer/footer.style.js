@@ -21,13 +21,22 @@ const FooterStyle = styled.footer`
     display: flex;
     gap: 5rem;
     align-items: baseline;
+    width: 100%;
   }
+    .footer-bottom-details > img{
+    width: 20%;
+    }
+    .footer-bottom-details > .column-row{
+    width: 100%;
+    }
   .footer-bottom-area {
     display: flex;
     align-items: center;
     gap: 1.5rem;
     font-size: 1.4rem;
+    justify-content: flex-end;
   }
+  
   .footer-bottom-area p,
   .footer-list-second p {
     font-size: 1.4rem;
