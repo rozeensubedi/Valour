@@ -16,7 +16,7 @@ function SubscribeArea() {
                 <p>
                   Make sure to check out these special <br /> promotions.
                 </p>
-                <Link className="site-button" to="/">
+                <Link className="site-button" to="/" aria-label="See our tours">
                   See Tours
                 </Link>
               </div>
@@ -31,15 +31,20 @@ function SubscribeArea() {
                   <br /> Sign up to our newsletter!
                 </p>
                 <form className="subscribe-form">
+                <label htmlFor="email" className="visually-hidden">
+                  </label>
                   <input
                     type="email"
                     id="email"
                     name="email"
                     placeholder="Your Email Address"
+                    aria-label="Enter your email address"
+                    required
                   />
                   <input
                     type="submit"
                     value="Subscribe"
+                    aria-label="Subscribe to newsletter"
                   />
                 </form>
               </div>

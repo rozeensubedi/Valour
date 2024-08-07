@@ -1,6 +1,7 @@
 import styled from "styled-components";
 
 const FooterStyle = styled.footer`
+padding-top: 10rem;
 .divider{
 display: block;
 width: 100%;

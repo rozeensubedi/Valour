@@ -6,6 +6,11 @@ import { FaLongArrowAltRight } from "react-icons/fa"
 function ContactUs({ accordianList }) {
   const [panel, setPanel] = useState("panel1")
 
+  const handleFormSubmit = (event) => {
+    event.preventDefault();
+    // Add form submission logic here
+  };
+
   return (
     <ContactUsStyle>
       <div className="site-section site-contact-section">
@@ -23,7 +28,7 @@ function ContactUs({ accordianList }) {
                           content={
                             <div className="column-row">
                               <div className="column column-4">
-                                <img src={image} />
+                              <img src={image} alt={title}  height={"100%"} width={"100%"}/>
                               </div>
                               <div className="column column-8">
                                 <h3 className="site-title site-title-small mb-10">
@@ -59,7 +64,7 @@ function ContactUs({ accordianList }) {
             <div className="column column-6 column-sm-12">
               <div className="contact-content contact-right-content">
                 <h3 className="site-title site-title-big">Keep In Touch</h3>
-                <form action="">
+                <form action="" onSubmit={handleFormSubmit}>
                   <div className="column-row">
                     <div className="column column-6 column-xs-12">
                       <input

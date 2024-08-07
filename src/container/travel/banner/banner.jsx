@@ -9,7 +9,7 @@ import BannerStyle from "./banner.style"
 
 function Banner({ bannerItems }) {
   return (
-    <BannerStyle>
+    <BannerStyle aria-label="banner">
       <div className="site-section site-banner-section">
         <div className="wrapper">
           <div className="column-row">
@@ -30,6 +30,7 @@ function Banner({ bannerItems }) {
                   modules={[Pagination]}
                   spaceBetween={20}
                   slidesPerView={1}
+
                   loop={true}
                   breakpoints={{
                     900: {
@@ -49,7 +50,7 @@ function Banner({ bannerItems }) {
                         <SwiperSlide key={`${country}-${index}`}>
                           <div className="banner-section-content">
                             <div className="banner-image">
-                              <img src={image} alt={country} />
+                              {index > 1? <img src={image} alt={country} loading="lazy"  height={"100%"} width={"100%"}/> : <img src={image} alt={country}  height={"100%"} width={"100%"}/>}
                             </div>
                             <div className="banner-swiper-content">
                               <div className="banner-content-detail">

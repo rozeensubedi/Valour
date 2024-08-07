@@ -7,7 +7,7 @@ import BookingSearchItem from "./booking-search-item/booking-search-item"
 
 function BookingSearch() {
   return (
-    <BookingSearchStyle>
+    <BookingSearchStyle aria-label="Booking Search">
       <div className="site-section site-booking-search">
         <div className="wrapper">
           <div className="booking-search-content">
@@ -58,8 +58,8 @@ function BookingSearch() {
               </BookingSearchItem>
 
               <div className="booking-search-items">
-                <button type="submit">
-                  <RiSearch2Line size={25} />
+              <button type="submit" aria-label="Search">
+              <RiSearch2Line size={25} aria-hidden="true" />
                 </button>
               </div>
             </form>

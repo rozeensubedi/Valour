@@ -6,7 +6,7 @@ function TopDestinationItem({image, destination, days, price}) {
   return (
     <TopDestinationItemStyle className="top-destination-content">
       <div className="top-destination-image">
-        <img src={image} alt={destination} />
+        <img src={image} alt={destination}  height={"100%"} width={"100%"}/>
       </div>
       <div className="top-destination-details">
         <div className="destination-title-price">
@@ -14,7 +14,7 @@ function TopDestinationItem({image, destination, days, price}) {
           <span className="site-title site-title-medium">${price}</span>
         </div>
         <div className="destination-trip-time">
-          <TiLocationArrow />
+          <TiLocationArrow aria-hidden="true" />
           {days} days Trip
         </div>
       </div>

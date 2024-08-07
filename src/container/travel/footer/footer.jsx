@@ -4,9 +4,10 @@ import FooterList from "../../../common/components/footer-list"
 import ListItem from "../../../common/components/list-item"
 import AccordianItem from "../../../common/components/faq-item"
 import FooterLogoImg from "../../../common/assets/images/travel/header/logo.webp"
-import { MdKeyboardArrowDown, MdKeyboardArrowUp  } from "react-icons/md";
+import { MdKeyboardArrowDown, MdKeyboardArrowUp } from "react-icons/md"
+import { Link } from "gatsby"
 
-function Footer({ footerList , socialLinks}) {
+function Footer({ footerList, socialLinks }) {
   const [panel, setPanel] = useState("panel1")
   return (
     <FooterStyle>
@@ -18,10 +19,8 @@ function Footer({ footerList , socialLinks}) {
                 <div class="acrd">
                   <AccordianItem
                     expanded={panel}
-                    closingIcon={<MdKeyboardArrowDown size={25}/>
-                    }
-                    openingIcon={<MdKeyboardArrowUp size={25}/>
-                    }
+                    closingIcon={<MdKeyboardArrowDown size={25} />}
+                    openingIcon={<MdKeyboardArrowUp size={25} />}
                     titleClass={"site-title site-title-medium"}
                     handleChange={() => {
                       setPanel(`panel${index}`)
@@ -29,23 +28,18 @@ function Footer({ footerList , socialLinks}) {
                     panel={`panel${index}`}
                     title={title}
                     content={
-                      <>
+                      <ul>
                         {contentItems &&
                           contentItems.map(({ text, link }, index) => {
                             return (
-                              <div
-                                key={`${text}-${index}`}
-                                className="acrd-list"
-                              >
-                                <ListItem
-                                  listClass={"acrd-list-item"}
-                                  link={link}
-                                  text={text}
-                                />
-                              </div>
+                              <ListItem
+                                listClass={"acrd-list-item"}
+                                link={link}
+                                text={text}
+                              />
                             )
                           })}
-                      </>
+                      </ul>
                     }
                   />
                 </div>
@@ -58,7 +52,7 @@ function Footer({ footerList , socialLinks}) {
         <div className="wrapper">
           <div className="column-row mb-50">
             {footerList &&
-              footerList.map(({title, contentItems}, index) => {
+              footerList.map(({ title, contentItems }, index) => {
                 return (
                   <div className="column column-2">
                     <div className="detail-rowcolumn">
@@ -69,14 +63,16 @@ function Footer({ footerList , socialLinks}) {
                         childElement={
                           <>
                             {" "}
-                           {contentItems && contentItems.map(({text, link}, index)=>{
-                            return  <ListItem
-                            listClass={"list-item"}
-                            link={link}
-                            text={text}
-                          />
-                           })}
-                           
+                            {contentItems &&
+                              contentItems.map(({ text, link }, index) => {
+                                return (
+                                  <ListItem
+                                    listClass={"list-item"}
+                                    link={link}
+                                    text={text}
+                                  />
+                                )
+                              })}
                           </>
                         }
                       />
@@ -90,24 +86,36 @@ function Footer({ footerList , socialLinks}) {
                 <h2 className="site-title site-title-medium">
                   Keep Up to Date with the Most Important News
                 </h2>
-               <div className="social-links-wrapper">
-               {socialLinks && socialLinks.map(({link, icon}, index)=>{
-                  return <a key={`${link}-${index}`} href={link}>{icon}</a>
-                })}
-               </div>
+                <div className="social-links-wrapper">
+                  {socialLinks &&
+                    socialLinks.map(({ link, icon }, index) => {
+                      return (
+                        <a key={`${link}-${index}`} href={link}
+                        aria-label={`Follow us on social ${index}`} // Provide context about what the link is for
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      
+                        >
+                          {icon}
+                        </a>
+                      )
+                    })}
+                </div>
               </div>
             </div>
           </div>
 
           <div className="footer-bottom-content">
             <div className="footer-bottom-details">
-              <img src={FooterLogoImg} alt="" />
+              <img src={FooterLogoImg} alt="site-logo" 
+               height={"100%"} width={"100%"}
+              />
               <div className="footer-bottom-area">
                 <p>© 2024 Valour. All Rights Reserved.</p>
-                <a href="https://www.facebook.com">Terms of Use</a>
+                <Link to="/">Terms of Use</Link>
 
-                <a href="https://www.facebook.com">Privacy Policy</a>
-                <a href="https://www.facebook.com">Buy Now</a>
+                <Link to="/">Privacy Policy</Link>
+                <Link to="/">Buy Now</Link>
               </div>
             </div>
             <div className="footer-social-menu">facebook</div>

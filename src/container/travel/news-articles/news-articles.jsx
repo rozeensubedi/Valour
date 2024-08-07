@@ -23,8 +23,8 @@ function NewsArticles({blogs}) {
             </div>
           </div>
           <div className="column-row">
-            {blogs && blogs.map(({title, content, date, author, image}, index)=>{
-                return  <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+            {blogs && blogs.map(({title, content, date, author, image, link}, index)=>{
+                return  <div key={`blog-article-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
 
                 <NewsArticleItem
                 title={title}
@@ -32,6 +32,7 @@ function NewsArticles({blogs}) {
                 date={date}
                 author={author}
                 image={image}
+                link={link}
                 />
                             </div>
 

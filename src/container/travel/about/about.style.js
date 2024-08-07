@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const AboutStyle = styled.div`
+const AboutStyle = styled.section`
   .features-image {
     display: flex;
     width: 12rem;

@@ -1,19 +1,22 @@
 import React from "react"
 import NewsArticleItemStyle from "./news-article-item.style"
-import BlogOneImage from "../../../../common/assets/images/travel/news-articles/blog-image-one.webp"
 import { Link } from "gatsby"
 import { CgProfile } from "react-icons/cg"
 import { MdCalendarMonth } from "react-icons/md"
 import ReactCurvedText from "react-curved-text"
 import { FaExternalLinkAlt } from "react-icons/fa"
 
-function NewsArticleItem({title, content, date, author, image, link}) {
+function NewsArticleItem({ title, content, date, author, image, link }) {
   return (
     <NewsArticleItemStyle>
       <div className="blog-item">
         <div className="blog-item-image-hover">
-          <img src={image} alt={title} loading="lazy" />
-          <Link to={link} className="curved-text-wrapper">
+          <img src={image} alt={title} loading="lazy" height={"100%"} width={"100%"} />
+          <Link
+            to={link}
+            className="curved-text-wrapper"
+            aria-label="Read more about this article"
+          >
             <ReactCurvedText
               width={170}
               height={170}
@@ -34,18 +37,22 @@ function NewsArticleItem({title, content, date, author, image, link}) {
               className="external-link-svg"
               size={35}
               color="#fff"
+              aria-hidden="true"
             />
           </Link>
         </div>
         <div className="author-date-image mb-20">
-          <img className="blog-image" src={image} alt={title} loading="lazy" />
+          <img className="blog-image" src={image} alt={title} loading="lazy"  height={"100%"} width={"100%"}/>
           <div className="author-and-date">
-            <Link to="">
+            <Link to={`#`} aria-label={`Author: ${author}`}>
               <CgProfile />
               <span>{author}</span>
             </Link>
             <div className="vertical-border"></div>
-            <Link to={link}>
+            <Link
+              to={link}
+              aria-label={`Read more about this article on ${date}`}
+            >
               <MdCalendarMonth />
               <span>{date}</span>
             </Link>
@@ -53,11 +60,11 @@ function NewsArticleItem({title, content, date, author, image, link}) {
         </div>
         <div className="blog-description-content">
           <h3 className="site-title site-title-medium">
-            <Link to={link}>{title}</Link>
+            <Link to={link} aria-label={`Read more about ${title}`}>
+              {title}
+            </Link>
           </h3>
-          <p>
-            {content}
-          </p>
+          <p>{content}</p>
         </div>
       </div>
     </NewsArticleItemStyle>

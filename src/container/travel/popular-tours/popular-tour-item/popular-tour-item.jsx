@@ -1,6 +1,5 @@
 import React from "react"
 
-import TourImgOne from "../../../../common/assets/images/travel/popular-tours/tour-image-one.webp"
 import { RxLapTimer } from "react-icons/rx"
 import { FaStar } from "react-icons/fa"
 import { MdTour } from "react-icons/md"
@@ -12,15 +11,15 @@ function PopularTourItem({image, title, duration, reviewCount, previousPrice, cu
     <PopularTourItemStyle>
       <div className="popular-tour-item">
         <div className="popular-tour-image">
-          <Link to={link}>
-            <img src={image} loading="lazy" />
+        <Link to={link} aria-label={`View details of ${title}`}>
+        <img src={image} loading="lazy" alt={`image of ${title}`}  height={"100%"} width={"100%"}/>
           </Link>{" "}
           <div className="item-tags">{ribbon}</div>
         </div>
         <div className="popular-tour-content">
           <h3 className="site-title site-title-medium mb-20">
-            <Link to="/">
-              <MdTour />
+          <Link to={link} aria-label={`View details of ${title}`}>
+          <MdTour />
               {title}
             </Link>
           </h3>
