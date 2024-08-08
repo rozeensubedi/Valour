@@ -1180,7 +1180,7 @@ input[type="submit"]:hover {
   align-items: flex-start;
 }
 .swiper-wrapper {
-  box-sizing: inherit;
+  box-sizing: inherit !important;
 }
 .swiper-pagination-bullet {
   position: relative;
@@ -1236,6 +1236,27 @@ input[type="submit"]:hover {
   padding: 8px;
   cursor: pointer;
 }
+.drawer-wrapper{
+width: 40rem;
+}
+.drawer-wrapper > button{
+
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+}
+.drawer-wrapper > button > svg{
+
+  color: #000 !important;
+}
+.drawer-list{
+  padding-top: 8rem;
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
 
 @media (max-width: 991px) {
   .hamburger-menu {

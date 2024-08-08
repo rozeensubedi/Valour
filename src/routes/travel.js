@@ -1,4 +1,4 @@
-// This is the routes for hotelRoutes
+// This is the routes for travelRoutes
 
 const path = "../container/travel/pages";
 

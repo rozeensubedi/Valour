@@ -1,4 +1,4 @@
-// This is the routes for hotelRoutes
+// This is the routes for cryptoRoutes
 
 const path = "../container/crypto/pages";
 

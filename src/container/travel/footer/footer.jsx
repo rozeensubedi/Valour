@@ -90,11 +90,12 @@ function Footer({ footerList, socialLinks }) {
                   {socialLinks &&
                     socialLinks.map(({ link, icon }, index) => {
                       return (
-                        <a key={`${link}-${index}`} href={link}
-                        aria-label={`Follow us on social ${index}`} // Provide context about what the link is for
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      
+                        <a
+                          key={`${link}-${index}`}
+                          href={link}
+                          aria-label={`Follow us on social ${index}`} // Provide context about what the link is for
+                          target="_blank"
+                          rel="noopener noreferrer"
                         >
                           {icon}
                         </a>
@@ -107,18 +108,26 @@ function Footer({ footerList, socialLinks }) {
 
           <div className="footer-bottom-content">
             <div className="footer-bottom-details">
-              <img src={FooterLogoImg} alt="site-logo" 
-               height={"100%"} width={"100%"}
-              />
-              <div className="footer-bottom-area">
-                <p>© 2024 Valour. All Rights Reserved.</p>
-                <Link to="/">Terms of Use</Link>
+              <div className=" column-row">
+                <div className="column column-4 column-sm-12 mb-20">
+                  <img
+                    src={FooterLogoImg}
+                    alt="site-logo"
+                    height={"100%"}
+                    width={"100%"}
+                  />
+                </div>
+                <div className="column column-8 column-sm-12">
+                  <div className="footer-bottom-area">
+                    <p>© 2024 Valour. All Rights Reserved.</p>
+                    <Link to="/">Terms of Use</Link>
 
-                <Link to="/">Privacy Policy</Link>
-                <Link to="/">Buy Now</Link>
+                    <Link to="/">Privacy Policy</Link>
+                    <Link to="/">Buy Now</Link>
+                  </div>
+                </div>
               </div>
             </div>
-            <div className="footer-social-menu">facebook</div>
           </div>
         </div>
       </div>

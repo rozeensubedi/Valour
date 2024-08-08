@@ -10,7 +10,7 @@ import "swiper/css/navigation"
 
 function PopularTours({ popularTours }) {
   return (
-    <PopularToursStyle  aria-label="Popular Tours">
+    <PopularToursStyle id="popular-tours"  aria-label="Popular Tours">
       <div className="site-section site-popular-section">
         <div className="wrapper">
           <header className="text-center mb-40">

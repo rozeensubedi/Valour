@@ -33,6 +33,12 @@ const HeaderStyle = styled.header`
   .section-header.header-right-section {
     justify-content: right;
   }
+.site-offcanvas > button.hamburger-menu > svg{
+color: #000 !important;
+}
+
+  
+
   @media only screen and (max-width: 1600px) {
     .site-header.site-header-section {
       padding-left: 4rem;

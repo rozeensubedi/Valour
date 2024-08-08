@@ -4,7 +4,7 @@ import NewsArticleItem from "./news-article-item/news-article-item"
 
 function NewsArticles({blogs}) {
   return (
-    <NewsArticlesSectionStyle>
+    <NewsArticlesSectionStyle id="blog">
       <div className="site-section site-blog-section">
         <div className="wrapper">
           <div className="column-row mb-40">
