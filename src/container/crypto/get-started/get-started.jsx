@@ -19,7 +19,7 @@ function GetStarted() {
           </header>
           <div className="started-section-content">
             <div className="column-row">
-              <div className="column column-3 column-md-6 column-sm-12">
+              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
                 <div className="started-detail-one">
                   <div className="started-icon mb-20">
                     <FiUserPlus size={50} color="var(--site-primary-color)" />
@@ -38,7 +38,7 @@ function GetStarted() {
                   </div>
                 </div>
               </div>
-              <div className="column column-3 column-md-6 column-sm-12">
+              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
                 <div className="started-content-info">
                   <img src={ContainerOne} />
                   <div className="started-content-detail">
@@ -53,7 +53,7 @@ function GetStarted() {
                   </div>
                 </div>
               </div>
-              <div className="column column-3 column-md-6 column-sm-12">
+              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
                 <div className="started-content-info">
                   <img src={ContainerOne} />
                   <div className="started-content-detail">
@@ -68,7 +68,7 @@ function GetStarted() {
                   </div>
                 </div>
               </div>
-              <div className="column column-3 column-md-6 column-sm-12">
+              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
                 <div className="started-content-info">
                   <img src={ContainerOne} />
                   <div className="started-content-detail">

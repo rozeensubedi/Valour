@@ -54,6 +54,12 @@ const EventStyle = styled.section`
     width: 100%;
     text-align: center;
   }
+  @media only screen and (min-width: 992px) and (max-width: 1100px) {
+    .event-content-button .site-button {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
 `
 
 export default EventStyle

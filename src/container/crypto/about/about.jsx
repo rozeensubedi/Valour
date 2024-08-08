@@ -9,12 +9,12 @@ function About() {
       <div className="site-section site-about-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12 mb-md-40 mb-sm-40">
               <div className="about-image-content">
                 <img src={AboutImg} alt="" />
               </div>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-content-detail">
                 <span className="sub-title">About us</span>
                 <h3 className="site-title site-title-big">

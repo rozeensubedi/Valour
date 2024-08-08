@@ -7,17 +7,22 @@ const AboutStyle = styled.section`
     grid-template-columns: auto auto;
     margin: 0;
   }
+  .site-about-section .column-6{
+    align-self: center;
+  }
+  .about-image-content {
+    text-align: center;
+  }
   .about-feature-list li {
     display: flex;
     gap: 1rem;
     align-items: center;
     margin: 0;
   }
-  .about-image-content {
-    margin: 0 -8rem;
-  }
-  .about-content-detail {
-    padding-left: 8rem;
+  @media only screen and (min-width: 1201px) {
+    .about-content-detail {
+      padding-left: 8rem;
+    }
   }
 `
 

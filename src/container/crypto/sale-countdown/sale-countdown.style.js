@@ -68,7 +68,7 @@ const SaleCountdownStyle = styled.section`
   }
   .token-countdown-section .wrapper > .column-row > .column-6:last-child {
     align-self: center;
-    padding-left: 10rem;
+    padding-left: 3rem;
   }
   .progress-bar {
     height: 2rem;
@@ -162,6 +162,27 @@ const SaleCountdownStyle = styled.section`
     right: 0;
     bottom: 0;
     margin: 0.2rem;
+  }
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .countdown-left-content {
+      padding: 6rem 3rem;
+    }
+    .number-area .number{
+      font-size: 3.2rem;
+    }
+  }
+  @media only screen and (max-width: 700px) {
+    .countdown-left-content {
+      padding: 4rem 3rem;
+    }
+    .number-area .number{
+      font-size: 2.5rem;
+    }
+  }
+  @media only screen and (min-width: 1201px) {
+    .token-countdown-section .wrapper > .column-row > .column-6:last-child {
+      padding-left: 10rem;
+    }
   }
 `
 export default SaleCountdownStyle

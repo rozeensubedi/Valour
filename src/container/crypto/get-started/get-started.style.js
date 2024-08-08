@@ -53,12 +53,17 @@ const GetStartedStyling = styled.section`
   .started-section-content a {
     margin-top: 2rem;
   }
-  @media only screen and (max-width: 1200px) {
-    .started-detail-one {
-      border: none;
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .started-section-content .column-row {
+      justify-content: center;
     }
-    .link-wrapper {
-      text-align: left;
+  }
+  @media only screen and (max-width: 767px) {
+    .started-content-info img {
+      height: 23rem;
+    }
+    .started-content-detail{
+       padding: 3.5rem;
     }
   }
 `

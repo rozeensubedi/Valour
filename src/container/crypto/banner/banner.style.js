@@ -9,7 +9,8 @@ const BannerStyle = styled.section`
     background-position: center center;
     position: relative;
     min-height: 90rem;
-    padding: 26rem 0 10rem;
+    padding: 26rem 0 10rem !important;
+    margin-bottom: 7rem;
   }
   .site-section.site-banner-section:before {
     content: "";
@@ -19,17 +20,18 @@ const BannerStyle = styled.section`
     width: 100%;
     height: 100%;
     background-color: transparent;
-    background-image: linear-gradient(to bottom, transparent 0, rgba(0, 0, 0, 0.7) 35%, rgba(0, 0, 0, 0.9) 50%);
+    background-image: linear-gradient(
+      to bottom,
+      transparent 0,
+      rgba(0, 0, 0, 0.7) 35%,
+      rgba(0, 0, 0, 0.9) 50%
+    );
     opacity: 0.7;
   }
   .site-banner-section h1,
   .site-banner-section h3 {
     font-weight: 500;
     word-spacing: 0.3rem;
-  }
-  .banner-image-content {
-    text-align: end;
-    margin-left: 6rem;
   }
   .site-banner-section h1 span {
     font-weight: 800;
@@ -83,7 +85,7 @@ const BannerStyle = styled.section`
   .banner-payment ul {
     display: flex;
     align-items: center;
-    gap: 3rem;
+    gap: 2rem;
     margin: 0;
   }
   .banner-payment li {
@@ -95,10 +97,37 @@ const BannerStyle = styled.section`
   .site-button:last-child:hover {
     border-color: var(--site-secondary-color);
   }
+  .site-banner-section .column {
+    align-self: center;
+  }
   .site-button:last-child {
     baclground-image: transparent;
     background-image: none;
     border: 0.2rem solid var(--site-primary-color);
+  }
+  @media only screen and (min-width: 991px) {
+    .banner-image-content {
+      text-align: end;
+      margin-left: 6rem;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .site-banner-section .column-5 {
+      text-align: center;
+    }
+    .banner-payment ul {
+      justify-content: center;
+      flex-wrap: wrap;
+      row-gap: 0.5rem;
+    }
+    .counter-time {
+      margin-right: 0;
+    }
+  }
+  @media only screen and (min-width: 701px) and (max-width: 991px) {
+    .site-banner-section .column-5 {
+      padding: 0 4rem;
+    }
   }
 `
 
