@@ -2,7 +2,7 @@ import React from "react"
 import GetStartedStyling from "./get-started.style"
 import { Link } from "gatsby"
 import { FiUserPlus } from "react-icons/fi"
-import ContainerOne from "../../../common/assets/images/crypto/get-started/container-1.jpg"
+import ContainerOne from "../../../common/assets/images/crypto/get-started/started-image-one.webp"
 
 function GetStarted() {
   return (

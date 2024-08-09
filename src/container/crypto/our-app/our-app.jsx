@@ -1,7 +1,7 @@
 import React from "react"
 import OurAppStyle from "./our-app.style"
 import GooglePlay from "../../../common/assets/images/crypto/our-app/google-play.svg"
-import AppScreenshot from "../../../common/assets/images/crypto/our-app/app.png"
+import AppScreenshot from "../../../common/assets/images/crypto/our-app/app-image.webp"
 
 function OurApp() {
   return (

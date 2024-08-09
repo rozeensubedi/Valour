@@ -1,6 +1,6 @@
 import React from "react"
 import EventStyle from "./events.style"
-import EventOne from "../../../common/assets/images/crypto/events/event-1.jpg"
+import EventOne from "../../../common/assets/images/crypto/events/event-image-one.webp"
 import { Link } from "gatsby"
 import { FaMapLocationDot } from "react-icons/fa6"
 import { IoLocationOutline, IoTimeOutline } from "react-icons/io5"

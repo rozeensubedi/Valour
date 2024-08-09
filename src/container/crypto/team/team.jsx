@@ -1,6 +1,6 @@
 import React from "react"
 import TeamStyle from "./team.style"
-import TeamOne from "../../../common/assets/images/crypto/team/team-1.jpg"
+import TeamOne from "../../../common/assets/images/crypto/team/team-image-one.webp"
 import { FaStar, FaFacebookF } from "react-icons/fa"
 
 function Team() {

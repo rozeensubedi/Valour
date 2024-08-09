@@ -30,7 +30,7 @@ const TeamStyle = styled.div`
     border-radius: 50%;
     object-fit: cover;
     margin: 3rem 0;
-    filter: grayscale(100%);
+    filter: grayscale(95%);
     transition: 0.3s;
   }
   .team-content-info span {
@@ -129,4 +129,4 @@ const TeamStyle = styled.div`
   }
 `
 
-export default TeamStyle;
+export default TeamStyle

@@ -1,6 +1,6 @@
 import React from "react"
 import AboutStyle from "./about.style"
-import AboutImg from "../../../common/assets/images/crypto/about/about-image.png"
+import AboutImg from "../../../common/assets/images/crypto/about/about-image.webp"
 import { FaSquare } from "react-icons/fa"
 
 function About() {
