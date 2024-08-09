@@ -1,7 +1,7 @@
 import React from "react"
 import SaleCountdownStyle from "./sale-countdown.style"
 import { Link } from "gatsby"
-import { FaCheck } from "react-icons/fa6";
+import { FaCheck } from "react-icons/fa6"
 
 function SaleCountdown() {
   return (
@@ -9,7 +9,7 @@ function SaleCountdown() {
       <div className="site-section token-countdown-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-md-12 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="countdown-left-content">
                 <h3 className="site-title site-title-medium mb-10">
                   Pre Token Sale Ends in
@@ -62,7 +62,7 @@ function SaleCountdown() {
                 </Link>
               </div>
             </div>
-            <div className="column column-6 column-md-12 column-sm-12">
+            <div className="column column-6 column-sm-12">
               <div className="countdown-right-content">
                 <h2 className="site-title site-title-big mb-20">
                   Token Sale Countdown
@@ -73,37 +73,37 @@ function SaleCountdown() {
                   investment in new projects.
                 </p>
                 <ul className="column-row token-feature-list">
-                  <li className="column column-6 column-sm-12">
+                  <li className="column column-6 column-xs-12">
                     <span className="tick-icons">
                       <FaCheck size={15} color="#fff" />
                     </span>
                     <span>Investment Opportunity</span>
                   </li>
-                  <li className="column column-6 column-sm-12">
+                  <li className="column column-6 column-xs-12">
                     <span className="tick-icons">
                       <FaCheck size={15} color="#fff" />
                     </span>
                     <span>Investment Opportunity</span>
                   </li>
-                  <li className="column column-6 column-sm-12">
+                  <li className="column column-6 column-xs-12">
                     <span className="tick-icons">
                       <FaCheck size={15} color="#fff" />
                     </span>
                     <span>Investment Opportunity</span>
                   </li>
-                  <li className="column column-6 column-sm-12">
+                  <li className="column column-6 column-xs-12">
                     <span className="tick-icons">
                       <FaCheck size={15} color="#fff" />
                     </span>
                     <span>Investment Opportunity</span>
                   </li>
-                  <li className="column column-6 column-sm-12">
+                  <li className="column column-6 column-xs-12">
                     <span className="tick-icons">
                       <FaCheck size={15} color="#fff" />
                     </span>
                     <span>Investment Opportunity</span>
                   </li>
-                  <li className="column column-6 column-sm-12">
+                  <li className="column column-6 column-xs-12">
                     <span className="tick-icons">
                       <FaCheck size={15} color="#fff" />
                     </span>

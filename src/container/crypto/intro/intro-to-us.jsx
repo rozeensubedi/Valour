@@ -1,7 +1,7 @@
 import React from "react"
 import IntroToUsStyle from "./intro-to-us.style"
 import { FaCheck } from "react-icons/fa6"
-import IntroImage from "../../../common/assets/images/crypto/intro/intro-image.png"
+import IntroImage from "../../../common/assets/images/crypto/intro/intro-image.webp"
 
 function IntroToUs() {
   return (
@@ -9,7 +9,7 @@ function IntroToUs() {
       <div className="site-section site-intro-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="intro-left-content">
                 <h3 className="site-title site-title-big mb-20">
                   What is Valour Crypto ?

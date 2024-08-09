@@ -11,7 +11,7 @@ function Banner() {
       <div className="site-section site-banner-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-5">
+            <div className="column column-5 column-md-6 column-sm-12 mb-sm-50">
               <h1 className="site-title site-title-big mb-30">
                 <span>Bitcoin</span> is peer to peer innovative{" "}
                 <span>network</span>
@@ -75,8 +75,8 @@ function Banner() {
                 </ul>
               </div>
             </div>
-            <div className="column column-7">
-              <div className="banner-image-content">
+            <div className="column column-7 column-md-6 column-sm-12">
+              <div className="banner-image-content text-center">
                 <img src={BannerImg} alt="Banner Image" />
               </div>
             </div>

@@ -4,6 +4,7 @@ const MarketUpdateStyle = styled.section`
   .market-tables-detail ul {
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
     margin: 3rem 0 5rem;
   }
@@ -51,6 +52,7 @@ const MarketUpdateStyle = styled.section`
   table {
     border-collapse: collapse;
     border-spacing: 0;
+    margin: 0;
   }
   .market-table td {
     padding: 0.5rem;
@@ -89,6 +91,18 @@ const MarketUpdateStyle = styled.section`
   }
   .table-button {
     text-align: center;
+  }
+  @media only screen and (max-width: 991px) {
+    .market-tables-info {
+      width: 100%;
+      overflow-x: scroll;
+      overflow-y: hidden;
+      white-space: nowrap;
+      scroll-snap-type: x mandatory;
+    }
+    .market-table td {
+      padding: 1.5rem;
+    }
   }
 `
 

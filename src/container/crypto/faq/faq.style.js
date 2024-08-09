@@ -1,72 +1,61 @@
 import styled from "styled-components"
 
 const FaqStyle = styled.div`
-  .accordian-item {
-    background-color: var(--site-seconadary-bg-color);
-    border-radius: 3.3rem;
-    padding: 0.1rem 2rem;
-    border: 2px solid var(--site-alt-text-color);
+  .faq-accordian-item .accordian-title-content {
+    display: flex;
+    gap: 1rem;
+    align-items: baseline;
   }
-  .accordian-title, .accordian-content {
-    background-color: var(--site-seconadary-bg-color);
-    padding: 0 !important;
+  .accordian-title-content h3 {
+    margin-bottom: 0;
+    font-weight: 600;
+  }
+  .faq-accordian-item .accordian-question {
+    text-transform: uppercase;
+    font-weight: 800;
+  }
+  .faq-accordian-item .accordian-content {
+    color: var(--site-text-color);
+    font-size: 1.8rem;
+    border: 1px solid #fff;
+    border-radius: 1rem;
+    border-top: none;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+    margin-top: -1rem;
+  }
+  .faq-accordian-item .MuiAccordionDetails-root {
+    padding: 2.5rem 3rem 3rem;
+  }
+  .faq-accordian-item .accordian-item {
+    background-color: transparent;
+  }
+  .accordian-title {
+    background-color: transparent;
+    padding: 0 3rem;
     color: #fff;
-        font-size: var(--site-font-size-small);
-
+    border-radius: 1rem;
+    font-size: var(--site-font-size-small);
+    border: 0.1rem solid var(--site-text-color);
   }
-        .column{
-        align-self: flex-start;
-        }
-    .accordian-content{
-    padding: 0.5rem 5rem 2rem!important;
-    color: var(--site-alt-text-color);
-    font-size: var(--site-font-size-normal);
-    }
-  .accordian-title > div,
-  .accordian-title-wrapper,
-  .number-wrapper {
+  .accordian-title > div {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    margin-left: 0;
   }
-  .accordian-title-wrapper {
-    gap: 1.5rem;
+  .accordian-title svg {
+    animation: rotate180 0.5s forwards;
+    transition: animation all 0.5s;
   }
-  .number-wrapper {
-    height: 2.6rem;
-    width: 2.6rem;
-    line-height: 2.6rem;
-    padding: 1rem;
-    background: linear-gradient(
-      38deg,
-      var(--site-primary-color),
-      rgba(46, 32, 255, 0.27),
-      var(--site-secondary-color)
-    );
-    border-radius: 50%;
-    justify-content: center !important;
-    font-size: var(--site-font-size-normal);
-    font-weight: 600;
-    color: var(--site-secondary-color);
-    text-align: center;
-    position: relative;
-    z-index: 1;
-  }
-    .accordian-title svg{
-  animation: rotate180 0.5s forwards;
-  transition: animation all 0.5s;
+  @keyframes rotate180 {
+    from {
+      rotate: y 0deg;
     }
-  .faq-heading-section{
-  text-align: center;
+    to {
+      rotate: y 180deg;
+    }
   }
-    @keyframes rotate180 {
-  from {
-    rotate: y 0deg
-  }
-  to {
-    rotate: y 180deg
-  }
-}
 `
 
 export default FaqStyle

@@ -46,19 +46,23 @@ button, .button{
   margin: 0;
   padding: 0;
 }
+.site-section{
+  padding-top: 7rem !important;
+  padding-bottom: 7rem !important;
+}
 .site-button {
   display: inline-block;
   border: 0;
   font-weight: 500;
   border-radius: 5rem;
-  padding: 1.3rem 4rem;
+  padding: 1.3rem 2rem;
   color: var(--site-text-color);
   outline: none;
   text-transform: uppercase;
   z-index: 2;
   transition: all 0.5s ease 0s;
   background-image: linear-gradient(to right, #2e64fe, #4184fc);
-  margin-right: 2rem;
+  margin-right: 1.5rem;
 }
 .site-button:hover {
   background-image: linear-gradient(to right, #933eff, #8f5eff);

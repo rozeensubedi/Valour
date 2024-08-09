@@ -21,7 +21,7 @@ function OurApp() {
           </header>
           <div className="app-section-content">
             <div className="column-row">
-              <div className="column column-6 column-md-12 column-sm-12">
+              <div className="column column-6 column-sm-12 mb-sm-30">
                 <div className="content-area content-area-left">
                   <h3 className="site-title site-title-medium">
                     Real-time Cryptocurrency Prices
@@ -53,10 +53,10 @@ function OurApp() {
                   </p>
                 </div>
               </div>
-              <div className="app-screenshot-image">
+              <div className="app-screenshot-image mb-sm-30">
                 <img src={AppScreenshot} />
               </div>
-              <div className="column column-6 column-md-12 column-sm-12">
+              <div className="column column-6 column-sm-12">
                 <div className="content-area content-area-right">
                   <h4 className="site-title site-title-medium">
                     Real-time Cryptocurrency Prices

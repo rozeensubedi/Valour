@@ -13,11 +13,15 @@ function Events() {
       <div className="site-section site-events-section">
         <div className="wrapper">
           <header className="site-header text-center mb-40">
-            <h2 className="site-title site-title-big mb-50">Upcoming Events</h2>
+            <h2 className="site-title site-title-big">Latest Blog Posts</h2>
+            <p>
+              Sed aliquet leo eget accumsan commodo. Phasellus commodo gravida
+              vestibulum. Aenean a semper neque, sit.
+            </p>
           </header>
           <div className="events-content-wrapper">
             <div className="column-row">
-              <div className="column column-4 column-md-6 column-sm-12">
+              <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                 <div className="event-section-content">
                   <img src={EventOne} />
                   <div className="event-content-detail">
@@ -47,7 +51,7 @@ function Events() {
                   </div>
                 </div>
               </div>
-              <div className="column column-4 column-md-6 column-sm-12">
+              <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                 <div className="event-section-content">
                   <img src={EventOne} />
                   <div className="event-content-detail">
@@ -77,7 +81,7 @@ function Events() {
                   </div>
                 </div>
               </div>
-              <div className="column column-4 column-md-6 column-sm-12">
+              <div className="column column-4 column-sm-6 column-xs-12">
                 <div className="event-section-content">
                   <img src={EventOne} />
                   <div className="event-content-detail">
