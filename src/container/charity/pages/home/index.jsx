@@ -4,6 +4,8 @@ import "../../../../common/assets/css/index.css";
 import CharityGlobalStyle from '../../charity.style';
 import Banner from '../../banner/banner';
 import About from '../../about/about';
+import Team from '../../team/team';
+import Testimonial from '../../testimonial/testimonial';
 
 function Index() {
   return (
@@ -11,6 +13,8 @@ function Index() {
     <CharityGlobalStyle/>
     <Banner/>
     <About/>
+    <Team/>
+    <Testimonial/>
     <Newsletter/>
     </>
   )

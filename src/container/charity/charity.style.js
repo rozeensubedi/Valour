@@ -5,10 +5,10 @@ const CharityGlobalStyle = createGlobalStyle`
   --site-bg-color: #fff;
   --site-seconadary-bg-color: #000;
   --site-text-color: #000;
-  --site-alt-text-color: #212529;
+  --site-alt-text-color: #fff;
   --site-link-color: #888e9e;
-  --site-primary-color: #3068fe;
-  --site-secondary-color: #a55dff;
+  --site-primary-color: #ffa415;
+  --site-secondary-color: #ff5528;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);
@@ -18,7 +18,7 @@ const CharityGlobalStyle = createGlobalStyle`
   --site-font-size-small: 2rem;
   --site-font-size-medium: 3rem;
   --site-font-size-big: 4.5rem;
-  --site-font-size-large: 7rem;
+  --site-font-size-large: 6rem;
   --swiper-navigation-size: 1rem !important;
   --site-font-family-general: "Roboto", sans-serif;
   --site-font-family-heading: "Poppins", sans-serif;
@@ -44,19 +44,33 @@ button, .button{
   font-weight: 500;
   border-radius: 5rem;
   padding: 1.3rem 4rem;
-  color: var(--site-text-color);
+  color:  var(--site-bg-color);
   outline: none;
   text-transform: uppercase;
   z-index: 2;
   transition: all 0.5s ease 0s;
-  background-image: linear-gradient(to right, #2e64fe, #4184fc);
+  background: var(--site-primary-color);
   margin-right: 2rem;
 }
 .site-button:hover {
-  background-image: linear-gradient(to right, #933eff, #8f5eff);
-  color: var(--site-text-color);
+  background: var(--site-secondary-color);
+  color: var(--site-bg-color);
 }
-
+.sub-title,
+.sub-title:before {
+  color: var(--site-secondary-color) !important;
+}
+.site-section{
+  padding-top: 7rem !important;
+  padding-bottom: 7rem !important;
+}
+@media only screen and (min-width: 768px) {
+  .site-header{
+    width: 70rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 `
 
 export default CharityGlobalStyle
