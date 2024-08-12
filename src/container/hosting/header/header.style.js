@@ -67,7 +67,6 @@ const HeaderStyleWrapper = styled.header`
         font-size: var(--site-font-size-normal);
         font-weight: 600;
         cursor: pointer;
-        letter-spacing: 0.2rem;
         border: 0.1rem solid var(--site-bg-color);
         text-transform: capitalize;
         transition: all 0.4s ease;

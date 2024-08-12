@@ -27,7 +27,7 @@ const HostingStyle = createGlobalStyle`
 
     .section-header {
         max-width: 72rem;
-        margin-bottom: 5rem;
+        margin-bottom: 6rem;
     }
 
     .section-header-center {

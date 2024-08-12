@@ -3,16 +3,10 @@ import styled from "styled-components"
 export const CtaStyle = styled.section`
     position: relative;
     padding-top: 12rem;
-    padding-bottom: 18rem;
-    margin-bottom: 11.6rem;
+    padding-bottom: 12rem;
+    margin-bottom: 12rem;
     color: var(--site-alt-text-color);
-    background: linear-gradient(
-            278deg,
-            rgba(2, 0, 36, 1) 0%,
-            rgba(68, 68, 247, 1) 0%,
-            rgba(5, 109, 187, 1) 46%,
-            rgba(0, 212, 255, 1) 89%
-    );
+    background: linear-gradient(278deg, rgba(2, 0, 36, 1) 0%, rgba(78, 79, 235, 1) 0%, rgba(94, 95, 228, 1) 46%, rgba(116, 117, 231, 1) 89%);
 
     .cta-section-info {
         display: flex;

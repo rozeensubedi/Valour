@@ -18,12 +18,16 @@ const FooterStyleWrapper = styled.footer`
         padding-right: 4rem;
     }
 
-    .site-footer-section .column-4 .column-3 img {
-        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
-        width: 10rem;
-        height: 6rem;
+    .site-payment-gateway {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .site-payment-gateway img {
+        width: 5rem;
+        height: 5rem;
         object-fit: contain;
-        margin-top: 1rem;
     }
 
     .footer-list-items {
