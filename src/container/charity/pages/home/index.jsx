@@ -6,6 +6,7 @@ import Banner from '../../banner/banner';
 import About from '../../about/about';
 import Team from '../../team/team';
 import Testimonial from '../../testimonial/testimonial';
+import LatestBlog from '../../latest-blog/latest-blog';
 
 function Index() {
   return (
@@ -16,6 +17,7 @@ function Index() {
     <Team/>
     <Testimonial/>
     <Newsletter/>
+    <LatestBlog/>
     </>
   )
 }
