@@ -11,6 +11,7 @@ import PopularCauses from '../../popular-causes/popular-causes';
 import InfoBrief from '../../info-brief/info-brief';
 import Footer from '../../footer/footer';
 import CostCalculator from '../../cost-calculator/cost-calculator';
+import OurService from '../../our-services/our-service';
 
 function Index() {
   return (
@@ -20,10 +21,11 @@ function Index() {
     <About/>
     <Team/>
     <Testimonial/>
-    <Newsletter/>
     <DonateNow/>
+    <OurService/>
     <PopularCauses/>
     <InfoBrief/>
+    <Newsletter/>
     <CostCalculator/>
     <Footer/>
     </>
