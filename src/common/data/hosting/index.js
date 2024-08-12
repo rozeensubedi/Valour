@@ -560,24 +560,24 @@ export const data = {
   ],
   faq: [
     {
-      title: "Why buy a domain name from hostie? ",
+      title: "Why buy a domain name from us? ",
       content:
-        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
+        "Buying a domain from us ensures reliable service, competitive pricing, secure management, and 24/7 expert support for your website.",
     },
     {
       title: "How does domain registration work?",
       content:
-        "Above all else, we strive to outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
+        "Domain registration involves selecting a unique domain name, checking its availability, and registering it through a registrar to secure ownership.",
     },
     {
       title: "Why is domain name registration required?",
       content:
-        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
+        "Domain name registration is required to secure a unique web address, establish online presence, and ensure exclusive ownership.",
     },
     {
-      title: "Why is domain name registration required?",
+      title: "How long does domain name registration take?",
       content:
-        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
+        "Domain registration usually takes just a few minutes, with the domain becoming active within 24-48 hours after registration.",
     },
   ],
   blogItemInfo: {

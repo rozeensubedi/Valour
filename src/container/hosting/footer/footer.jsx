@@ -27,7 +27,7 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
             <div className="column column-4 column-sm-6 column-xs-12 mb-sm-40">
               <img src={footerLogo} alt="Footer logo" loading="lazy"></img>
               <p>
-                We are Hostco, a web hosting company with 24/7 customer support.
+                A web hosting company with 24/7 customer support.
                 We provide best hosting solutions for your hosting needs. Our
                 clients from personal to corporate. Our data center are all over
                 the world to ensure your website is always up. You can choose

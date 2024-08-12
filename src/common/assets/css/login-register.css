@@ -94,12 +94,12 @@
   gap: 1rem;
   justify-content: center;
 }
-input[type="email"],
-input[type="text"],
-input[type="psw"] {
-  border: none !important;
-  outline: none;
-  border-bottom: 2px solid #eaeaea !important;
+.form-user-access input[type="email"],
+.form-user-access input[type="text"],
+.form-user-access input[type="psw"] {
+  border-width: 0 0 0.2rem 0;
+  border-style: solid;
+  border-color: #eaeaea;
   padding: 1rem !important;
   display: block;
   width: 100%;

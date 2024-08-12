@@ -54,13 +54,11 @@ const TeamSectionWrapper = styled.section`
 
   .team-share-icon .share-icons ul {
     display: flex;
-    list-style: none;
     flex-direction: column-reverse;
     gap: 1.5rem;
     background-color: var(--site-bg-color);
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
     padding: 1.2rem;
-    margin: 0;
     transform: scale(0);
     transition: all 0.4s linear;
     transform-origin: bottom center;
