@@ -4,6 +4,8 @@ import "../../../../common/assets/css/index.css";
 import CharityGlobalStyle from '../../charity.style';
 import Banner from '../../banner/banner';
 import About from '../../about/about';
+import Team from '../../team/team';
+import Testimonial from '../../testimonial/testimonial';
 import DonateNow from '../../donate-now/donate-now';
 import PopularCauses from '../../popular-causes/popular-causes';
 import InfoBrief from '../../info-brief/info-brief';
@@ -16,6 +18,8 @@ function Index() {
     <CharityGlobalStyle/>
     <Banner/>
     <About/>
+    <Team/>
+    <Testimonial/>
     <Newsletter/>
     <DonateNow/>
     <PopularCauses/>
