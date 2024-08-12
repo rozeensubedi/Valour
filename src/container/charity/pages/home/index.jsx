@@ -11,6 +11,7 @@ import PopularCauses from '../../popular-causes/popular-causes';
 import InfoBrief from '../../info-brief/info-brief';
 import Footer from '../../footer/footer';
 import CostCalculator from '../../cost-calculator/cost-calculator';
+import LatestBlog from '../../latest-blog/latest-blog';
 import OurService from '../../our-services/our-service';
 
 function Index() {
@@ -28,6 +29,7 @@ function Index() {
     <Newsletter/>
     <CostCalculator/>
     <Footer/>
+    <LatestBlog/>
     </>
   )
 }
