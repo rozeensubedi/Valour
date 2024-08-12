@@ -6,6 +6,11 @@ import Banner from '../../banner/banner';
 import About from '../../about/about';
 import Team from '../../team/team';
 import Testimonial from '../../testimonial/testimonial';
+import DonateNow from '../../donate-now/donate-now';
+import PopularCauses from '../../popular-causes/popular-causes';
+import InfoBrief from '../../info-brief/info-brief';
+import Footer from '../../footer/footer';
+import CostCalculator from '../../cost-calculator/cost-calculator';
 import LatestBlog from '../../latest-blog/latest-blog';
 
 function Index() {
@@ -17,6 +22,11 @@ function Index() {
     <Team/>
     <Testimonial/>
     <Newsletter/>
+    <DonateNow/>
+    <PopularCauses/>
+    <InfoBrief/>
+    <CostCalculator/>
+    <Footer/>
     <LatestBlog/>
     </>
   )
