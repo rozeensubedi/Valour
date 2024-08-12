@@ -7,14 +7,14 @@ function RegisterNewDomain({domainListOne, domainListTwo}) {
         <RegisterNewDomainWrapper className="site-section site-domain-section">
 
             <div className="wrapper">
-                <header className="section-header text-center mb-50">
+                <header className="section-header section-header-center">
                     <h2 className="site-title site-title-big">
                         Wanna get new domains that fits right for you?
                     </h2>
-                    <p>
+                    <div className="section-subtitle">
                         Looking to secure the perfect domain for your brand? Discover new, tailored domain options that
                         align with your vision and goals.
-                    </p>
+                    </div>
                 </header>
             </div>
             <div className="wrapper">

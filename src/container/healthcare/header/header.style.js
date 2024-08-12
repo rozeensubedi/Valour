@@ -59,12 +59,6 @@ const HeaderStyle = styled.div`
     .header-left-content {
         justify-content: left;
     }
-    .header-branding .brand-logo img {
-        max-height: 6rem;
-        max-width: 32rem;
-        height: inherit;
-        width: inherit;
-    }
     .header-center-content {
         justify-content: center;
     }

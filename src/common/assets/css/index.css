@@ -362,6 +362,14 @@ big {
     outline: none;
 }
 
+.section-subtitle {
+    font-size: var(--site-font-size-small);
+}
+
+.site-title + .section-subtitle {
+    margin-top: 2rem;
+}
+
 /* Elements
 --------------------------------------------- */
 body {
@@ -1209,6 +1217,13 @@ input[type="submit"]:hover {
 .swiper-pagination-bullet.swiper-pagination-bullet-active {
     webkit-box-shadow: inset 0 0 0 2px var(--site-primary-color);
     box-shadow: inset 0 0 0 2px var(--site-primary-color);
+}
+
+.header-branding .brand-logo img {
+    max-height: 6rem;
+    max-width: 32rem;
+    height: inherit;
+    width: inherit;
 }
 
 .site-offcanvas button,

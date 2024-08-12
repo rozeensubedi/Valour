@@ -24,13 +24,16 @@ const HostingStyle = createGlobalStyle`
         --site-font-family-heading: "Poppins", sans-serif;
         --site-line-height-normal: 1.6;
     }
-    
+
     .section-header {
         max-width: 72rem;
-        margin: 0 auto 5rem;
+        margin-bottom: 5rem;
     }
-    .section-header-center{
+
+    .section-header-center {
         text-align: center;
+        margin-left: auto;
+        margin-right: auto;
     }
 `
 export default HostingStyle
