@@ -5,14 +5,14 @@ import EmployeeFour from "../../../common/assets/images/hosting/team/team-4.webp
 
 import React from "react"
 import {
-  FaFacebookF,
-  FaTwitter,
-  FaLinkedinIn,
-  FaWhatsapp,
-  FaDribbble,
-  FaGithub,
+    FaFacebookF,
+    FaTwitter,
+    FaLinkedinIn,
+    FaWhatsapp,
+    FaDribbble,
+    FaGithub,
 } from "react-icons/fa"
-import { FaCheck } from "react-icons/fa6"
+import {FaCheck} from "react-icons/fa6"
 
 import CloudHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/cloud-hosting.svg"
 import DedicatedHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/dedicated-hosting.svg"
@@ -42,603 +42,599 @@ import serviceImgTwo from "../../../common/assets/images/hosting/service/service
 import serviceImgThree from "../../../common/assets/images/hosting/service/service-icon-three.webp"
 import serviceImgFour from "../../../common/assets/images/hosting/service/service-icon-four.webp"
 import serviceImgFive from "../../../common/assets/images/hosting/service/service-img.webp"
+
 export const data = {
-  socialLinks: [
-    { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-    { icon: <FaDribbble />, link: "https://www.dribbble.com" },
-    { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-    { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-  ],
-  team: [
-    {
-      image: EmployeeOne,
-      altImage: "Our Team",
-      designation: "Senior Developer",
-      name: "Emily Clark",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaTwitter />, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-    {
-      image: EmployeeTwo,
-      designation: "Project Manager",
-      altImage: "Our Team",
+    socialLinks: [
+        {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+        {icon: <FaDribbble/>, link: "https://www.dribbble.com"},
+        {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+        {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+    ],
+    team: [
+        {
+            image: EmployeeOne,
+            altImage: "Our Team",
+            designation: "Senior Developer",
+            name: "Emily Clark",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaTwitter/>, link: "https://www.twitter.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+        {
+            image: EmployeeTwo,
+            designation: "Project Manager",
+            altImage: "Our Team",
 
-      name: "John Doe",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaTwitter />, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-    {
-      image: EmployeeThree,
-      designation: "UX/UI Designer",
-      altImage: "Our Team",
+            name: "John Doe",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaTwitter/>, link: "https://www.twitter.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+        {
+            image: EmployeeThree,
+            designation: "UX/UI Designer",
+            altImage: "Our Team",
 
-      name: "Sarah Lee",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaDribbble />, link: "https://www.dribbble.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-    {
-      image: EmployeeFour,
-      designation: "System Administrator",
-      altImage: "Our Team",
+            name: "Sarah Lee",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaDribbble/>, link: "https://www.dribbble.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+        {
+            image: EmployeeFour,
+            designation: "System Administrator",
+            altImage: "Our Team",
 
-      name: "James Smith",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaGithub />, link: "https://www.github.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-  ],
-  domainListOne: [
-    {
-      name: ".ninja",
-      link: "/domain",
-    },
-    {
-      name: ".reviews",
-      link: "/domain",
-    },
-    {
-      name: ".wiki",
-      link: "/domain",
-    },
-    {
-      name: ".rentals",
-      link: "/domain",
-    },
-  ],
-  domainListTwo: [
-    {
-      name: ".nyx",
-      link: "/domain",
-    },
-    {
-      name: ".vegas",
-      link: "/domain",
-    },
-    {
-      name: ".website",
-      link: "/domain",
-    },
-    {
-      name: ".app",
-      link: "/domain",
-    },
-  ],
-  ourServices: [
-    {
-      title: "Wordpress Hosting",
-      image: serviceImgOne,
-      content:
-        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
-    },
-    {
-      title: "Shared Hosting",
-      image: serviceImgTwo,
-      content:
-        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
-    },
-    {
-      title: "Cloud Servers",
-      image: serviceImgThree,
-      content:
-        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
-    },
-    {
-      title: "Free 24/7 Support",
-      image: serviceImgFour,
-      content:
-        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
-    },
-    {
-      title: "Website Builder",
-      image: serviceImgOne,
-      content:
-        "Create professional websites easily with intuitive drag-and-drop builder.",
-    },
-    {
-      title: "Virtual Private Service",
-      image: serviceImgFive,
-      content:
-        "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
-    },
-  ],
+            name: "James Smith",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaGithub/>, link: "https://www.github.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+    ],
+    domainListOne: [
+        {
+            name: ".ninja",
+            link: "/domain",
+        },
+        {
+            name: ".reviews",
+            link: "/domain",
+        },
+        {
+            name: ".wiki",
+            link: "/domain",
+        },
+        {
+            name: ".rentals",
+            link: "/domain",
+        },
+    ],
+    domainListTwo: [
+        {
+            name: ".nyx",
+            link: "/domain",
+        },
+        {
+            name: ".vegas",
+            link: "/domain",
+        },
+        {
+            name: ".website",
+            link: "/domain",
+        },
+        {
+            name: ".app",
+            link: "/domain",
+        },
+    ],
+    ourServices: [
+        {
+            title: "Wordpress Hosting",
+            image: serviceImgOne,
+            content: "Optimized for WordPress, delivering fast, secure, and reliable performance tailored for your website.",
+        },
+        {
+            title: "Shared Hosting",
+            image: serviceImgTwo,
+            content: "Affordable and beginner-friendly, it offers reliable performance for small websites and personal projects.",
+        },
+        {
+            title: "Cloud Servers",
+            image: serviceImgThree,
+            content: "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
+        },
+        {
+            title: "Free 24/7 Support",
+            image: serviceImgFour,
+            content: "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
+        },
+        {
+            title: "Virtual Private Server (VPS)",
+            image: serviceImgFive,
+            content: "Scalable and flexible, our VPS provides dedicated resources and control for growing businesses and applications.",
+        },
+        {
+            title: "Website Builder",
+            image: serviceImgOne,
+            content: "Create professional websites easily with intuitive drag-and-drop builder.",
+        },
 
-  navItems: [
-    { link: "/", text: "Home" },
-    {
-      link: "/shared-hosting",
-      text: "Hosting",
-      subMenuType: "multi-layout",
-      subMenu: [
-        {
-          image: SharedHosting,
-          title: "Shared Hosting",
-          description: "Manage Shared Hosting",
-          link: "/shared-hosting",
-        },
-        {
-          image: DedicatedHosting,
-          title: "Dedicated Hosting",
-          description: "Hosting that gives you tools",
-          link: "/dedicated-hosting",
-        },
-        {
-          image: ResellerHosting,
-          title: "Reseller Hosting",
-          description: "Earn additional revenue",
-          link: "/reseller-hosting",
-        },
-        {
-          image: VpnHosting,
-          title: "Vps Hosting",
-          description: "",
-          link: "/vps-hosting",
-        },
-        {
-          image: WordpressHosting,
-          title: "Wordpress Hosting",
-          description: "WordPress Hosting speed",
-          link: "/wordpress-hosting",
-        },
-        {
-          image: CloudHosting,
-          title: "Cloud Hosting",
-          description: "Manage Cloud Hosting",
-          link: "/cloud-hosting",
-        },
-      ],
-    },
-    { link: "/domain", text: "Domain" },
-    {
-      link: "/support",
-      text: "Help Center",
-      subMenuType: "simple",
-      subMenu: [
-        { title: "Faq", link: "/faq" },
-        { title: "Support", link: "/support" },
-        { title: "Contact", link: "/contact-us" },
-      ],
-    },
-  ],
+    ],
 
-  aboutFeatureItems: [
-    {
-      image: aboutImgThree,
-      imageAlt: "About Section Image",
-      infoTitle: "Guaranteed Results",
-      infoContent:
-        "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
-    },
-    {
-      image: aboutImgFour,
-      imageAlt: "About Section Image",
-      infoTitle: "Quality Services",
-      infoContent:
-        "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
-    },
-    {
-      image: aboutImgFive,
-      imageAlt: "About Section Image",
-      infoTitle: "Full Support",
-      infoContent:
-        "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
-    },
-  ],
-  bannerFeatureItems: [
-    { bannerSpan: "1M+", bannerTitle: "Active Website" },
-    { bannerSpan: "500K", bannerTitle: "Worldwide Website" },
-    { bannerSpan: "48+", bannerTitle: "Web Apps" },
-  ],
-  blogItems: [
-    {
-      image: BlogImg,
-      link: "/blog-item",
-      title: "How Does Website Hosting Work?",
-      publishedAt: "June 16, 2024",
-      cat: "Wordpress",
-      commentsCount: 0,
-      buttonText: "View Full Post",
-    },
-    {
-      image: BlogImgTwo,
-      link: "/blog-item",
-      title: "How can I Host My Own Website?",
-      publishedAt: "June 18, 2024",
-      cat: "Wordpress",
-      commentsCount: 1,
-      buttonText: "View Full Post",
-    },
-    {
-      image: BlogImgThree,
-      link: "/blog-item",
-      title: "Do You Offer a Script Auto-Installer?",
-      publishedAt: "June 20, 2024",
-      cat: "Wordpress",
-      commentsCount: 2,
-      buttonText: "View Full Post",
-    },
-  ],
-  ctaItems: [
-    {
-      image: ctaImg,
-      imageAlt: "CTA image",
-      title: "Days money back guarantee",
-      content:
-        "Share processes an data secure lona need to know basis without the need.",
-      buttonText: "We don't compromise",
-    },
-    {
-      image: ctaImgTwo,
-      imageAlt: "CTA image",
-      title: "Build and protect your brand",
-      content:
-        "Share processes an data secure lona need to know basis without the need.",
-      buttonText: "Know More",
-    },
-  ],
-  footerAcceptedPayments: [JCB, MasterCard, Paypal, Visa],
-  domainList: [
-    { name: ".com", price: "$5.99", link: "/domain" },
-    { name: ".in", price: "$3.49", link: "/domain" },
-    { name: ".org", price: "$6.99", link: "/domain" },
-    {
-      name: ".net",
-      price: "$8.99",
-      link: "/domain",
-    },
-    {
-      name: ".biz",
-      price: "$7.49",
-      link: "/domain",
-    },
-    {
-      name: ".app",
-      price: "$4.99",
-      link: "/domain",
-    },
-  ],
-  teamList: [
-    {
-      image: EmployeeOne,
-      altImage: "Our Team",
-      designation: "Senior Developer",
-      name: "Emily Clark",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaTwitter />, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-    {
-      image: EmployeeTwo,
-      designation: "Project Manager",
-      altImage: "Our Team",
+    navItems: [
+        {link: "/", text: "Home"},
+        {
+            link: "/shared-hosting",
+            text: "Hosting",
+            subMenuType: "multi-layout",
+            subMenu: [
+                {
+                    image: SharedHosting,
+                    title: "Shared Hosting",
+                    description: "Manage Shared Hosting",
+                    link: "/shared-hosting",
+                },
+                {
+                    image: DedicatedHosting,
+                    title: "Dedicated Hosting",
+                    description: "Hosting that gives you tools",
+                    link: "/dedicated-hosting",
+                },
+                {
+                    image: ResellerHosting,
+                    title: "Reseller Hosting",
+                    description: "Earn additional revenue",
+                    link: "/reseller-hosting",
+                },
+                {
+                    image: VpnHosting,
+                    title: "Vps Hosting",
+                    description: "",
+                    link: "/vps-hosting",
+                },
+                {
+                    image: WordpressHosting,
+                    title: "Wordpress Hosting",
+                    description: "WordPress Hosting speed",
+                    link: "/wordpress-hosting",
+                },
+                {
+                    image: CloudHosting,
+                    title: "Cloud Hosting",
+                    description: "Manage Cloud Hosting",
+                    link: "/cloud-hosting",
+                },
+            ],
+        },
+        {link: "/domain", text: "Domain"},
+        {
+            link: "/support",
+            text: "Help Center",
+            subMenuType: "simple",
+            subMenu: [
+                {title: "Faq", link: "/faq"},
+                {title: "Support", link: "/support"},
+                {title: "Contact", link: "/contact-us"},
+            ],
+        },
+    ],
 
-      name: "John Doe",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaTwitter />, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-    {
-      image: EmployeeThree,
-      designation: "UX/UI Designer",
-      altImage: "Our Team",
+    aboutFeatureItems: [
+        {
+            image: aboutImgThree,
+            imageAlt: "About Section Image",
+            infoTitle: "Guaranteed Results",
+            infoContent:
+                "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+        },
+        {
+            image: aboutImgFour,
+            imageAlt: "About Section Image",
+            infoTitle: "Quality Services",
+            infoContent:
+                "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+        },
+        {
+            image: aboutImgFive,
+            imageAlt: "About Section Image",
+            infoTitle: "Full Support",
+            infoContent:
+                "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+        },
+    ],
+    bannerFeatureItems: [
+        {bannerSpan: "1M+", bannerTitle: "Active Website"},
+        {bannerSpan: "500K", bannerTitle: "Worldwide Website"},
+        {bannerSpan: "48+", bannerTitle: "Web Apps"},
+    ],
+    blogItems: [
+        {
+            image: BlogImg,
+            link: "/blog-item",
+            title: "How Does Website Hosting Work?",
+            publishedAt: "June 16, 2024",
+            cat: "Wordpress",
+            commentsCount: 0,
+            buttonText: "View Full Post",
+        },
+        {
+            image: BlogImgTwo,
+            link: "/blog-item",
+            title: "How can I Host My Own Website?",
+            publishedAt: "June 18, 2024",
+            cat: "Wordpress",
+            commentsCount: 1,
+            buttonText: "View Full Post",
+        },
+        {
+            image: BlogImgThree,
+            link: "/blog-item",
+            title: "Do You Offer a Script Auto-Installer?",
+            publishedAt: "June 20, 2024",
+            cat: "Wordpress",
+            commentsCount: 2,
+            buttonText: "View Full Post",
+        },
+    ],
+    ctaItems: [
+        {
+            image: ctaImg,
+            imageAlt: "CTA image",
+            title: "Days money back guarantee",
+            content:
+                "Share processes an data secure lona need to know basis without the need.",
+            buttonText: "We don't compromise",
+        },
+        {
+            image: ctaImgTwo,
+            imageAlt: "CTA image",
+            title: "Build and protect your brand",
+            content:
+                "Share processes an data secure lona need to know basis without the need.",
+            buttonText: "Know More",
+        },
+    ],
+    footerAcceptedPayments: [JCB, MasterCard, Paypal, Visa],
+    domainList: [
+        {name: ".com", price: "$5.99", link: "/domain"},
+        {name: ".in", price: "$3.49", link: "/domain"},
+        {name: ".org", price: "$6.99", link: "/domain"},
+        {
+            name: ".net",
+            price: "$8.99",
+            link: "/domain",
+        },
+        {
+            name: ".biz",
+            price: "$7.49",
+            link: "/domain",
+        },
+        {
+            name: ".app",
+            price: "$4.99",
+            link: "/domain",
+        },
+    ],
+    teamList: [
+        {
+            image: EmployeeOne,
+            altImage: "Our Team",
+            designation: "Senior Developer",
+            name: "Emily Clark",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaTwitter/>, link: "https://www.twitter.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+        {
+            image: EmployeeTwo,
+            designation: "Project Manager",
+            altImage: "Our Team",
 
-      name: "Sarah Lee",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaDribbble />, link: "https://www.dribbble.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-    {
-      image: EmployeeFour,
-      designation: "System Administrator",
-      altImage: "Our Team",
+            name: "John Doe",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaTwitter/>, link: "https://www.twitter.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+        {
+            image: EmployeeThree,
+            designation: "UX/UI Designer",
+            altImage: "Our Team",
 
-      name: "James Smith",
-      socialLinks: [
-        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
-        { icon: <FaGithub />, link: "https://www.github.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
-        { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
-      ],
-    },
-  ],
-  testimonialItems: [
-    {
-      image: ClientImageOne,
-      infoContent:
-        " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
-      title: "Mitchel Johnson",
-      semiTitle: "Developer",
-    },
-    {
-      image: ClientImageTwo,
-      infoContent:
-        " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
-      title: "Cheryl S. Aguilar",
-      semiTitle: "Designer",
-    },
-    {
-      image: ClientImageThree,
-      infoContent:
-        " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
-      title: "Rhys Cameron",
-      semiTitle: "Developer",
-    },
-  ],
-  pricing: [
-    {
-      type: "lite",
-      price: {monthly:"10", yearly: "100"},
-      description: "Lite Plan, Powerful Value, Unbeatable",
-      features: [
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "10 GB SSD Storage",
+            name: "Sarah Lee",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaDribbble/>, link: "https://www.dribbble.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
         },
         {
-          icon: <FaCheck size={14} />,
-          featureItem: "100 GB Bandwidth",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "1 Website",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Free SSL Certificate",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "5 Email Accounts",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "1 Database",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "24/7 Support",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Daily Backups",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Free Website Builder",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Standard Performance",
-        },
-      ],
-      link: "#",
-      isPopular: false,
-    },
-    {
-      isPopular: true,
-      type: "premium",
-      price: {monthly:"25", yearly: "250"},
-      description: "Premium Plan, Optimal Balance, Enhanced Features",
-      features: [
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "50 GB SSD Storage",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "500 GB Bandwidth",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "5 Websites",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Free SSL Certificate",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Unlimited Email Accounts",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "5 Databases",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Priority Support",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Daily Backups",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Free Website Builder",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Enhanced Performance",
-        },
-      ],
-      link: "#",
-    },
-    {
-      isPopular: false,
+            image: EmployeeFour,
+            designation: "System Administrator",
+            altImage: "Our Team",
 
-      type: "enterprise",
-      price: {monthly:"100", yearly: "1200"},
-      description: "Enterprise Plan, Maximum Resources, Ultimate Performance",
-      features: [
+            name: "James Smith",
+            socialLinks: [
+                {icon: <FaLinkedinIn/>, link: "https://www.linkedin.com"},
+                {icon: <FaGithub/>, link: "https://www.github.com"},
+                {icon: <FaFacebookF/>, link: "https://www.facebook.com"},
+                {icon: <FaWhatsapp/>, link: "https://www.whatsapp.com"},
+            ],
+        },
+    ],
+    testimonialItems: [
         {
-          icon: <FaCheck size={14} />,
-          featureItem: "200 GB SSD Storage",
+            image: ClientImageOne,
+            infoContent:
+                " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
+            title: "Mitchel Johnson",
+            semiTitle: "Developer",
         },
         {
-          icon: <FaCheck size={14} />,
-          featureItem: "Unlimited Bandwidth",
+            image: ClientImageTwo,
+            infoContent:
+                " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
+            title: "Cheryl S. Aguilar",
+            semiTitle: "Designer",
         },
         {
-          icon: <FaCheck size={14} />,
-          featureItem: "Unlimited Websites",
+            image: ClientImageThree,
+            infoContent:
+                " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
+            title: "Rhys Cameron",
+            semiTitle: "Developer",
+        },
+    ],
+    pricing: [
+        {
+            type: "lite",
+            price: {monthly: "10", yearly: "100"},
+            description: "Lite Plan, Powerful Value, Unbeatable",
+            features: [
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "10 GB SSD Storage",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "100 GB Bandwidth",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "1 Website",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Free SSL Certificate",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "5 Email Accounts",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "1 Database",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "24/7 Support",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Daily Backups",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Free Website Builder",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Standard Performance",
+                },
+            ],
+            link: "#",
+            isPopular: false,
         },
         {
-          icon: <FaCheck size={14} />,
-          featureItem: "Free SSL Certificate",
+            isPopular: true,
+            type: "premium",
+            price: {monthly: "25", yearly: "250"},
+            description: "Premium Plan, Optimal Balance, Enhanced Features",
+            features: [
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "50 GB SSD Storage",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "500 GB Bandwidth",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "5 Websites",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Free SSL Certificate",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Unlimited Email Accounts",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "5 Databases",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Priority Support",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Daily Backups",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Free Website Builder",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Enhanced Performance",
+                },
+            ],
+            link: "#",
         },
         {
-          icon: <FaCheck size={14} />,
-          featureItem: "Unlimited Email Accounts",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Unlimited Databases",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Dedicated Support",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Hourly Backups",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Free Website Builder",
-        },
-        {
-          icon: <FaCheck size={14} />,
-          featureItem: "Maximum Performance",
-        },
-      ],
+            isPopular: false,
 
-      link: "#",
+            type: "enterprise",
+            price: {monthly: "100", yearly: "1200"},
+            description: "Enterprise Plan, Maximum Resources, Ultimate Performance",
+            features: [
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "200 GB SSD Storage",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Unlimited Bandwidth",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Unlimited Websites",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Free SSL Certificate",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Unlimited Email Accounts",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Unlimited Databases",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Dedicated Support",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Hourly Backups",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Free Website Builder",
+                },
+                {
+                    icon: <FaCheck size={14}/>,
+                    featureItem: "Maximum Performance",
+                },
+            ],
+
+            link: "#",
+        },
+    ],
+    faq: [
+        {
+            title: "Why buy a domain name from us? ",
+            content:
+                "Buying a domain from us ensures reliable service, competitive pricing, secure management, and 24/7 expert support for your website.",
+        },
+        {
+            title: "How does domain registration work?",
+            content:
+                "Domain registration involves selecting a unique domain name, checking its availability, and registering it through a registrar to secure ownership.",
+        },
+        {
+            title: "Why is domain name registration required?",
+            content:
+                "Domain name registration is required to secure a unique web address, establish online presence, and ensure exclusive ownership.",
+        },
+        {
+            title: "How long does domain name registration take?",
+            content:
+                "Domain registration usually takes just a few minutes, with the domain becoming active within 24-48 hours after registration.",
+        },
+    ],
+    blogItemInfo: {
+        title: "How Does Website Hosting Work?",
+        content: (
+            <>
+                <p>
+                    Website hosting is the backbone of your online presence,
+                    enabling your website to be accessible to users across the
+                    internet.
+                </p>
+                <p>
+                    Website hosting is the backbone of your online presence,
+                    enabling your website to be accessible to users across the
+                    internet. Understanding how website hosting works is
+                    essential for anyone looking to establish a digital
+                    footprint, whether it’s a personal blog, a business
+                    website, or an online store. In essence, website hosting
+                    involves storing your website’s files and data on a
+                    server, making them available to visitors who type in your
+                    domain name.
+                </p>
+                <p>
+                    Server basics a server is a powerful computer that’s
+                    always connected to the internet. Hosting companies
+                    maintain these servers in data centers, equipped with
+                    high-speed internet connections, backup power supplies,
+                    and security measures to ensure continuous website
+                    availability.
+                </p>
+                <p>
+                    Uploading Website Files: When you create a website, you
+                    generate various files such as HTML, CSS, JavaScript,
+                    images, and videos. These files collectively form your
+                    website’s content. These files need to be uploaded to a
+                    server for others to access.
+                </p>
+                <p>
+                    Domain Name System (DNS): Every website has an associated
+                    domain name (e.g., www.example.com). When a user enters
+                    your domain name in their web browser, the browser sends a
+                    request to a Domain Name System (DNS) server to translate
+                    the human-readable domain into an IP address, which is a
+                    unique numerical identifier for a server.
+                </p>
+                <p>
+                    Hosting Servers and IP Address: The DNS server directs the
+                    request to the hosting company’s server associated with
+                    your domain name. Each server has an IP address. Think of
+                    this like the street address of a physical location on the
+                    internet.
+                </p>
+                <p>
+                    {" "}
+                    Retrieving Website Content: Once the browser knows the IP
+                    address, it connects to the hosting server and requests
+                    the website’s files. The server then sends the requested
+                    files back to the browser, which assembles and displays
+                    the web page to the user.
+                </p>
+            </>
+        ),
     },
-  ],
-  faq: [
-    {
-      title: "Why buy a domain name from hostie? ",
-      content:
-        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
-    },
-    {
-      title: "How does domain registration work?",
-      content:
-        "Above all else, we strive to outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
-    },
-    {
-      title: "Why is domain name registration required?",
-      content:
-        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
-    },
-    {
-      title: "Why is domain name registration required?",
-      content:
-        "Above all else, we strive to deliver outstanding customer experiences. When you buy a domain name from hostie, we guarantee it will be handed over.",
-    },
-  ],
-  blogItemInfo: {
-    title: "How Does Website Hosting Work?",
-    content: (
-      <>
-       <p>
-                      Website hosting is the backbone of your online presence,
-                      enabling your website to be accessible to users across the
-                      internet.
-                    </p>
-                    <p>
-                      Website hosting is the backbone of your online presence,
-                      enabling your website to be accessible to users across the
-                      internet. Understanding how website hosting works is
-                      essential for anyone looking to establish a digital
-                      footprint, whether it’s a personal blog, a business
-                      website, or an online store. In essence, website hosting
-                      involves storing your website’s files and data on a
-                      server, making them available to visitors who type in your
-                      domain name.
-                    </p>
-                    <p>
-                      Server basics a server is a powerful computer that’s
-                      always connected to the internet. Hosting companies
-                      maintain these servers in data centers, equipped with
-                      high-speed internet connections, backup power supplies,
-                      and security measures to ensure continuous website
-                      availability.
-                    </p>
-                    <p>
-                      Uploading Website Files: When you create a website, you
-                      generate various files such as HTML, CSS, JavaScript,
-                      images, and videos. These files collectively form your
-                      website’s content. These files need to be uploaded to a
-                      server for others to access.
-                    </p>
-                    <p>
-                      Domain Name System (DNS): Every website has an associated
-                      domain name (e.g., www.example.com). When a user enters
-                      your domain name in their web browser, the browser sends a
-                      request to a Domain Name System (DNS) server to translate
-                      the human-readable domain into an IP address, which is a
-                      unique numerical identifier for a server.
-                    </p>
-                    <p>
-                      Hosting Servers and IP Address: The DNS server directs the
-                      request to the hosting company’s server associated with
-                      your domain name. Each server has an IP address. Think of
-                      this like the street address of a physical location on the
-                      internet.
-                    </p>
-                    <p>
-                      {" "}
-                      Retrieving Website Content: Once the browser knows the IP
-                      address, it connects to the hosting server and requests
-                      the website’s files. The server then sends the requested
-                      files back to the browser, which assembles and displays
-                      the web page to the user.
-                    </p>
-      </>
-    ),
-  },
 }

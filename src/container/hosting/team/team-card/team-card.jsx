@@ -29,7 +29,7 @@ function TeamCard({
           </div>
           <div className={iconWrapperClass}>
             {sharePlaceholderIcon}
-            <div className="share-icons">
+            <div className="share-icons reset-list-style">
               <ul>
               
                 {socialLinks.length > 0 && socialLinks.map(({link, icon}, index)=>{

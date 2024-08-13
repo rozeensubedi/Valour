@@ -51,7 +51,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
                 </a>
               )
             })}
-            <div className="share-icons">
+            <div className="share-icons reset-list-style">
               <IoShareSocialSharp size={30} />
             </div>
           </div>
