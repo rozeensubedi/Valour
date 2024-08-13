@@ -1,35 +1,37 @@
 import React from "react"
 import Header from "../header/header"
 import PageBannerStyle from "./pageBanner.style"
-import { Link } from "gatsby"
+import {Link} from "gatsby"
 
 function PageBanner({semiTitle, title, content, buttonText, image, imageAlt, navItems}) {
-  return (
-    <PageBannerStyle>
-      <div className="page-banner-layout">
-        <div className="site-section page-banner-content">
-          <Header navItems={navItems} />
-          <div className="site-page-banner">
-            <div className="wrapper">
-              <div className="column-row">
-                <div className="column column-6 column-sm-6 column-xs-12">
-                  <span className="banner-sub-title">{semiTitle}</span>
-                  <h2 className="site-title site-title-big mb-20">{title}</h2>
-                  <p className="mb-20">{content}</p>
-                  <Link className="button" to="/">{buttonText}</Link>
+    return (
+        <PageBannerStyle>
+            <div className="page-banner-layout">
+                <div className="site-section page-banner-content">
+                    <Header navItems={navItems}/>
+                    <div className="site-page-banner">
+                        <div className="wrapper">
+                            <div className="column-row">
+                                <div className="column column-6 column-sm-6 column-xs-12">
+                                    <header className="section-header">
+                                        <span className="banner-sub-title">{semiTitle}</span>
+                                        <h1 className="site-title site-title-big">{title}</h1>
+                                        <div className="section-subtitle">{content}</div>
+                                    </header>
+                                    <Link className="button" to="/">{buttonText}</Link>
+                                </div>
+                                <div className="column column-6 column-sm-6">
+                                    <div className="page-banner-image">
+                                        <img src={image} alt={imageAlt}></img>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div className="column column-6 column-sm-6">
-                  <div className="page-banner-image">
-                    <img src={image} alt={imageAlt}></img>
-                  </div>
-                </div>
-              </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </PageBannerStyle>
-  )
+        </PageBannerStyle>
+    )
 }
 
 export default PageBanner

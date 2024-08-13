@@ -1,56 +1,33 @@
 import styled from "styled-components"
-
 export const CtaStyle = styled.section`
-    position: relative;
-    padding-top: 12rem;
-    padding-bottom: 12rem;
-    margin-bottom: 12rem;
     color: var(--site-alt-text-color);
-    background: linear-gradient(278deg, rgba(2, 0, 36, 1) 0%, rgba(78, 79, 235, 1) 0%, rgba(94, 95, 228, 1) 46%, rgba(116, 117, 231, 1) 89%);
-
+    background: linear-gradient(278deg, rgba(2, 0, 36, 1) 0%, var(--site-primary-color) 0%, var(--site-secondary-color) 46%, rgba(116, 117, 231, 1) 89%);
+    position: relative;
+    margin-bottom: 10rem;
     .cta-section-info {
+        background-color: var(--site-primary-color);
         display: flex;
-        gap: 3rem;
+        gap: 2rem;
         justify-content: space-between;
         align-items: center;
         padding: 2rem;
-        background-color: #18186a;
     }
-
     .cta-image img {
-        width: 25rem;
-        height: 20rem;
+        width: 22rem;
         object-fit: contain;
     }
-
     .cta-section-content {
         position: absolute;
-        bottom: -15rem;
+        bottom: -10rem;
         left: 0;
         width: 100%;
     }
-
-    .cta-button {
-        text-align: right;
-        padding-right: 2rem;
-    }
-
-    @media only screen and (max-width: 991px) {
-        .cta-button {
-            display: none;
-        }
-    }
     @media only screen and (max-width: 767px) {
-        .cta-button {
-            display: none;
-        }
-
         .cta-section-content {
             position: relative;
             bottom: 0;
             margin-top: 5rem;
         }
-
         .site-section.site-cta-section {
             padding: 10rem 0;
         }
