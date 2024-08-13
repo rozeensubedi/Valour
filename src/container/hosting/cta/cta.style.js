@@ -12,6 +12,11 @@ export const CtaStyle = styled.section`
         align-items: center;
         padding: 2rem;
     }
+        .cta-button{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        }
     .cta-image img {
         width: 22rem;
         object-fit: contain;
