@@ -44,7 +44,9 @@ function Faq() {
                       <span>Inspire Raised Why is it important ?</span>
                     </div>
                   }
-                  content={"There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."}
+                  content={
+                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
+                  }
                   expanded={panel}
                   handleChange={value => {
                     setPanel("panel2")
