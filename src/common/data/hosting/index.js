@@ -153,22 +153,22 @@ export const data = {
         {
             title: "Cloud Servers",
             image: serviceImgThree,
-            content: "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
+            content: "Experience scalable, high-performance cloud servers, perfect for growing businesses.",
         },
         {
-            title: "Free 24/7 Support",
+            title: "Free Colocation ",
             image: serviceImgFour,
-            content: "WordPress Hosting prov environment tailored to the needs of WordPress websitesoptimized servers",
+            content: "Secure, reliable colocation services with 24/7 support, ensuring optimal performance and uptime.",
         },
         {
-            title: "Virtual Private Server (VPS)",
+            title: "Virtual Private Server",
             image: serviceImgFive,
             content: "Scalable and flexible, our VPS provides dedicated resources and control for growing businesses and applications.",
         },
         {
-            title: "Website Builder",
+            title: "Content Delivery Network",
             image: serviceImgOne,
-            content: "Create professional websites easily with intuitive drag-and-drop builder.",
+            content: "Boost your website speed with our free CDN, ensuring faster, reliable content delivery worldwide.",
         },
 
     ],
@@ -236,22 +236,19 @@ export const data = {
             image: aboutImgThree,
             imageAlt: "About Section Image",
             infoTitle: "Guaranteed Results",
-            infoContent:
-                "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+            infoContent: "Experience impactful results and expert support that drives your business forward, ensuring you achieve your goals confidently.",
         },
         {
             image: aboutImgFour,
             imageAlt: "About Section Image",
             infoTitle: "Quality Services",
-            infoContent:
-                "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+            infoContent: "We deliver reliable, high-performance solutions with a focus on excellence and attention to detail, ensuring your business thrives confidently.",
         },
         {
             image: aboutImgFive,
             imageAlt: "About Section Image",
-            infoTitle: "Full Support",
-            infoContent:
-                "Si massa morbi primis volutpat elementum potenti sapienegestas porttitor hendrerit nec torquent",
+            infoTitle: "Dedicated 24/7 Support",
+            infoContent: "Get 24/7 expert assistance and solutions from our dedicated support team for seamless setup, troubleshooting, and ongoing assistance.",
         },
     ],
     bannerFeatureItems: [
@@ -384,23 +381,23 @@ export const data = {
         {
             image: ClientImageOne,
             infoContent:
-                " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
-            title: "Mitchel Johnson",
-            semiTitle: "Developer",
+                "Partnering with this company has transformed our online presence. Their hosting services are fast, secure, and incredibly reliable. The support team is always available, ensuring our website runs smoothly without any issues.",
+            title: "Jason Reynolds",
+            semiTitle: "CEO, TechWave Innovations",
         },
         {
             image: ClientImageTwo,
             infoContent:
-                " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
-            title: "Cheryl S. Aguilar",
-            semiTitle: "Designer",
+                "Exceptional service and reliability! Our business relies heavily on uptime, and they've consistently delivered. Their cloud solutions are powerful and scalable, perfectly suiting our growing needs.",
+            title: "Laura Kim",
+            semiTitle: "COO, Nexus Global",
         },
         {
             image: ClientImageThree,
             infoContent:
-                " Vitae per elit pretium placerat convallis dolor neque mas dignissim nisl est hac ullamcorper ac curabitur  integer eti am magna maximus nec luctus consequat  euismod tellus morbi gravida maecenas tristique blandit magnis laoreet viverra lorem eros nibh letius suspendisse.",
-            title: "Rhys Cameron",
-            semiTitle: "Developer",
+                "Switching to their services was the best decision we made. Our website is faster, more secure, and their support team is incredibly responsive. We've seen a significant improvement in our online performance.",
+            title: "Daniel Lewis",
+            semiTitle: "Founder, NextGen Ventures",
         },
     ],
     pricing: [

@@ -14,12 +14,12 @@ function Cta({ctaItems}) {
                 </div>
             </header>
             <div className="cta-section-content">
-                <div className="wrapper">
+                <div className="wrapper-small">
                     <div className="column-row">
                         {ctaItems.map(
                             ({image, imageAlt, title, content, buttonText}, index) => {
                                 return (
-                                    <div className="column column-6 column-xs-12 mb-30" key={`cta${index}`}>
+                                    <div className="column column-6 column-xs-12" key={`cta${index}`}>
                                         <CtaItem
                                             key={`cta${index}`}
                                             itemClass={"cta-section-info"}

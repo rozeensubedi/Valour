@@ -7,8 +7,8 @@ const HostingStyle = createGlobalStyle`
         --site-text-color: #212529;
         --site-alt-text-color: #fff;
         --site-link-color: #020617;
-        --site-primary-color: #4e4feb;
-        --site-secondary-color: #248ac5;
+        --site-primary-color: #6639f3;
+        --site-secondary-color: #8d63f6;
         --swiper-site-color: var(--site-primary-color) !important;
         --swiper-navigation-sides-offset: 30px;
         --preloader-throbber-bg: var(--site-text-color);

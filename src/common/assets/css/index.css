@@ -1110,7 +1110,8 @@ input[type="submit"]:hover {
     }
 }
 
-.wrapper {
+.wrapper,
+.wrapper-small{
     width: calc(100vw - 3rem);
     margin-left: auto;
     margin-right: auto;
@@ -1134,14 +1135,24 @@ input[type="submit"]:hover {
     .wrapper {
         max-width: min(calc(100vw - 10rem), 130rem);
     }
+    .wrapper-small {
+        max-width: min(calc(100vw - 10rem), 96rem);
+    }
 }
 
 /* -------------------------- Additional Css-------------------------- */
 .site-section {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
+    padding-top: 9rem;
+    padding-bottom: 9rem;
 }
-
+.section-spacing-medium{
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+.section-spacing-small{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
 .sub-title {
     position: relative;
     display: inline-block;
