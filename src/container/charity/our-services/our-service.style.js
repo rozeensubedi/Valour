@@ -1,6 +1,7 @@
 import styled from "styled-components"
 
 const OurServiceStyle = styled.section`
+  background: #f1f1f1;
   .service-item {
     width: 30%;
   }
@@ -66,14 +67,17 @@ const OurServiceStyle = styled.section`
     width: 100%;
     object-fit: cover;
   }
-    .service-item-hover-content{
+  .service-item-hover-content {
     z-index: 11;
     position: absolute;
-    bottom : 0;
+    bottom: 0;
     color: #fff;
-    background: rgba(0,0,0,0.4);
+    background: rgba(0, 0, 0, 0.4);
     left: 0;
-    }
+  }
+  .service-item-hover-content > .read-more {
+    border-top: 1px solid #e4e4e4;
+  }
 `
 
 export default OurServiceStyle

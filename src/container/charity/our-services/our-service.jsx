@@ -14,7 +14,7 @@ function OurService() {
               <div className="service-item-normal">
                 <img src={ServiceOne} />
                 <div className="service-item-content">
-                  <h4 className="site-title site-title-medium">
+                  <h4 className="site-title site-title-small">
                     Fund Hand Children
                   </h4>
                   <p>
@@ -39,11 +39,10 @@ function OurService() {
                       restricted to authorized workers in place
                     </p>
                     <a href="#" className="read-more">
-                    <span>Read More</span>
-                    <FaArrowRightLong />
-                  </a>
+                      <span>Read More</span>
+                      <FaArrowRightLong />
+                    </a>
                   </div>
-                  
                 </div>
               </div>
             </div>
