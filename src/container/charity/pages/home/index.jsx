@@ -12,6 +12,7 @@ import InfoBrief from '../../info-brief/info-brief';
 import Footer from '../../footer/footer';
 import CostCalculator from '../../cost-calculator/cost-calculator';
 import LatestBlog from '../../latest-blog/latest-blog';
+import Faq from '../../faq/faq';
 
 function Index() {
   return (
@@ -24,10 +25,11 @@ function Index() {
     <Newsletter/>
     <DonateNow/>
     <PopularCauses/>
+    <Faq/>
     <InfoBrief/>
     <CostCalculator/>
-    <Footer/>
     <LatestBlog/>
+    <Footer/>
     </>
   )
 }
