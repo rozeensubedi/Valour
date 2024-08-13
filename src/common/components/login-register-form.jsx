@@ -111,8 +111,8 @@ export default function BasicModal() {
                     <span>Sign In With Google</span>
                     </div>
                     <form
-                      onSubmit={e => {
-                        e.preventDefault()
+                      onSubmit={(e) => {
+                        e.preventDefault();
                       }}
                     >
                       <label htmlFor="email">

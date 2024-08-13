@@ -17,7 +17,7 @@
   overflow: auto;
 
 }
-.form-wrapper > * {
+.form-wrapper > .section-one, .form-wrapper > .section-two {
   width: 50%;
   height: 100%;
 }
