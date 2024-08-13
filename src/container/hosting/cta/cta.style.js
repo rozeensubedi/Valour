@@ -3,9 +3,11 @@ export const CtaStyle = styled.section`
     color: var(--site-alt-text-color);
     background: linear-gradient(278deg, rgba(2, 0, 36, 1) 0%, var(--site-primary-color) 0%, var(--site-secondary-color) 46%, rgba(116, 117, 231, 1) 89%);
     position: relative;
-    margin-bottom: 10rem;
+    margin-bottom: 9rem;
     .cta-section-info {
-        background-color: var(--site-primary-color);
+        background-color: var(--site-bg-color);
+        color: var(--site-text-color);
+        box-shadow: 0 6px 30px 5px rgba(0, 0, 0, 0.14);
         display: flex;
         gap: 2rem;
         justify-content: space-between;
@@ -23,7 +25,7 @@ export const CtaStyle = styled.section`
     }
     .cta-section-content {
         position: absolute;
-        bottom: -10rem;
+        bottom: -9rem;
         left: 0;
         width: 100%;
     }
@@ -35,6 +37,9 @@ export const CtaStyle = styled.section`
         }
         .site-section.site-cta-section {
             padding: 10rem 0;
+        }
+        .cta-section-content .cta-section-info {
+            margin-bottom: 3rem;
         }
     }
 `

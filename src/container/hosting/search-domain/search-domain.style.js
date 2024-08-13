@@ -2,16 +2,10 @@ import styled from "styled-components"
 
 const SearchDomainStylingWrapper = styled.section`
     .search-section-content {
-        padding: 10rem 20rem;
+        padding: 15rem 20rem;
         text-align: center;
         color: var(--site-alt-text-color);
-        background: linear-gradient(
-                278deg,
-                rgba(2, 0, 36, 1) 0%,
-                rgba(68, 68, 247, 1) 0%,
-                rgba(5, 109, 187, 1) 46%,
-                rgba(0, 212, 255, 1) 89%
-        );
+        background: linear-gradient(278deg, rgba(2, 0, 36, 1) 0%, var(--site-primary-color) 0%, var(--site-secondary-color) 46%, rgba(116, 117, 231, 1) 89%);
     }
     
     .search-bar a {

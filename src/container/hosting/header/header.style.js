@@ -10,7 +10,6 @@ const HeaderStyleWrapper = styled.header`
         align-items: center;
         grid-template-columns: auto 1fr auto;
         justify-content: space-between;
-        padding: 2rem 0;
     }
 
     .site-title a {
