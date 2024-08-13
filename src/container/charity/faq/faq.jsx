@@ -22,14 +22,16 @@ function Faq() {
               </p>
             </div>
             <div className="column column-6">
-              <div className="faq-image faq-image-one">
-                <img src={FaqImgOne} alt="Faq section image" />
-              </div>
-              <div className="faq-image faq-image-two">
-                <img src={FaqImgTwo} alt="Faq section image" />
-              </div>
-              <div className="faq-image faq-image-three">
-                <img src={FaqImgThree} alt="Faq section image" />
+              <div className="faq-content-image">
+                <div className="faq-image faq-image-one">
+                  <img src={FaqImgOne} alt="Faq section image" />
+                </div>
+                <div className="faq-image faq-image-two">
+                  <img src={FaqImgTwo} alt="Faq section image" />
+                </div>
+                <div className="faq-image faq-image-three">
+                  <img src={FaqImgThree} alt="Faq section image" />
+                </div>
               </div>
             </div>
           </div>
