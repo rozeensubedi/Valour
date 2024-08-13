@@ -65,12 +65,22 @@ const AboutStyle = styled.section`
         align-items: baseline;
         margin-bottom: 2rem;
     }
+    .about-feature-details .featured-icons {
+        overflow: hidden;
+        position: relative;
+        width: calc(100%* 1 / 5);
+        margin: 0;
+    }
+    .about-feature-details .featured-info {
+        flex: 1;
+        min-width: 1px;
+    }
     .about-feature-details .featured-icons img {
-        width: 14rem;
-        height: 9rem;
+        width: 100%;
+        height: 10rem;
         background: linear-gradient(90deg, #5a1ccb -2.17%, #815edc 100%);
         border-radius: 5rem 0.6rem 0.6rem 0.6rem;
-        padding: 1rem;
+        padding: 2rem;
         object-fit: contain;
     }
     @media only screen and (max-width: 1200px) {

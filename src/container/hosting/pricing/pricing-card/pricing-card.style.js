@@ -3,7 +3,6 @@ import styled from "styled-components"
 const PricingCardStyle = styled.div`
   .pricing-package-wrapper {
     position: relative;
-    border: 0.1rem solid #b0b0b0;
     border-radius: 2rem;
     color: var(--site-alt-text-color);
     padding: 4.5rem;

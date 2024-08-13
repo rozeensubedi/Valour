@@ -1138,10 +1138,17 @@ input[type="submit"]:hover {
 
 /* -------------------------- Additional Css-------------------------- */
 .site-section {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
+    padding-top: 9rem;
+    padding-bottom: 9rem;
 }
-
+.section-spacing-medium{
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+.section-spacing-small{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
 .sub-title {
     position: relative;
     display: inline-block;
