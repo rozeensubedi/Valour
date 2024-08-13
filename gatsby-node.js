@@ -12,6 +12,7 @@ const path = require("path")
 
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
+
   let route = charityRoutes
 
   route.forEach(({ path, component }) => {

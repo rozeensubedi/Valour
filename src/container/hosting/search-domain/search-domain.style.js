@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const SearchDomainStylingWrapper = styled.section`
   .search-section-content {
-    padding: 8rem 20rem;
+    padding: 10rem 20rem;
     text-align: center;
     color: var(--site-alt-text-color);
     background: linear-gradient(
@@ -69,7 +69,7 @@ const SearchDomainStylingWrapper = styled.section`
   }
   @media only screen and (max-width: 1200px) {
     .search-section-content {
-      padding: 4rem 6rem;
+      padding: 5rem;
     }
   }
 

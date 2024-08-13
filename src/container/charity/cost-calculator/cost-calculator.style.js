@@ -11,7 +11,7 @@ const CostCalculatorStyle = styled.section`
     text-align: center;
   }
   .selected-btn {
-    background: #000 !important;
+    background: var(--site-primary-color) !important;
     color: #fff;
   }
   .cost-calculator-container {
@@ -65,25 +65,23 @@ const CostCalculatorStyle = styled.section`
     color: #fff;
     display: block;
   }
-    .select-people{
+  .select-people {
     background: transparent;
+    color: #000;
+  }
 
+  @media only screen and (max-width: 1200px) {
+    .cost-calculator-container {
+      width: 100% !important;
     }
-
-
-  @media only screen and (max-width: 1200px){
-    .cost-calculator-container{
-    width: 100% !important; 
+    .no-of-people-items {
+      display: block;
     }
-    .no-of-people-items{
-    display: block;
+    .no-of-people-items > button {
+      display: block;
+      width: 100%;
+      margin: 1rem 0;
     }
-    .no-of-people-items > button{
-    display: block;
-    width: 100%;
-    margin: 1rem 0;
-    }
-
   }
 `
 

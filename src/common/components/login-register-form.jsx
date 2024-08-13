@@ -72,7 +72,7 @@ export default function BasicModal() {
         aria-describedby="modal-modal-description"
       >
         <Box sx={style}>
-          <div className="form-wrapper">
+          <div className="form-wrapper form-user-access">
             <div className="section-one"></div>
             <div className="section-two">
               <h2 className="mb-30">Valour </h2>
@@ -111,8 +111,8 @@ export default function BasicModal() {
                     <span>Sign In With Google</span>
                     </div>
                     <form
-                      onSubmit={e => {
-                        e.preventDefault()
+                      onSubmit={(e) => {
+                        e.preventDefault();
                       }}
                     >
                       <label htmlFor="email">

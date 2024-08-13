@@ -12,6 +12,7 @@ import InfoBrief from '../../info-brief/info-brief';
 import Footer from '../../footer/footer';
 import CostCalculator from '../../cost-calculator/cost-calculator';
 import LatestBlog from '../../latest-blog/latest-blog';
+import OurService from '../../our-services/our-service';
 import Faq from '../../faq/faq';
 
 function Index() {
@@ -22,11 +23,12 @@ function Index() {
     <About/>
     <Team/>
     <Testimonial/>
-    <Newsletter/>
     <DonateNow/>
+    <OurService/>
     <PopularCauses/>
     <Faq/>
     <InfoBrief/>
+    <Newsletter/>
     <CostCalculator/>
     <LatestBlog/>
     <Footer/>
