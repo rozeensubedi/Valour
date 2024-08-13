@@ -43,7 +43,7 @@ function OurPartners() {
             >
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgOne} alt="Partner image" loading="lazy" />
+                  <img src={PartnerImgOne} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>

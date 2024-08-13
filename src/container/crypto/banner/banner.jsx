@@ -63,7 +63,7 @@ function Banner() {
             </div>
             <div className="column column-7 column-md-6 column-sm-12">
               <div className="banner-image-content text-center">
-                <img src={BannerImg} alt="Banner Image" />
+                <img src={BannerImg} alt="Banner" />
               </div>
             </div>
           </div>

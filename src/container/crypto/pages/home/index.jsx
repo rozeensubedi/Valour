@@ -5,6 +5,7 @@ import CryptoGlobalStyle from '../../crypto.style';
 import Banner from '../../banner/banner';
 import Header from '../../header/header';
 import Footer from '../../footer/footer';
+import {Seo} from "../../../../common/components/seo";
 
 // Lazy load components
 const GetStarted = lazy(() => import('../../get-started/get-started'));
@@ -23,6 +24,8 @@ function Home() {
   return (
     <>
       <CryptoGlobalStyle />
+      <Seo/>
+
       <Header />
       <Banner />
       <Suspense fallback={<div>Loading...</div>}>

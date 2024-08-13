@@ -46,6 +46,7 @@ function IntroToUs() {
                 <img
                   src={IntroImage}
                   alt="A visual representation of cryptocurrency trading options"
+                  loading="lazy"
                 />
               </div>
             </div>

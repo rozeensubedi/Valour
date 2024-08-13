@@ -12,7 +12,7 @@ function Footer() {
           <div className="column-row mb-40">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="footer-logo-image mb-30">
-                <img src={FooterImg} alt="Footer Image" />
+                <img src={FooterImg} alt="Site logo" loading="lazy"/>
               </div>
               <p>
                 Discover NFTs by category, track the latest drops, and follow
@@ -26,14 +26,14 @@ function Footer() {
                 titleClass={"site-title site-title-medium"}
                 title={"Title"}
                 childElement={
-                  <>
+                  <ul>
                     {" "}
                     <ListItem
                       listClass={"list-item"}
                       link={"link"}
                       text={"Content"}
                     />
-                  </>
+                  </ul>
                 }
               />
             </div>
@@ -43,14 +43,14 @@ function Footer() {
                 titleClass={"site-title site-title-medium"}
                 title={"Title"}
                 childElement={
-                  <>
+                  <ul>
                     {" "}
                     <ListItem
                       listClass={"list-item"}
                       link={"link"}
                       text={"Content"}
                     />
-                  </>
+                  </ul>
                 }
               />
             </div>
@@ -60,14 +60,14 @@ function Footer() {
                 titleClass={"site-title site-title-medium"}
                 title={"Title"}
                 childElement={
-                  <>
+                  <ul>
                     {" "}
                     <ListItem
                       listClass={"list-item"}
                       link={"link"}
                       text={"Content"}
                     />
-                  </>
+                  </ul>
                 }
               />
             </div>
