@@ -1,10 +1,13 @@
-import React from "react"
+import React, { useState } from "react"
 import FaqStyle from "./faq.style"
 import FaqImgOne from "../../../common/assets/images/charity/faq/faq-image-one.webp"
 import FaqImgTwo from "../../../common/assets/images/charity/faq/faq-image-two.webp"
 import FaqImgThree from "../../../common/assets/images/charity/faq/faq-image-three.webp"
+import AccordianItem from "../../../common/components/faq-item"
+import { IoIosArrowUp, IoIosArrowDown } from "react-icons/io"
 
 function Faq() {
+  const [panel, setPanel] = useState("panel1")
   return (
     <FaqStyle>
       <div className="site-section">
@@ -20,6 +23,35 @@ function Faq() {
                 this of passages of available, but the majority have suffered
                 poor alteration in some form.
               </p>
+              <div className="faq-wrapper-charity">
+                <AccordianItem
+                  openingIcon={<IoIosArrowUp />}
+                  closingIcon={<IoIosArrowDown />}
+                  title={"Title"}
+                  content={"Content"}
+                  expanded={panel}
+                  handleChange={value => {
+                    setPanel("panel1")
+                  }}
+                  panel={`panel1`}
+                />
+                <AccordianItem
+                  openingIcon={<IoIosArrowUp />}
+                  closingIcon={<IoIosArrowDown />}
+                  title={
+                    <div className="accordian-title-wrapper">
+                      <span>01.</span>
+                      <span>Inspire Raised Why is it important ?</span>
+                    </div>
+                  }
+                  content={"There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."}
+                  expanded={panel}
+                  handleChange={value => {
+                    setPanel("panel2")
+                  }}
+                  panel={`panel2`}
+                />
+              </div>
             </div>
             <div className="column column-6">
               <div className="faq-content-image">
