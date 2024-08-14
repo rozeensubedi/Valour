@@ -43,42 +43,42 @@ function OurPartners() {
             >
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgOne} alt="Partner image" />
+                  <img src={PartnerImgOne} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgTwo} alt="Partner image" />
+                  <img src={PartnerImgTwo} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgThree} alt="Partner image" />
+                  <img src={PartnerImgThree} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgFour} alt="Partner image" />
+                  <img src={PartnerImgFour} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgFive} alt="Partner image" />
+                  <img src={PartnerImgFive} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgThree} alt="Partner image" />
+                  <img src={PartnerImgThree} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgTwo} alt="Partner image" />
+                  <img src={PartnerImgTwo} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
               <SwiperSlide>
                 <div className="partner-content-image">
-                  <img src={PartnerImgFour} alt="Partner image" />
+                  <img src={PartnerImgFour} alt="Partner" loading="lazy" />
                 </div>
               </SwiperSlide>
             </Swiper>

@@ -11,7 +11,7 @@ function About() {
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12 mb-md-40 mb-sm-40">
               <div className="about-image-content">
-                <img src={AboutImg} alt="" />
+              <img src={AboutImg} alt="Cryptoland Theme Overview" loading="lazy" />
               </div>
             </div>
             <div className="column column-6 column-md-12 column-sm-12">
@@ -32,28 +32,28 @@ function About() {
                 <div className="about-feature-list mb-30">
                   <ul>
                     <li>
-                      <FaSquare size={8} color="var(--site-primary-color)" />
-                      Blockchain Strategy
+                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
+                    Blockchain Strategy
                     </li>
                     <li>
-                      <FaSquare size={8} color="var(--site-primary-color)" />
-                      Financial Services
+                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
+                    Financial Services
                     </li>
                     <li>
-                      <FaSquare size={8} color="var(--site-primary-color)" />
-                      ICO Progress
+                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
+                    ICO Progress
                     </li>
                     <li>
-                      <FaSquare size={8} color="var(--site-primary-color)" />
-                      Blockchain Strategy
+                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
+                    Blockchain Strategy
                     </li>
                     <li>
-                      <FaSquare size={8} color="var(--site-primary-color)" />
-                      Financial Services
+                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
+                    Financial Services
                     </li>
                     <li>
-                      <FaSquare size={8} color="var(--site-primary-color)" />
-                      ICO Progress
+                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
+                    ICO Progress
                     </li>
                   </ul>
                 </div>

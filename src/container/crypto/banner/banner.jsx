@@ -4,6 +4,8 @@ import { BsCurrencyBitcoin } from "react-icons/bs"
 import { SiEthereum, SiRipple } from "react-icons/si"
 import { FaLitecoinSign } from "react-icons/fa6"
 import BannerImg from "../../../common/assets/images/crypto/banner/banner-image.webp"
+import CounterItemTime from "./counter-time-item/counter-time-item"
+import SiteButton from "./site-button/site-button"
 
 function Banner() {
   return (
@@ -20,30 +22,14 @@ function Banner() {
                 Token Presale is Live
               </h3>
               <div className="counter-time text-center mb-30">
-                <div className="counter-time-item">
-                  <span className="counter-number">00</span>
-                  <span className="counter-title">Days</span>
-                </div>
-                <div className="counter-time-item">
-                  <span className="counter-number">00</span>
-                  <span className="counter-title">hours</span>
-                </div>
-                <div className="counter-time-item">
-                  <span className="counter-number">00</span>
-                  <span className="counter-title">minutes</span>
-                </div>
-                <div className="counter-time-item">
-                  <span className="counter-number">00</span>
-                  <span className="counter-title">seconds</span>
-                </div>
+                <CounterItemTime number={"00"} title={"days"} />
+                <CounterItemTime number={"00"} title={"hours"} />
+                <CounterItemTime number={"00"} title={"minutes"} />
+                <CounterItemTime number={"00"} title={"seconds"} />
               </div>
               <div className="banner-section">
-                <a className="site-button" href="">
-                  BUY TOKENS -25% OFF
-                </a>
-                <a className="site-button" href="">
-                  WHITEPAPER
-                </a>
+                <SiteButton link={"/"} content={"BUY TOKENS -25% OFF"} />
+                <SiteButton link={"/"} content={"WHITEPAPER"} />
               </div>
               <div className="banner-payment">
                 <span className="banner-title">We accept :</span>
@@ -77,7 +63,7 @@ function Banner() {
             </div>
             <div className="column column-7 column-md-6 column-sm-12">
               <div className="banner-image-content text-center">
-                <img src={BannerImg} alt="Banner Image" />
+                <img src={BannerImg} alt="Banner" />
               </div>
             </div>
           </div>

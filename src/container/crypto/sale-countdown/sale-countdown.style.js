@@ -36,23 +36,8 @@ const SaleCountdownStyle = styled.section`
     align-items: center;
     justify-content: center;
   }
-  .countdown-timer .timer-day {
-    display: flex;
-    gap: 2rem;
-    align-items: center;
-  }
-  .number-area .number {
-    display: inline-block;
-    color: var(--site-primary-color);
-    font-size: var(--site-font-size-big);
-    font-weight: 700;
-  }
-  .number-area .time {
-    font-size: 2.4rem;
-    font-weight: 500;
-    color: #888e9e;
-  }
-  .timer-day .divider {
+ 
+  .divider {
     display: inline-block;
     font-size: var(--site-font-size-medium);
     font-weight: 800;
@@ -167,17 +152,13 @@ const SaleCountdownStyle = styled.section`
     .countdown-left-content {
       padding: 6rem 3rem;
     }
-    .number-area .number{
-      font-size: 3.2rem;
-    }
+    
   }
   @media only screen and (max-width: 700px) {
     .countdown-left-content {
       padding: 4rem 3rem;
     }
-    .number-area .number{
-      font-size: 2.5rem;
-    }
+    
   }
   @media only screen and (min-width: 1201px) {
     .token-countdown-section .wrapper > .column-row > .column-6:last-child {

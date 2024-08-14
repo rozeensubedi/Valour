@@ -2,6 +2,7 @@ import React from "react"
 import TeamStyle from "./team.style"
 import TeamOne from "../../../common/assets/images/crypto/team/team-image-one.webp"
 import { FaStar, FaFacebookF } from "react-icons/fa"
+import TeamItem from "./team-item/team-item"
 
 function Team() {
   return (
@@ -16,148 +17,41 @@ function Team() {
           <div className="team-section-content">
             <div className="column-row">
               <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="team-content-detail text-center">
-                  <div className="team-image-content">
-                    <img src={TeamOne} alt="Team Memeber" />
-                  </div>
-                  <div className="team-content-info">
-                    <h3 class="site-title site-title-small mb-10">
-                      Yuvhen Oleksiy
-                    </h3>
-                    <span>Blockchain Architect</span>
-                  </div>
-                  <div className="team-social-icons">
-                    <div className="social-left">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                    <span className="social-trigger">+</span>
-                    <div className="social-right">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                  </div>
-                  <div className="team-rating">
-                    <FaStar color="var(--site-primary-color)" />
-                    <span>5.0</span>
-                  </div>
-                </div>
+                <TeamItem
+                image={TeamOne}
+                name={"Yuvhen Oleksiy"}
+                designation="Blockchain Architect"
+                rating="5.0"
+                socailLinks={<FaFacebookF/>}
+                />
+               
               </div>
               <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="team-content-detail text-center">
-                  <div className="team-image-content">
-                    <img src={TeamOne} alt="Team Memeber" />
-                  </div>
-                  <div className="team-content-info">
-                    <h3 class="site-title site-title-small mb-10">
-                      Yuvhen Oleksiy
-                    </h3>
-                    <span>Blockchain Architect</span>
-                  </div>
-                  <div className="team-social-icons">
-                    <div className="social-left">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                    <span className="social-trigger">+</span>
-                    <div className="social-right">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                  </div>
-                  <div className="team-rating">
-                    <FaStar color="var(--site-primary-color)" />
-                    <span>5.0</span>
-                  </div>
-                </div>
+              <TeamItem
+                image={TeamOne}
+                name={"Yuvhen Oleksiy"}
+                designation="Blockchain Architect"
+                rating="5.0"
+                socailLinks={<FaFacebookF/>}
+                />
               </div>
               <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="team-content-detail text-center">
-                  <div className="team-image-content">
-                    <img src={TeamOne} alt="Team Memeber" />
-                  </div>
-                  <div className="team-content-info">
-                    <h3 class="site-title site-title-small mb-10">
-                      Yuvhen Oleksiy
-                    </h3>
-                    <span>Blockchain Architect</span>
-                  </div>
-                  <div className="team-social-icons">
-                    <div className="social-left">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                    <span className="social-trigger">+</span>
-                    <div className="social-right">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                  </div>
-                  <div className="team-rating">
-                    <FaStar color="var(--site-primary-color)" />
-                    <span>5.0</span>
-                  </div>
-                </div>
+              <TeamItem
+                image={TeamOne}
+                name={"Yuvhen Oleksiy"}
+                designation="Blockchain Architect"
+                rating="5.0"
+                socailLinks={<FaFacebookF/>}
+                />
               </div>
               <div className="column column-3 column-md-6 column-sm-6 column-xs-12">
-                <div className="team-content-detail text-center">
-                  <div className="team-image-content">
-                    <img src={TeamOne} alt="Team Memeber" />
-                  </div>
-                  <div className="team-content-info">
-                    <h3 class="site-title site-title-small mb-10">
-                      Yuvhen Oleksiy
-                    </h3>
-                    <span>Blockchain Architect</span>
-                  </div>
-                  <div className="team-social-icons">
-                    <div className="social-left">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                    <span className="social-trigger">+</span>
-                    <div className="social-right">
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                      <span>
-                        <FaFacebookF />
-                      </span>
-                    </div>
-                  </div>
-                  <div className="team-rating">
-                    <FaStar color="var(--site-primary-color)" />
-                    <span>5.0</span>
-                  </div>
-                </div>
+              <TeamItem
+                image={TeamOne}
+                name={"Yuvhen Oleksiy"}
+                designation="Blockchain Architect"
+                rating="5.0"
+                socailLinks={<FaFacebookF/>}
+                />
               </div>
             </div>
           </div>

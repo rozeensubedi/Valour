@@ -3,6 +3,9 @@ import GetStartedStyling from "./get-started.style"
 import { Link } from "gatsby"
 import { FiUserPlus } from "react-icons/fi"
 import ContainerOne from "../../../common/assets/images/crypto/get-started/started-image-one.webp"
+import GSContainerOne from "./gs-container-one/gs-container-one"
+import StartedContentInfo from "./started-content-info/started-content-info"
+import { Container } from "@mui/material"
 
 function GetStarted() {
   return (
@@ -20,68 +23,43 @@ function GetStarted() {
           <div className="started-section-content">
             <div className="column-row">
               <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="started-detail-one">
-                  <div className="started-icon mb-20">
+                <GSContainerOne
+                  icon={
                     <FiUserPlus size={50} color="var(--site-primary-color)" />
-                  </div>
-                  <h3 className="site-title site-title-medium mb-20">
-                    Create Account
-                  </h3>
-                  <p className="mb-20">
-                    Create your account today to unlock a world of possibilities
-                    in the cryptocurrency and decentralized finance space.
-                  </p>
-                  <div className="link-wrapper">
-                    <Link to="/" className="site-button">
-                      Signup
-                    </Link>
-                  </div>
-                </div>
+                  }
+                  title="Create Account"
+                  content="Create your account today to unlock a world of possibilities in the
+        cryptocurrency and decentralized finance space."
+                  btnContent="Signup"
+                  link="/"
+                />
               </div>
               <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="started-content-info">
-                  <img src={ContainerOne} />
-                  <div className="started-content-detail">
-                    <h3 className="site-title site-title-xs-small mb-10">
-                      Verify Your Identity
-                    </h3>
-                    <p>
-                      Complete the identity verification process to ensure
+                <StartedContentInfo
+                  image={ContainerOne}
+                  title={"Verify Your Identity"}
+                  content="Complete the identity verification process to ensure
                       compliance and unlock full access to our platform's
-                      features.
-                    </p>
-                  </div>
-                </div>
+                      features."
+                />
               </div>
               <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="started-content-info">
-                  <img src={ContainerOne} />
-                  <div className="started-content-detail">
-                    <h3 className="site-title site-title-xs-small mb-10">
-                      Verify Your Identity
-                    </h3>
-                    <p>
-                      Complete the identity verification process to ensure
+                <StartedContentInfo
+                  image={ContainerOne}
+                  title={"Verify Your Identity"}
+                  content="Complete the identity verification process to ensure
                       compliance and unlock full access to our platform's
-                      features.
-                    </p>
-                  </div>
-                </div>
+                      features."
+                />
               </div>
               <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <div className="started-content-info">
-                  <img src={ContainerOne} />
-                  <div className="started-content-detail">
-                    <h3 className="site-title site-title-xs-small mb-10">
-                      Verify Your Identity
-                    </h3>
-                    <p>
-                      Complete the identity verification process to ensure
+                <StartedContentInfo
+                  image={ContainerOne}
+                  title={"Verify Your Identity"}
+                  content="Complete the identity verification process to ensure
                       compliance and unlock full access to our platform's
-                      features.
-                    </p>
-                  </div>
-                </div>
+                      features."
+                />
               </div>
             </div>
           </div>

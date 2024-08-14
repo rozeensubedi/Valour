@@ -1,0 +1,40 @@
+import { Link } from "gatsby"
+import React from "react"
+import { FaMapLocationDot } from "react-icons/fa6"
+import {  IoTimeOutline } from "react-icons/io5"
+import { MdOutlineDateRange } from "react-icons/md"
+import { GoArrowUpRight } from "react-icons/go"
+function EventItem({image, location, title, date, time, buttonText, link}) {
+  return (
+    <div className="event-section-content">
+      <img src={image} alt="Event Info" loading="lazy"/>
+      <div className="event-content-detail">
+        <div className="event-location mb-20">
+          <FaMapLocationDot size={20} color="#c1c7de" />
+          <span>{location}</span>
+        </div>
+        <h3 className="site-title site-title-xs-small mb-20">
+          {title}
+        </h3>
+        <div className="event-time-date mb-30">
+          <span>
+            <MdOutlineDateRange />
+            {date}
+          </span>
+          <span>
+            <IoTimeOutline />
+            {time}
+          </span>
+        </div>
+        <div className="event-content-button">
+          <Link to={link} className="site-button">
+            <span date-text="Find our more">{buttonText}</span>{" "}
+            <GoArrowUpRight size={20} />
+          </Link>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default EventItem

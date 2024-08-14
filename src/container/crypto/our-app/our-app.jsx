@@ -2,6 +2,8 @@ import React from "react"
 import OurAppStyle from "./our-app.style"
 import GooglePlay from "../../../common/assets/images/crypto/our-app/google-play.svg"
 import AppScreenshot from "../../../common/assets/images/crypto/our-app/app-image.webp"
+import OurAppInfo from "./our-app-info/our-app-info"
+import StoreSection from "./store-section/store-section"
 
 function OurApp() {
   return (
@@ -22,71 +24,45 @@ function OurApp() {
           <div className="app-section-content">
             <div className="column-row">
               <div className="column column-6 column-sm-12 mb-sm-30">
-                <div className="content-area content-area-left">
-                  <h3 className="site-title site-title-medium">
-                    Real-time Cryptocurrency Prices
-                  </h3>
-                  <p>
-                    The app provides real-time updates on cryptocurrency prices,
+              
+
+                <OurAppInfo
+                  title={"Real-time Cryptocurrency Prices"}
+                  content="The app provides real-time updates on cryptocurrency prices,
                     allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions.
-                  </p>
-                </div>
-                <div className="store-section store-section-left">
-                  <div className="store-item-wrapper">
-                    <img src={GooglePlay} />
-                    <p>Google Play</p>
-                  </div>
-                  <div className="store-item-wrapper">
-                    <img src={GooglePlay} />
-                    <p>Google Play</p>
-                  </div>
-                </div>
-                <div className="content-area content-area-left">
-                  <h3 className="site-title site-title-medium">
-                    Real-time Cryptocurrency Prices
-                  </h3>
-                  <p>
-                    The app provides real-time updates on cryptocurrency prices,
+                    assets and make informed trading decisions."
+                  alignment={"left"}
+                />
+
+                <StoreSection alignment={"left"} />
+                <OurAppInfo
+                  title={"Real-time Cryptocurrency Prices"}
+                  content="The app provides real-time updates on cryptocurrency prices,
                     allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions.
-                  </p>
-                </div>
+                    assets and make informed trading decisions."
+                  alignment={"left"}
+                />
               </div>
               <div className="app-screenshot-image mb-sm-30">
-                <img src={AppScreenshot} />
+                <img src={AppScreenshot} alt="App Screenshot" loading="lazy"/>
               </div>
               <div className="column column-6 column-sm-12">
-                <div className="content-area content-area-right">
-                  <h4 className="site-title site-title-medium">
-                    Real-time Cryptocurrency Prices
-                  </h4>
-                  <p>
-                    The app provides real-time updates on cryptocurrency prices,
+                <OurAppInfo
+                  title={"Real-time Cryptocurrency Prices"}
+                  content="The app provides real-time updates on cryptocurrency prices,
                     allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions.
-                  </p>
-                </div>
-                <div className="store-section store-section-right">
-                  <div className="store-item-wrapper">
-                    <img src={GooglePlay} />
-                    <p>Google Play</p>
-                  </div>
-                  <div className="store-item-wrapper">
-                    <img src={GooglePlay} />
-                    <p>Google Play</p>
-                  </div>
-                </div>
-                <div className="content-area content-area-right">
-                  <h4 className="site-title site-title-medium">
-                    Real-time Cryptocurrency Prices
-                  </h4>
-                  <p>
-                    The app provides real-time updates on cryptocurrency prices,
+                    assets and make informed trading decisions."
+                  alignment={"right"}
+                />
+
+                <StoreSection alignment={"right"} />
+                <OurAppInfo
+                  title={"Real-time Cryptocurrency Prices"}
+                  content="The app provides real-time updates on cryptocurrency prices,
                     allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions.
-                  </p>
-                </div>
+                    assets and make informed trading decisions."
+                  alignment={"right"}
+                />
               </div>
             </div>
           </div>
