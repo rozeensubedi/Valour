@@ -23,7 +23,7 @@ function CtaItem({
         <h3 className={titleClass}>{title}</h3>
         <p>{content}</p>
         <Link
-          className={`button ${buttonClass}`}
+          className={`${buttonClass}`}
           to="/"
           aria-label={buttonText}
         >

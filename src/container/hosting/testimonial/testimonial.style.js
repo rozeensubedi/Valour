@@ -65,13 +65,11 @@ export const TestimonialStyle = styled.section`
     }
     .testimonial-info svg:nth-child(2) {
         position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        opacity: 0.8;
+        bottom: 1rem;
+        right: 1rem;
+        opacity: 0.05;
         width: 16rem;
         height: 16rem;
-        color: #d7c5eb;
         z-index: -1;
     }
     .swiper-pagination-bullet img {

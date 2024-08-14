@@ -10,6 +10,7 @@ const HeaderStyleWrapper = styled.header`
         align-items: center;
         grid-template-columns: auto 1fr auto;
         justify-content: space-between;
+        padding: 2rem 0;
     }
 
     .site-title a {
@@ -162,6 +163,8 @@ const HeaderStyleWrapper = styled.header`
         margin: 0;
         padding: 1rem 0;
         width: 25rem;
+        border-radius: 1rem;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
         display: none;
     }
 
