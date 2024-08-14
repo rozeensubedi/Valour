@@ -81,7 +81,7 @@ function Footer() {
               </div>
               <div className="column column-6">
                 <p>
-                  Copyright © 2024 BigHearts by Thememotiff. All Rights
+                  Copyright © 2024 BigHearts by Valour. All Rights
                   Reserved.
                 </p>
               </div>
