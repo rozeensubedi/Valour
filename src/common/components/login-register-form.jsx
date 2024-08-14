@@ -125,7 +125,7 @@ export default function BasicModal() {
                       </label>
                       <label htmlFor="password">
                         <input
-                          type="psw"
+                          type="password"
                           name="password"
                           id="password"
                           placeholder="Enter your password"
@@ -179,7 +179,7 @@ export default function BasicModal() {
                       </label>
                      <label htmlFor="password">
                      <input
-                        type="psw"
+                        type="password"
                         name="password"
                         id="password"
                         placeholder="Enter your password"
