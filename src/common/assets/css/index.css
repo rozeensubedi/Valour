@@ -1,5 +1,5 @@
-:root{
-    --site-border-color: #000;
+:root {
+  --site-border-color: #000;
 }
 
 /* Normalize
@@ -699,11 +699,36 @@ input[type="submit"]:hover {
 .button-secondary {
   background-color: var(--site-secondary-color);
 }
-.button-transparent {
+.button-transparent,  .button-transparent:hover,
+.button-transparent:focus {
   background: transparent;
+  border: none;
 }
-.button-outline{
-    border: 1px solid var(--site-border-color);
+
+.button-outline {
+  border: 1px solid var(--site-border-color);
+}
+
+.button-small {
+  padding: 0.5rem 1rem;
+}
+.button-medium {
+  padding: 1rem 2rem;
+}
+.button-big {
+  padding: 2rem 4rem;
+}
+.button-block {
+  width: 100%;
+}
+.button-rounded-small {
+  border-radius: 0.5rem;
+}
+.button-rounded-medium {
+  border-radius: 1.5rem;
+}
+.button-rounded-big {
+  border-radius: 3rem;
 }
 
 /* Base

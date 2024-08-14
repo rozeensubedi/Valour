@@ -13,7 +13,7 @@ function DomainSearchBar({domainNames}) {
         })}
       </select>
     </div>
-    <Link to={"/domain"}>Search</Link>
+    <Link className="button" to={"/domain"}>Search</Link>
   </SearchBarStyle>
   )
 }

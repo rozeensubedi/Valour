@@ -34,23 +34,20 @@ const BlogItemStyle = styled.div`
     }
 
     .view-post {
-        width: 100%;
         margin-bottom: 0;
         background-color: #f2f4f5;
         color: var(--site-primary-color);
         margin-top: 1.5rem;
         text-decoration: none;
         border-radius: 10rem;
-        border: none;
         font-size: 1.2rem;
         font-weight: 900;
         line-height: 2.8rem;
-        padding: 0.8rem 2rem;
         text-transform: uppercase;
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        display: block;
-        text-align: center;
-        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 
     .view-post:hover {

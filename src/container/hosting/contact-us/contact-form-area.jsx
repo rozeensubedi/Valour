@@ -70,7 +70,7 @@ function ContactFormArea() {
                             </div>
                             <div className="column column-12">
                                 <input
-                                    className="send-message"
+                                    className="button button-rounded-big button-outineur la  send-message"
                                     type="submit"
                                     value="Send Message"
                                 />

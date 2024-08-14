@@ -90,7 +90,6 @@ const PricingCardStyle = styled.div`
     }
 
     .pricing-package-wrapper .pricing-package-button {
-        display: block;
         font-size: 1.4rem;
         font-weight: 700;
         text-transform: uppercase;
@@ -98,11 +97,7 @@ const PricingCardStyle = styled.div`
         transition: background-position .5s ease !important;
         background-image: linear-gradient(285deg, #ff7f42, #ffc160, #ff7f42);
         background-size: 200% auto;
-        text-align: center;
-        border-radius: 0.8rem;
         color: #fff;
-        padding: 1rem 2rem;
-        width: 100%;
     }
 
     .pricing-package-wrapper .pricing-package-button:hover,

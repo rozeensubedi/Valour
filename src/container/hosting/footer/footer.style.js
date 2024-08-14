@@ -21,6 +21,7 @@ const FooterStyleWrapper = styled.footer`
     .site-payment-gateway {
         display: flex;
         align-items: center;
+        justify-content: flex-end;
         gap: 0.5rem;
     }
 
@@ -78,6 +79,14 @@ const FooterStyleWrapper = styled.footer`
     .social-links a:hover svg {
         fill: var(--site-primary-color);
     }
+        .footer-bottom{
+        border-top: 1px solid #f4f4f4;
+        margin-top: 3rem;
+        padding-top: 3rem;
+        }
+        .footer-bottom .column-6:last-child{
+           text-align: right;
+        }
 `
 
 export default FooterStyleWrapper

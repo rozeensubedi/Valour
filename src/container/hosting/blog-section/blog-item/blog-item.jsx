@@ -1,5 +1,6 @@
 import React from "react"
 import BlogItemStyle from "./blog-item.style"
+import { IoIosArrowRoundForward } from "react-icons/io";
 
 function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonText}) {
   return (
@@ -21,7 +22,11 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
             <a href="#header-wrapper">{commentsCount} {parseInt(commentsCount) > 1 ? 'comments': 'comment'}</a>
           </span>
         </p>
-        <a className="view-post" href={link}>{buttonText}</a>
+        <a className="button button-small button-block view-post" href={link}>
+          <span>{buttonText}</span>
+          <IoIosArrowRoundForward size={30}/>
+
+        </a>
       </div>
     </BlogItemStyle>
   )

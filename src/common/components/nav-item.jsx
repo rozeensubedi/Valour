@@ -6,7 +6,7 @@ function NavItem({ itemClass, linkClass, link, itemName, itemIcon, children }) {
       <li className={itemClass}>
         <Link className={linkClass} to={link}>
           {itemName}
-          {itemIcon}
+          {itemIcon && itemIcon}
         </Link>
         {children}
 

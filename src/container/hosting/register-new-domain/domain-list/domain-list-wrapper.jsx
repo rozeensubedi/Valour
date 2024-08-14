@@ -15,7 +15,7 @@ function DomainListWrapper({ domainList }) {
           return (
             <li key={`domainList${index}`}>
               <span>{name}</span>
-              <Link to={link}>Register</Link>
+              <Link className="button button-medium button-rounded-medium" to={link}>Register</Link>
             </li>
           )
         })}

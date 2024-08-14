@@ -36,15 +36,9 @@ const PricingStyleWrapper = styled.section`
     }
 
     .pricing-payment-type button {
-        padding: 1.5rem 3rem;
         margin: 0 1rem;
-        border-color: #eceef0;
         font-weight: 400;
         font-size: var(--site-font-size-normal);
-    }
-
-    .pricing-payment-type button:hover {
-        color: var(--site-secondary-color);
     }
 
 

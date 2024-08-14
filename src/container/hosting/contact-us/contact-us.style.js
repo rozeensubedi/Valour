@@ -36,21 +36,13 @@ export const ContactUsStyleWrapper = styled.section`
 
     form input[type="submit"] {
         border-bottom: none !important;
-        background-color: var(--site-primary-color);
         color: var(--site-alt-text-color);
-        padding: 1.5rem 3rem;
-        border: 0.1rem solid var(--site-primary-color);
         height: 100%;
         font-size: var(--site-font-size-normal);
         font-weight: 600;
         cursor: pointer;
         transition: all 0.5s ease-in-out 0s;
         display: block;
-    }
-
-    form input[type="submit"]:hover {
-        background-color: var(--site-bg-color);
-        color: #333;
     }
 
     .content-image {
@@ -87,7 +79,6 @@ export const ContactUsStyleWrapper = styled.section`
     }
 
     .send-message {
-        border-radius: 0.4rem;
         box-shadow: -4px 4px 0px 0px #e3e9ed;
     }
 

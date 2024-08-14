@@ -29,7 +29,7 @@ function PricingCard({type, price, description, features, link, isPopular, selec
                         })}
                     </ul>
                 </div>
-                <a className="pricing-package-button" href={link}>
+                <a className="button button-medium button-block button-rounded-small pricing-package-button" href={link}>
                     Buy Now
                 </a>
             </div>

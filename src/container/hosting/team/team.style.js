@@ -38,42 +38,7 @@ const TeamSectionWrapper = styled.section`
     align-items: center;
     justify-content: space-between;
   }
-  .team-share-icon {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
-    cursor: pointer;
-    background-color: var(--site-primary-color);
-  }
-  .team-share-icon .share-icons {
-    position: absolute;
-    bottom: 5rem;
-  }
-
-  .team-share-icon .share-icons ul {
-    display: flex;
-    flex-direction: column-reverse;
-    gap: 1.5rem;
-    background-color: var(--site-bg-color);
-    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
-    padding: 1.2rem;
-    transform: scale(0);
-    transition: all 0.4s linear;
-    transform-origin: bottom center;
-    -webkit-transition-delay: 300ms;
-    -moz-transition-delay: 300ms;
-    -ms-transition-delay: 300ms;
-    -o-transition-delay: 300ms;
-    transition-delay: 300ms;
-  }
-  .team-share-icon:hover {
-    background-color: var(--site-secondary-color);
-  }
-  .team-share-icon:hover .share-icons ul {
-    transform: scale(1);
-  }
+ 
 `
 
 export default TeamSectionWrapper

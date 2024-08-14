@@ -3,13 +3,13 @@ import HeaderStyleWrapper from "./header.style"
 import { MdOutlineKeyboardArrowDown } from "react-icons/md"
 import SubMenu from "./sub-menu"
 import NavItem from "../../../common/components/nav-item"
-import ButtonWrapper from "../../../common/components/button-wrapper"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
 import { Link } from "gatsby"
 import hostingLogo from "../../../common/assets/images/hosting/header/hosting-logo.webp"
-import BasicModal from "../../../common/components/login-register-form.jsx"
+import BasicModal from "../../../common/components/login-register-form/login-register-form.jsx"
+import Button from "../../../common/components/button.jsx"
 function Header({ navItems }) {
   const changeSubMenuSetting = div => {
     div.nextElementSibling.classList.toggle("submenu-show")
@@ -73,11 +73,13 @@ function Header({ navItems }) {
               </ul>
             </nav>
             <div className="header-section header-section-right">
-            
-              <BasicModal />
-              <ButtonWrapper
-                wrapperClass="navbar-button-wrapper"
+              <BasicModal 
+              buttonClass={"button-outline button-big button-rounded-big"}
+              />
+              <Button
+                classList="button button-outline button-big button-rounded-big"
                 text="Client Area"
+                link={"/"}
               />
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">

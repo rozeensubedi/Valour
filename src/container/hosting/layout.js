@@ -8,7 +8,6 @@ import '../../common/assets/css/index.css';
 import { Seo } from "../../common/components/seo"
 
 function Layout({ children,bannerSemiTitle, navItems,buttonText, bannerTitle, bannerContent, bannerImage, pageContext}) {
-  const {siteMetadata} = pageContext;
   return (
     <>
       <HostingStyle />

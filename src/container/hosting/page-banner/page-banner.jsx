@@ -18,7 +18,7 @@ function PageBanner({semiTitle, title, content, buttonText, image, imageAlt, nav
                                         <h1 className="site-title site-title-big">{title}</h1>
                                         <div className="section-subtitle">{content}</div>
                                     </header>
-                                    <Link className="button" to="/">{buttonText}</Link>
+                                    <Link className="button button-rounded-big" to="/">{buttonText}</Link>
                                 </div>
                                 <div className="column column-6 column-sm-6">
                                     <div className="page-banner-image">

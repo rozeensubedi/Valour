@@ -27,19 +27,7 @@ function TeamCard({
             <h3 className={nameClass}>{name}</h3>
             <span>{designation}</span>
           </div>
-          <div className={iconWrapperClass}>
-            {sharePlaceholderIcon}
-            <div className="share-icons reset-list-style">
-              <ul>
-              
-                {socialLinks.length > 0 && socialLinks.map(({link, icon}, index)=>{
-                  return <li key={`socialLinks${index}`}>
-                  <a href={link}>{icon}</a>
-                </li>
-                })}
-              </ul>
-            </div>
-          </div>
+         
         </div>
       </div>
     </div>
