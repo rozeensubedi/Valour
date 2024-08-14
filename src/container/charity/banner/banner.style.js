@@ -2,10 +2,10 @@ import styled from "styled-components";
 
 const BannerStyle = styled.section`
   .site-section.site-banner-section{
-    padding-top: 0 !important;
+    padding: 0 !important;
   }
   .banner-swiper-wrapper {
-    height: 85rem;
+    height: 82rem;
     position: relative;
   }
   .banner-swiper-wrapper .swiper {

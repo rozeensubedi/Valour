@@ -6,53 +6,52 @@ import { FaPhoneVolume } from "react-icons/fa6"
 function DonateNow() {
   return (
     <DonateNowStyle>
-      <div className="site-section">
+      <div className="site-section site-donate-section">
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-sm-12">
-              <div className="start-donation-content">
-                <div className="semi-title mb-20">
-                  <span>
-                    <FaHeart size={16} color="#ED4B4B" />
-                  </span>
-                  <span>Donate Now</span>
-                </div>
-                <h3 className="site-title site-title-big mb-20">
+              <div className="donate-content-left">
+                <span className="sub-title">Donate Now</span>
+                <h2 className="site-title site-title-big mb-30">
                   Give a helping hand for a needy people.
-                </h3>
-                <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in lacus non lorem vestibulum tincidunt. Praesent efficitur, justo non facilisis interdum, enim velit cursus leo, nec sodales enim augue eget eros. Fusce sed neque sed justo interdum convallis. Sed et nisl non odio suscipit fermentum.
-
+                </h2>
+                <p className="mb-40">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Curabitur in lacus non lorem vestibulum tincidunt. Praesent
+                  efficitur, justo non facilisis interdum, enim velit cursus
+                  leo, nec sodales enim augue eget eros. Fusce sed neque sed
+                  justo interdum convallis. Sed et nisl non odio suscipit
+                  fermentum.
                 </p>
-                <div className="contact-info">
-                  <div className="icon-wrapper">
+                <div className="donation-contact-info">
+                  <span className="donation-icon">
                     <FaPhoneVolume size={20} color="#fff" />
+                  </span>
+                  <div className="donation-info">
+                    <p>Have any question about donation?</p>
+                    <span className="donation-number">
+                      Call us now:
+                      <a href="tel:666-888-0000">666-888 0000</a>
+                    </span>
                   </div>
-
-                  <p>
-                    Have any question about donation? <br />
-                    <span> Call us now: </span>
-                    <a href="tel:666-888-0000">666-888 0000</a>
-                  </p>
                 </div>
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <div className="start-donation-form-relative">
-                <div className="start-donation-form">
-                  <div className="form-header">
-                    <h4 className="site-title site-title-medium">
+              <div className="donate-content-right">
+                <div className="donate-content-form">
+                  <div className="donate-form-header">
+                    <h3 className="site-title site-title-medium">
                       Start donating now
-                    </h4>
+                    </h3>
                   </div>
-                  <div className="form-content">
+                  <div className="donate-form-content">
                     <p>
-                      {" "}
                       Lorem ipsum dolor sit amet, conse ctetur adipisicing elit
-                      sed do eiusm od tempor ut labore.{" "}
+                      sed do eiusm od tempor ut labore.
                     </p>
                     <form>
-                      <div className="form-group mb-20">
+                      <div className="form-group mb-30">
                         <input
                           type="text"
                           name="name"
@@ -60,7 +59,7 @@ function DonateNow() {
                           placeholder="Your Name"
                         />
                       </div>
-                      <div className="form-group mb-20">
+                      <div className="form-group mb-30">
                         <input
                           type="text"
                           name="value"
@@ -68,9 +67,8 @@ function DonateNow() {
                           placeholder="Enter Value"
                         />
                       </div>
-
-                      <div className="form-group mb-20">
-                        <ul className="predefined-amount">
+                      <div className="form-group mb-30">
+                        <ul className="form-donation-amount">
                           <li>
                             <a href="#">$10</a>
                           </li>
@@ -83,7 +81,11 @@ function DonateNow() {
                         </ul>
                       </div>
                       <div className="form-group">
-                      <input type="submit" value="Donate Now" className="button"/>
+                        <input
+                          type="submit"
+                          value="Donate Now"
+                          className="button"
+                        />
                       </div>
                     </form>
                   </div>

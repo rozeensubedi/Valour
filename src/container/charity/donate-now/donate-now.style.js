@@ -1,125 +1,93 @@
 import styled from "styled-components"
 
 const DonateNowStyle = styled.section`
-  background: #f1f1f1;
-  .semi-title,
-  .contact-info,
-  .icon-wrapper {
-    display: flex;
+  .site-donate-section .column-6{
+    align-self: center;
+  }
+  .donate-content-left {
+    padding-right: 10rem;
+  }
+  .donate-content-left .donation-icon {
     align-items: center;
-    gap: 0.5rem;
-  }
-  .semi-title,
-  .start-donation-content p,
-  .contact-info p,
-  .form-header h4 {
-    font-weight: 500;
-  }
-  .semi-title,
-  .contact-info p {
-    color: #5366c2;
-  }
-.start-donation-content p, .contact-info p > span{
-    color: #7e7e7e;
-}
-.form-content,.form-group > .button {
-color: #fff;
-}
-  .semi-title {
-    font-size: var(--site-font-size-small);
-  }
-  .start-donation-content {
-    width: 70%;
-  }
-  .start-donation-content h3 {
-    font-weight: 700;
-    letter-spacing: -0.04em;
-  }
-  .start-donation-content p {
-    margin: 0;
-    line-height: 3.6rem;
-  }
-  .icon-wrapper {
-    background: orange;
+    background-color: var(--site-primary-color);
     border-radius: 50%;
+    color: var(--site-alt-text-color);
+    display: flex;
     height: 5rem;
-    width: 5rem;
     justify-content: center;
+    width: 5rem;
   }
-  .contact-info p > a {
-    color: #242323;
-    text-decoration: underline;
+  .donation-contact-info {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
   }
-
-  .start-donation-form-relative {
-    position: relative;
+  .donation-contact-info p {
+    margin: 0;
+    color: var(--site-secondary-color);
+    font-weight: 500;
+    font-size: 1.8rem;
   }
-  .start-donation-form {
-    position: absolute;
-    width: 100%;
-    top: 7rem;
-    left: 0;
-    background: #fff;
-    border-radius: 2rem;
-    text-align: center;
-  }
-  .form-header {
-    padding: 2rem 0;
-  }
-  .form-content {
-    background: #ed4b4b;
-    padding: 3.5rem 7rem;
-    color: #fff;
-    border-bottom-left-radius: 2rem;
-    border-bottom-right-radius: 2rem;
-  }
-  .form-content > p {
-    width: 75%;
-    margin: 1rem auto 2rem;
+  .donate-content-left .donation-number {
     font-weight: 600;
-    line-height: 3rem;
-    font-size: var(--site-font-size-normal);
+    font-size: 2rem;
+  }
+  .donate-content-form {
+    background: var(--site-bg-color);
+    border-radius: 2rem;
+    box-shadow: 0px 0px 15px 0px rgba(26, 26, 26, 0.1);
+    text-align: center;
+    overflow: hidden;
+  }
+  .donate-content-form .donate-form-header {
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+  }
+  .donate-form-content {
+    background-color: #ed4b4b;
+    color: var(--site-alt-text-color);
+    padding: 4rem 7rem 5rem;
+  }
+  .donate-form-content p {
+    padding: 0 5rem;
+    font-weight: 400;
+    font-size: 1.8rem;
   }
   .form-group input {
-    margin: 0 !important;
+    margin: 0;
+    border-color: transparent;
     border-radius: 3rem;
-    padding: 1.5rem 2rem !important;
-    font-size: var(--site-font-size-small) !important;
+    outline: none;
+    padding: 1.5rem 2rem;
+    font-size: var(--site-font-size-small);
   }
-  .predefined-amount {
+  .form-donation-amount {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
     justify-content: space-between;
-    margin: 0;
+    margin: 0 -1rem;
   }
-  .predefined-amount > * {
-    width: 30%;
-    border: 2px solid #fff !important;
-
-    border-radius: 2rem;
+  .form-donation-amount li {
+    width: 33.333333%;
+    padding: 0 1rem;
   }
-
-  .predefined-amount > li > a {
-    color: #000 !important;
+  .form-donation-amount li a {
+    color: var(--site-alt-text-color);
     padding: 1.2rem 0;
+    border: 0.2rem solid #fff;
+    border-radius: 2rem;
     display: inline-block;
+    font-size: var(--site-font-size-small);
+    font-weight: 600;
     min-width: 100%;
     min-height: 100%;
   }
-  .predefined-amount > *:hover {
-    background: #fff;
-    color: #000;
+  .form-donation-amount a:hover {
+    background-color: var(--site-bg-color);
+    color: var(--site-text-color);
   }
-  .form-group > .button {
+  .form-group .button {
     width: 60%;
   }
-    @media only screen and (max-width: 991px)
-    {
-        .start-donation-form{
-        position: relative;
-        }
-        
-    }
 `
 export default DonateNowStyle

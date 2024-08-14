@@ -43,6 +43,67 @@ const FaqStyle = styled.section`
     margin-left: 8rem;
     margin-right: 4rem;
   }
+  .faq-shape-image {
+    display: block;
+    width: 15rem;
+    height: 15rem;
+    border: 1rem solid var(--site-primary-color);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    right: 150px;
+    z-index: -1;
+    animation: rotated 10s infinite linear;
+  }
+  .faq-shape-image:before {
+    content: "";
+    display: block;
+    width: 9rem;
+    height: 9rem;
+    border: 1rem dashed var(--site-secondary-color);
+    border-radius: 50%;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    z-index: -1;
+  }
+  .faq-accordian-content {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  .faq-accordian-content span {
+    display: block;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--site-primary-color);
+    font-family: var(--site-font-family-heading);
+  }
+  .faq-accordian-content h3 {
+    margin-bottom: 0;
+    font-weight: 600;
+  }
+  .faq-accordian-wrapper .MuiPaper-root {
+    background-color: #f1f6f7;
+    border-radius: 1.5rem;
+    margin-bottom: 2rem;
+    border: none;
+    padding: 1.5rem;
+    overflow: hidden;
+  }
+  .faq-accordian-wrapper .MuiButtonBase-root.MuiAccordionSummary-root {
+    background-color: transparent;
+  }
+  .faq-accordian-wrapper .MuiAccordionSummary-content {
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+  }
+  .faq-accordian-wrapper .MuiAccordionSummary-content svg {
+    width: 3rem;
+    height: 3rem;
+    color: var(--site-primary-color);
+  }
   @keyframes moveupdown {
     0% {
       transform: translateY(0px);
@@ -63,6 +124,14 @@ const FaqStyle = styled.section`
     }
     100% {
       transform: translateX(0px);
+    }
+  }
+  @keyframes rotated {
+    0% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(360deg);
     }
   }
 `

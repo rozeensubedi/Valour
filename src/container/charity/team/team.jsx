@@ -10,7 +10,7 @@ function Team() {
     <TeamStyle>
       <div className="site-section site-team-section">
         <div className="wrapper">
-          <div className="site-header text-center mb-40">
+          <div className="site-header text-center mb-50">
             <span className="sub-title">Our Expert Team</span>
             <h2 className="site-title site-title-large">
               Meet The Team Member

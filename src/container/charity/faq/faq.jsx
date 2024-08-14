@@ -5,6 +5,7 @@ import FaqImgTwo from "../../../common/assets/images/charity/faq/faq-image-two.w
 import FaqImgThree from "../../../common/assets/images/charity/faq/faq-image-three.webp"
 import AccordianItem from "../../../common/components/faq-item"
 import { IoIosArrowUp, IoIosArrowDown } from "react-icons/io"
+import { MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown } from "react-icons/md"
 
 function Faq() {
   const [panel, setPanel] = useState("panel1")
@@ -23,12 +24,21 @@ function Faq() {
                 this of passages of available, but the majority have suffered
                 poor alteration in some form.
               </p>
-              <div className="faq-wrapper-charity">
+              <div className="faq-accordian-wrapper">
                 <AccordianItem
-                  openingIcon={<IoIosArrowUp />}
-                  closingIcon={<IoIosArrowDown />}
-                  title={"Title"}
-                  content={"Content"}
+                  openingIcon={<MdOutlineKeyboardArrowUp />}
+                  closingIcon={<MdOutlineKeyboardArrowDown />}
+                  title={
+                    <div className="faq-accordian-content">
+                      <span>01.</span>
+                      <h3 className="site-title site-title-small">
+                        Inspire Raised Why is it important ?
+                      </h3>
+                    </div>
+                  }
+                  content={
+                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
+                  }
                   expanded={panel}
                   handleChange={value => {
                     setPanel("panel1")
@@ -36,20 +46,64 @@ function Faq() {
                   panel={`panel1`}
                 />
                 <AccordianItem
-                  openingIcon={<IoIosArrowUp />}
-                  closingIcon={<IoIosArrowDown />}
+                  openingIcon={<MdOutlineKeyboardArrowUp />}
+                  closingIcon={<MdOutlineKeyboardArrowDown />}
                   title={
-                    <div className="accordian-title-wrapper">
-                      <span>01.</span>
-                      <span>Inspire Raised Why is it important ?</span>
+                    <div className="faq-accordian-content">
+                      <span>02.</span>
+                      <h3 className="site-title site-title-small">
+                        Inspire Raised Why is it important ?
+                      </h3>
                     </div>
                   }
-                  content={"There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."}
+                  content={
+                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
+                  }
                   expanded={panel}
                   handleChange={value => {
                     setPanel("panel2")
                   }}
                   panel={`panel2`}
+                />
+                <AccordianItem
+                  openingIcon={<MdOutlineKeyboardArrowUp />}
+                  closingIcon={<MdOutlineKeyboardArrowDown />}
+                  title={
+                    <div className="faq-accordian-content">
+                      <span>03.</span>
+                      <h3 className="site-title site-title-small">
+                        Inspire Raised Why is it important ?
+                      </h3>
+                    </div>
+                  }
+                  content={
+                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
+                  }
+                  expanded={panel}
+                  handleChange={value => {
+                    setPanel("panel3")
+                  }}
+                  panel={`panel3`}
+                />
+                <AccordianItem
+                  openingIcon={<MdOutlineKeyboardArrowUp />}
+                  closingIcon={<MdOutlineKeyboardArrowDown />}
+                  title={
+                    <div className="faq-accordian-content">
+                      <span>04.</span>
+                      <h3 className="site-title site-title-small">
+                        Inspire Raised Why is it important ?
+                      </h3>
+                    </div>
+                  }
+                  content={
+                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
+                  }
+                  expanded={panel}
+                  handleChange={value => {
+                    setPanel("panel4")
+                  }}
+                  panel={`panel4`}
                 />
               </div>
             </div>
@@ -64,6 +118,7 @@ function Faq() {
                 <div className="faq-image faq-image-three">
                   <img src={FaqImgThree} alt="Faq section image" />
                 </div>
+                <div className="faq-shape-image"></div>
               </div>
             </div>
           </div>
