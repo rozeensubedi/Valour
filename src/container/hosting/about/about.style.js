@@ -75,7 +75,7 @@ const AboutStyle = styled.section`
         display: flex;
         gap: 3rem;
         align-items: baseline;
-        margin-bottom: 2rem;
+        margin-bottom: 3rem;
     }
 
     .about-feature-details .featured-icons {

@@ -1161,8 +1161,7 @@ input[type="submit"]:hover {
     text-transform: uppercase;
     letter-spacing: 0.3rem;
     padding-left: 2.5rem;
-    font-size: var(--site-font-size-normal);
-    font-weight: 600;
+    font-weight: 700;
     line-height: 3rem;
     color: var(--site-primary-color);
 }

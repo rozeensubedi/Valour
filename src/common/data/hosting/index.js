@@ -289,7 +289,7 @@ export const data = {
         {
             image: ctaImg,
             imageAlt: "CTA image",
-            title: "Days money back guarantee",
+            title: "30 Days Refund",
             content:
                 "Share processes an data secure lona need to know basis without the need.",
             buttonText: "We don't compromise",
@@ -402,9 +402,9 @@ export const data = {
     ],
     pricing: [
         {
-            type: "lite",
+            type: "basic",
             price: {monthly: "10", yearly: "100"},
-            description: "Lite Plan, Powerful Value, Unbeatable",
+            description: "Affordable entry-level hosting for small websites, offering essential features and reliability.",
             features: [
                 {
                     icon: <FaCheck size={14}/>,
@@ -452,9 +452,9 @@ export const data = {
         },
         {
             isPopular: true,
-            type: "premium",
+            type: "deluxe",
             price: {monthly: "25", yearly: "250"},
-            description: "Premium Plan, Optimal Balance, Enhanced Features",
+            description: "Advanced hosting with enhanced performance, security, and support for growing businesses.",
             features: [
                 {
                     icon: <FaCheck size={14}/>,
@@ -504,7 +504,7 @@ export const data = {
 
             type: "enterprise",
             price: {monthly: "100", yearly: "1200"},
-            description: "Enterprise Plan, Maximum Resources, Ultimate Performance",
+            description: "High-performance hosting with dedicated resources and customized solutions for large-scale operations.",
             features: [
                 {
                     icon: <FaCheck size={14}/>,
