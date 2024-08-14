@@ -36,9 +36,6 @@ const PricingStyleWrapper = styled.section`
     }
 
     .pricing-payment-type button {
-        background-color: var(--site-bg-color);
-        color: #333;
-        border-radius: 3rem;
         padding: 1.5rem 3rem;
         margin: 0 1rem;
         border-color: #eceef0;

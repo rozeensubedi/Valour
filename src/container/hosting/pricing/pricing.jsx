@@ -35,7 +35,7 @@ function Pricing({pricing}) {
                         onClick={() => {
                             changePricingType("annual")
                         }}
-                        className={`annual-selector ${
+                        className={`button button-medium button-outline annual-selector ${
                             selectedPricingType === "annual" ? "pricing-type-active" : ""
                         }`}
                     >

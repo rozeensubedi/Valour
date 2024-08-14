@@ -703,7 +703,7 @@ input[type="submit"]:hover {
   background: transparent;
 }
 .button-outline{
-    border: 1px solid #fff;
+    border: 1px solid var(--site-border-color);
 }
 
 /* Base
