@@ -4,7 +4,7 @@ import { FaCheck } from "react-icons/fa6"
 import IntroImage from "../../../common/assets/images/crypto/intro/intro-image.webp"
 import IntroItem from "./intro-item/intro-item"
 
-function IntroToUs() {
+function IntroToUs({ introList }) {
   return (
     <IntroToUsStyle>
       <div className="site-section site-intro-section">
@@ -21,20 +21,16 @@ function IntroToUs() {
                   Trade, P2P, Staking, Mining, and margin.
                 </p>
                 <div className="intro-feature-content">
-                  <IntroItem
-                    icon={<FaCheck color="#fff" />}
-                    title="View on real-time cryptocurrency prices"
-                    description="Experience a variety of trading on Bitcost. You can use various types of
-        coin transactions such as Spot Trade, Futures Trade, P2P, Staking,
-        Mining, and margin."
-                  />
-                  <IntroItem
-                    icon={<FaCheck color="#fff" />}
-                    title="View on real-time cryptocurrency prices"
-                    description="Experience a variety of trading on Bitcost. You can use various types of
-        coin transactions such as Spot Trade, Futures Trade, P2P, Staking,
-        Mining, and margin."
-                  />
+                  {introList &&
+                    introList.map(({ title, content }, index) => {
+                      return (
+                        <IntroItem
+                          icon={<FaCheck color="#fff" />}
+                          title={title}
+                          description={content}
+                        />
+                      )
+                    })}
                 </div>
                 <a href="/" className="site-button" aria-label="Explore More">
                   Explore More

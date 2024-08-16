@@ -1,10 +1,8 @@
 import React from "react"
 import TeamStyle from "./team.style"
-import TeamOne from "../../../common/assets/images/crypto/team/team-image-one.webp"
-import { FaStar, FaFacebookF } from "react-icons/fa"
 import TeamItem from "./team-item/team-item"
 
-function Team() {
+function Team({ teamList }) {
   return (
     <TeamStyle>
       <div className="site-section site-team-section">
@@ -16,43 +14,26 @@ function Team() {
           </header>
           <div className="team-section-content">
             <div className="column-row">
-              <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <TeamItem
-                image={TeamOne}
-                name={"Yuvhen Oleksiy"}
-                designation="Blockchain Architect"
-                rating="5.0"
-                socailLinks={<FaFacebookF/>}
-                />
-               
-              </div>
-              <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-              <TeamItem
-                image={TeamOne}
-                name={"Yuvhen Oleksiy"}
-                designation="Blockchain Architect"
-                rating="5.0"
-                socailLinks={<FaFacebookF/>}
-                />
-              </div>
-              <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-              <TeamItem
-                image={TeamOne}
-                name={"Yuvhen Oleksiy"}
-                designation="Blockchain Architect"
-                rating="5.0"
-                socailLinks={<FaFacebookF/>}
-                />
-              </div>
-              <div className="column column-3 column-md-6 column-sm-6 column-xs-12">
-              <TeamItem
-                image={TeamOne}
-                name={"Yuvhen Oleksiy"}
-                designation="Blockchain Architect"
-                rating="5.0"
-                socailLinks={<FaFacebookF/>}
-                />
-              </div>
+              {teamList &&
+                teamList.map(
+                  (
+                    { image, name, designation, socialLinkOne, socialLinkTwo },
+                    index
+                  ) => {
+                    return (
+                      <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
+                        <TeamItem
+                          image={image}
+                          name={name}
+                          designation={designation}
+                          rating="5.0"
+                          socialLinkOne={socialLinkOne}
+                          socialLinkTwo={socialLinkTwo}
+                        />
+                      </div>
+                    )
+                  }
+                )}
             </div>
           </div>
         </div>

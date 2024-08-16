@@ -5,7 +5,6 @@ import { Link } from "gatsby"
 import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
 import FooterForm from "./footer-form/footer-form"
 function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
-  console.log(socialLinks)
   const [hostingLinks, setHostingLinks] = useState([])
   useEffect(() => {
     let subMenu = []
@@ -72,7 +71,6 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
                 <div className="social-links">
                   {socialLinks &&
                     socialLinks.map(({ icon, link }, index) => {
-                      console.log(link)
                       return (
                         <a
                           key={`${link}-index`}

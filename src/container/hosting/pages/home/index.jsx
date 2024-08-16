@@ -20,7 +20,6 @@ const LazyContactUs = React.lazy(() => import('../../contact-us/contact-us'));
 const LazyFooter = React.lazy(() => import('../../footer/footer'));
 
 function Hosting({pageContext}) {
-  console.log(data);
   return (
     <>
       <HostingStyle />

@@ -1,13 +1,9 @@
 import React from "react"
 import BannerStyle from "./banner.style"
-import { BsCurrencyBitcoin } from "react-icons/bs"
-import { SiEthereum, SiRipple } from "react-icons/si"
-import { FaLitecoinSign } from "react-icons/fa6"
-import BannerImg from "../../../common/assets/images/crypto/banner/banner-image.webp"
 import CounterItemTime from "./counter-time-item/counter-time-item"
 import SiteButton from "./site-button/site-button"
 
-function Banner() {
+function Banner({ cryptoLogo, bannerImage }) {
   return (
     <BannerStyle>
       <div className="site-section site-banner-section">
@@ -34,36 +30,21 @@ function Banner() {
               <div className="banner-payment">
                 <span className="banner-title">We accept :</span>
                 <ul>
-                  <li>
-                    <span>
-                      <BsCurrencyBitcoin size={25} />
-                    </span>
-                    <span>Bitcoin</span>
-                  </li>
-                  <li>
-                    <span>
-                      <SiEthereum size={25} />
-                    </span>
-                    <span>Ethereum</span>
-                  </li>
-                  <li>
-                    <span>
-                      <FaLitecoinSign size={25} />
-                    </span>
-                    <span>Litecoin</span>
-                  </li>
-                  <li>
-                    <span>
-                      <SiRipple size={20} />
-                    </span>
-                    <span>Ripple</span>
-                  </li>
+                  {cryptoLogo &&
+                    cryptoLogo.map(({ icon, text }, index) => {
+                      return (
+                        <li key={`${text}-index`}>
+                          <span>{icon}</span>
+                          <span>{text}</span>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>
             <div className="column column-7 column-md-6 column-sm-12">
               <div className="banner-image-content text-center">
-                <img src={BannerImg} alt="Banner" />
+                <img src={bannerImage} alt="Banner" />
               </div>
             </div>
           </div>

@@ -24,12 +24,11 @@ function Testimonials({ testimonials }) {
               slidesPerView={1}
               aria-live="polite"
               pagination={{ clickable: true }}
-              onSwiper={swiper => console.log(swiper)}
-              onSlideChange={() => console.log("slide change")}
+              onSwiper={swiper => {}}
+              onSlideChange={() => {}}
             >
               {testimonials.length > 0 &&
                 testimonials.map(({ name, image, date, content }, index) => {
-                  console.log(name)
                   return (
                     <SwiperSlide key={`${name}-${index}`}>
                       <TestimonialItem

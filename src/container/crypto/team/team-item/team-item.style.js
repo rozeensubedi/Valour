@@ -72,13 +72,18 @@ const TeamItemStyle = styled.div`
     border: 2px solid var(--site-alt-text-color);
     background: transparent;
     padding: 0.1rem 0.5rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+   
     height: 4rem;
     width: 4rem;
     border-radius: 50%;
   }
+    .social-right a, .social-left a{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    }
   .social-right {
     padding-left: 1rem;
   }

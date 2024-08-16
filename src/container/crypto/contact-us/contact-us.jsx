@@ -1,8 +1,9 @@
 import React from "react"
 import ContactUsStyle from "./contact-us.style"
 import { FaRegAddressCard } from "react-icons/fa"
+import GetInTouchItem from "./get-in-touch-item/get-in-touch-item"
 
-function ContactUs() {
+function ContactUs({ getInTouch }) {
   return (
     <ContactUsStyle>
       <div className="site-section site-contact-section">
@@ -14,51 +15,12 @@ function ContactUs() {
                   Get In Touch
                 </h2>
                 <div className="contact-info-wrapper">
-                  <div className="contact-info-item mb-20">
-                    <div className="column-row">
-                      <div className="column column-2">
-                        <FaRegAddressCard
-                          size={40}
-                          color="var(--site-primary-color)"
-                        />
-                      </div>
-                      <div className="column column-10">
-                        <span className="contact-info-text">
-                          Chevy Chase, Maryland 20815 Wisconsin Ave, Suite 700
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="contact-info-item mb-20">
-                    <div className="column-row">
-                      <div className="column column-2">
-                        <FaRegAddressCard
-                          size={40}
-                          color="var(--site-primary-color)"
-                        />
-                      </div>
-                      <div className="column column-10">
-                        <span className="contact-info-text">
-                          Chevy Chase, Maryland 20815 Wisconsin Ave, Suite 700
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="contact-info-item mb-20">
-                    <div className="column-row">
-                      <div className="column column-2">
-                        <FaRegAddressCard
-                          size={40}
-                          color="var(--site-primary-color)"
-                        />
-                      </div>
-                      <div className="column column-10">
-                        <span className="contact-info-text">
-                          Chevy Chase, Maryland 20815 Wisconsin Ave, Suite 700
-                        </span>
-                      </div>
-                    </div>
-                  </div>
+                  {getInTouch &&
+                    getInTouch.map(({ text, icon }, index) => {
+                      return <GetInTouchItem text={text} icon={icon} />
+                    })}
+                 
+                
                 </div>
               </div>
               <div className="column column-6 column-sm-12">
