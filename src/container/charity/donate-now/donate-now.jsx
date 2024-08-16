@@ -9,7 +9,7 @@ function DonateNow() {
       <div className="site-section site-donate-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-40">
               <div className="donate-content-left">
                 <span className="sub-title">Donate Now</span>
                 <h2 className="site-title site-title-big mb-30">

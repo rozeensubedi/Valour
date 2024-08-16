@@ -4,7 +4,6 @@ import FaqImgOne from "../../../common/assets/images/charity/faq/faq-image-one.w
 import FaqImgTwo from "../../../common/assets/images/charity/faq/faq-image-two.webp"
 import FaqImgThree from "../../../common/assets/images/charity/faq/faq-image-three.webp"
 import AccordianItem from "../../../common/components/faq-item"
-import { IoIosArrowUp, IoIosArrowDown } from "react-icons/io"
 import { MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown } from "react-icons/md"
 
 function Faq() {
@@ -14,7 +13,7 @@ function Faq() {
       <div className="site-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-md-12 column-sm-12 mb-md-30 mb-sm-30">
               <span className="sub-title">our faq now</span>
               <h2 className="site-title site-title-big">
                 There's Donation of Center Can Do Question.
@@ -107,7 +106,7 @@ function Faq() {
                 />
               </div>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-image">
                 <div className="faq-image faq-image-one">
                   <img src={FaqImgOne} alt="Faq section image" />

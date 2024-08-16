@@ -125,6 +125,11 @@ const PopularCausesStyle = styled.section`
     gap: 2rem;
     font-size: var(--site-font-size-small);
   }
+  @media only screen and (max-width: 991px) {
+    .cause-content-detail h3{
+      font-size: 2.5rem;
+    }
+  }
 `
 
 export default PopularCausesStyle

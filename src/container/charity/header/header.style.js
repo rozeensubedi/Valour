@@ -46,13 +46,10 @@ const HeaderStyle = styled.header`
     }
   }
   @media only screen and (max-width: 1600px) {
-    .site-header.site-header-section {
+    .site-header-section {
       padding-left: 5rem;
       padding-right: 5rem;
     }
-  
-
-
 `
 
 export default HeaderStyle

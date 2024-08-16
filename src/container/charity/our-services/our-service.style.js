@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const OurServiceStyle = styled.section`
   .site-section.site-service-section {
-    background-color: #f1f6f7;
+    background-color: var(--site-tertiary-bg-color);
     padding: 10rem 0 !important;
     margin: 7rem 0;
   }
@@ -11,7 +11,6 @@ const OurServiceStyle = styled.section`
     -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    padding-left: 9rem;
     margin: 0;
   }
   .site-service-section .column-6 {
@@ -41,13 +40,13 @@ const OurServiceStyle = styled.section`
     align-items: center;
     justify-content: center;
     padding: 1.7rem 2rem;
-    color: #fff;
+    color: var(--site-alt-text-color);
     border-top-left-radius: 2rem;
     position: absolute;
     bottom: 0;
     right: 0;
   }
-  .service-content-detail p{
+  .service-content-detail p {
     margin-bottom: 1rem;
   }
   .service-section-content:after {
@@ -71,7 +70,21 @@ const OurServiceStyle = styled.section`
     transform: translate3d(0px, 0%, 0px);
   }
   .service-section-content:hover {
-    color: #fff;
+    color: var(--site-alt-text-color);
+  }
+  @media only screen and (min-width: 992px) {
+    .site-service-section .column-6 > p {
+      padding-left: 9rem;
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .service-section-content .service-content-detail {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    .service-content-detail h3 {
+      font-size: 2.4rem;
+    }
   }
 `
 

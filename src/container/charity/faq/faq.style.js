@@ -12,7 +12,7 @@ const FaqStyle = styled.section`
   }
   .faq-image.faq-image-one img {
     height: 30rem;
-    border: 1rem solid #fff;
+    border: 1rem solid var(--site-bg-color);
     animation: moveupdown 4s linear infinite;
   }
   .faq-image.faq-image-three img {
@@ -26,7 +26,7 @@ const FaqStyle = styled.section`
   }
   .faq-image.faq-image-one {
     position: absolute;
-    right: -6.5rem;
+    right: -1.5rem;
     top: -10rem;
     max-width: 29rem;
     z-index: 1;
@@ -38,11 +38,6 @@ const FaqStyle = styled.section`
     max-width: 23rem;
     z-index: 1;
   }
-  .faq-image.faq-image-two {
-    margin-top: 10rem;
-    margin-left: 8rem;
-    margin-right: 4rem;
-  }
   .faq-shape-image {
     display: block;
     width: 15rem;
@@ -51,7 +46,7 @@ const FaqStyle = styled.section`
     border-radius: 50%;
     position: absolute;
     top: 0px;
-    right: 150px;
+    right: 20rem;
     z-index: -1;
     animation: rotated 10s infinite linear;
   }
@@ -74,6 +69,7 @@ const FaqStyle = styled.section`
   }
   .faq-accordian-content span {
     display: block;
+    width: 4rem;
     font-weight: 700;
     font-size: 1.8rem;
     color: var(--site-primary-color);
@@ -84,7 +80,7 @@ const FaqStyle = styled.section`
     font-weight: 600;
   }
   .faq-accordian-wrapper .MuiPaper-root {
-    background-color: #f1f6f7;
+    background-color: var(--site-tertiary-bg-color);
     border-radius: 1.5rem;
     margin-bottom: 2rem;
     border: none;
@@ -132,6 +128,20 @@ const FaqStyle = styled.section`
     }
     100% {
       transform: rotate(360deg);
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .faq-image.faq-image-one,
+    .faq-image.faq-image-three,
+    .faq-shape-image {
+      display: none;
+    }
+  }
+  @media only screen and (min-width: 768px) {
+    .faq-image.faq-image-two {
+      margin-top: 10rem;
+      margin-left: 8rem;
+      margin-right: 4rem;
     }
   }
 `

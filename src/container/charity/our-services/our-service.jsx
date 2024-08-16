@@ -33,7 +33,7 @@ function OurService() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-sm-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
               <div className="service-section-content">
                 <div className="service-content-image">
                   <img src={ServiceImgOne} alt="Service image" />
@@ -52,7 +52,7 @@ function OurService() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
               <div className="service-section-content">
                 <div className="service-content-image">
                   <img src={ServiceImgTwo} alt="Service image" />
@@ -71,7 +71,7 @@ function OurService() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12 mb-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-30">
               <div className="service-section-content">
                 <div className="service-content-image">
                   <img src={ServiceImgThree} alt="Service image" />
@@ -90,7 +90,7 @@ function OurService() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="service-section-content">
                 <div className="service-content-image">
                   <img src={ServiceImgFour} alt="Service image" />
@@ -109,7 +109,7 @@ function OurService() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="service-section-content">
                 <div className="service-content-image">
                   <img src={ServiceImgFive} alt="Service image" />
@@ -128,7 +128,7 @@ function OurService() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12">
+            <div className="column column-4 column-sm-6 column-xs-12">
               <div className="service-section-content">
                 <div className="service-content-image">
                   <img src={ServiceImgSix} alt="Service image" />

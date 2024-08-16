@@ -1,11 +1,8 @@
 import styled from "styled-components"
 
 const DonateNowStyle = styled.section`
-  .site-donate-section .column-6{
+  .site-donate-section .column-6 {
     align-self: center;
-  }
-  .donate-content-left {
-    padding-right: 10rem;
   }
   .donate-content-left .donation-icon {
     align-items: center;
@@ -49,7 +46,6 @@ const DonateNowStyle = styled.section`
     padding: 4rem 7rem 5rem;
   }
   .donate-form-content p {
-    padding: 0 5rem;
     font-weight: 400;
     font-size: 1.8rem;
   }
@@ -88,6 +84,23 @@ const DonateNowStyle = styled.section`
   }
   .form-group .button {
     width: 60%;
+  }
+  @media only screen and (min-width: 1201px) {
+    .donate-content-left {
+      padding-right: 10rem;
+    }
+    .donate-form-content p {
+    }
+  }
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .donate-content-left {
+      padding-right: 5rem;
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .donate-form-content {
+      padding: 4rem;
+    }
   }
 `
 export default DonateNowStyle
