@@ -82,6 +82,7 @@ export const TestimonialStyle = styled.section`
         top: 15% !important;
         left: 42% !important;
         cursor: pointer;
+        height: 10rem;
         z-index: 1;
     }
     .custom-bullet {

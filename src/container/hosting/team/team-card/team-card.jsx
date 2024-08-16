@@ -1,6 +1,5 @@
 import React from "react"
 
-
 function TeamCard({
   itemClass,
   contentWrapperClass,
@@ -9,25 +8,23 @@ function TeamCard({
   altImage,
   detailWrapperClass,
   infoWrapperClass,
-  nameClass, 
+  nameClass,
   name,
   designation,
-  iconWrapperClass,
-  sharePlaceholderIcon,
-  socialLinks
-}) {  
+  description,
+}) {
   return (
     <div className={itemClass}>
       <div className={contentWrapperClass}>
         <div className={imageWrapperClass}>
-          <img src={image} alt={altImage} loading="lazy"/>
+          <img src={image} alt={altImage} loading="lazy" />
         </div>
         <div className={detailWrapperClass}>
           <div className={infoWrapperClass}>
             <h3 className={nameClass}>{name}</h3>
             <span>{designation}</span>
+            <p>{description}</p>
           </div>
-         
         </div>
       </div>
     </div>

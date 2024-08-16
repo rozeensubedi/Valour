@@ -2,51 +2,54 @@ import styled from "styled-components"
 import faqImgShape from "../../../common/assets/images/hosting/faq/faq-shape.webp"
 
 const FaqStyleWrapper = styled.section`
+  background-image: url(${faqImgShape});
+  background-position: top left;
+  background-repeat: no-repeat;
+  background-size: auto;
+  padding: 6rem 0;
 
-    background-image: url(${faqImgShape});
-    background-position: top left;
-    background-repeat: no-repeat;
-    background-size: auto;
-    padding: 2rem 0 9rem;
+  .column-row .column-6 {
+    align-self: center;
+  }
 
-    .accordian-item {
-        border: none;
-        padding: 0;
-        margin-bottom: 10px;
-    }
+  .accordian-item {
+    border: none;
+    padding: 0;
+    margin-bottom: 10px;
+  }
 
-    .accordian-title {
-        padding: 0;
-        min-height: 100%;
-        background: none;
-        cursor: pointer;
-    }
+  .accordian-title {
+    padding: 0;
+    min-height: 100%;
+    background: none;
+    cursor: pointer;
+  }
 
-    .accordian-title .MuiAccordionSummary-content {
-        display: flex;
-        justify-content: space-between;
-        margin: 0;
-        position: relative;
-        padding: 1.5rem 4rem 1.5rem 3rem;
-        font-weight: 700;
-        text-align: left;
-        background-color: #f1f5ff;
-    }
+  .accordian-title .MuiAccordionSummary-content {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    position: relative;
+    padding: 1.5rem 4rem 1.5rem 3rem;
+    font-weight: 700;
+    text-align: left;
+    background-color: #f1f5ff;
+  }
 
-    .accordian-content {
-        font-size: var(--site-font-size-normal);
-        font-weight: 400;
-        padding: 2rem 4rem 3rem 3rem;
-    }
+  .accordian-content {
+    font-size: var(--site-font-size-normal);
+    font-weight: 400;
+    padding: 2rem 4rem 3rem 3rem;
+  }
 
-    .MuiAccordionSummary-root .Mui-expanded {
-        color: var(--site-primary-color);
-        background-color: #f1f5ff;
-    }
+  .MuiAccordionSummary-root .Mui-expanded {
+    color: var(--site-primary-color);
+    background-color: #f1f5ff;
+  }
 
-    .site-faq-section .column-6:first-child {
-        align-self: end;
-    }
+  .site-faq-section .column-6:first-child {
+    align-self: end;
+  }
 `
 
 export default FaqStyleWrapper
