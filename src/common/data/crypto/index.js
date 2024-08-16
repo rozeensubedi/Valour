@@ -44,6 +44,8 @@ import EventOne from "../../assets/images/crypto/events/event-image-one.webp"
 import EventTwo from "../../assets/images/crypto/events/event-image-two.webp"
 import EventThree from "../../assets/images/crypto/events/event-image-three.webp"
 
+import GraphDownImage from "../../assets/images/crypto/market-update/graph-down.webp";
+import GraphUpImage from "../../assets/images/crypto/market-update/graph-up.webp";
 
 const data = {
   navList: [
@@ -84,7 +86,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "+1.45%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphUpImage,
     },
     {
       coinName: "Ethereum",
@@ -94,7 +96,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "-5.12%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphDownImage,
     },
     {
       coinName: "BNB",
@@ -104,7 +106,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "-3.75%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphDownImage,
     },
     {
       coinName: "Tether",
@@ -114,7 +116,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "+1.45%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphUpImage,
     },
     {
       coinName: "Solana",
@@ -124,7 +126,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "+1.45%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphUpImage,
     },
     {
       coinName: "XRP",
@@ -134,7 +136,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "-2.22%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphDownImage,
     },
     {
       coinName: "Cardano",
@@ -144,7 +146,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "+0.8%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphUpImage,
     },
     {
       coinName: "Avalanche",
@@ -154,7 +156,7 @@ const data = {
       lastPrice: "$56,623.54",
       percentage: "+1.41%",
       marketCap: "$880,423,640,582",
-      graph: "",
+      graph: GraphUpImage,
     },
   ],
   introList: [

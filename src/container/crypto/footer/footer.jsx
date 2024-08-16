@@ -21,7 +21,6 @@ function Footer({ logoImage, footerList }) {
             </div>
             {footerList &&
               footerList.map(({ title, content }, index) => {
-                console.log(content);
                 return (
                   <div key={`${title}-${index}`} className="column column-2 column-sm-12 mb-sm-30">
                     <FooterList

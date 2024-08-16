@@ -27,6 +27,7 @@ function Faq({ faqOne, faqTwo }) {
                       { titleText, openingIcon, closingIcon, content },
                       index
                     ) => {
+                      console.log(`panel1${index}`);
                       return (
                         <div
                           key={`${titleText}-${index}`}
@@ -46,7 +47,7 @@ function Faq({ faqOne, faqTwo }) {
                             content={content}
                             expanded={panel1}
                             handleChange={() => {
-                              setPanel1(`panel2${index}`)
+                              setPanel1(`panel1${index}`)
                             }}
                             panel={`panel1${index}`}
                           />
