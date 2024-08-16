@@ -47,5 +47,6 @@ export const Seo = () => {
       titleTemplate={`%s | ${siteMetadata.author}`}
       meta={metaTags}
     />
+ 
   );
 };

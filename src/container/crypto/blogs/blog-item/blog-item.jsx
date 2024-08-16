@@ -4,7 +4,7 @@ import { FaMapLocationDot } from "react-icons/fa6"
 import {  IoTimeOutline } from "react-icons/io5"
 import { MdOutlineDateRange } from "react-icons/md"
 import { GoArrowUpRight } from "react-icons/go"
-function EventItem({image, location, title, date, time, buttonText, link}) {
+function BlogItem({image, location, title, date, time, buttonText, link}) {
   return (
     <div className="event-section-content">
       <img src={image} alt="Event Info" loading="lazy"/>
@@ -37,4 +37,4 @@ function EventItem({image, location, title, date, time, buttonText, link}) {
   )
 }
 
-export default EventItem
+export default BlogItem

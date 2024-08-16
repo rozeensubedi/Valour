@@ -5,7 +5,6 @@ import { RxCross1 } from "react-icons/rx";
 
 export default function SwipeableTemporaryDrawer({ children, offsetDirection="right" }) {
   const [isDrawerOpen, setDrawerOpen] = useState({top: false, left: false, bottom: false, right: false});
-  console.log(isDrawerOpen)
 
   const toggleDrawer = useCallback(
     (anchor, open) => (event) => {

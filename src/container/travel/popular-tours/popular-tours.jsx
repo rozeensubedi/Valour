@@ -35,8 +35,8 @@ function PopularTours({ popularTours }) {
                   slidesPerView: 3,
                 },
               }}
-              onSwiper={swiper => console.log(swiper)}
-              onSlideChange={() => console.log("slide change")}
+              onSwiper={swiper => {}}
+              onSlideChange={() => {}}
             >
               {popularTours &&
                 popularTours.map(

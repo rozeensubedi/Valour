@@ -41,8 +41,8 @@ function Banner({ bannerItems }) {
                     },
                   }}
                   pagination={{ clickable: true }}
-                  onSwiper={swiper => console.log(swiper)}
-                  onSlideChange={() => console.log("slide change")}
+                  onSwiper={swiper =>{}}
+                  onSlideChange={() => {}}
                 >
                   {bannerItems &&
                     bannerItems.map(({ image, activities, country }, index) => {

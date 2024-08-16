@@ -1,11 +1,10 @@
 import React from "react"
 import OurAppStyle from "./our-app.style"
-import GooglePlay from "../../../common/assets/images/crypto/our-app/google-play.svg"
 import AppScreenshot from "../../../common/assets/images/crypto/our-app/app-image.webp"
 import OurAppInfo from "./our-app-info/our-app-info"
 import StoreSection from "./store-section/store-section"
 
-function OurApp() {
+function OurApp({ourAppFeatures, appsLogo}) {
   return (
     <OurAppStyle>
       <div className="site-section site-app-section">
@@ -27,19 +26,15 @@ function OurApp() {
               
 
                 <OurAppInfo
-                  title={"Real-time Cryptocurrency Prices"}
-                  content="The app provides real-time updates on cryptocurrency prices,
-                    allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions."
+                  title={ourAppFeatures[0].title}
+                  content={ourAppFeatures[0].content}
                   alignment={"left"}
                 />
 
-                <StoreSection alignment={"left"} />
+                <StoreSection logos={[appsLogo[0], appsLogo[1]]} alignment={"left"} />
                 <OurAppInfo
-                  title={"Real-time Cryptocurrency Prices"}
-                  content="The app provides real-time updates on cryptocurrency prices,
-                    allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions."
+                 title={ourAppFeatures[1].title}
+                 content={ourAppFeatures[1].content}
                   alignment={"left"}
                 />
               </div>
@@ -48,19 +43,15 @@ function OurApp() {
               </div>
               <div className="column column-6 column-sm-12">
                 <OurAppInfo
-                  title={"Real-time Cryptocurrency Prices"}
-                  content="The app provides real-time updates on cryptocurrency prices,
-                    allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions."
+                  title={ourAppFeatures[2].title}
+                  content={ourAppFeatures[2].content}
                   alignment={"right"}
                 />
 
-                <StoreSection alignment={"right"} />
+                <StoreSection logos={[appsLogo[2], appsLogo[3]]} alignment={"right"} />
                 <OurAppInfo
-                  title={"Real-time Cryptocurrency Prices"}
-                  content="The app provides real-time updates on cryptocurrency prices,
-                    allowing users to track the value of their favorite digital
-                    assets and make informed trading decisions."
+                  title={ourAppFeatures[3].title}
+                  content={ourAppFeatures[3].content}
                   alignment={"right"}
                 />
               </div>

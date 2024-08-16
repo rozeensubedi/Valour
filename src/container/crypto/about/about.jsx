@@ -3,7 +3,7 @@ import AboutStyle from "./about.style"
 import AboutImg from "../../../common/assets/images/crypto/about/about-image.webp"
 import { FaSquare } from "react-icons/fa"
 
-function About() {
+function About({ aboutItems, aboutImage }) {
   return (
     <AboutStyle>
       <div className="site-section site-about-section">
@@ -11,7 +11,11 @@ function About() {
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12 mb-md-40 mb-sm-40">
               <div className="about-image-content">
-              <img src={AboutImg} alt="Cryptoland Theme Overview" loading="lazy" />
+                <img
+                  src={AboutImg}
+                  alt="Cryptoland Theme Overview"
+                  loading="lazy"
+                />
               </div>
             </div>
             <div className="column column-6 column-md-12 column-sm-12">
@@ -31,30 +35,19 @@ function About() {
                 </p>
                 <div className="about-feature-list mb-30">
                   <ul>
-                    <li>
-                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
-                    Blockchain Strategy
-                    </li>
-                    <li>
-                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
-                    Financial Services
-                    </li>
-                    <li>
-                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
-                    ICO Progress
-                    </li>
-                    <li>
-                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
-                    Blockchain Strategy
-                    </li>
-                    <li>
-                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
-                    Financial Services
-                    </li>
-                    <li>
-                    <FaSquare size={8} color="var(--site-primary-color)" aria-hidden="true" />
-                    ICO Progress
-                    </li>
+                    {aboutItems &&
+                      aboutItems.map((item, index) => {
+                        return (
+                          <li>
+                            <FaSquare
+                              size={8}
+                              color="var(--site-primary-color)"
+                              aria-hidden="true"
+                            />
+                            {item}{" "}
+                          </li>
+                        )
+                      })}
                   </ul>
                 </div>
                 <a className="site-button" href="">

@@ -7,7 +7,7 @@ import GSContainerOne from "./gs-container-one/gs-container-one"
 import StartedContentInfo from "./started-content-info/started-content-info"
 import { Container } from "@mui/material"
 
-function GetStarted() {
+function GetStarted({ getStartedSteps }) {
   return (
     <GetStartedStyling>
       <div className="site-section site-started-section">
@@ -34,33 +34,18 @@ function GetStarted() {
                   link="/"
                 />
               </div>
-              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <StartedContentInfo
-                  image={ContainerOne}
-                  title={"Verify Your Identity"}
-                  content="Complete the identity verification process to ensure
-                      compliance and unlock full access to our platform's
-                      features."
-                />
-              </div>
-              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <StartedContentInfo
-                  image={ContainerOne}
-                  title={"Verify Your Identity"}
-                  content="Complete the identity verification process to ensure
-                      compliance and unlock full access to our platform's
-                      features."
-                />
-              </div>
-              <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
-                <StartedContentInfo
-                  image={ContainerOne}
-                  title={"Verify Your Identity"}
-                  content="Complete the identity verification process to ensure
-                      compliance and unlock full access to our platform's
-                      features."
-                />
-              </div>
+              {getStartedSteps &&
+                getStartedSteps.map(({ image, title, content }) => {
+                  return (
+                    <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
+                      <StartedContentInfo
+                        image={image}
+                        title={title}
+                        content={content}
+                      />
+                    </div>
+                  )
+                })}
             </div>
           </div>
         </div>

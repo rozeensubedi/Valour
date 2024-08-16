@@ -1,43 +1,40 @@
-import React from 'react'
+import React from "react"
 import { FaStar } from "react-icons/fa"
-import TeamItemStyle from "./team-item.style.js";
+import TeamItemStyle from "./team-item.style.js"
 
-function TeamItem({image, name, designation, socailLinks, rating}) {
+function TeamItem({ image, name, designation, socialLinkOne, socialLinkTwo, rating }) {
+
+  
   return (
     <TeamItemStyle className="team-content-detail text-center">
-    <div className="team-image-content">
-      <img src={image} alt="Team Memeber" loading='lazy'/>
-    </div>
-    <div className="team-content-info">
-      <h3 class="site-title site-title-small mb-10">
-        {name}
-      </h3>
-      <span>{designation}</span>
-    </div>
-    <div className="team-social-icons">
-      <div className="social-left">
-        <span>
-          {socailLinks}
-        </span>
-        <span>
-          {socailLinks}
-        </span>
+      <div className="team-image-content">
+        <img src={image} alt="Team Memeber" loading="lazy" />
       </div>
-      <span className="social-trigger">+</span>
-      <div className="social-right">
-        <span>
-          {socailLinks}
-        </span>
-        <span>
-          {socailLinks}
-        </span>
+      <div className="team-content-info">
+        <h3 className="site-title site-title-small mb-10">{name}</h3>
+        <span>{designation}</span>
       </div>
-    </div>
-    <div className="team-rating">
-      <FaStar color="var(--site-primary-color)" />
-      <span>{rating}</span>
-    </div>
-  </TeamItemStyle>
+      <div className="team-social-icons">
+        <div className="social-left">
+            {socialLinkOne &&
+              socialLinkOne.map((socialItem, index) => {
+                return <span><a href={socialItem.link}>{socialItem.icon}</a></span>
+              })}
+        
+        </div>
+        <span className="social-trigger">+</span>
+        <div className="social-right">
+        {socialLinkTwo &&
+              socialLinkTwo.map((socialItem, index) => {
+                return <span><a href={socialItem.link}>{socialItem.icon}</a></span>
+              })}
+        </div>
+      </div>
+      <div className="team-rating">
+        <FaStar color="var(--site-primary-color)" />
+        <span>{rating}</span>
+      </div>
+    </TeamItemStyle>
   )
 }
 

@@ -1,11 +1,10 @@
 import React, { useState } from "react"
 import FaqStyle from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
-import { FiMinus } from "react-icons/fi"
-import { FaPlus } from "react-icons/fa6"
 
-function Faq() {
-  const [panel, setPanel] = useState("panel1")
+function Faq({ faqOne, faqTwo }) {
+  const [panel1, setPanel1] = useState("panel10")
+  const [panel2, setPanel2] = useState("panel20")
   return (
     <FaqStyle>
       <div className="site-section site-faq-section">
@@ -22,210 +21,80 @@ function Faq() {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-10">
               <div className="faq-left-content">
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
+                {faqOne &&
+                  faqOne.map(
+                    (
+                      { titleText, openingIcon, closingIcon, content },
+                      index
+                    ) => {
+                      return (
+                        <div
+                          key={`${titleText}-${index}`}
+                          className={`faq-accordian-item ${index = faqOne.length-1 ? "" : "mb-10"}`}
+                        >
+                          <AccordianItem
+                            title={
+                              <div className="accordian-title-content">
+                                <span className="accordian-question">q.</span>
+                                <h3 className="site-title site-title-small">
+                                  {titleText}
+                                </h3>
+                              </div>
+                            }
+                            openingIcon={openingIcon}
+                            closingIcon={closingIcon}
+                            content={content}
+                            expanded={panel1}
+                            handleChange={() => {
+                              setPanel1(`panel2${index}`)
+                            }}
+                            panel={`panel1${index}`}
+                          />
+                        </div>
+                      )
                     }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel1")
-                    }}
-                    panel={"panel1"}
-                  />
-                </div>
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel2")
-                    }}
-                    panel={"panel2"}
-                  />
-                </div>
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel3")
-                    }}
-                    panel={"panel3"}
-                  />
-                </div>
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel4")
-                    }}
-                    panel={"panel4"}
-                  />
-                </div>
-                <div className="faq-accordian-item">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel5")
-                    }}
-                    panel={"panel5"}
-                  />
-                </div>
+                  )}
               </div>
             </div>
             <div className="column column-6 column-sm-12">
               <div className="faq-right-content">
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
+               
+              {faqTwo &&
+                  faqTwo.map(
+                    (
+                      { titleText, openingIcon, closingIcon, content },
+                      index
+                    ) => {
+                      return (
+                        <div
+                          key={`${titleText}-${index}`}
+                          className={`faq-accordian-item ${index = faqTwo.length-1 ? "" : "mb-10"}`}
+                        >
+                          <AccordianItem
+                            title={
+                              <div className="accordian-title-content">
+                                <span className="accordian-question">q.</span>
+                                <h3 className="site-title site-title-small">
+                                  {titleText}
+                                </h3>
+                              </div>
+                            }
+                            openingIcon={openingIcon}
+                            closingIcon={closingIcon}
+                            content={content}
+                            expanded={panel2}
+                            handleChange={() => {
+                              setPanel2(`panel2${index}`)
+                            }}
+                            panel={`panel2${index}`}
+                          />
+                        </div>
+                      )
                     }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel1")
-                    }}
-                    panel={"panel1"}
-                  />
-                </div>
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel2")
-                    }}
-                    panel={"panel2"}
-                  />
-                </div>
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel3")
-                    }}
-                    panel={"panel3"}
-                  />
-                </div>
-                <div className="faq-accordian-item mb-10">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel4")
-                    }}
-                    panel={"panel4"}
-                  />
-                </div>
-                <div className="faq-accordian-item">
-                  <AccordianItem
-                    title={
-                      <div className="accordian-title-content">
-                        <span className="accordian-question">q.</span>
-                        <h3 className="site-title site-title-small">
-                          How to buy FOX tokens?
-                        </h3>
-                      </div>
-                    }
-                    openingIcon={<FiMinus size={20} />}
-                    closingIcon={<FaPlus size={20} />}
-                    content="It's very simple! Register here. In your personal account, create a wallet where you can store your FOX tokens. Then just send any amount to the displayed address in your office."
-                    expanded={panel}
-                    handleChange={() => {
-                      setPanel("panel5")
-                    }}
-                    panel={"panel5"}
-                  />
-                </div>
+                  )}
+               
+              
+              
               </div>
             </div>
           </div>

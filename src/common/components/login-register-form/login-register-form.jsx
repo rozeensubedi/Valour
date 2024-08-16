@@ -24,7 +24,6 @@ export default function BasicModal({ buttonClass }) {
   const handleClose = () => setOpen(false)
 
   const changeForm = (button, clickedFrom) => {
-    console.log(activeTab)
     let line = document.querySelector(`.tab-line-active`)
     let loginRegisterWrapper = document.querySelector(`.login-register-wrapper`)
     let tab1 = document.querySelector(`.tab-1`)

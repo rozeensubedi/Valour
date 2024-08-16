@@ -1,6 +1,6 @@
 import styled from "styled-components"
 
-const EventStyle = styled.section`
+const BlogStyle = styled.section`
   .event-section-content {
     position: relative;
     background-color: #0b1935;
@@ -62,4 +62,4 @@ const EventStyle = styled.section`
   }
 `
 
-export default EventStyle
+export default BlogStyle

@@ -1,10 +1,9 @@
 import React from "react"
 import HeaderStyle from "./header.style"
-import LogoImg from "../../../common/assets/images/crypto/header/logo.webp"
 import { Link } from "gatsby"
-import BasicModal from "../../../common/components/login-register-form"
+import BasicModal from "../../../common/components/login-register-form/login-register-form"
 
-function Header({ navList }) {
+function Header({ navList, logoImage }) {
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
@@ -12,7 +11,7 @@ function Header({ navList }) {
           <div className="section-header-wrapper">
             <div className="section-header header-left-section">
               <Link to="/" aria-label="Homepage">
-                <img src={LogoImg} alt="Site Logo" />
+                <img src={logoImage} alt="Site Logo" />
               </Link>
             </div>
             <nav

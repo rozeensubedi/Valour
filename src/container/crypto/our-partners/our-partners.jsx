@@ -8,11 +8,10 @@ import PartnerImgThree from "../../../common/assets/images/crypto/partners/partn
 import PartnerImgFour from "../../../common/assets/images/crypto/partners/partner-image-four.webp"
 import PartnerImgFive from "../../../common/assets/images/crypto/partners/partner-image-five.webp"
 
-
 // Import Swiper styles
 import "swiper/css"
 
-function OurPartners() {
+function OurPartners({ partners }) {
   return (
     <OurPartnersStyle>
       <div className="site-section site-partner-section">
@@ -41,46 +40,16 @@ function OurPartners() {
                 },
               }}
             >
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgOne} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgTwo} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgThree} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgFour} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgFive} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgThree} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgTwo} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="partner-content-image">
-                  <img src={PartnerImgFour} alt="Partner" loading="lazy" />
-                </div>
-              </SwiperSlide>
+              {partners &&
+                partners.map(( partnerImg, index ) => {
+                  return (
+                    <SwiperSlide key={`our-partner-${index}`}>
+                      <div className="partner-content-image">
+                        <img src={partnerImg} alt="Partner" loading="lazy" />
+                      </div>
+                    </SwiperSlide>
+                  )
+                })}
             </Swiper>
           </div>
         </div>

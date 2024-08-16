@@ -15,6 +15,9 @@ const FooterStyle = styled.footer`
     margin: 0;
     padding: 0;
   }
+    ul{
+    margin: 0;
+    }
   @media only screen and (max-width: 767px) {
     .footer-bottom .column-4 {
       justify-content: start;
