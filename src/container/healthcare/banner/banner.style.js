@@ -13,7 +13,6 @@ const BannerStyle = styled.div`
   .site-banner-section .column-6:first-child {
     align-self: center;
   }
- 
 
   .swiper-slide-visible .banner-left-content h2,
   .swiper-slide-visible .banner-left-content p,
