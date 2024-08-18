@@ -1,7 +1,9 @@
 import React, { useEffect, useState } from "react"
 import HeaderStyle from "./header.style"
+import { Link } from "gatsby"
+import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 
-function Header() {
+function Header({ navList }) {
   const [isSticky, setIsSticky] = useState(false)
 
   useEffect(() => {
@@ -34,30 +36,32 @@ function Header() {
             </div>
             <div className="section-header header-center-section">
               <ul>
-                <li>
-                  <a href="">Home</a>
-                </li>
-                <li>
-                  <a href="">Causes</a>
-                </li>
-                <li>
-                  <a href="">About us</a>
-                </li>
-                <li>
-                  <a href="">Blog</a>
-                </li>
-                <li>
-                  <a href="">Team</a>
-                </li>
-                <li>
-                  <a href="">FAQ</a>
-                </li>
+                {navList &&
+                  navList.map(({ text, link }, index) => {
+                    return (
+                      <li key={`${text}-${index}`}>
+                        <Link to={link}>{text}</Link>
+                      </li>
+                    )
+                  })}
               </ul>
             </div>
             <div className="section-header header-right-section">
               <a className="site-button" href="">
                 Donate now
               </a>
+              <SwipeableTemporaryDrawer>
+                <ul className="drawer-list">
+                  {navList &&
+                    navList.map(({ text, link }, index) => {
+                      return (
+                        <li>
+                          <a href={link}>{text}</a>
+                        </li>
+                      )
+                    })}
+                </ul>
+              </SwipeableTemporaryDrawer>
             </div>
           </div>
         </div>

@@ -70,6 +70,10 @@ const CostCalculatorStyle = styled.section`
     font-weight: 600;
     font-size: 2.4rem;
   }
+    .selected-btn{
+    background: var(--site-primary-color);
+    color: #fff;
+    }
   @media only screen and (max-width: 1200px) {
     .cost-number-items {
       display: block;

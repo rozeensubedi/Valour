@@ -10,7 +10,7 @@ import AboutShapeTwo from "../../../common/assets/images/charity/about/about-sha
 
 function About() {
   return (
-    <AboutStyle>
+    <AboutStyle id="about-us">
       <div className="site-section site-about-section">
         <div className="wrapper">
           <div className="column-row">

@@ -48,7 +48,7 @@ function Footer({ logoImage, footerList }) {
           <div className="footer-bottom">
             <div className="column-row">
               <div className="column column-8 column-xs-12 mb-xs-20">
-                <p>Copyright 2022, All Rights Reserved by Valour</p>
+                <p>Copyright {new Date().getFullYear()}, All Rights Reserved by Valour</p>
               </div>
               <div className="column column-4 column-xs-12">
                 <a href="#">Team</a>

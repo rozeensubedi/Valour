@@ -119,7 +119,9 @@ function Footer({ footerList, socialLinks }) {
                 </div>
                 <div className="column column-8 column-sm-12">
                   <div className="footer-bottom-area">
-                    <p>© 2024 Valour. All Rights Reserved.</p>
+                    <p>
+                      © {new Date().getFullYear()} Valour. All Rights Reserved.
+                    </p>
                     <Link to="/">Terms of Use</Link>
 
                     <Link to="/">Privacy Policy</Link>

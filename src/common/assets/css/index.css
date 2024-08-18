@@ -879,7 +879,6 @@ input[type="submit"]:hover {
 .mb-10 {
   margin-bottom: 10px;
 }
-
 @media (min-width: 992px) {
   .column-order-1 {
     -ms-flex-order: 1;
@@ -1311,7 +1310,7 @@ input[type="submit"]:hover {
 .drawer-list {
   padding-top: 8rem;
   padding-right: 1rem;
-  padding-left: 1rem;
+  padding-left: 0.5rem;
 }
 
 @media (max-width: 991px) {

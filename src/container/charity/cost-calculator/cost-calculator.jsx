@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useState } from "react"
 import CostCalculatorStyle from "./cost-calculator.style"
 import Box from "@mui/material/Box"
 import Slider from "@mui/material/Slider"
@@ -72,28 +72,16 @@ function CostCalculator() {
                     Number of people you want to help
                   </h3>
                   <div className="cost-number-items">
-                    <button
-                      onClick={selectPeople}
-                      className="select-people"
-                    >
+                    <button onClick={selectPeople} className="select-people">
                       1 Person
                     </button>
-                    <button
-                      onClick={selectPeople}
-                      className="select-people"
-                    >
+                    <button onClick={selectPeople} className="select-people">
                       2 People
                     </button>
-                    <button
-                      onClick={selectPeople}
-                      className="select-people"
-                    >
+                    <button onClick={selectPeople} className="select-people">
                       3 People(Family)
                     </button>
-                    <button
-                      onClick={selectPeople}
-                      className="select-people"
-                    >
+                    <button onClick={selectPeople} className="select-people">
                       4 People(Family)
                     </button>
                   </div>

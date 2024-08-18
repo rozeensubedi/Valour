@@ -1,13 +1,10 @@
-import React from 'react'
-import TeamStyle from './team.style'
-import { FaShareAlt } from "react-icons/fa"
-import TeamImgOne from "../../../common/assets/images/charity/team/team-image-one.webp"
-import TeamImgTwo from "../../../common/assets/images/charity/team/team-image-two.webp"
-import TeamImgThree from "../../../common/assets/images/charity/team/team-image-three.webp"
+import React from "react"
+import TeamStyle from "./team.style"
+import TeamItem from "./team-item/team-item"
 
-function Team() {
+function Team({ teamList }) {
   return (
-    <TeamStyle>
+    <TeamStyle id="team">
       <div className="site-section site-team-section">
         <div className="wrapper">
           <div className="site-header text-center mb-50">
@@ -22,54 +19,21 @@ function Team() {
             </p>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-              <div className="team-content-detail mb-20">
-                <div className="team-detail-title">
-                  <h3 className="site-title site-title-medium">Ethel Daley</h3>
-                  <p>Founder</p>
-                </div>
-                <div className="team-social-share">
-                  <span>
-                    <FaShareAlt size={25} color="var(--site-alt-text-color)" />
-                  </span>
-                </div>
-              </div>
-              <div className="team-content-image">
-                <img src={TeamImgOne} alt="Team image" />
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-              <div className="team-content-detail mb-20">
-                <div className="team-detail-title">
-                  <h3 className="site-title site-title-medium">Ethel Daley</h3>
-                  <p>Founder</p>
-                </div>
-                <div className="team-social-share">
-                  <span>
-                    <FaShareAlt size={25} color="var(--site-alt-text-color)" />
-                  </span>
-                </div>
-              </div>
-              <div className="team-content-image">
-                <img src={TeamImgTwo} alt="Team image" />
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12">
-              <div className="team-content-detail mb-20">
-                <div className="team-detail-title">
-                  <h3 className="site-title site-title-medium">Ethel Daley</h3>
-                  <p>Founder</p>
-                </div>
-                <div className="team-social-share">
-                  <span>
-                    <FaShareAlt size={25} color="var(--site-alt-text-color)" />
-                  </span>
-                </div>
-              </div>
-              <div className="team-content-image">
-                <img src={TeamImgThree} alt="Team image" />
-              </div>
-            </div>
+            {teamList &&
+              teamList.map(({name, designation, image, socialLinks}) => {
+                return (
+                  <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                    <TeamItem
+                    name={name}
+                    designation={designation}
+                    image={image}
+                    socialLinks={socialLinks}
+                    />
+                  </div>
+                )
+              })}
+           
+           
           </div>
         </div>
       </div>

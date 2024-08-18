@@ -4,12 +4,15 @@ import FaqImgOne from "../../../common/assets/images/charity/faq/faq-image-one.w
 import FaqImgTwo from "../../../common/assets/images/charity/faq/faq-image-two.webp"
 import FaqImgThree from "../../../common/assets/images/charity/faq/faq-image-three.webp"
 import AccordianItem from "../../../common/components/faq-item"
-import { MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown } from "react-icons/md"
+import {
+  MdOutlineKeyboardArrowUp,
+  MdOutlineKeyboardArrowDown,
+} from "react-icons/md"
 
-function Faq() {
-  const [panel, setPanel] = useState("panel1")
+function Faq({ faqs }) {
+  const [panel, setPanel] = useState("panel0")
   return (
-    <FaqStyle>
+    <FaqStyle id="faq">
       <div className="site-section">
         <div className="wrapper">
           <div className="column-row">
@@ -24,86 +27,30 @@ function Faq() {
                 poor alteration in some form.
               </p>
               <div className="faq-accordian-wrapper">
-                <AccordianItem
-                  openingIcon={<MdOutlineKeyboardArrowUp />}
-                  closingIcon={<MdOutlineKeyboardArrowDown />}
-                  title={
-                    <div className="faq-accordian-content">
-                      <span>01.</span>
-                      <h3 className="site-title site-title-small">
-                        Inspire Raised Why is it important ?
-                      </h3>
-                    </div>
-                  }
-                  content={
-                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
-                  }
-                  expanded={panel}
-                  handleChange={value => {
-                    setPanel("panel1")
-                  }}
-                  panel={`panel1`}
-                />
-                <AccordianItem
-                  openingIcon={<MdOutlineKeyboardArrowUp />}
-                  closingIcon={<MdOutlineKeyboardArrowDown />}
-                  title={
-                    <div className="faq-accordian-content">
-                      <span>02.</span>
-                      <h3 className="site-title site-title-small">
-                        Inspire Raised Why is it important ?
-                      </h3>
-                    </div>
-                  }
-                  content={
-                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
-                  }
-                  expanded={panel}
-                  handleChange={value => {
-                    setPanel("panel2")
-                  }}
-                  panel={`panel2`}
-                />
-                <AccordianItem
-                  openingIcon={<MdOutlineKeyboardArrowUp />}
-                  closingIcon={<MdOutlineKeyboardArrowDown />}
-                  title={
-                    <div className="faq-accordian-content">
-                      <span>03.</span>
-                      <h3 className="site-title site-title-small">
-                        Inspire Raised Why is it important ?
-                      </h3>
-                    </div>
-                  }
-                  content={
-                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
-                  }
-                  expanded={panel}
-                  handleChange={value => {
-                    setPanel("panel3")
-                  }}
-                  panel={`panel3`}
-                />
-                <AccordianItem
-                  openingIcon={<MdOutlineKeyboardArrowUp />}
-                  closingIcon={<MdOutlineKeyboardArrowDown />}
-                  title={
-                    <div className="faq-accordian-content">
-                      <span>04.</span>
-                      <h3 className="site-title site-title-small">
-                        Inspire Raised Why is it important ?
-                      </h3>
-                    </div>
-                  }
-                  content={
-                    "There are many variations of passages the majority have suffered alteration in some fo injected humour, or randomised words."
-                  }
-                  expanded={panel}
-                  handleChange={value => {
-                    setPanel("panel4")
-                  }}
-                  panel={`panel4`}
-                />
+                {faqs &&
+                  faqs.map(({ question, content }, index) => {
+                    return (
+                      <AccordianItem
+                        key={`${question}-${index}`}
+                        openingIcon={<MdOutlineKeyboardArrowUp />}
+                        closingIcon={<MdOutlineKeyboardArrowDown />}
+                        title={
+                          <div className="faq-accordian-content">
+                            <span>0{index + 1}.</span>
+                            <h3 className="site-title site-title-small">
+                              {question}
+                            </h3>
+                          </div>
+                        }
+                        content={content}
+                        expanded={panel}
+                        handleChange={value => {
+                          setPanel(`panel${index}`)
+                        }}
+                        panel={`panel${index}`}
+                      />
+                    )
+                  })}
               </div>
             </div>
             <div className="column column-6 column-md-12 column-sm-12">

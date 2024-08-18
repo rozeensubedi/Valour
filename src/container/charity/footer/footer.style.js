@@ -40,15 +40,21 @@ const FooterStyle = styled.footer`
   li {
     margin-left: 0.3rem !important;
   }
-  .footer-bottom span {
+  .footer-bottom a {
     display: inline-block;
   }
-  .footer-bottom > div > div > span {
+  .footer-bottom > div > div > a {
     padding: 0 2.8rem;
   }
   .footer-bottom > div > div > span:first-child {
     border-right: 0.1rem solid #686868;
   }
+    .footer-list > div{
+    padding: 1rem 0;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    }
 `
 
 export default FooterStyle
