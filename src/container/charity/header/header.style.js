@@ -36,14 +36,17 @@ const HeaderStyle = styled.header`
     color: var(--site-text-color);
     font-size: 1.8rem;
   }
- .sticky {
-  position: -webkit-sticky;
-  position: sticky;
-  top: 0;
-  padding: 5px;
-  background-color: #cae8ca;
-  border: 2px solid #4CAF50;
-  }
+    .sticky{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--site-bg-color);
+z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.5s ease-in-out;
+
+    }
+
   @media only screen and (max-width: 991px) {
     .header-center-section,
     .site-button {

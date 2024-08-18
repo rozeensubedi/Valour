@@ -3,26 +3,30 @@ import HeaderStyle from "./header.style"
 
 function Header() {
   const [isSticky, setIsSticky] = useState(false)
+
   useEffect(() => {
     const handleScroll = () => {
+      console.log("offset" + window.pageYOffset)
+
       if (window.pageYOffset > sticky) {
         setIsSticky(true)
       } else {
         setIsSticky(false)
       }
     }
-    const header = document.getElementById("myHeader")
-    if (header) {
-      const sticky = header.offsetTop
-      window.addEventListener("scroll", handleScroll)
-      return () => {
-        window.removeEventListener("scroll", handleScroll)
-      }
-    }¬
+    const header = document.querySelector(`.site-header-section`)
+    const sticky = header.offsetTop
+    console.log("sticky" + sticky)
+
+    window.addEventListener("scroll", handleScroll)
+    return () => {
+      window.removeEventListener("scroll", handleScroll)
+    }
   }, [])
+
   return (
     <HeaderStyle>
-      <div className={`site-header-section sticky ${isSticky} ? 'sticky' : ''`}>
+      <div className={`site-header-section ${isSticky ? "sticky" : ""}`}>
         <div className="wrapper-fluid">
           <div className="section-header-wrapper">
             <div className="section-header header-left-section">

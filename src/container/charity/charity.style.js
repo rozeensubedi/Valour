@@ -52,7 +52,6 @@ button, .button{
   transition: all 0.5s ease 0s;
   background: var(--site-primary-color);
   margin-right: 2rem;
-  margin-bottom: 2rem;
 }
 .site-button:hover {
   background: var(--site-secondary-color);
