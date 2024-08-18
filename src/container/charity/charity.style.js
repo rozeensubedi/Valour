@@ -4,6 +4,7 @@ const CharityGlobalStyle = createGlobalStyle`
   :root {
   --site-bg-color: #fff;
   --site-seconadary-bg-color: #000;
+  --site-tertiary-bg-color: #f1f6f7;
   --site-text-color: #000;
   --site-alt-text-color: #fff;
   --site-link-color: #888e9e;
@@ -51,6 +52,7 @@ button, .button{
   transition: all 0.5s ease 0s;
   background: var(--site-primary-color);
   margin-right: 2rem;
+  margin-bottom: 2rem;
 }
 .site-button:hover {
   background: var(--site-secondary-color);
@@ -63,6 +65,7 @@ button, .button{
 .site-section{
   padding-top: 7rem !important;
   padding-bottom: 7rem !important;
+  overflow: hidden;
 }
 @media only screen and (min-width: 768px) {
   .site-header{

@@ -9,10 +9,9 @@ import { IoMdArrowRoundForward } from "react-icons/io"
 import Box from "@mui/material/Box"
 import Slider from "@mui/material/Slider"
 import { styled } from "@mui/material/styles"
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import { Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
-import "swiper/css/navigation"
 import "swiper/css/pagination"
 
 function valuetext(value) {
@@ -45,15 +44,19 @@ function PopularCauses() {
           <div className="causes-swiper-wrapper">
             <Swiper
               // install Swiper modules
-              modules={[Pagination, A11y]}
+              modules={[Pagination]}
               spaceBetween={30}
               loop={true}
-              slidesPerView={3}
+              slidesPerView={1}
               pagination={{ clickable: true }}
-              scrollbar={{ draggable: true }}
-              onSwiper={swiper => {}}
-              onSlideChange={() => {}}
-              aria-live="polite"
+              breakpoints={{
+                767: {
+                  slidesPerView: 2,
+                },
+                1200: {
+                  slidesPerView: 3,
+                },
+              }}
             >
               <SwiperSlide>
                 <div className="cause-content-detail">
@@ -62,7 +65,7 @@ function PopularCauses() {
                   </div>
                   <div className="cause-progress-bar">
                     <span className="progress-bar-number">0%</span>
-                    <Box sx={{ width: 300 }}>
+                    <Box>
                       <CustomSlider
                         disabled
                         aria-label="Temperature"
@@ -107,7 +110,7 @@ function PopularCauses() {
                   </div>
                   <div className="cause-progress-bar">
                     <span className="progress-bar-number">0%</span>
-                    <Box sx={{ width: 300 }}>
+                    <Box>
                       <CustomSlider
                         disabled
                         aria-label="Temperature"
@@ -152,7 +155,7 @@ function PopularCauses() {
                   </div>
                   <div className="cause-progress-bar">
                     <span className="progress-bar-number">0%</span>
-                    <Box sx={{ width: 300 }}>
+                    <Box>
                       <CustomSlider
                         disabled
                         aria-label="Temperature"
@@ -197,7 +200,7 @@ function PopularCauses() {
                   </div>
                   <div className="cause-progress-bar">
                     <span className="progress-bar-number">0%</span>
-                    <Box sx={{ width: 300 }}>
+                    <Box>
                       <CustomSlider
                         disabled
                         aria-label="Temperature"
@@ -242,7 +245,7 @@ function PopularCauses() {
                   </div>
                   <div className="cause-progress-bar">
                     <span className="progress-bar-number">0%</span>
-                    <Box sx={{ width: 300 }}>
+                    <Box>
                       <CustomSlider
                         disabled
                         aria-label="Temperature"

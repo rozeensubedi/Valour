@@ -1,6 +1,7 @@
 import styled from "styled-components";
 
 const LatestBlogStyle = styled.section`
+  margin-bottom: 7rem;
   .blog-date-comment {
     display: flex;
     align-items: center;
@@ -16,9 +17,9 @@ const LatestBlogStyle = styled.section`
   .blog-date span {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 0.5rem;
     font-weight: 500;
-    font-size: 1.8rem;
+    font-size: 1.4rem;
   }
   .blog-content-detail {
     border-radius: 2rem;
@@ -45,7 +46,7 @@ const LatestBlogStyle = styled.section`
     object-fit: cover;
   }
   .blog-content-info {
-    padding: 2rem 3rem 3rem;
+    padding: 2rem 2rem 3rem;
   }
 `
 

@@ -7,10 +7,10 @@ import { FaHandHoldingHeart } from "react-icons/fa"
 function Footer() {
   return (
     <FooterStyle>
-      <div className="site-section">
+      <div className="site-section site-footer-section">
         <div className="wrapper">
-          <div className="column-row mb-30">
-            <div className="column column-3 column-sm-12">
+          <div className="column-row mb-40">
+            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
               <h3>Big Hearts</h3>
               <p>
                 We're curious, passionate, and committed to helping nonprofits
@@ -24,7 +24,7 @@ function Footer() {
                 />
               </a>
             </div>
-            <div className="column column-3 column-sm-12">
+            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
               <FooterList
                 className="footer-list"
                 titleClass={"site-title site-title-medium"}
@@ -40,7 +40,7 @@ function Footer() {
                 }
               />
             </div>
-            <div className="column column-3 column-sm-12">
+            <div className="column column-3 column-sm-6 column-xs-12 mb-xs-30">
               <FooterList
                 className="footer-list"
                 titleClass={"site-title site-title-medium"}
@@ -56,7 +56,7 @@ function Footer() {
                 }
               />
             </div>
-            <div className="column column-3 column-sm-12">
+            <div className="column column-3 column-sm-6 column-xs-12">
               <FooterList
                 className="footer-list"
                 titleClass={"site-title site-title-medium"}
@@ -81,8 +81,7 @@ function Footer() {
               </div>
               <div className="column column-6">
                 <p>
-                  Copyright © 2024 BigHearts by Valour. All Rights
-                  Reserved.
+                  Copyright © 2024 BigHearts by Valour. All Rights Reserved.
                 </p>
               </div>
             </div>

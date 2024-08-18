@@ -14,7 +14,7 @@ function About() {
       <div className="site-section site-about-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-image-one">
                 <img src={AboutImgOne} alt="About section image" />
               </div>
@@ -34,7 +34,7 @@ function About() {
                 <img src={AboutShapeTwo} alt="About section image" />
               </div>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12">
               <span className="sub-title">About us</span>
               <h2 className="site-title site-title-big">
                 We Believe This Lifes About Give For Poor People.

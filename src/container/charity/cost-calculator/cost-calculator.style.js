@@ -48,8 +48,7 @@ const CostCalculatorStyle = styled.section`
   .cost-calculator-container {
     background-color: var(--site-alt-text-color);
     color: var(--site-text-color);
-    padding: 3.5rem 5rem;
-    margin: 0 8rem;
+    padding: 3rem;
   }
   select,
   select * {
@@ -79,6 +78,20 @@ const CostCalculatorStyle = styled.section`
       display: block;
       width: 100%;
       margin: 1rem 0;
+    }
+  }
+  @media only screen and (min-width: 992px) {
+    .cost-calculator-container {
+      padding: 3.5rem 5rem;
+      margin: 0 8rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .cost-payment-option {
+      flex-direction: column;
+    }
+    .cost-payment-option .cost-payment-item {
+      width: 100%;
     }
   }
 `

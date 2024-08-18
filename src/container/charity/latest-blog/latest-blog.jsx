@@ -10,7 +10,7 @@ function LatestBlog() {
       <div className="site-section site-blog-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-40">
               <span className="sub-title">Blog & news</span>
               <h2 className="site-title site-title-large">
                 Latest News Blog Articles & Tips
@@ -33,13 +33,13 @@ function LatestBlog() {
                   <div className="blog-date-comment">
                     <div className="blog-date">
                       <span>
-                        <FaRegCalendarAlt size={20} />
+                        <FaRegCalendarAlt size={18} />
                       </span>
-                      <span>January 22, 2024</span>
+                      <span>January 22,1524</span>
                     </div>
                     <div className="blog-comment">
                       <span>
-                        <GoComment size={20} />
+                        <GoComment size={18} />
                       </span>
                       <span>0 Comments</span>
                     </div>
@@ -66,13 +66,13 @@ function LatestBlog() {
                   <div className="blog-date-comment">
                     <div className="blog-date">
                       <span>
-                        <FaRegCalendarAlt size={20} />
+                        <FaRegCalendarAlt size={18} />
                       </span>
                       <span>January 22, 2024</span>
                     </div>
                     <div className="blog-comment">
                       <span>
-                        <GoComment size={20} />
+                        <GoComment size={18} />
                       </span>
                       <span>0 Comments</span>
                     </div>

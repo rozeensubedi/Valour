@@ -5,7 +5,7 @@ const TeamStyle = styled.section`
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #f1f6f7;
+    background-color: var(--site-tertiary-bg-color);
     padding: 1.5rem 3rem;
     border-radius: 1.5rem;
   }
@@ -18,11 +18,11 @@ const TeamStyle = styled.section`
     object-fit: cover;
     border-radius: 1.5rem;
   }
-  .team-social-share span{
+  .team-social-share span {
     width: 4rem;
     height: 4rem;
     border-radius: 50%;
-    background-color: var(--site-secondary-color);
+    background-color: var(--site-primary-color);
     display: flex;
     align-items: center;
     justify-content: center;

@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 const BannerStyle = styled.section`
-  .site-section.site-banner-section{
+  .site-section.site-banner-section {
     padding: 0 !important;
   }
   .banner-swiper-wrapper {
@@ -37,16 +37,12 @@ const BannerStyle = styled.section`
     top: 50%;
     left: 50%;
     right: 0;
-    translate: -50% -50%;
+    transform: translate(-50%, -50%);
     width: 100%;
-    color: #fff;
+    color: var(--site-alt-text-color);
     z-index: 10;
-    padding: 0 10rem;
     text-align: center;
     box-sizing: border-box;
-  }
-  .banner-content-detail .wrapper {
-    padding: 0 30rem;
   }
   .site-button:last-child:hover {
     border-color: var(--site-secondary-color);
@@ -55,6 +51,11 @@ const BannerStyle = styled.section`
     baclground: transparent;
     background: none;
     border: 0.2rem solid var(--site-primary-color);
+  }
+  @media only screen and (min-width: 1200px) {
+    .banner-content-detail .wrapper {
+      padding: 0 15rem;
+    }
   }
 `
 

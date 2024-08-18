@@ -3,7 +3,7 @@ import styled from "styled-components"
 const CounterStyle = styled.section`
   .site-section.site-counter-section {
     margin: 7rem 0;
-    background-color: #f1f6f7;
+    background-color: var(--site-tertiary-bg-color);
     padding: 10rem 0 !important;
   }
   .counter-items-list {

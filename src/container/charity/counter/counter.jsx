@@ -11,7 +11,7 @@ function Counter() {
       <div className="site-section site-counter-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
+            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-40">
               <div className="counter-items-list">
                 <GiPeaceDove
                   size={50}
@@ -21,7 +21,7 @@ function Counter() {
                 <p>Number of supporters</p>
               </div>
             </div>
-            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
+            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-40">
               <div className="counter-items-list">
                 <RiRefund2Fill
                   size={50}
@@ -31,7 +31,7 @@ function Counter() {
                 <p>Number of supporters</p>
               </div>
             </div>
-            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
+            <div className="column column-3 column-sm-6 column-xs-12">
               <div className="counter-items-list">
                 <FaChildren
                   size={50}
@@ -41,7 +41,7 @@ function Counter() {
                 <p>Number of supporters</p>
               </div>
             </div>
-            <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
+            <div className="column column-3 column-sm-6 column-xs-12">
               <div className="counter-items-list">
                 <MdVolunteerActivism
                   size={50}

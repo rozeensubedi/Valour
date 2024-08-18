@@ -22,7 +22,7 @@ function Team() {
             </p>
           </div>
           <div className="column-row">
-            <div className="column column-4 column-sm-6 column-sm-12">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="team-content-detail mb-20">
                 <div className="team-detail-title">
                   <h3 className="site-title site-title-medium">Ethel Daley</h3>
@@ -38,7 +38,7 @@ function Team() {
                 <img src={TeamImgOne} alt="Team image" />
               </div>
             </div>
-            <div className="column column-4 column-sm-6 column-sm-12">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="team-content-detail mb-20">
                 <div className="team-detail-title">
                   <h3 className="site-title site-title-medium">Ethel Daley</h3>
@@ -54,7 +54,7 @@ function Team() {
                 <img src={TeamImgTwo} alt="Team image" />
               </div>
             </div>
-            <div className="column column-4 column-sm-6 column-sm-12">
+            <div className="column column-4 column-sm-6 column-xs-12">
               <div className="team-content-detail mb-20">
                 <div className="team-detail-title">
                   <h3 className="site-title site-title-medium">Ethel Daley</h3>

@@ -29,7 +29,8 @@ const NewsletterStyle = styled.section`
     object-fit: cover;
   }
   .newsletter-content-right {
-    padding: 0 7rem;
+    padding-left: 6rem;
+    padding-right: 6rem;
   }
   form {
     display: flex;
@@ -39,12 +40,12 @@ const NewsletterStyle = styled.section`
   .button {
     background: var(--site-seconadary-bg-color);
     border: none;
-    color: #fff;
+    color: var(--site-alt-text-color);
     border-radius: 0;
   }
   .button:hover {
     border: none;
-    color: #fff;
+    color: var(--site-alt-text-color);
     border-radius: 0;
   }
   input[type="email"] {
@@ -53,6 +54,22 @@ const NewsletterStyle = styled.section`
     border: none;
     border-radius: 0;
     outline: none;
+  }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .newsletter-content-right {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .newsletter-content-right {
+      padding: 6rem;
+    }
+    .newsletter-content-image img {
+      width: 100%;
+      height: 30rem;
+      object-fit: cover;
+    }
   }
 `
 
