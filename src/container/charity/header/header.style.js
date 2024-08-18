@@ -1,4 +1,4 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const HeaderStyle = styled.header`
  .site-header-section{
@@ -35,6 +35,14 @@ const HeaderStyle = styled.header`
   .section-header.header-center-section ul a {
     color: var(--site-text-color);
     font-size: 1.8rem;
+  }
+ .sticky {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  padding: 5px;
+  background-color: #cae8ca;
+  border: 2px solid #4CAF50;
   }
   @media only screen and (max-width: 991px) {
     .header-center-section,

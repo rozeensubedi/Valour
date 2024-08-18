@@ -1,14 +1,32 @@
-import React from 'react'
-import HeaderStyle from './header.style'
+import React, { useEffect, useState } from "react"
+import HeaderStyle from "./header.style"
 
 function Header() {
+  const [isSticky, setIsSticky] = useState(false)
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.pageYOffset > sticky) {
+        setIsSticky(true)
+      } else {
+        setIsSticky(false)
+      }
+    }
+    const header = document.getElementById("myHeader")
+    if (header) {
+      const sticky = header.offsetTop
+      window.addEventListener("scroll", handleScroll)
+      return () => {
+        window.removeEventListener("scroll", handleScroll)
+      }
+    }¬
+  }, [])
   return (
     <HeaderStyle>
-      <div className="site-header-section">
+      <div className={`site-header-section sticky ${isSticky} ? 'sticky' : ''`}>
         <div className="wrapper-fluid">
           <div className="section-header-wrapper">
             <div className="section-header header-left-section">
-              <h2 className='site-title site-title-big'>Charity</h2>
+              <h2 className="site-title site-title-big">Charity</h2>
             </div>
             <div className="section-header header-center-section">
               <ul>
