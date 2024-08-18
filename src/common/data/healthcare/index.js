@@ -46,7 +46,7 @@ export const data = {
     { title: "Home", link: "/" },
     { title: "About", link: "/about" },
     { title: "Service", link: "/service" },
-    { title: "Blog", link: "/blog-item" },
+    { title: "Blog", link: "/blog-list" },
     { title: "Contact", link: "/contact" },
   ],
   bannerContent: [

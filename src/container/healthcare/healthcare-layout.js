@@ -8,7 +8,6 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { Seo } from '../../common/components/seo'
 function HealthcareLayout({children, navItems, bannerSemiTitle, bannerTitle,bannerContent, bannerButtonText, bannerImage, bannerImageAlt, pageContext}) {
-  const {siteMetadata} = pageContext;
   useEffect(() => {
     AOS.init({ duration: 2000 }); // Adjust the duration as needed
   }, []);

@@ -16,6 +16,10 @@ const healthCareRoutes = [
         component: require.resolve(`${path}/blog-detail/blog-detail.jsx`),
       },
     {
+        path: "/blog-list",
+        component: require.resolve(`${path}/blog-list/blog-list.jsx`),
+      },
+    {
         path: "/blogs",
         component: require.resolve(`${path}/blog-list/blog-list.jsx`),
       },
