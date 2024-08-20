@@ -34,13 +34,13 @@ const PricingCardStyle = styled.div`
     max-width: 30%;
   }
   .pricing-card-with-border-basic::after {
-    border: 0.2rem solid var(--site-secondary-color);
+    border: 0.2rem solid #2da397;
   }
   .pricing-card-with-border-medium::after {
     border: 0.2rem solid var(--site-primary-color);
   }
   .pricing-card-with-border-premium::after {
-    border: 0.2rem solid var(--site-secondary-color);
+    border: 0.2rem solid #7c4bc0;
   }
   .pricing-card .pricing-card-price {
     color: #2da397;
@@ -56,7 +56,7 @@ const PricingCardStyle = styled.div`
     text-transform: uppercase;
     letter-spacing: 0.2em;
     line-height: 1em;
-    margin: 30px 0 4rem;
+    margin: 3rem 0 4rem;
   }
   .pricing-card .pricing-card-list {
     border-top: 0.1rem solid #f1f1f1;
