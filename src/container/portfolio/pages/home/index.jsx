@@ -1,8 +1,17 @@
-import React from 'react'
-
+import React from "react"
+import Service from "../../service/service"
+import "../../../../common/assets/css/index.css"
+import PortfolioStyle from "../../portfolio.style"
+import AboutMe from "../../about-me/about-me"
+import RecentWork from "../../recent-works/recent-work"
 function Index() {
   return (
-    <div>Index</div>
+    <>
+    <PortfolioStyle/>
+      <Service />
+      <AboutMe/>
+      <RecentWork/>
+    </>
   )
 }
 
