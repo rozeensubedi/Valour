@@ -7,13 +7,14 @@ const { hotelRoutes } = require("./src/routes/hotel")
 const { travelRoutes } = require("./src/routes/travel")
 const { cryptoRoutes } = require("./src/routes/crypto")
 const { charityRoutes } = require("./src/routes/charity")
+const { portfolioRoutes } = require("./src/routes/portfolio")
 
 const path = require("path")
 
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
 
-  let route = charityRoutes
+  let route = portfolioRoutes
 
   route.forEach(({ path, component }) => {
     createPage({

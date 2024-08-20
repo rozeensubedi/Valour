@@ -20,7 +20,7 @@ function Footer({ footerList }) {
                 We're curious, passionate, and committed to helping nonprofits
                 learn and grow. Donate now !
               </p>
-              <a href="#" className="button">
+              <a href="#" className="button" aria-label="Donate Now">
                 <span>Donate Now</span>
                 <FaHandHoldingHeart
                   color="var(--site-primary-color)"

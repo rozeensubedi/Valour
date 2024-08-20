@@ -6,7 +6,7 @@ function Faq({ faqOne, faqTwo }) {
   const [panel1, setPanel1] = useState("panel10")
   const [panel2, setPanel2] = useState("panel20")
   return (
-    <FaqStyle>
+    <FaqStyle id="faq">
       <div className="site-section site-faq-section">
         <div className="wrapper">
           <header className="site-header text-center mb-50">

@@ -6,12 +6,12 @@ function ServiceItem({ image, title, description, link }) {
   return (
     <div className="service-section-content">
       <div className="service-content-image">
-        <img src={image} alt="Service image" />
+      <img src={image} alt={title} loading="lazy" />
       </div>
       <div className="service-content-detail">
         <h3 className="site-title site-title-medium">{title}</h3>
         <p>{description}</p>
-        <Link clLinkssName="service-button" to={link}>
+        <Link className="service-button" to={link} aria-label={`Learn more about ${title}`}>
           <FiArrowRightCircle size={20} />
         </Link>
       </div>

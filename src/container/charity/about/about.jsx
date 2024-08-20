@@ -16,23 +16,35 @@ function About() {
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-image-one">
-                <img src={AboutImgOne} alt="About section image" />
-              </div>
+              <img
+                  src={AboutImgOne}
+                  alt="Our mission to support those in need"
+                  loading="lazy"
+                />              </div>
               <div className="about-image-two">
-                <img src={AboutImgTwo} alt="About section image" />
-                <div className="about-video-detail">
-                  <a href="">
-                    <FaPlay size={25} />
+              <img
+                  src={AboutImgTwo}
+                  alt="Volunteers working together"
+                  loading="lazy"
+                />                <div className="about-video-detail">
+                  <a href="#" aria-label="Play video about our mission">
+                  <FaPlay size={25} />
                   </a>
                   Always Support Us!
                 </div>
               </div>
               <div className="about-shape-one">
-                <img src={AboutShapeOne} alt="About section image" />
-              </div>
+              <img
+                  src={AboutShapeOne}
+                  alt="Decorative shape"
+                  loading="lazy"
+                />              </div>
               <div className="about-shape-two">
-                <img src={AboutShapeTwo} alt="About section image" />
-              </div>
+              <img
+                  src={AboutShapeTwo}
+                  alt="Decorative shape"
+                  loading="lazy"
+                />              </div>
             </div>
             <div className="column column-6 column-md-12 column-sm-12">
               <span className="sub-title">About us</span>
@@ -110,8 +122,8 @@ function About() {
                   </li>
                 </ul>
               </div>
-              <a className="site-button" href="">
-                About More
+              <a className="site-button" href="#" aria-label="Learn more about us">
+                Learn More
               </a>
             </div>
           </div>

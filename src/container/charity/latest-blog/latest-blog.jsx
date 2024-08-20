@@ -20,7 +20,7 @@ function LatestBlog({ blogs }) {
                 physicians the knowledge and skills required for the prevention
                 and treatment of disease.
               </p>
-              <a className="site-button" href="">
+              <a className="site-button" href="#">
                 Learn More
               </a>
             </div>
@@ -30,17 +30,17 @@ function LatestBlog({ blogs }) {
                   <div key={`${title}-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                     <div className="blog-content-detail">
                       <div className="blog-content-image">
-                        <img src={image} alt="Blog showcase" />
+                      <img src={image} alt={`Image for blog post titled ${title}`} />
                       </div>
                       <div className="blog-content-info">
                         <div className="blog-date-comment">
-                          <div className="blog-date">
-                            <span>
+                        <div className="blog-date" aria-label={`Date of blog post ${title}`}>
+                        <span>
                               <FaRegCalendarAlt size={18} />
                             </span>
                             <span>{date}</span>
                           </div>
-                          <div className="blog-comment">
+                          <div className="blog-comment" aria-label={`Number of comments on blog post ${title}`}>
                             <span>
                               <GoComment size={18} />
                             </span>

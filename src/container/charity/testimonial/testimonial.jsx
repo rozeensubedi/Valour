@@ -15,7 +15,7 @@ function Testimonial({ testimonials }) {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="testimonial-section-image">
-                <img src={TestimonialImg} alt="" />
+              <img src={TestimonialImg} alt="Testimonial section image" loading="lazy"/> {/* Added alt text */}
               </div>
             </div>
             <div className="column column-6 column-sm-12">
@@ -33,6 +33,8 @@ function Testimonial({ testimonials }) {
                   pagination={{ clickable: true }}
                   onSwiper={swiper => console.log(swiper)}
                   onSlideChange={() => console.log("slide change")}
+                  aria-label="Testimonials carousel"
+
                 >
                   {testimonials &&
                     testimonials.map(({title, description, authorImage, name, designation}, index) => {

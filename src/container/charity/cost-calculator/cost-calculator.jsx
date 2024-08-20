@@ -9,16 +9,30 @@ function valuetext(value) {
 }
 
 function CostCalculator() {
-  const selectPeople = e => {
-    const selectPeopleAllBtns = document.querySelectorAll(".select-people")
+  const [days, setDays] = useState(30)
+  const [people, setPeople] = useState("1 Person")
+  const [paymentType, setPaymentType] = useState("Select Option")
+  const [supportType, setSupportType] = useState("Local")
 
-    // Remove 'selected-btn' class from all buttons
-    selectPeopleAllBtns.forEach(btn => {
-      btn.classList.remove("selected-btn")
-    })
+  const handleDaysChange = (event, newValue) => {
+    setDays(newValue)
+  }
 
-    // Add 'selected-btn' class to the clicked button
-    e.target.classList.add("selected-btn")
+  const handlePeopleChange = e => {
+    setPeople(e.target.textContent)
+  }
+
+  const handlePaymentChange = e => {
+    setPaymentType(e.target.value)
+  }
+
+  const handleSupportChange = e => {
+    setSupportType(e.target.value)
+  }
+
+  const calculateCost = () => {
+    // Example calculation, adjust as needed
+    return days * 10 // Assuming $10 per day
   }
 
   return (
@@ -59,11 +73,14 @@ function CostCalculator() {
                     }}
                   >
                     <Slider
-                      aria-label="Temperature"
-                      defaultValue={30}
+                      aria-label="Days"
+                      value={days}
+                      onChange={handleDaysChange}
                       getAriaValueText={valuetext}
-                      color="secondary"
-                      valueLabelDisplay="on" // Display the value label
+                      valueLabelDisplay="on"
+                      min={1}
+                      max={365}
+                      step={1}
                     />
                   </Box>
                 </div>
@@ -72,18 +89,15 @@ function CostCalculator() {
                     Number of people you want to help
                   </h3>
                   <div className="cost-number-items">
-                    <button onClick={selectPeople} className="select-people">
-                      1 Person
-                    </button>
-                    <button onClick={selectPeople} className="select-people">
-                      2 People
-                    </button>
-                    <button onClick={selectPeople} className="select-people">
-                      3 People(Family)
-                    </button>
-                    <button onClick={selectPeople} className="select-people">
-                      4 People(Family)
-                    </button>
+                  {["1 Person", "2 People", "3 People (Family)", "4 People (Family)"].map(option => (
+                      <button
+                        key={option}
+                        onClick={handlePeopleChange}
+                        className={`select-people ${people === option ? "selected-btn" : ""}`}
+                      >
+                        {option}
+                      </button>
+                    ))}
                   </div>
                 </div>
                 <div className="cost-payment-option mb-30">
@@ -91,7 +105,8 @@ function CostCalculator() {
                     <h3 className="site-title site-title-medium mb-20">
                       Type of payment
                     </h3>
-                    <select>
+                    <label htmlFor="payment-select"></label>
+                    <select id="payment-select" value={paymentType} onChange={handlePaymentChange}>
                       <option>Select Option</option>
                       <option>Credit Card</option>
                       <option>Bank Transfer</option>
@@ -103,7 +118,9 @@ function CostCalculator() {
                     <h3 className="site-title site-title-medium mb-20">
                       Support
                     </h3>
-                    <select>
+                    <label htmlFor="handle-support"></label>
+
+                    <select id="handle-support" value={supportType} onChange={handleSupportChange}>
                       <option>Local</option>
                       <option>Foreign</option>
                     </select>
@@ -117,8 +134,8 @@ function CostCalculator() {
                     />
                   </div>
                   <div className="cost-payment-detail-item">
-                    <span>$200</span>
-                    <p>Recommended</p>
+                  <span>${calculateCost()}</span>
+                  <p>Recommended</p>
                   </div>
                 </div>
               </div>

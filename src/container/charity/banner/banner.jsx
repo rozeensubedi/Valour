@@ -31,13 +31,14 @@ function Banner({ banner }) {
                 ({ subTitle, title, description, image, link }, index) => {
                   return (
                     <SwiperSlide key={`${title}-${index}`}>
-                     <BannerSectionItem
-                     subTitle={subTitle}
-                     title={title}
-                     description={description}
-                     image={image}
-                     link={link}
-                     />
+                      <BannerSectionItem
+                        subTitle={subTitle}
+                        title={title}
+                        description={description}
+                        image={image}
+                        link={link}
+                        imageAlt={`Banner image for ${title}`}
+                      />
                     </SwiperSlide>
                   )
                 }

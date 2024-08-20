@@ -56,6 +56,8 @@ function DonateNow() {
                           name="name"
                           id="name"
                           placeholder="Your Name"
+                          aria-label="Your Name"
+                          required
                         />
                       </div>
                       <div className="form-group mb-30">
@@ -64,19 +66,17 @@ function DonateNow() {
                           name="value"
                           id="value"
                           placeholder="Enter Value"
+                          aria-label="Enter Donation Amount"
+                          required
                         />
                       </div>
                       <div className="form-group mb-30">
                         <ul className="form-donation-amount">
-                          <li>
-                            <a href="#">$10</a>
-                          </li>
-                          <li>
-                            <a href="#">$30</a>
-                          </li>
-                          <li>
-                            <a href="#">$60</a>
-                          </li>
+                        {['$10', '$30', '$60'].map((amount, index) => (
+                            <li key={index}>
+                              <button type="button" aria-label={`Donate ${amount}`}>{amount}</button>
+                            </li>
+                          ))}
                         </ul>
                       </div>
                       <div className="form-group">

@@ -4,7 +4,7 @@ import TeamItem from "./team-item/team-item"
 
 function Team({ teamList }) {
   return (
-    <TeamStyle>
+    <TeamStyle id="team">
       <div className="site-section site-team-section">
         <div className="wrapper">
           <header className="site-header text-center mb-50">
