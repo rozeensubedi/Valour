@@ -699,7 +699,8 @@ input[type="submit"]:hover {
 .button-secondary {
   background-color: var(--site-secondary-color);
 }
-.button-transparent,  .button-transparent:hover,
+.button-transparent,
+.button-transparent:hover,
 .button-transparent:focus {
   background: transparent;
   border: none;
@@ -1178,11 +1179,55 @@ input[type="submit"]:hover {
     max-width: min(calc(100vw - 10rem), 96rem);
   }
 }
+.wrapper-fluid {
+  padding-left: 3rem;
+  padding-right: 3rem;
+}
+/* -------------------------- Header section -------------------------- */
+.site-header-wrapper {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+  grid-template-columns: auto 1fr auto;
+  justify-content: space-between;
+  padding: 2rem 0;
+}
+.header-section {
+  display: flex;
+  align-items: center;
+}
 
-/* -------------------------- Additional Css-------------------------- */
+.header-section-left {
+  justify-content: left;
+}
+
+.header-section-middle {
+  justify-content: center;
+}
+
+.header-section-right {
+  justify-content: right;
+}
+
+@media only screen and (max-width: 991px) {
+  .section-header-wrapper {
+    grid-template-columns: auto auto;
+  }
+}
+
+/* -------------------------- Additional Css -------------------------- */
 .site-section {
   padding-top: 9rem;
   padding-bottom: 9rem;
+}
+.section-header {
+  max-width: 72rem;
+  margin-bottom: 5rem;
+}
+.section-header-center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 .section-spacing-medium {
   padding-top: 6rem;
@@ -1202,7 +1247,7 @@ input[type="submit"]:hover {
   padding-left: 2.5rem;
   font-weight: 700;
   line-height: 3rem;
-  color: var(--site-primary-color);
+  color: var(--site-secondary-color);
 }
 
 .sub-title:before {
@@ -1210,7 +1255,7 @@ input[type="submit"]:hover {
   left: 0;
   top: -0.1rem;
   content: ":::";
-  color: var(--site-primary-color);
+  color: var(--site-secondary-color);
 }
 
 .icon-text-wrapper {

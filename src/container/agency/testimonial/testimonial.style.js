@@ -3,8 +3,7 @@ import bgImage from "../../../common/assets/images/agency/testimonial/testimonia
 
 export const TestimonialWrapper = styled.div`
   .site-testimonial-section {
-     padding-top: 0;
-     padding-bottom: 9rem;
+    padding-top: 0;
   }
   .block-section-image {
     position: relative;
@@ -23,23 +22,22 @@ export const TestimonialWrapper = styled.div`
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgb(18 19 25 / 48%);
+    background: rgba(18, 19, 25, 0.45);
     z-index: 1;
   }
-  
+
   @media only screen and (max-width: 991px) {
     .site-testimonial-section .column.column-5 {
       display: none;
     }
-    .block-section-image{
+    .block-section-image {
       height: 100%;
       padding-top: 10rem;
       padding-bottom: 10rem;
     }
-   
-    .site-testimonial-section{
-     margin-bottom: 0;
+
+    .site-testimonial-section {
+      margin-bottom: 0;
     }
-  } 
- 
+  }
 `

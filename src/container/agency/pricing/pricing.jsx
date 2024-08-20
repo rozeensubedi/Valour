@@ -7,7 +7,7 @@ function Pricing({pricingList}) {
     <PricingStyleWrapper>
       <div className="site-section site-pricing-section">
         <div className="wrapper">
-          <header className="text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">Best choice</span>
             <h2 className="site-title site-title-big">
               Choose the right plan for you

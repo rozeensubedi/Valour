@@ -1,10 +1,10 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const ServiceItemStyle = styled.div`
-.service-section-detail {
-    padding:4rem;
-    background-color: #fff;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  .service-section-detail {
+    padding: 4rem;
+    background-color: var(--site-bg-color);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
     min-height: 35rem;
     align-content: center;
   }
@@ -26,9 +26,9 @@ const ServiceItemStyle = styled.div`
     height: calc(50% + 10px);
     margin: 0px;
   }
-    .icons-button svg {
+  .icons-button svg {
     width: 3rem;
     height: 3rem;
   }
-`;
-export default ServiceItemStyle;
+`
+export default ServiceItemStyle

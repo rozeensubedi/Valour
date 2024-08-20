@@ -1,9 +1,10 @@
 import React from "react"
 import PricingCardStyle from "./pricing-card.style"
+import { Link } from "gatsby"
 
 function PricingCard({ price, pricingType, features }) {
   return (
-    <PricingCardStyle className="column column-4 column-md-6 column-sm-6 column-xs-12">
+    <PricingCardStyle className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
       <div
         className={`pricing-card-with-border pricing-card-with-border-${pricingType.toLowerCase()}`}
       >
@@ -25,9 +26,9 @@ function PricingCard({ price, pricingType, features }) {
               return <li key={`features${idx}`}>{feature}</li>
             })}
           </ul>
-          <a href="#header-wrapper" className={`pricing-card-btn`}>
+          <Link to="/" className="button mb-30">
             Choose Plan
-          </a>
+          </Link>
           <p
             className={`pricing-card-tag-line pricing-card-tag-line-${pricingType.toLowerCase()}`}
           >

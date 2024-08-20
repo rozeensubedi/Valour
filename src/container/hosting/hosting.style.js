@@ -1,4 +1,4 @@
-import {createGlobalStyle} from "styled-components"
+import { createGlobalStyle } from "styled-components"
 
 const HostingStyle = createGlobalStyle`
     :root {
@@ -24,17 +24,6 @@ const HostingStyle = createGlobalStyle`
         --site-font-family-general: "Roboto", sans-serif;
         --site-font-family-heading: "Poppins", sans-serif;
         --site-line-height-normal: 1.6;
-    }
-
-    .section-header {
-        max-width: 72rem;
-        margin-bottom: 6rem;
-    }
-
-    .section-header-center {
-        text-align: center;
-        margin-left: auto;
-        margin-right: auto;
     }
        
 `

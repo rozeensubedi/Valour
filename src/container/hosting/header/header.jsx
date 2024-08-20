@@ -73,11 +73,13 @@ function Header({ navItems }) {
               </ul>
             </nav>
             <div className="header-section header-section-right">
-              <BasicModal 
-              buttonClass={"button-outline button-big button-rounded-big"}
+              <BasicModal
+                buttonClass={
+                  "button-outline button-big button-rounded-big hide-on-mobile"
+                }
               />
               <Button
-                classList="button button-outline button-big button-rounded-big"
+                classList="button button-outline button-big button-rounded-big hide-on-mobile"
                 text="Client Area"
                 link={"/"}
               />
