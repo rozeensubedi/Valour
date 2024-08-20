@@ -1179,7 +1179,10 @@ input[type="submit"]:hover {
     max-width: min(calc(100vw - 10rem), 96rem);
   }
 }
-
+.wrapper-fluid {
+  padding-left: 3rem;
+  padding-right: 3rem;
+}
 /* -------------------------- Header section -------------------------- */
 .site-header-wrapper {
   display: grid;

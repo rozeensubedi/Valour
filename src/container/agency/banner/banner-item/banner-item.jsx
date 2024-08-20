@@ -15,9 +15,9 @@ function BannerItem({ idx, image, semiTitle, title, content }) {
         </div>
         <div className="banner-content-detail">
           <div className="wrapper">
-            <span className="sub-title mb-30">{semiTitle}</span>
+            <span className="sub-title">{semiTitle}</span>
             <h2
-              className="site-title site-title-large mb-30"
+              className="site-title site-title-large"
               dangerouslySetInnerHTML={{ __html: title }}
             ></h2>
             <p dangerouslySetInnerHTML={{ __html: content }}></p>
