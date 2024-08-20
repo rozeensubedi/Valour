@@ -10,7 +10,7 @@ const  Featured = memo(
       <FeaturedStyle>
         <div id="features" className="site-section site-featured-section">
           <div className="wrapper">
-            <header className="text-center mb-50">
+            <header className="section-header section-header-center">
               <span className="sub-title">BEST Featured</span>
               <h2 className="site-title site-title-big">Our Best Featured</h2>
             </header>
@@ -20,22 +20,22 @@ const  Featured = memo(
                   <div className="column-row">
                     {featureList.map(({ img, title, content }, index) => {
                       return (
-                       <FeaturedItem
-                       key={`${title}-${index}`}
-                       title={title}
-                       img={img}
-                       content={content}
-                       />
+                        <FeaturedItem
+                          key={`${title}-${index}`}
+                          title={title}
+                          img={img}
+                          content={content}
+                        />
                       )
                     })}
                   </div>
                 </div>
               </div>
               <ClientSectionImage
-              image={featuredImageTwo}
-              clientNo="4200+"
-              text="Satisfied Clients"
-              buttonText="View All Service"
+                image={featuredImageTwo}
+                clientNo="4200+"
+                text="Satisfied Clients"
+                buttonText="View All Service"
               />
             </div>
           </div>

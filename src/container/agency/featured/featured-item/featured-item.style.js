@@ -17,8 +17,8 @@ const FeaturedItemStyle = styled.div`
     height: 100%;
     background: var(--site-primary-color);
     position: absolute;
-    top: 0px;
-    left: 0px;
+    top: 0;
+    left: 0;
     border-radius: 50%;
     z-index: -1;
     transition: 400ms ease-in-out;
@@ -41,7 +41,6 @@ const FeaturedItemStyle = styled.div`
     z-index: 1;
     min-height: 42rem;
     background-color: var(--site-bg-color);
-    margin-bottom: 3rem;
     box-shadow: 0 0 2rem rgba(0, 0, 0, 0.1);
   }
   .featured-content-info:hover {

@@ -5,10 +5,10 @@ const TeamSectionWrapper = styled.section`
     position: relative;
     padding: 3rem 0;
     overflow: hidden;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 0.1rem solid #eeeeee;
   }
   .column-row-collapse .column-3 {
-    border-right: 1px solid #eeeeee;
+    border-right: 0.1rem solid #eeeeee;
   }
   .team-section-content:after {
     content: "";
@@ -72,13 +72,13 @@ const TeamSectionWrapper = styled.section`
       border: none;
     }
   }
-  @media only screen (min-width: 992px) and (max-width: 1200px) {
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
     .column-row-collapse .column-3:nth-child(3n),
     .column-row-collapse .column-3:nth-child(n + 7) .team-section-content {
       border: none;
     }
   }
-  @media only screen (min-width: 768px)  and (max-width: 991px) {
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
     .column-row-collapse .column-3:nth-child(2n),
     .column-row-collapse .column-3:nth-child(n + 7) .team-section-content {
       border: none;

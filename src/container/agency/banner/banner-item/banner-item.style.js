@@ -1,15 +1,17 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const BannerItemStyle = styled.div`
-  .slider-image {
-    position: relative;
-  }
-     .slider-image img {
+  .banner-section-content .banner-content-image,
+  .banner-section-content .banner-content-image img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
     width: 100%;
-    height: 80rem;
+  }
+  .banner-section-content .banner-content-image img {
     object-fit: cover;
   }
-  .slider-image:before {
+  .banner-content-image:before {
     content: "";
     position: absolute;
     width: 100%;
@@ -31,66 +33,53 @@ const BannerItemStyle = styled.div`
     opacity: 0.8;
     z-index: 1;
   }
-  .slider-details {
+  .banner-content-detail {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     width: 100%;
-    color: #fff;
+    color: var(--site-alt-text-color);
     z-index: 12;
   }
-  .banner-button {
-    padding: 2rem 4rem;
+  .banner-content-detail span {
+    color: var(--site-secondary-color);
   }
-  .slider-details .site-title {
-    position: relative;
-    padding-left: 4.5rem;
-  }
-  .slider-details .site-title:before {
-    background-color: #fff;
-    content: "";
-    position: absolute;
-    width: 5px;
-    height: calc(100% - 35px);
-    left: 0;
-    top: 18px;
-  }
-  .slider-details span {
-    color: var(--site-primary-color);
-  }
-  .slider-details .sub-title:before {
-    position: absolute;
-    left: 30px;
-    top: 50%;
-    margin-top: -1px;
-    height: 2px;
-    width: 40px;
-    background-color: var(--site-primary-color);
-    content: "";
-  }
-  .slider-details p {
-    line-height: 2;
-  }
-
-  .slider-details .sub-title {
+  .banner-content-detail .sub-title {
     position: relative;
     display: inline-block;
-    line-height: 30px;
-    padding: 7px 30px;
-    padding-left: 80px;
+    padding: 0.7rem 3rem;
+    padding-left: 8rem;
     font-size: 14px;
-    color: #ffffff;
+    color: var(--site-alt-text-color);
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.01em;
     background-color: rgba(255, 255, 255, 0.1);
   }
-     @media only screen and (max-width: 600px) {
-    .slider-image img {
-      height: 70rem;
-    }
+  .banner-content-detail .sub-title:before {
+    content: "";
+    position: absolute;
+    left: 3rem;
+    top: 50%;
+    margin-top: -0.1rem;
+    height: 0.2rem;
+    width: 4rem;
+    background-color: var(--site-secondary-color);
   }
-`;
+  .banner-content-detail .site-title {
+    position: relative;
+    padding-left: 4.5rem;
+  }
+  .banner-content-detail .site-title:before {
+    background-color: var(--site-bg-color);
+    content: "";
+    position: absolute;
+    width: 0.5rem;
+    height: calc(100% - 3.5rem);
+    left: 0;
+    top: 1.8rem;
+  }
+`
 
-export default BannerItemStyle;
+export default BannerItemStyle

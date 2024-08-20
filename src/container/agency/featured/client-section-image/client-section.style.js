@@ -1,12 +1,12 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const ClientSectionStyle = styled.div`
- .featured-right-content {
+  .featured-right-content {
     position: relative;
     width: 100%;
   }
   .featured-right-content .client-section-image {
-    height: 87rem;
+    height: 55rem;
     position: relative;
   }
   .client-section-image img {
@@ -22,15 +22,21 @@ const ClientSectionStyle = styled.div`
   .featured-button {
     display: inline-block;
     padding: 1rem 1rem 0px 1rem;
-    background: #e3ebff;
+    background: var(--site-tertiary-bg-color);
   }
-      .client-info {
+  .client-info {
     position: absolute;
     top: 0;
     left: 0;
     padding: 5rem 4rem;
     color: var(--site-alt-text-color);
   }
-`;
+  @media only screen and (min-width: 1200px) {
+    .featured-right-content .client-section-image {
+      height: 87rem;
+      position: relative;
+    }
+  }
+`
 
-export default ClientSectionStyle;
+export default ClientSectionStyle

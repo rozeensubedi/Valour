@@ -2,24 +2,24 @@ import styled from "styled-components"
 
 export const ServiceStyle = styled.div`
   .site-service-section .column-4:first-child .service-section-detail:before {
-    top: -17px;
+    top: -1.7rem;
     right: initial;
     bottom: initial;
-    left: -5px;
+    left: -0.5rem;
   }
   .site-service-section .column-4:last-child .service-section-detail:before {
-    bottom: -17px;
+    bottom: -1.7rem;
     left: initial;
     top: initial;
-    right: -5px;
+    right: -0.5rem;
   }
   .site-service-section .column-4:first-child .service-section-detail:before,
   .site-service-section .column-4:last-child .service-section-detail:before {
     position: absolute;
     z-index: -1;
     content: "";
-    width: calc(50% + 10px);
-    height: calc(50% + 10px);
+    width: calc(50% + 1rem);
+    height: calc(50% + 1rem);
     border: none;
     background-image: -webkit-linear-gradient(
       to right,
@@ -33,8 +33,8 @@ export const ServiceStyle = styled.div`
     transition-property: opacity, transform;
   }
   .site-service-section .column-4:hover .service-section-detail:hover:before {
-    width: calc(90% + 10px);
-    height: calc(90% + 10px);
+    width: calc(90% + 1rem);
+    height: calc(90% + 1rem);
     opacity: 0.4;
   }
 `

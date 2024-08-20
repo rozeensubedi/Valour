@@ -9,7 +9,7 @@ function ServiceItem({ title, content, icon, index }) {
       <div className="service-section-detail text-center">
         <h3 className="site-title site-title-medium">{title}</h3>
         <p>{content}</p>
-        <div className="icons-button">{icon}</div>
+        <span>{icon}</span>
       </div>
     </ServiceItemStyle>
   )

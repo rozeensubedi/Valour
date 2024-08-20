@@ -3,7 +3,7 @@ import FeaturedItemStyle from "./featured-item.style"
 
 function FeaturedItem({title,img, content}, index) {
   return (
-    <FeaturedItemStyle  className="column column-6 column-xs-12">
+    <FeaturedItemStyle  className="column column-6 column-xs-12 mb-30">
       <div className="featured-content-info">
         <div className="featured-icons  mb-30">
           <img src={img} alt={title} loading="lazy"/>

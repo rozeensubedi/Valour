@@ -18,7 +18,7 @@ function Clients({ clients }) {
                 {clients.map((client, idx) => {
                   return (
                     <div key={`clients${idx}`} className="column column-3 column-xs-6 mb-10">
-                      <img className="tt" src={client.img} alt={`Logo of ${client.name}`} loading="lazy"/>
+                      <img src={client.img} alt={`Logo of ${client.name}`} loading="lazy"/>
                     </div>
                   )
                 })}

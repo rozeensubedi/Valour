@@ -5,11 +5,12 @@ const GlobalStyle = createGlobalStyle`
   :root {
   --site-bg-color: #fff;
   --site-seconadary-bg-color: #000;
+  --site-tertiary-bg-color: #e3ebff;
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
   --site-primary-color: #ff5d22;
-  --site-secondary-color: #221638;
+  --site-secondary-color: #f2a82d;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);

@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
-import "./navbar.css"
 import { IoIosArrowDown } from "react-icons/io"
 
 const Navbar = React.memo(({ navbarItems }) => {
@@ -25,9 +24,12 @@ const Navbar = React.memo(({ navbarItems }) => {
   }
 
   return (
-    <nav className="header-area bottom-header-area" aria-label="Main Navigation">
+    <nav
+      className="header-area bottom-header-area"
+      aria-label="Main Navigation"
+    >
       <a href="#" className="navbar-brand" alt="Brand Logo">
-        <img src={navbarImage} alt="Company Logo" loading="lazy"/>
+        <img src={navbarImage} alt="Company Logo" loading="lazy" />
       </a>
       <div className="navbar-list-and-button">
         <ul className="navbar-list">
@@ -45,8 +47,7 @@ const Navbar = React.memo(({ navbarItems }) => {
                       {item.dropdownList.map((dropdownItem, index) => {
                         return (
                           <li key={`itemDropdownList${index}`}>
-                            <a href={dropdownItem.link}>
-                              {dropdownItem.title}</a>
+                            <a href={dropdownItem.link}>{dropdownItem.title}</a>
                           </li>
                         )
                       })}
@@ -57,7 +58,9 @@ const Navbar = React.memo(({ navbarItems }) => {
             )
           })}
         </ul>
-        <button>{navbarButton}</button>
+        <a className="button" href="">
+          {navbarButton}
+        </a>
       </div>
 
       <SwipeableTemporaryDrawer>

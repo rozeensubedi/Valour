@@ -88,12 +88,11 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
           <div className="footer-bottom">
             <div className="column-row">
               <div className="column column-6">
-              <p>Copyright 2022, All Rights Reserved by Valour</p>
-
+                <p>Copyright 2022, All Rights Reserved by Valour</p>
               </div>
               <div className="column column-6">
-                <h3 className="site-title site-title-small">We Accept</h3>
                 <div className="site-payment-gateway">
+                  <span>We Accept</span>
                   {footerAcceptedPayments.map((item, index) => {
                     return (
                       <Link key={`footerAcceptedPayments${index}`} to="/">
