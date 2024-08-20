@@ -92,7 +92,7 @@ function Footer({ footerList }) {
               </div>
               <div className="column column-6">
                 <p>
-                  Copyright © {new Date().getFullYear()} BigHearts by Valour. All Rights Reserved.
+                  Copyright © {new Date().getFullYear()} by Valour. All Rights Reserved.
                 </p>
               </div>
             </div>
