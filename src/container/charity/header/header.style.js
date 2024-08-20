@@ -46,6 +46,10 @@ z-index: 10;
   transition: all 0.5s ease-in-out;
 
     }
+  .hamburger-menu svg{
+  color: #000;
+  }
+  
 
   @media only screen and (max-width: 991px) {
     .header-center-section,

@@ -1,6 +1,5 @@
 import React from "react"
 import DonateNowStyle from "./donate-now.style"
-import { FaHeart } from "react-icons/fa"
 import { FaPhoneVolume } from "react-icons/fa6"
 
 function DonateNow() {
@@ -73,10 +72,10 @@ function DonateNow() {
                             <a href="#">$10</a>
                           </li>
                           <li>
-                            <a href="#">$10</a>
+                            <a href="#">$30</a>
                           </li>
                           <li>
-                            <a href="#">$10</a>
+                            <a href="#">$60</a>
                           </li>
                         </ul>
                       </div>

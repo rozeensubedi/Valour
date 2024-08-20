@@ -88,7 +88,8 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
           <div className="footer-bottom">
             <div className="column-row">
               <div className="column column-6">
-                <p>Copyright 2022, All Rights Reserved by Valour</p>
+              <p>Copyright {new Date().getFullYear()}, All Rights Reserved by Valour</p>
+
               </div>
               <div className="column column-6">
                 <div className="site-payment-gateway">

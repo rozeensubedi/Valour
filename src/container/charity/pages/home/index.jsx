@@ -15,25 +15,26 @@ import LatestBlog from '../../latest-blog/latest-blog';
 import OurService from '../../our-services/our-service';
 import Faq from '../../faq/faq';
 import Header from '../../header/header';
+import data from '../../../../common/data/charity';
 
 function Index() {
   return (
     <>
     <CharityGlobalStyle/>
-    <Banner/>
-    <Header/>
+    <Banner banner={data.banner}/>
+    <Header navList={data.navList}/>
     <About/>
-    <OurService/>
-    <PopularCauses/>
-    <Counter/>
+    <OurService services={data.services}/>
+    <PopularCauses popularCauses={data.popularCauses}/>
+    <Counter counter={data.counter}/>
     <DonateNow/>
-    <Team/>
-    <Testimonial/>
+    <Team teamList={data.teamList}/>
+    <Testimonial testimonials={data.testimonials}/>
     <CostCalculator/>
-    <Faq/>
+    <Faq  faqs={data.faqs}/>
     <Newsletter/>
-    <LatestBlog/>
-    <Footer/>
+    <LatestBlog blogs={data.blogs}/>
+    <Footer footerList={data.footerList}/>
     </>
   )
 }

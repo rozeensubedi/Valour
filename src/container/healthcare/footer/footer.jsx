@@ -111,7 +111,7 @@ function Footer() {
             <div className="column column-12">
               <div className="footer-bottom-area">
                 <p>
-                  Copyright 2024 <strong>Valour</strong>. All Rights Reserved.
+                  Copyright {new Date().getFullYear()} <strong>Valour</strong>. All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
                   {socialLinks.map(({ link, icon }, index) => {

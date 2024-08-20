@@ -1,12 +1,12 @@
 import React from "react"
 import LatestBlogStyle from "./latest-blog.style"
-import BlogImgOne from "../../../common/assets/images/charity/blog/blog-image-one.webp"
-import BlogImgTwo from "../../../common/assets/images/charity/blog/blog-image-two.webp"
+
 import { FaRegCalendarAlt } from "react-icons/fa"
 import { GoComment } from "react-icons/go"
-function LatestBlog() {
+import { Link } from "gatsby"
+function LatestBlog({ blogs }) {
   return (
-    <LatestBlogStyle>
+    <LatestBlogStyle id="blog">
       <div className="site-section site-blog-section">
         <div className="wrapper">
           <div className="column-row">
@@ -24,72 +24,43 @@ function LatestBlog() {
                 Learn More
               </a>
             </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-              <div className="blog-content-detail">
-                <div className="blog-content-image">
-                  <img src={BlogImgOne} alt="Blog image" />
-                </div>
-                <div className="blog-content-info">
-                  <div className="blog-date-comment">
-                    <div className="blog-date">
-                      <span>
-                        <FaRegCalendarAlt size={18} />
-                      </span>
-                      <span>January 22,1524</span>
-                    </div>
-                    <div className="blog-comment">
-                      <span>
-                        <GoComment size={18} />
-                      </span>
-                      <span>0 Comments</span>
-                    </div>
-                  </div>
-                  <h3 className="site-title site-title-small">
-                    Pets Charity’s Latest Initiatives for Animal Well-being!
-                  </h3>
-                  <p>
-                    Learn about our recent projects and initiatives aimed at
-                    making a positive
-                  </p>
-                  <a className="site-button" href="">
-                    Read more
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
-              <div className="blog-content-detail">
-                <div className="blog-content-image">
-                  <img src={BlogImgTwo} alt="Blog image" />
-                </div>
-                <div className="blog-content-info">
-                  <div className="blog-date-comment">
-                    <div className="blog-date">
-                      <span>
-                        <FaRegCalendarAlt size={18} />
-                      </span>
-                      <span>January 22, 2024</span>
-                    </div>
-                    <div className="blog-comment">
-                      <span>
-                        <GoComment size={18} />
-                      </span>
-                      <span>0 Comments</span>
+            {blogs &&
+              blogs.map(({title, date, description,link, image}, index) => {
+                return (
+                  <div key={`${title}-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                    <div className="blog-content-detail">
+                      <div className="blog-content-image">
+                        <img src={image} alt="Blog showcase" />
+                      </div>
+                      <div className="blog-content-info">
+                        <div className="blog-date-comment">
+                          <div className="blog-date">
+                            <span>
+                              <FaRegCalendarAlt size={18} />
+                            </span>
+                            <span>{date}</span>
+                          </div>
+                          <div className="blog-comment">
+                            <span>
+                              <GoComment size={18} />
+                            </span>
+                            <span>0 Comments</span>
+                          </div>
+                        </div>
+                        <h3 className="site-title site-title-small">
+                          {title}
+                        </h3>
+                        <p>
+                          {description}
+                        </p>
+                        <Link className="site-button" to={'/'}>
+                          Read more
+                        </Link>
+                      </div>
                     </div>
                   </div>
-                  <h3 className="site-title site-title-small">
-                    Pets Charity’s Latest Initiatives for Animal Well-being!
-                  </h3>
-                  <p>
-                    Learn about our recent projects and initiatives aimed at
-                    making a positive
-                  </p>
-                  <a className="site-button" href="">
-                    Read more
-                  </a>
-                </div>
-              </div>
-            </div>
+                )
+              })}
           </div>
         </div>
       </div>
