@@ -23,7 +23,14 @@ const GlobalStyle = createGlobalStyle`
         --swiper-site-color: var(--site-primary-color) !important;
         --swiper-navigation-sides-offset: 30px;
         --preloader-throbber-bg: var(--site-text-color);
-      
+
+
+        --color-primary: #059dff;
+        --color-light-green: #36C6F0;
+        --color-secondary: #FB5343;
+        --color-tertiary: #6549D5;
+        
+        
         --site-font-size-normal: 1.8rem;
         --site-font-size-small: 2.4rem;
         --site-font-size-medium: 3.4rem;
