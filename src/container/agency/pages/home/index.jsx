@@ -6,6 +6,8 @@ import { data } from "../../../../common/data/Agency"
 import Banner from "../../banner/banner"
 import "../../../../common/assets/css/index.css"
 import {Seo} from "../../../../common/components/seo";
+import Blog from "../../blog/blog"
+import LetsWorkTogether from "../../lets-work-together/lets-work-together"
 
 const About = lazy(() => import("../../about/about"))
 const Featured = lazy(() => import("../../featured/featured"))
@@ -36,6 +38,8 @@ function Index() {
         <Faq faqs={data.faqs} />
         <Team expandableImages={data.expandableImages} />
         <CaseStudy/>
+        <Blog/>
+        <LetsWorkTogether/>
         <Footer
           socialLinks={data.socialLinks}
           quickLinks={data.navbar[1].navItems}

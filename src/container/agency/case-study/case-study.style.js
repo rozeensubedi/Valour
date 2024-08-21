@@ -1,16 +1,65 @@
 import styled from "styled-components"
 
 const CaseStudyStyle = styled.section`
-  .case-study-showcase, .case-study-content {
-  height: 50rem;
-  width: 100%;
-  background: red;
-  border-radius: 1.5rem;
+  .case-study-showcase,
+  .case-study-content {
+    height: 100%;
+    width: 100%;
+    background: red;
+    border-radius: 1.5rem;
   }
-  .case-study-content{
-  background: var(--site-primary-bg-color);
-  padding: 2.5rem 4rem;
+  .case-study-content {
+    background: var(--site-primary-bg-color);
+    padding: 4.5rem;
+    height: fit-content;
+  }
+  .column {
+    align-self: stretch;
+  }
+  .meta-tag {
+    display: inline;
   }
   
+  .case-study-title {
+    padding-top: 18rem;
+    font-weight: 400;
+    position: relative;
+    display: inline-block !important;
+  }
+  .case-study-content a,
+  .case-study-content a:hover {
+    color: #000;
+  }
+  .case-study-title:after {
+    position: absolute;
+    background: #000;
+    content: "";
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    transition: all 0.5s ease-in-out;
+  }
+  .case-study-content:hover .case-study-title:after {
+    width: 100%;
+  }
+  .content {
+    font-weight: 400;
+    line-height: 3rem;
+    margin-bottom: 0;
+    margin-top: 0.3rem;
+  }
+  .button {
+    margin-top: 2em;
+  }
+
+  @media only screen and (max-width: 991px){
+  .title-wrapper{
+  display: block;
+  }
+  .case-study-title{
+  padding-top: 1.5rem;
+  }
+  }
 `
 export default CaseStudyStyle
