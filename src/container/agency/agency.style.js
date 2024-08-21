@@ -3,9 +3,9 @@ import {createGlobalStyle} from "styled-components"
 
 const GlobalStyle = createGlobalStyle`
     :root {
-        --site-bg-color: #fff;
+        --site-bg-color: #1b1b1b;
         --site-primary-bg-color: #f4f6f8;
-        --site-seconadary-bg-color: #0e1414;
+        --site-seconadary-bg-color: #111111;
         --site-tertiary-bg-color: #4fa1e4;
         --site-text-color: #212529;
         --site-alt-text-color: #fff;
