@@ -1,10 +1,12 @@
 import React, { lazy, Suspense } from "react"
 import GlobalStyle from "../../agency.style"
+import Highlights from "../../highlights/highlights"
 import Header from "../../header/header"
 import { data } from "../../../../common/data/Agency"
 import Banner from "../../banner/banner"
 import "../../../../common/assets/css/index.css"
 import {Seo} from "../../../../common/components/seo";
+import {Highlight} from "@mui/icons-material";
 
 const About = lazy(() => import("../../about/about"))
 const Featured = lazy(() => import("../../featured/featured"))
@@ -22,7 +24,7 @@ function Index() {
     <>
       <GlobalStyle />
       <Seo/>
-      
+      <Highlights/>
       <Header icons={data.icons[0]} navbarItems={data.navbar} socialLinks={data.socialLinks}/>
       <Banner headerBanner={data.headerBanner} />
       <Suspense fallback={<></>}>
