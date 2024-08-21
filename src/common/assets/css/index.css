@@ -1125,6 +1125,13 @@ input[type="submit"]:hover {
     opacity: 0 !important;
   }
 }
+@media (max-width: 991px) {
+  .hide-on-small {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+}
 
 @media (min-width: 768px) and (max-width: 1024px) {
   .hide-on-tablet {
@@ -1210,7 +1217,7 @@ input[type="submit"]:hover {
 }
 
 @media only screen and (max-width: 991px) {
-  .section-header-wrapper {
+  .site-header-wrapper {
     grid-template-columns: auto auto;
   }
 }

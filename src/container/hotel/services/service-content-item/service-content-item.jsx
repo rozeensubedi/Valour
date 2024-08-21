@@ -14,7 +14,7 @@ function ServiceContentItem({image, title, content, link}) {
           {content}
         </p>
         <Link
-          className="border-button"
+          className="button"
           to={link}
           target="_blank"
           rel="noopener noreferrer"

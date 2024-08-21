@@ -4,6 +4,12 @@ const FooterStyle = styled.footer`
   .footer-top {
     padding: 10rem 0;
   }
+  .footer-branding .brand-logo img {
+    max-height: 6rem;
+    max-width: 32rem;
+    height: inherit;
+    width: inherit;
+  }
   .footer-top p {
     padding-right: 4rem;
     margin-bottom: 0;

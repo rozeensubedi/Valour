@@ -2,52 +2,62 @@ import React from "react"
 import HeaderStyle from "./header.style"
 import LogoImg from "../../../common/assets/images/hotel/header/logo.webp"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
+import { Link } from "gatsby"
 
 function Header({ phoneNumber, navbarItems }) {
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
         <div className="wrapper-fluid ">
-          <div className="section-header-wrapper">
-            <div className="section-header header-left-section">
+          <div className="site-header-wrapper">
+            <div className="header-section header-section-left">
               <div className="header-offcanvas-nav">
                 <SwipeableTemporaryDrawer offsetDirection="left">
                   <ul className="drawer-list">
-                  {navbarItems && navbarItems.map(({title, link}, index)=>{
-                  return <li key={`${title}-index`}>
-                  <a href={link} aria-label="Home">
-                    {title}
-                  </a>
-                </li>
-                })}
+                    {navbarItems &&
+                      navbarItems.map(({ title, link }, index) => {
+                        return (
+                          <li key={`${title}-index`}>
+                            <a href={link} aria-label="Home">
+                              {title}
+                            </a>
+                          </li>
+                        )
+                      })}
                   </ul>
                 </SwipeableTemporaryDrawer>
               </div>
-              <ul className="menu-items">
-                {navbarItems && navbarItems.map(({title, link}, index)=>{
-                  return <li key={`${title}-index`}>
-                  <a href={link} aria-label="Home">
-                    {title}
-                  </a>
-                </li>
-                })}
+              <ul className="menu-items hide-on-small">
+                {navbarItems &&
+                  navbarItems.map(({ title, link }, index) => {
+                    return (
+                      <li key={`${title}-index`}>
+                        <a href={link} aria-label="Home">
+                          {title}
+                        </a>
+                      </li>
+                    )
+                  })}
               </ul>
             </div>
-            <div className="section-header header-center-section">
-              <img src={LogoImg} alt="Logo Image" />
+            <div className="header-section header-section-middle">
+              <div className="header-branding">
+                <Link
+                  to="/"
+                  className="brand-logo"
+                  aria-label="Valour Hotel Home"
+                >
+                  <img src={LogoImg} alt="Hotel Logo" loading="lazy" />
+                </Link>
+              </div>
             </div>
-            <div className="section-header header-right-section">
+            <div className="header-section header-section-right">
               <ul>
-                <li>Tel:{phoneNumber}</li>
+                <li className="hide-on-small">Tel:{phoneNumber}</li>
                 <li>
-                  <a
-                    className="header-button"
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Book Now
-                  </a>
+                  <Link to="/" className="button">
+                    Book now
+                  </Link>
                 </li>
               </ul>
             </div>

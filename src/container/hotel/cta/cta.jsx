@@ -10,17 +10,19 @@ function Cta({ paymentOptions }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-50">
+              <header className="section-header">
               <span className="sub-title">BUS STATION NEAR</span>
-              <h2 className="site-title site-title-large">
+              <h2 className="site-title site-title-big">
                 Best City Position
               </h2>
-              <p>
+              <div className="section-subtitle">
                 Suspendisse commodo bibendum purus at hendrerit. Vivamus aliquam
                 bibendum fringilla. Praesent cursus felis nunc, quis vulputate
                 sapien posuere vitae. Aliquam erat volutpat. Cras egestas porta
                 massa eget pulvinar. Cras non enim et dui pharetra hendrerit
                 mattis.
-              </p>
+              </div>
+              </header>
               <div className="payment-option-info">
                 <span className="sub-title">Payment Options</span>
                 <ul aria-label="Available payment options">
@@ -39,8 +41,7 @@ function Cta({ paymentOptions }) {
             <div className="column column-6 column-sm-12">
               <div className="discount-option-info">
                 <span aria-hidden="true">up to</span>
-
-                <h3 className="site-title site-title-large">50%</h3>
+                <h3 className="site-title site-title-big">50%</h3>
                 <span aria-hidden="true">on selected rooms</span>
               </div>
               <div className="cta-section-image">

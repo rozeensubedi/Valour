@@ -14,7 +14,7 @@ const IgImageWrapperStyle = styled.div`
     position: absolute;
     top: -5rem;
     left: 2rem;
-    color: #fff;
+    color: var(--site-alt-text-color);
     transition: 0.3s top ease-in-out;
   }
   .ig-image-wrapper:hover .image-likes {
@@ -22,7 +22,7 @@ const IgImageWrapperStyle = styled.div`
   }
   .ig-image-wrapper img {
     width: 100%;
-    height: 20.5rem;
+    height: 20rem;
     object-fit: cover;
   }
   .ig-image-wrapper a:before {
@@ -39,7 +39,7 @@ const IgImageWrapperStyle = styled.div`
     position: absolute;
     bottom: -5rem;
     right: 2rem;
-    color: #fff;
+    color: var(--site-alt-text-color);
     transition: 0.3s bottom ease-in-out;
   }
   .ig-image-wrapper:hover .ig-logo {

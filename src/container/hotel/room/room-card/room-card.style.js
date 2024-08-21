@@ -50,7 +50,7 @@ const RoomCardStyle = styled.div`
     transform: translateY(30px);
     transition: 0.37s ease-in-out;
     transition: opacity 0.37s ease-out,
-      transform 0.55s cubic-bezier(0.18, 0.79, 0.29, 0.93);
+    transform 0.55s cubic-bezier(0.18, 0.79, 0.29, 0.93);
   }
   @media only screen and (max-width: 767px) {
     .room-card-items,
@@ -68,7 +68,7 @@ const RoomCardStyle = styled.div`
     .room-card-items:not(:last-child) .room-items-title{
       border-right: none;
     }
-    .rooms-area {
+    .room-section-swiper {
     padding: 0 1.5rem;
 }
   }

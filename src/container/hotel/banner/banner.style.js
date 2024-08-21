@@ -25,15 +25,6 @@ const BannerStyle = styled.div`
     opacity: 0.5;
     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
   }
-  .banner-section-content h1 {
-    font-weight: 400;
-  }
-  @media only screen and (min-width: 992px) {
-    .banner-section-content {
-      width: 80rem;
-      margin: auto;
-    }
-  }
   @media only screen and (min-width: 768px) and (max-width: 1200px) {
     .site-section.site-banner-section {
       margin-bottom: 13rem;

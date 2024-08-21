@@ -23,13 +23,19 @@ function FollowOnInstagram({ instagramImages }) {
               <IgItemShowcase images={instaImages.sideA} />
             </div>
             <div className="column column-4 column-sm-12">
-              <div className="instagram-section-details text-center">
-                <img src={InstagramImage} alt="Instagram official" loading="lazy"/>
-                <h3 className="site-title site-title-medium">
+              <header className="section-header section-header-center">
+                <img
+                  src={InstagramImage}
+                  alt="Instagram official"
+                  loading="lazy"
+                />
+                <h2 className="site-title site-title-medium">
                   Follow Us On Instagram
-                </h3>
-                <p>Join our community to inspire your desire.</p>
-              </div>
+                </h2>
+                <div className="section-subtitle">
+                  Join our community to inspire your desire.
+                </div>
+              </header>
             </div>
             <div className="column column-4 column-sm-12">
               <IgItemShowcase images={instaImages.sideB} />

@@ -19,14 +19,14 @@ function Events() {
     <EventStyle aria-labelledby="events-heading">
       <div id="events" className="site-section site-event-section">
         <div className="wrapper">
-          <div className="header-wrapper text-center mb-40">
+          <header className="section-header section-header-center">
             <span className="sub-title">Hotel News & Events</span>
-            <h2 className="site-title site-title-large">Stay Tuned</h2>
-            <p>
+            <h2 className="site-title site-title-big">Stay Tuned</h2>
+            <div className="section-subtitle">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc orci
               nisl, tempus ut sem a, scelerisque sollicitudin arcu.
-            </p>
-          </div>
+            </div>
+          </header>
           <div className="event-section-content">
             <div className="column-row">
               <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
@@ -63,7 +63,7 @@ function Events() {
             ultricies magna et. Quisque euismod orci utet.`}
                 />
               </div>
-              <div className="column column-4 column-sm-6 column-xs-12">
+              <div className="column column-4 column-sm-12 column-xs-12">
                 <div className="first-section mb-30">
                   <EventDateContent
                     date="March 14, 2022"

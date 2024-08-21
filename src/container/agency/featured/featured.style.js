@@ -1,10 +1,8 @@
 import styled from "styled-components"
-
+import bgImage from "../../../common/assets/images/agency/pattern/bg-highlights-1.webp"
 export const FeaturedStyle = styled.section`
     .site-featured-section {
-        background-color: var(--site-primary-bg-color);
-        --gap: 3rem;
-        --line-offset: calc(var(--gap) / 2);
+        --line-offset: 0.2rem;
         --line-thickness: 0.2rem;
         --line-color: var(--site-border-color);
     }
@@ -12,13 +10,20 @@ export const FeaturedStyle = styled.section`
     .featured-left-content {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 3rem;
         justify-content: center;
         overflow: hidden;
     }
 
     .featured-left-content .featured-content-info {
         position: relative;
+        padding: 3rem;
+    }
+
+    .featured-left-content .featured-content-info:hover,
+    .featured-left-content .featured-content-info:focus {
+        background: var(--site-seconadary-bg-color) url(${bgImage}) no-repeat;
+        background-position: top center;
+        background-size: cover;
     }
 
     .featured-left-content .featured-content-info::before,

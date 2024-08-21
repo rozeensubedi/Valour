@@ -18,7 +18,7 @@ const TestimonialStyle = styled.section`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: var(--site-seconadary-bg-color);
     opacity: 0.6;
     z-index: -1;
   }
@@ -94,7 +94,7 @@ const TestimonialStyle = styled.section`
   }
   @media only screen and (min-width: 1201px) {
     .testimonial-content-details {
-      width: 100rem;
+      max-width: 100rem;
       margin: 0 auto;
     }
   }

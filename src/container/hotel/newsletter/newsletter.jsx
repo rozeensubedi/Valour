@@ -13,7 +13,7 @@ function NewsLetter() {
                 <span>
                   <IoIosMail size={40} />
                 </span>
-                <h2 className="site-title site-title-big">
+                <h2 className="site-title">
                   Join our weekly Newsletter
                 </h2>
               </div>
