@@ -54,13 +54,7 @@ export const data = {
     },
     
   ],
-  icons: [
-    {
-      facebook: <FaFacebook />,
-      twitter: <FaTwitter />,
-      instagram: <FaInstagram />,
-    },
-  ],
+  
   navbar: [
     { image: LogoImage },
     {

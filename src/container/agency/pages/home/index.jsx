@@ -26,7 +26,7 @@ function Index() {
       <GlobalStyle />
       <Seo/>
       <Highlights/>
-      <Header icons={data.icons[0]} navbarItems={data.navbar} socialLinks={data.socialLinks}/>
+      <Header navbarItems={data.navbar} socialLinks={data.socialLinks}/>
       <Banner headerBanner={data.headerBanner} />
       <Suspense fallback={<></>}>
         <About />

@@ -2,12 +2,12 @@ import React from "react"
 import { HeaderWrapper } from "./header.style"
 import TopHeader from "./top-header"
 import Navbar from "./navbar"
-function Header({ icons, navbarItems, socialLinks }) {
+function Header({  navbarItems, socialLinks }) {
   return (
     <HeaderWrapper id="header-wrapper">
 
 
-          <TopHeader icons={icons} socialLinks={socialLinks} />
+          <TopHeader socialLinks={socialLinks} />
           <Navbar navbarItems={navbarItems} />
 
 

@@ -4,8 +4,7 @@ import {IoMdCall} from "react-icons/io"
 import {SiMinutemailer} from "react-icons/si"
 import ContactSpan from "./contact-span/contact-span"
 
-const TopHeader = React.memo(({icons, socialLinks}) => {
-    let keys = ["facebook", "twitter", "instagram"]
+const TopHeader = React.memo(({socialLinks}) => {
     return (
         <div className="header-area header-top-area">
             <div className="wrapper">
