@@ -52,6 +52,10 @@ export const ContactUsStylingWrapper = styled.section`
     top: 0;
     bottom: 0;
   }
+    .email-wrapper a{
+        color: var(--site-primary-color);
+        border-bottom: 1px solid var(--site-primary-color);
+    }
 
   @media only screen and (min-width: 1200px) {
     .site-contact-section:before {

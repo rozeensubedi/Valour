@@ -18,15 +18,15 @@ function ContactUsInfo({ socialLinks }) {
             <div className="column column-6">
               <div className="contact-info-group">
                 <h4>New York</h4>
-                <a href="#header-wrapper">New York, USA</a>
-                <a href="#header-wrapper">London, UK</a>
+                <span>New York, USA</span>
+                <span>London, UK</span>
               </div>
             </div>
             <div className="column column-6">
               <div className="contact-info-group">
                 <h4>Phone</h4>
-                <a href="#header-wrapper">+1 (123) 456 78 90</a>
-                <a href="#header-wrapper">+012 345 67 89</a>
+                <span>+1 (123) 456 78 90</span>
+                <span>+012 345 67 89</span>
               </div>
             </div>
           </div>
@@ -55,10 +55,10 @@ function ContactUsInfo({ socialLinks }) {
                 icon={<FaLinkedinIn />}
               />
             </div>
-          <div className="email">
-            <h4>Email</h4>
-            <a href="mailto:no-reply@wpmotif.com">no-reply@wpmotif.com</a>
-          </div>
+            <div className="email-wrapper">
+              <h4>Email</h4>
+              <a href="mailto:no-reply@wpmotif.com">no-reply@wpmotif.com</a>
+            </div>
           </div>
         </div>
       </div>
