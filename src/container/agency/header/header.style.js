@@ -120,26 +120,13 @@ export const HeaderWrapper = styled.div`
   .navbar-list-and-button .nav-item:hover {
     color: #dd131a !important;
   }
-
-  nav img {
-    width: 100%;
-    vertical-alignment: middle;
-  }
-
-  #header-wrapper .wrapper-fluid {
-    padding-left: 7rem;
-    padding-right: 7rem;
-  }
+    
   .bottom-header-area .site-offcanvas  svg{
     color: var(--site-text-color);
   }
   @media (max-width: 991px) {
     .top-header-area {
       display: none !important;
-    }
-    #header-wrapper .wrapper-fluid {
-      padding-left: 4rem;
-      padding-right: 4rem;
     }
     .site-offcanvas {
       display: flex;

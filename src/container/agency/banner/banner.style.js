@@ -2,14 +2,22 @@ import styled from "styled-components"
 import IconsImage from "../../../common/assets/images/agency/pattern/pattern.webp"
 
 export const BannerStyle = styled.div`
-  .site-section.site-banner-section{
+  .site-section.site-banner-section {
     padding: 0;
+  }
+  .banner-section-swiper {
+    height: 75rem;
+    position: relative;
+  }
+  .banner-section-swiper .swiper {
+    width: 100%;
+    height: 100%;
   }
   .site-banner-section .swiper-button-prev,
   .site-banner-section .swiper-button-next {
     width: 6rem;
     height: 6rem;
-    border: 0.3rem solid #fff;
+    border: 0.3rem solid var(--site-bg-color);
     border-radius: 50%;
     z-index: 20;
     opacity: 0;
@@ -21,7 +29,7 @@ export const BannerStyle = styled.div`
   }
   .swiper-button-prev:after,
   .swiper-button-next:after {
-    color: #fff;
+    color: var(--site-alt-text-color);
     font-weight: 800;
   }
   .site-banner-section .swiper:after {
@@ -40,7 +48,11 @@ export const BannerStyle = styled.div`
     -webkit-animation: bounce-x 10s infinite linear;
     animation: bounce-x 10s infinite linear;
   }
- 
+  @media only screen and (max-width: 600px) {
+    .banner-section-swiper {
+      height: 65rem;
+    }
+  }
   @media only screen and (max-width: 991px) {
     .site-banner-section .swiper:after {
       background-image: none;

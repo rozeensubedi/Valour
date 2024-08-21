@@ -1,7 +1,7 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const TestimonialItemStyle = styled.div`
-.client-info{
+  .client-info {
     display: flex;
     gap: 2rem;
     align-items: center;
@@ -25,5 +25,5 @@ const TestimonialItemStyle = styled.div`
     font-weight: 300;
     text-transform: uppercase;
   }
-`;
-export default TestimonialItemStyle;
+`
+export default TestimonialItemStyle

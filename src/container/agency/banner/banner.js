@@ -1,9 +1,7 @@
 import React, { memo } from "react"
 import { BannerStyle } from "./banner.style"
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import { Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
-
-// Import Swiper styles
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
@@ -13,18 +11,16 @@ const Banner = memo(({ headerBanner }) => {
   return (
     <BannerStyle>
       <div id="home" className="site-section site-banner-section">
-        <div className="wrapper-fluid">
           <div className="banner-section-swiper">
             <Swiper
               // install Swiper modules
-              modules={[Navigation, Pagination, A11y]}
+              modules={[Navigation, Pagination]}
               spaceBetween={0}
               loop={true}
               slidesPerView={1}
               navigation
               pagination={{ clickable: true }}
               scrollbar={{ draggable: true }}
-              onSwiper={swiper => {}}
               onSlideChange={() => {}}
               aria-live="polite"
             >
@@ -44,7 +40,6 @@ const Banner = memo(({ headerBanner }) => {
             </Swiper>
           </div>
         </div>
-      </div>
     </BannerStyle>
   )
 })

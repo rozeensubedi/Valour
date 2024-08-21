@@ -2,6 +2,9 @@ import styled from "styled-components"
 import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.webp"
 
 export const FaqStyle = styled.div`
+  .site-section.site-faq-section{
+   overflow: hidden;
+  }
   .accordian-list {
     margin: 0;
     padding: 0;

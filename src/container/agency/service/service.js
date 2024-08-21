@@ -8,8 +8,8 @@ function Service({ services }) {
     <ServiceStyle>
       <div className="site-section site-service-section">
         <div className="wrapper">
-          <div className="column-row">
-            <div className="column column-12 mb-50">
+          <div className="column-row mb-50">
+            <div className="column column-12">
               <h2 className="site-title site-title-big">Our Services</h2>
               <p>
                 Focused on results we seek to raise the level of our customers.
@@ -20,8 +20,7 @@ function Service({ services }) {
             {services.map(({ title, content }, index) => {
               return (
                 <ServiceItem
-                key={`services${title}-${index}`}
-
+                  key={`services${title}-${index}`}
                   title={title}
                   content={content}
                   index={index}
