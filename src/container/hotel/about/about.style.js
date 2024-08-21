@@ -7,21 +7,17 @@ const AboutStyle = styled.section`
   .site-about-section .wrapper-fluid {
     padding: 0 15rem;
   }
-  .site-about-section h2{
+  .site-about-section h2 {
     text-transform: uppercase;
+    color: var(--site-primary-color);
   }
   .line-quote {
     position: relative;
     display: inline-block;
     background-color: #c6b9b9;
     width: 0.1rem;
-    height: 15rem;
-    margin: 6rem 0 3rem;
-  }
-  .about-image img {
-    width: 100%;
-    height: 50rem;
-    object-fit: cover;
+    height: 20rem;
+    margin: 0 0 6rem;
   }
   .about-image {
     position: relative;
@@ -29,11 +25,16 @@ const AboutStyle = styled.section`
     animation: bounce-y 10s infinite linear;
     z-index: 12;
   }
+  .about-image img {
+    width: 100%;
+    height: 50rem;
+    object-fit: cover;
+  }
   .about-left-image {
-    margin-right: -6rem;
+    margin-right: -10rem;
   }
   .about-right-image {
-    margin-left: -6rem;
+    margin-left: -10rem;
     margin-bottom: -10rem;
   }
   .site-about-section .column-3 {
@@ -42,12 +43,16 @@ const AboutStyle = styled.section`
   .site-about-section .column-3:last-child {
     align-self: end;
   }
-  .site-about-section .about-content-detail {
+  .site-about-section .section-header {
     background-color: #f3f1f1;
-    padding: 0 18rem 18rem;
-    text-align: center;
+    padding: 0 13rem 15rem;
   }
-  
+  .section-header .button {
+    border: none;
+    border-bottom: 0.1rem solid #000;
+    color: var(--site-text-color);
+    padding: 1rem 0.5rem;
+  }
   @media only screen and (max-width: 992px) {
     .site-about-section .wrapper-fluid {
       padding: 0 4rem;
@@ -57,8 +62,8 @@ const AboutStyle = styled.section`
       margin-right: 0;
       margin-left: 0;
     }
-    .site-about-section .about-content-detail {
-      padding: 0 5rem 6rem;
+    .site-about-section .section-header {
+      padding: 0 2rem 4rem;
     }
     .about-image img {
       height: 30rem;
@@ -68,8 +73,18 @@ const AboutStyle = styled.section`
     .site-about-section .wrapper-fluid {
       padding: 0 5rem;
     }
-    .site-about-section .about-content-detail {
-      padding: 0 6rem 8rem;
+    .site-about-section .section-header {
+      padding: 0 3rem 3rem;
+    }
+    .line-quote {
+      height: 15rem;
+      margin: 0 0 3rem;
+    }
+    .about-left-image {
+      margin-right: -5rem;
+    }
+    .about-right-image {
+      margin-left: -5rem;
     }
     .about-image img {
       height: 30rem;
@@ -79,19 +94,25 @@ const AboutStyle = styled.section`
     .site-about-section .wrapper-fluid {
       padding: 0 10rem;
     }
-    .site-about-section .about-content-detail {
-      padding: 0 8rem 10rem;
+    .site-about-section .section-header {
+      padding: 0 6rem 6rem;
+    }
+    .about-left-image {
+      margin-right: -7rem;
+    }
+    .about-right-image {
+      margin-left: -7rem;
     }
     .about-image img {
-      height: 40rem;
+      height: 35rem;
     }
   }
   @media only screen and (min-width: 1501px) and (max-width: 1800px) {
     .site-about-section .wrapper-fluid {
       padding: 0 8rem;
     }
-    .site-about-section .about-content-detail {
-      padding: 0 12rem 15rem;
+    .site-about-section .section-header {
+      padding: 0 9rem 10rem;
     }
     .about-image img {
       height: 45rem;

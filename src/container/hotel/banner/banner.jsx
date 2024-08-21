@@ -9,12 +9,14 @@ function Banner() {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-12">
-              <div className="banner-section-content text-center">
-                <h1 id='home' className="site-title site-title-extra-large">
+              <header className="section-header section-header-center">
+                <h1 className="site-title site-title-large">
                   Boutique Private Island Resort
                 </h1>
-                <p>The seaside haven of warmth, tranquility and restoration</p>
-              </div>
+                <div className="section-subtitle">
+                  The seaside haven of warmth, tranquility and restoration
+                </div>
+              </header>
             </div>
           </div>
         </div>

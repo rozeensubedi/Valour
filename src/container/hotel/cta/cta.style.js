@@ -38,7 +38,7 @@ const CtaStyle = styled.section`
     margin-left: 3rem;
     animation: zoom-effect 5s ease-in-out infinite;
   }
-  .site-cta-section .column-6:first-child {
+  .site-cta-section .column-6 {
     align-self: center;
   }
   .cta-section-image {

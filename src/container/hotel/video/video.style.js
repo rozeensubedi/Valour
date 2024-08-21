@@ -7,7 +7,7 @@ const VideoStyle = styled.div`
     height: 55rem;
     object-fit: cover;
   }
-  .about-vacation {
+  .video-content-detail {
     background-color: var(--site-primary-color);
     padding: 5rem 6rem 6rem;
     position: relative;
@@ -15,7 +15,7 @@ const VideoStyle = styled.div`
     z-index: 15;
     color: var(--site-alt-text-color);
   }
-  .about-vacation:before {
+  .video-content-detail:before {
     content: "";
     position: absolute;
     top: 1.5rem;
@@ -24,14 +24,14 @@ const VideoStyle = styled.div`
     right: 1.5rem;
     border: 0.1rem solid #ececec;
   }
-  .about-vacation-list li {
+  .video-content-list li {
     position: relative;
     padding-left: 3.5rem !important;
-    color: #f7f7f7;
+    color: var(--site-alt-text-color);
     font-size: var(--site-font-size-small);
     margin-bottom: 1rem !important;
   }
-  .about-vacation-list li:before {
+  .video-content-list li:before {
     content: "";
     position: absolute;
     top: 1.5rem;
@@ -42,7 +42,7 @@ const VideoStyle = styled.div`
     background-color: var(--site-alt-text-color);
   }
   @media only screen and (max-width: 991px) {
-    .about-vacation {
+    .video-content-detail {
       margin-right: 0;
     }
     .video-section-content video {
@@ -50,7 +50,7 @@ const VideoStyle = styled.div`
     }
   }
   @media only screen and (max-width: 1200px) {
-    .about-vacation {
+    .video-content-detail {
       padding: 3rem;
     }
   }

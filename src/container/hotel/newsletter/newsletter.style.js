@@ -17,7 +17,7 @@ const NewsletterStyle = styled.section`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: var(--site-seconadary-bg-color);
     opacity: 0.4;
     z-index: -1;
   }
@@ -31,10 +31,9 @@ const NewsletterStyle = styled.section`
     width: 72%;
     margin: 0;
   }
-  .site-newsletter-section .column-6{
+  .site-newsletter-section .column-6 {
     align-self: center;
-  } 
-  
+  }
   input[type="email"],
   input[type="email"]:focus {
     outline: none;
@@ -42,14 +41,14 @@ const NewsletterStyle = styled.section`
     background-color: transparent;
     font-size: var(--site-font-size-small);
     border-radius: 0;
-    border-bottom: 1px solid var(--site-bg-color);
+    border-bottom: 0.1rem solid var(--site-bg-color);
     padding: 1rem 0;
   }
   input::placeholder,
   input {
     color: var(--site-alt-text-color);
   }
-  input[type="submit"]{
+  input[type="submit"] {
     padding: 1.6rem 2rem;
   }
 `

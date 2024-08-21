@@ -11,10 +11,10 @@ function Testimonials({ testimonials }) {
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
         <div className="wrapper">
-          <div className="header-wrapper text-center mb-40">
+          <header className="section-header section-header-center">
             <span className="sub-title">Testimonials</span>
-            <h2 className="site-title site-title-large">What Clients Says</h2>
-          </div>
+            <h2 className="site-title site-title-big">What Clients Says</h2>
+          </header>
           <div className="testimonial-section-content">
             <Swiper
               // install Swiper modules

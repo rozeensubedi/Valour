@@ -12,6 +12,16 @@ const ServiceContentItemStyle = styled.div`
     transform: translate(-10px, -10px);
     transition: all 0.3s;
   }
+  .service-content-details:hover .service-content-image:before {
+    transform: translate(0, 0);
+    width: calc(100% - 30px);
+    height: calc(100% - 30px);
+    margin: 5px;
+    top: 1rem;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
   .service-content-image {
     position: relative;
   }
@@ -20,7 +30,6 @@ const ServiceContentItemStyle = styled.div`
     height: 60rem;
     object-fit: cover;
   }
-
 `
 
 export default ServiceContentItemStyle

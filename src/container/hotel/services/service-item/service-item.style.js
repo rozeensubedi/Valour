@@ -13,6 +13,7 @@ const ServiceItemStyle = styled.li`
     text-transform: uppercase;
     font-weight: 400;
   }
+
 `
 
 export default ServiceItemStyle
