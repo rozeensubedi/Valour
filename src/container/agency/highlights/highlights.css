@@ -10,7 +10,7 @@
 }
 
 .body-line {
-    border-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(var(--site-alt-rgb-color), 0.05);
 }
 
 .body-line.body-line-l1 {
