@@ -1,0 +1,30 @@
+.body-line {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    border-left: solid 1px;
+    left: 50%;
+    right: initial;
+    z-index: 1;
+}
+
+.body-line {
+    border-color: rgba(255, 255, 255, 0.05);
+}
+
+.body-line.body-line-l1 {
+    margin-left: -726px;
+}
+
+.body-line.body-line-l2 {
+    margin-left: -447px;
+}
+
+.body-line.body-line-r1 {
+    margin-left: 345px;
+}
+
+.body-line.body-line-r2 {
+    margin-left: 884px;
+}
