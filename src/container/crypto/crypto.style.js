@@ -12,8 +12,7 @@ const CryptoGlobalStyle = createGlobalStyle`
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);
-  --site-rgb-color: 0, 0, 0;
-  --site-alt-rgb-color: 255, 255, 255;
+
   --site-font-size-normal: 1.6rem;
   --site-font-size-small: 2rem;
   --site-font-size-xssmall: 2.5rem;

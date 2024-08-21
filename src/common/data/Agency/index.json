@@ -1,7 +1,7 @@
 {
     "socialLinks": [
       {
-        "icon": "FaFacebookF",
+        "icon": "FaFacebook",
         "link": "https://www.facebook.com",
         "text": "facebook"
       },
@@ -18,7 +18,7 @@
     ],
     "icons": [
       {
-        "facebook": "FaFacebookF",
+        "facebook": "FaFacebook",
         "twitter": "FaTwitter",
         "linkedin": "FaLinkedinIn",
         "gplus": "GrGooglePlus"
@@ -204,7 +204,7 @@
         "content": "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
         "links": [
           {
-            "icon": "FaFacebookF",
+            "icon": "FaFacebook",
             "link": "https://www.facebook.com",
             "title": "facebook"
           },
@@ -237,7 +237,7 @@
         "content": "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
         "links": [
           {
-            "icon": "FaFacebookF",
+            "icon": "FaFacebook",
             "link": "https://www.facebook.com",
             "title": "facebook"
           },
@@ -270,7 +270,7 @@
         "content": "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
         "links": [
           {
-            "icon": "FaFacebookF",
+            "icon": "FaFacebook",
             "link": "https://www.facebook.com",
             "title": "facebook"
           },

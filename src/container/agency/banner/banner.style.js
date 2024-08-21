@@ -1,5 +1,4 @@
 import styled from "styled-components"
-import IconsImage from "../../../common/assets/images/agency/pattern/pattern.webp"
 
 export const BannerStyle = styled.div`
     .site-section.site-banner-section {
@@ -38,32 +37,11 @@ export const BannerStyle = styled.div`
         color: var(--site-alt-text-color);
         font-weight: 800;
     }
-
-    .site-banner-section .swiper:after {
-        content: "";
-        position: absolute;
-        top: -6rem;
-        right: 0;
-        width: 50rem;
-        height: 68rem;
-        background-image: url(${IconsImage});
-        background-size: cover;
-        background-position: top right;
-        background-repeat: no-repeat;
-        opacity: 0.4;
-        z-index: 1;
-        -webkit-animation: bounce-x 10s infinite linear;
-        animation: bounce-x 10s infinite linear;
-    }
+    
 
     @media only screen and (max-width: 600px) {
         .banner-section-swiper {
             height: 65rem;
-        }
-    }
-    @media only screen and (max-width: 991px) {
-        .site-banner-section .swiper:after {
-            background-image: none;
         }
     }
     @keyframes bounce-x {

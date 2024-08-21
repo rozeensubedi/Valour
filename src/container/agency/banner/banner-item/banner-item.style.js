@@ -14,26 +14,19 @@ const BannerItemStyle = styled.div`
     }
 
     .banner-content-image:before {
-        content: "";
-        position: absolute;
-        width: 100%;
-        height: 100%;
         bottom: 0;
         right: 0;
-        pointer-events: none;
-        background: -webkit-gradient(
-                linear,
-                left top,
-                left bottom,
-                color-stop(60%, rgba(1, 20, 37, 0.9490196078)),
-                to(rgba(1, 20, 37, 0.6117647059))
-        );
-        background: linear-gradient(
-                rgba(1, 20, 37, 0.9490196078) 60%,
-                rgba(1, 20, 37, 0.6117647059) 100%
-        );
-        opacity: 0.8;
         z-index: 1;
+        content: "";
+        background: rgba(0, 0, 0, 0.5);
+        background: -webkit-linear-gradient(359.7deg, #000000 0, rgba(19, 18, 18, 0) 45%), -webkit-linear-gradient(183.46deg, #000000 15%, rgba(19, 18, 18, 0) 98.41%);
+        background: -o-linear-gradient(359.7deg, #000000 0, rgba(19, 18, 18, 0) 45%), -o-linear-gradient(183.46deg, #000000 15%, rgba(19, 18, 18, 0) 98.41%);
+        background: linear-gradient(90.3deg, #000000 0, rgba(19, 18, 18, 0) 45%), linear-gradient(266.54deg, #000000 15%, rgba(19, 18, 18, 0) 98.41%);
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 0;
     }
 
     .banner-content-detail {
@@ -57,5 +50,4 @@ const BannerItemStyle = styled.div`
         color: var(--site-alt-text-color);
     }
 `
-
 export default BannerItemStyle

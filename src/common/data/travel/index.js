@@ -1,5 +1,5 @@
 import {
-  FaFacebookF,
+  FaFacebook,
   FaXTwitter,
   FaInstagram,
   FaPinterestP,
@@ -45,7 +45,7 @@ export const data = {
     { title: "Blog", link: "#blog" },
   ],
   socialLinks: [
-    { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+    { link: "https://www.facebook.com", icon: <FaFacebook /> },
     { link: "https://www.twitter.com", icon: <FaXTwitter /> },
     { link: "https://www.instagram.com", icon: <FaInstagram /> },
     { link: "https://www.pinterest.com", icon: <FaPinterestP /> },
