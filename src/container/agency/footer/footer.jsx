@@ -1,84 +1,36 @@
 import React from "react"
-import FooterList from "./footer-list"
 import { FooterStylingWrapper } from "./footer.style"
-import ListItem from "../../../common/components/list-item"
-import { MdOutlineEmail } from "react-icons/md"
-import { BiPhoneCall } from "react-icons/bi"
-import { IoLocationOutline } from "react-icons/io5"
-import FooterInfo from "./footer-info"
+import LogoImg from "../../../common/assets/images/agency/icon/logo.webp"
 
-function Footer({quickLinks, importantLinks, socialLinks}) {
+function Footer({ quickLinks }) {
   return (
     <FooterStylingWrapper>
       <footer className="site-footer-section">
         <div className="wrapper">
-          <div className="column-row">
-            <FooterInfo socialLinks={socialLinks}/>
-            <FooterList
-              title={"Quick Links"}
-              childElement={
-                <>
-                  <ul className="footer-list">
-                    {quickLinks.map(({title, link}, idx)=>{
-                     return <ListItem key={`quickLinksFooter${idx}`} text={title} link={link} />
-                      
+          <div className="footer-logo">
+            <img src={LogoImg} loading="lazy" alt="Social Link" />
+          </div>
+          <div className="footer-bottom">
+            <div className="column-row">
+              <div className="column column-6 column-md-12 column-sm-12">
+                <ul className="quick-link-wrapper">
+                  {quickLinks &&
+                    quickLinks.map(({ link, title }, index) => {
+                      return (
+                        <li className="quick-link-item">
+                          <a href={link}>{title}</a>
+                        </li>
+                      )
                     })}
-                  </ul>
-                </>
-              }
-            />
-            <FooterList
-              title={"Important Links"}
-              childElement={
-                <>
-                  <ul className="footer-list">
-                    {importantLinks.map(({text, link}, idx)=>{
-                     return <ListItem key={`importantLinks${idx}`} text={text} link={link} />
-                     
-                    })}
-                  </ul>
-                </>
-              }
-            />
-            <FooterList
-              title={"Get In Touch"}
-              childElement={
-                <>
-                  <ul className="footer-list">
-                    <ListItem
-                      text={
-                        <div className="icon-text-wrapper">
-                          <MdOutlineEmail color="#FF6809" size={20} />
-                          <span>valour@theme.com</span>
-                        </div>
-                      }
-                      link={"#"}
-                    />
-                    <ListItem
-                      text={
-                        <div className="icon-text-wrapper">
-                          <BiPhoneCall color="#FF6809" size={20} />
-                          <span>+241 452 4526</span>
-                        </div>
-                      }
-                      link={"#"}
-                    />
-                    <ListItem
-                      text={
-                        <div className="icon-text-wrapper">
-                          <IoLocationOutline color="#FF6809" size={20} />
-                          <span>
-                            2750 Quadra Street Victoria <br /> 2750 Quadra
-                            Street Victoria Road, New York, USA
-                          </span>
-                        </div>
-                      }
-                      link={"#"}
-                    />
-                  </ul>
-                </>
-              }
-            />
+                </ul>
+              </div>
+              <div className="column column-6 column-md-12 column-sm-12">
+                <p>
+                  Copyright © <a href="#">Valour</a> {new Date().getFullYear()}.
+                  All rights reserved.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </footer>
