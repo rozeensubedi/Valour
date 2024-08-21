@@ -7,9 +7,7 @@ export const HeaderWrapper = styled.div`
     gap: 3rem;
     align-items: center;
     justify-content: space-between;
-    background-color: var(--site-bg-color);
     padding: 1.5rem 0;
-    border-bottom: 0.1rem solid rgba(0, 0, 0, 0.07);
   }
   .top-header-area-section-one,
   .top-header-area-section-two {

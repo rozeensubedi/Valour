@@ -49,7 +49,7 @@ function ContactUsForm() {
         <span className="header-text">Get In touch</span>
       </div>
       <h2 className="site-title site-title-big mb-40">Reach Out To Us</h2>
-      <form onSubmit={submitForm} className="form-section">
+      <form onSubmit={submitForm} className="form-section contact-form-section">
         <div className="column-row">
           <div className="column column-6 column-xs-12">
             <input type="text" placeholder="First Name" name="firstName" />

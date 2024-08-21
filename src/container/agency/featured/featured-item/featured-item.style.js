@@ -18,24 +18,12 @@ const FeaturedItemStyle = styled.div`
         width: 100%;
         height: 100%;
         background: var(--site-primary-color);
+        filter: blur(50px);
         position: absolute;
         top: 0;
         left: 0;
         border-radius: 50%;
         z-index: -1;
-        transition: 400ms ease-in-out;
-    }
-
-    .featured-icons:after {
-        content: "";
-        width: 100%;
-        height: 100%;
-        background: #ffdfd3;
-        position: absolute;
-        top: 0.5rem;
-        left: 0.5rem;
-        border-radius: 50%;
-        z-index: -2;
         transition: 400ms ease-in-out;
     }
 `;
