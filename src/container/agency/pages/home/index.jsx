@@ -6,7 +6,6 @@ import { data } from "../../../../common/data/Agency"
 import Banner from "../../banner/banner"
 import "../../../../common/assets/css/index.css"
 import {Seo} from "../../../../common/components/seo";
-import {Highlight} from "@mui/icons-material";
 
 const About = lazy(() => import("../../about/about"))
 const Featured = lazy(() => import("../../featured/featured"))
@@ -16,6 +15,7 @@ const Service = lazy(() => import("../../service/service"))
 const Pricing = lazy(() => import("../../pricing/pricing"))
 const Faq = lazy(() => import("../../faq/faq"))
 const Team = lazy(() => import("../../team/team"))
+const CaseStudy = lazy(() => import("../../case-study/case-study"))
 const Contact = lazy(() => import("../../contact-us/contact"))
 const Footer = lazy(() => import("../../footer/footer"))
 
@@ -36,6 +36,7 @@ function Index() {
         <Pricing pricingList={data.pricing} />
         <Faq faqs={data.faqs} />
         <Team expandableImages={data.expandableImages} />
+        <CaseStudy/>
         <Contact socialLinks={data.socialLinks}/>
         <Footer
           socialLinks={data.socialLinks}
