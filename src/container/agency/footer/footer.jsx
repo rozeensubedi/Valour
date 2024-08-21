@@ -1,11 +1,21 @@
 import React from "react"
 import { FooterStylingWrapper } from "./footer.style"
 import LogoImg from "../../../common/assets/images/agency/icon/logo.webp"
+import ContactUsForm from "./contact-us/contact-us-form"
+import ContactUsInfo from "./contact-us/contact-us-info"
 
 function Footer({ quickLinks }) {
   return (
     <FooterStylingWrapper>
       <footer className="site-footer-section">
+        <div id="contact" className="site-section site-contact-section">
+          <div className="wrapper">
+            <div className="column-row">
+              <ContactUsForm />
+              <ContactUsInfo />
+            </div>
+          </div>
+        </div>
         <div className="wrapper">
           <div className="footer-logo">
             <img src={LogoImg} loading="lazy" alt="Social Link" />

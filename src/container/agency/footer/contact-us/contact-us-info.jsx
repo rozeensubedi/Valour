@@ -1,6 +1,5 @@
 import React from "react"
-import ContactUsImg from "../../../common/assets/images/agency/contact-us/contact-us-img.webp"
-import { FaFacebookF, FaTwitter, FaLinkedinIn } from "react-icons/fa"
+import {  FaTwitter, FaLinkedinIn } from "react-icons/fa"
 import SocialIconComponent from "./social-icon-component/social-icon-component"
 
 function ContactUsInfo({ socialLinks }) {

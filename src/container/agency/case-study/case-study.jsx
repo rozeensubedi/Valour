@@ -14,7 +14,9 @@ function CaseStudy() {
             </div>
             <div className="column column-5">
               <div className="case-study-content">
-                Content
+                <div className="meta-tag">
+                    <a></a>
+                </div>
               </div>
             </div>
           </div>

@@ -16,7 +16,6 @@ const Pricing = lazy(() => import("../../pricing/pricing"))
 const Faq = lazy(() => import("../../faq/faq"))
 const Team = lazy(() => import("../../team/team"))
 const CaseStudy = lazy(() => import("../../case-study/case-study"))
-const Contact = lazy(() => import("../../contact-us/contact"))
 const Footer = lazy(() => import("../../footer/footer"))
 
 function Index() {
@@ -37,7 +36,6 @@ function Index() {
         <Faq faqs={data.faqs} />
         <Team expandableImages={data.expandableImages} />
         <CaseStudy/>
-        <Contact socialLinks={data.socialLinks}/>
         <Footer
           socialLinks={data.socialLinks}
           quickLinks={data.navbar[1].navItems}

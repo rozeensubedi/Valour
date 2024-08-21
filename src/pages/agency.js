@@ -13,7 +13,6 @@ const Service = lazy(() => import('../container/agency/service/service'));
 const Pricing = lazy(() => import('../container/agency/pricing/pricing'));
 const Faq = lazy(() => import('../container/agency/faq/faq'));
 const Team = lazy(() => import('../container/agency/team/team'));
-const Contact = lazy(() => import('../container/agency/contact-us/contact'));
 const Footer = lazy(() => import('../container/agency/footer/footer'));
 
 function Agency() {
@@ -42,7 +41,6 @@ function Agency() {
         <Team
         expandableImages={data.expandableImages}
         />
-        <Contact/>
         <Footer
         quickLinks={data.navbar[1].navItems}
         importantLinks={data.importantLinks}
