@@ -20,7 +20,7 @@ function Footer({ footerList }) {
                 We're curious, passionate, and committed to helping nonprofits
                 learn and grow. Donate now !
               </p>
-              <a href="#" className="button">
+              <a href="#" className="button" aria-label="Donate Now">
                 <span>Donate Now</span>
                 <FaHandHoldingHeart
                   color="var(--site-primary-color)"
@@ -36,17 +36,20 @@ function Footer({ footerList }) {
                 childElement={
                   <>
                     <div>
-                      <IoLocationSharp color="var(--site-primary-color)"  size={21}/>
+                      <IoLocationSharp
+                        color="var(--site-primary-color)"
+                        size={21}
+                      />
 
                       <span>New York, USA</span>
                     </div>
                     <div>
-                      <MdEmail color="var(--site-primary-color)" size={21}/>
+                      <MdEmail color="var(--site-primary-color)" size={21} />
 
                       <span>no-reply@wpmotif.com</span>
                     </div>
                     <div>
-                      <FaPhoneAlt color="var(--site-primary-color)" size={21}/>
+                      <FaPhoneAlt color="var(--site-primary-color)" size={21} />
 
                       <span>+123 456 780</span>
                     </div>
@@ -92,7 +95,8 @@ function Footer({ footerList }) {
               </div>
               <div className="column column-6">
                 <p>
-                  Copyright © {new Date().getFullYear()} by Valour. All Rights Reserved.
+                  Copyright © {new Date().getFullYear()} by Valour. All Rights
+                  Reserved.
                 </p>
               </div>
             </div>

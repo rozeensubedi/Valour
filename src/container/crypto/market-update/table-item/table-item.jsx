@@ -41,7 +41,7 @@ function TableItem({
           percentage.startsWith(0) == "+" ? "table-graph-up" : "table-graph-down"
         }
       >
-        <img src={graph}/>
+        <img src={graph} alt="graph placeholder"/>
       </td>
       <td className="table-button">
         <a href={coinLink} aria-label={`Trade ${coinName}`}>Trade</a>

@@ -60,23 +60,24 @@ function PopularCauses({ popularCauses }) {
                     { image, progress, total, title, nextStep, link },
                     index
                   ) => {
+                  const progressPercentage = ((progress / total) * 100).toFixed(2);
                     return (
                       <SwiperSlide key={`${title}-${index}`}>
                         <div className="cause-content-detail">
                           <div className="cause-content-image">
-                            <img src={image} alt="Causes" />
+                          <img src={image} alt={title} loading="lazy" />
                           </div>
                           <div className="cause-progress-bar">
                             <span className="progress-bar-number">
-                              {((progress/total)*100).toFixed(2)}%
+                            {progressPercentage}%
                             </span>
                             <Box>
                               <CustomSlider
-                                disabled
-                                aria-label="Temperature"
-                                defaultValue={((progress/total)*100).toFixed(2)}
-                                getAriaValueText={valuetext}
-                                color="secondary"
+                                 disabled
+                                 aria-label="Donation Progress"
+                                 value={Number(progressPercentage)}
+                                 getAriaValueText={valuetext}
+                                 color="secondary"
                               />
                             </Box>
                             <p>
@@ -108,9 +109,9 @@ function PopularCauses({ popularCauses }) {
                                 <span className="donation-title">To Go</span>
                               </div>
                             </div>
-                            <Link to={link} className="button">
-                              <span>Donate Now</span>
-                              <IoMdArrowRoundForward size={20} />
+                            <Link to={link} className="button" aria-label={`Donate to ${title}`}>
+                            <span>Donate Now</span>
+                            <IoMdArrowRoundForward size={20} aria-hidden="true" />
                             </Link>
                           </div>
                         </div>

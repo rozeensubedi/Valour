@@ -20,20 +20,22 @@ function Team({ teamList }) {
           </div>
           <div className="column-row">
             {teamList &&
-              teamList.map(({name, designation, image, socialLinks}) => {
+              teamList.map(({ name, designation, image, socialLinks }, index) => {
                 return (
-                  <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                  <div
+                    key={name + index} // Ensure unique key if `name` alone might not be unique
+                    className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
+                  >
+                    {" "}
                     <TeamItem
-                    name={name}
-                    designation={designation}
-                    image={image}
-                    socialLinks={socialLinks}
+                      name={name}
+                      designation={designation}
+                      image={image}
+                      socialLinks={socialLinks}
                     />
                   </div>
                 )
               })}
-           
-           
           </div>
         </div>
       </div>

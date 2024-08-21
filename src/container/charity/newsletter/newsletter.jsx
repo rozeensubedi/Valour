@@ -3,6 +3,11 @@ import NewsletterStyle from "./newsletter.style"
 import NewsletterImage from "../../../common/assets/images/charity/newsletter/newsletter.jpg"
 
 function Newsletter() {
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+  };
+
   return (
     <NewsletterStyle>
       <div className="site-section site-newsletter-section">
@@ -10,7 +15,7 @@ function Newsletter() {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-xs-12">
               <div className="newsletter-content-image">
-                <img src={NewsletterImage} alt="newsletter" />
+              <img src={NewsletterImage} alt="Newsletter Signup" />
               </div>
             </div>
             <div className="column column-6 column-xs-12">
@@ -20,13 +25,14 @@ function Newsletter() {
                   Sign up for our monthly newsletter to get the latest news,
                   volunteer opportunities.
                 </p>
-                <form>
-                  <input
-                    type="email"
-                    name="email"
-                    id="email"
-                    placeholder="Enter your email"
-                  />
+                <form onSubmit={handleSubmit}>
+                <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      placeholder="Enter your email"
+                      required
+                    />
                   <input type="submit" className="button" value="Subscribe" />
                 </form>
               </div>

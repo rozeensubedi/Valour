@@ -5,7 +5,7 @@ import BasicModal from "../../../common/components/login-register-form/login-reg
 
 function Header({ navList, logoImage }) {
   return (
-    <HeaderStyle>
+    <HeaderStyle id="home">
       <div className="site-header site-header-section">
         <div className="wrapper-fluid">
           <div className="section-header-wrapper">

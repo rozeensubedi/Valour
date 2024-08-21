@@ -18,7 +18,7 @@ function TeamItem({ image, name, designation, socialLinkOne, socialLinkTwo, rati
         <div className="social-left">
             {socialLinkOne &&
               socialLinkOne.map((socialItem, index) => {
-                return <span><a href={socialItem.link}>{socialItem.icon}</a></span>
+                return <span key={`${socialItem.link}- ${index}`}><a href={socialItem.link} aria-label={`Visit ${socialItem.link} profile`}>{socialItem.icon}</a></span>
               })}
         
         </div>
@@ -26,7 +26,7 @@ function TeamItem({ image, name, designation, socialLinkOne, socialLinkTwo, rati
         <div className="social-right">
         {socialLinkTwo &&
               socialLinkTwo.map((socialItem, index) => {
-                return <span><a href={socialItem.link}>{socialItem.icon}</a></span>
+                return <span><a href={socialItem.link} aria-label={`Visit ${socialItem.link} profile`}>{socialItem.icon}</a></span>
               })}
         </div>
       </div>

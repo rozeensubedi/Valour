@@ -3,7 +3,7 @@ import RoadmapStyle from "./roadmap.style"
 
 function Roadmap() {
   return (
-    <RoadmapStyle>
+    <RoadmapStyle id="roadmap">
       <div className="site-section site-roadmap-section">
         <div className="wrapper-fluid">
           <header className="text-center">

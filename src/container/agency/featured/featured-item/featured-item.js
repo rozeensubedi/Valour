@@ -3,14 +3,12 @@ import FeaturedItemStyle from "./featured-item.style"
 
 function FeaturedItem({title,img, content}, index) {
   return (
-    <FeaturedItemStyle  className="column column-6 column-xs-12 mb-30">
-      <div className="featured-content-info">
-        <div className="featured-icons  mb-30">
+    <FeaturedItemStyle className="featured-content-info">
+        <div className="featured-icons">
           <img src={img} alt={title} loading="lazy"/>
         </div>
-        <h3 className="site-title site-title-medium">{title}</h3>
+        <h3 className="site-title site-title-small">{title}</h3>
         <p>{content}</p>
-      </div>
     </FeaturedItemStyle>
   )
 }

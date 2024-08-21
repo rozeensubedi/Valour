@@ -6,7 +6,7 @@ function Header({ icons, navbarItems, socialLinks }) {
   return (
     <HeaderWrapper>
       <div id="header-wrapper">
-        <div className="wrapper-fluid">
+        <div className="wrapper">
           <TopHeader icons={icons} socialLinks={socialLinks} />
           <Navbar navbarItems={navbarItems} />
         </div>

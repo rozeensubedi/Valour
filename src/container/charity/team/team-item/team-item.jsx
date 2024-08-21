@@ -1,7 +1,7 @@
 import React from "react"
 import { FaShareAlt } from "react-icons/fa"
 
-function TeamItem({name, designation, image, socialLinks}) {
+function TeamItem({ name, designation, image, socialLinks }) {
   return (
     <>
       <div className="team-content-detail mb-20">
@@ -16,7 +16,7 @@ function TeamItem({name, designation, image, socialLinks}) {
         </div>
       </div>
       <div className="team-content-image">
-        <img src={image} alt="Team image" />
+        <img src={image} alt={`Profile picture of ${name}`} />
       </div>
     </>
   )

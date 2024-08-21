@@ -1,5 +1,5 @@
 import React from "react"
-import CounterStyle from "./counter.style";
+import CounterStyle from "./counter.style"
 
 function Counter({ counter }) {
   return (
@@ -10,13 +10,17 @@ function Counter({ counter }) {
             {counter &&
               counter.map(({ number, text, icon }, index) => {
                 return (
-                  <div key={`${text}-${index}`} className="column column-3 column-sm-6 column-xs-12 mb-sm-40">
+                  <article
+                    key={`${text}-${index}`}
+                    className="column column-3 column-sm-6 column-xs-12 mb-sm-40"
+                  >
+                    {" "}
                     <div className="counter-items-list">
-                     {icon}
+                      {icon}
                       <h3 className="site-title site-title-large">{number}</h3>
                       <p>{text}</p>
                     </div>
-                  </div>
+                  </article>
                 )
               })}
           </div>

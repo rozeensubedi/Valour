@@ -1,5 +1,6 @@
 import React, { lazy, Suspense } from "react"
 import GlobalStyle from "../../agency.style"
+import Highlights from "../../highlights/highlights"
 import Header from "../../header/header"
 import { data } from "../../../../common/data/Agency"
 import Banner from "../../banner/banner"
@@ -14,7 +15,7 @@ const Service = lazy(() => import("../../service/service"))
 const Pricing = lazy(() => import("../../pricing/pricing"))
 const Faq = lazy(() => import("../../faq/faq"))
 const Team = lazy(() => import("../../team/team"))
-const Contact = lazy(() => import("../../contact-us/contact"))
+const CaseStudy = lazy(() => import("../../case-study/case-study"))
 const Footer = lazy(() => import("../../footer/footer"))
 
 function Index() {
@@ -22,7 +23,7 @@ function Index() {
     <>
       <GlobalStyle />
       <Seo/>
-      
+      <Highlights/>
       <Header icons={data.icons[0]} navbarItems={data.navbar} socialLinks={data.socialLinks}/>
       <Banner headerBanner={data.headerBanner} />
       <Suspense fallback={<></>}>
@@ -34,7 +35,7 @@ function Index() {
         <Pricing pricingList={data.pricing} />
         <Faq faqs={data.faqs} />
         <Team expandableImages={data.expandableImages} />
-        <Contact socialLinks={data.socialLinks}/>
+        <CaseStudy/>
         <Footer
           socialLinks={data.socialLinks}
           quickLinks={data.navbar[1].navItems}

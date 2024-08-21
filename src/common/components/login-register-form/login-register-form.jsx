@@ -1,7 +1,6 @@
 import * as React from "react"
 import Box from "@mui/material/Box"
 import Modal from "@mui/material/Modal"
-import { FcGoogle } from "react-icons/fc"
 import LRFormStyle from "./login-register-form.style"
 import ModalFormWrapper from "./modal-form-wrapper"
 
@@ -61,16 +60,13 @@ export default function BasicModal({ buttonClass }) {
 
   return (
     <>
-      <button className={buttonClass} onClick={handleOpen}>
-        <a
-          onClick={e => {
-            e.preventDefault()
-          }}
-          aria-current="page"
-          aria-label="Client Area"
-        >
-          Login
-        </a>
+      <button
+        className={buttonClass}
+        onClick={handleOpen}
+        aria-current="page"
+        aria-label="Client Area"
+      >
+        Login
       </button>
       <Modal
         open={open}

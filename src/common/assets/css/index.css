@@ -1186,7 +1186,10 @@ input[type="submit"]:hover {
     max-width: min(calc(100vw - 10rem), 96rem);
   }
 }
-
+.wrapper-fluid {
+  padding-left: 3rem;
+  padding-right: 3rem;
+}
 /* -------------------------- Header section -------------------------- */
 .site-header-wrapper {
   display: grid;
@@ -1424,4 +1427,25 @@ input[type="submit"]:hover {
   to {
     transform: rotate(360deg);
   }
+}
+
+@keyframes moveUp{
+  0% {
+    opacity: 1;
+    transform: translateX(0px) translateY(0px) scale(1);
+  }
+  
+  25% {
+    opacity: 0;
+    transform: translateX(10px) translateY(-10px) scale(0.9);
+  }
+  26% {
+    opacity: 0;
+    transform: translateX(-10px) translateY(10px) scale(0.9);
+  }
+  55% {
+    opacity: 1;
+    transform: translateX(0px) translateY(0px) scale(1);
+  }
+
 }

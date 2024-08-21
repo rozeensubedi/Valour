@@ -50,9 +50,7 @@ import GraphUpImage from "../../assets/images/crypto/market-update/graph-up.webp
 const data = {
   navList: [
     { title: "Home", link: "#home" },
-    { title: "Services", link: "#services" },
     { title: "Roadmap", link: "#roadmap" },
-    { title: "Token", link: "#token" },
     { title: "Team", link: "#team" },
     { title: "FAQ", link: "#faq" },
   ],

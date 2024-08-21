@@ -6,7 +6,7 @@ import ServiceItem from "./service-item/service-item"
 function OurService({ services }) {
   return (
     <OurServiceStyle>
-      <div className="site-section site-service-section">
+      <div className="site-section site-service-section" aria-labelledby="service-section-title">
         <div className="wrapper">
           <div className="column-row mb-40">
             <div className="column column-6 column-sm-12 mb-sm-30">

@@ -31,7 +31,7 @@ function Faq({ faqs }) {
                   faqs.map(({ question, content }, index) => {
                     return (
                       <AccordianItem
-                        key={`${question}-${index}`}
+                        key={`panel-${index}`}
                         openingIcon={<MdOutlineKeyboardArrowUp />}
                         closingIcon={<MdOutlineKeyboardArrowDown />}
                         title={
@@ -56,13 +56,13 @@ function Faq({ faqs }) {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-image">
                 <div className="faq-image faq-image-one">
-                  <img src={FaqImgOne} alt="Faq section image" />
+                <img src={FaqImgOne} alt="FAQ section image one" loading="lazy"/>
                 </div>
                 <div className="faq-image faq-image-two">
-                  <img src={FaqImgTwo} alt="Faq section image" />
+                  <img src={FaqImgTwo} alt="Faq section image" loading="lazy"/>
                 </div>
                 <div className="faq-image faq-image-three">
-                  <img src={FaqImgThree} alt="Faq section image" />
+                  <img src={FaqImgThree} alt="Faq section image" loading="lazy"/>
                 </div>
                 <div className="faq-shape-image"></div>
               </div>
