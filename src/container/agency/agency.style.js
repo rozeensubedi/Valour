@@ -9,7 +9,7 @@ const GlobalStyle = createGlobalStyle`
         --site-tertiary-bg-color: #4fa1e4;
         --site-text-color: #acacac;
         --site-alt-text-color: #fff;
-        --site-link-color: #020617;
+        --site-link-color: #fff;
         --site-border-color: #161616;
         --site-primary-color: #5041DD;
         --site-secondary-color: #DD7F7E;
@@ -29,8 +29,8 @@ const GlobalStyle = createGlobalStyle`
         --color-light-green: #36C6F0;
         --color-secondary: #FB5343;
         --color-tertiary: #6549D5;
-        
-        
+
+        --site-heading-weight: 400;
         --site-font-size-normal: 1.8rem;
         --site-font-size-small: 2.4rem;
         --site-font-size-medium: 3.4rem;

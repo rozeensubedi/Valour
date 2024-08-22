@@ -46,10 +46,6 @@ const LetsWorkTogetherStyle = styled.section`
         color: #fff;
     }
 
-    .site-title {
-        font-weight: 400;
-    }
-
     .content p {
         color: var(--site-text-color);
         font-weight: 400;
