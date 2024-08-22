@@ -40,6 +40,7 @@ function Testimonial({ testimonials }) {
               {testimonials &&
                 testimonials.map(
                   ({ image, content, name, designation }, index) => {
+                    let sideImage = testimonials[0].image
                     return (
                       <SwiperSlide key={`${name}-${index}`}>
                         <TestimonialItem
@@ -47,21 +48,23 @@ function Testimonial({ testimonials }) {
                           content={content}
                           name={name}
                           designation={designation}
+                          sideImage={sideImage}
                         />
                       </SwiperSlide>
                     )
                   }
                 )}
-              <SwiperSlide>
+              {/* <SwiperSlide>
                 <div className="testimonial-content-detail">
                   <div className="column-row">
                     <div className="column column-5 column-sm-12">
                       <div className="testimonial-left-content">
                         <div className="testimonial-content-image">
                           <img
-                            src={TestimonialImgOne}
+                            src={sideImage}
                             alt="Example Testimonial"
-                            height={"100%"} width={"100%"}
+                            height={"100%"}
+                            width={"100%"}
                           />
                         </div>
                       </div>
@@ -103,7 +106,8 @@ function Testimonial({ testimonials }) {
                             <img
                               src={AuthorImgOne}
                               alt="Author Profile"
-                              height={"100%"} width={"100%"}
+                              height={"100%"}
+                              width={"100%"}
                             />
                           </div>
                           <div className="testimonial-author-detail">
@@ -117,7 +121,7 @@ function Testimonial({ testimonials }) {
                     </div>
                   </div>
                 </div>
-              </SwiperSlide>
+              </SwiperSlide> */}
             </Swiper>
           </div>
         </div>

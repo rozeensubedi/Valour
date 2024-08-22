@@ -25,17 +25,7 @@ const HotelStyle = createGlobalStyle`
   --site-line-height-normal: 1.6;
 }
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 400 !important;
-}
-
-li {
-  list-style-type: none;
-  margin: 0;
-  padding: 0 ;
-}
-ul {
-  margin: 0 !important;
-  padding: 0 ;
+  font-weight: 400;
 }
 `
 

@@ -9,15 +9,16 @@ function Header({ navLinks, socialLinks }) {
     <HeaderStyle>
       <div className="site-header site-header-section">
         <div className="wrapper-fluid">
-          <div className="section-header-wrapper">
-            <div className="section-header header-left-section">
-              <img
-                src={LogoImg}
-                alt="Site Logo"
-            
-              />
+          <div className="site-header-wrapper">
+            <div className="header-section header-section-left">
+              <Link
+                to="/"
+                className="brand-logo"
+                aria-label="Valour Travel Home"
+              ></Link>
+              <img src={LogoImg} alt="Site Logo" />
             </div>
-            <div className="section-header header-center-section">
+            <div className="header-section header-section-middle hide-on-small">
               <ul>
                 {navLinks &&
                   navLinks.map(({ title, link }, index) => {
@@ -29,8 +30,8 @@ function Header({ navLinks, socialLinks }) {
                   })}
               </ul>
             </div>
-            <div className="section-header header-right-section">
-              <ul>
+            <div className="header-section header-section-right">
+              <ul className="hide-on-small">
                 {socialLinks &&
                   socialLinks.map(({ link, icon }, index) => {
                     return (
@@ -46,12 +47,13 @@ function Header({ navLinks, socialLinks }) {
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
                   {navLinks &&
-                    navLinks.map(({title, link}, index) => {
-                     return <li key={`title-${index}`} className="sub-nav-item">
-                      <a href={link}>{title}</a>
-                     </li>
+                    navLinks.map(({ title, link }, index) => {
+                      return (
+                        <li key={`title-${index}`} className="sub-nav-item">
+                          <a href={link}>{title}</a>
+                        </li>
+                      )
                     })}
-                
                 </ul>
               </SwipeableTemporaryDrawer>
             </div>

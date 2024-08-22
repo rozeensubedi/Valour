@@ -1,16 +1,15 @@
 import React from 'react'
 import { FaQuoteLeft } from "react-icons/fa"
 import { FaStar } from "react-icons/fa6"
-import TestimonialImgOne from "../../../../common/assets/images/travel/testimonial/testimonial-image-one.webp"
-import AuthorImgOne from "../../../../common/assets/images/travel/testimonial/testimonial-image-two.webp"
-function TestimonialItem({image, content, name, designation}) {
+function TestimonialItem({image, content, name, designation, sideImage
+}) {
   return (
     <div className="testimonial-content-detail">
     <div className="column-row">
       <div className="column column-5 column-sm-12 mb-sm-20">
         <div className="testimonial-left-content">
           <div className="testimonial-content-image">
-            <img src={image} alt={`${name}-testimonial`} />
+            <img src={sideImage} alt={`${name}-testimonial`} />
           </div>
         </div>
       </div>

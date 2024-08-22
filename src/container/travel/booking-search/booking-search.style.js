@@ -1,13 +1,10 @@
 import styled from "styled-components"
 
 const BookingSearchStyle = styled.div`
-  .site-section.site-booking-search {
-    padding: 0;
-  }
   .booking-search-info {
     display: flex;
     align-items: center;
-    background-color: var(--site-bg-color);
+    background-color: var(--site-secondary-bg-color);
     padding-left: 3rem;
     overflow: hidden;
     border-radius: 6rem;
@@ -19,7 +16,6 @@ const BookingSearchStyle = styled.div`
     position: relative;
     border-right: 0.2rem solid #f5f5f5;
   }
-
   .booking-search-items button {
     padding: 4rem 5rem;
     border-radius: 0;
@@ -34,7 +30,6 @@ const BookingSearchStyle = styled.div`
     .booking-search-items .site-title-medium {
       font-size: 2rem;
     }
-   
     .booking-search-items:not(:last-child) {
       padding: 1rem;
     }
@@ -58,7 +53,6 @@ const BookingSearchStyle = styled.div`
       border-radius: 0;
       padding: 0;
     }
-  
     .booking-search-items button {
       padding: 1.5rem;
       width: 100%;

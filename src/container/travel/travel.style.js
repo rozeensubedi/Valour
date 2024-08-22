@@ -2,8 +2,9 @@ import { createGlobalStyle } from "styled-components"
 
 const TravelStyle = createGlobalStyle`
   :root {
-  --site-bg-color: #fff;
-  --site-seconadary-bg-color: #000;
+  --site-bg-color: #f8f4f1;
+  --site-secondary-bg-color: #fff;
+  --site-tertiary-bg-color: #000;
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
@@ -24,20 +25,12 @@ const TravelStyle = createGlobalStyle`
   --site-font-family-heading: "Playfair Display", serif;
   --site-line-height-normal: 1.6;
 }
-a{
-text-decoration: none; 
-}
 h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
   margin: 0;
 }
 button, .button{
  border-radius: 0.4rem;
-}
-ul {
-  list-style-type: none;
-  margin: 0 !important;
-  padding: 0;
 }
 .site-button {
   display: inline-block;
@@ -58,9 +51,6 @@ ul {
 p{
   font-size: 1.8rem;
   margin: 1.5rem 0 !important;
-}
-body{
-background-color: #f8f4f1 !important;
 }
 `
 export default TravelStyle
