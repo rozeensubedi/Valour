@@ -40,7 +40,7 @@ function ContactUsForm() {
   return (
     <div className="column column-7 column-sm-12">
       <div className="contact-section-header">
-        <IoRemoveOutline size={45} />
+
         <FaCircle
           className="contact-us-header-circle"
           color="orange"

@@ -22,25 +22,18 @@ function Footer({quickLinks}) {
                             <img src={LogoImg} loading="lazy" alt="Social Link"/>
                         </div>
                         <div className="footer-bottom">
-                            <div className="column-row">
-                                <div className="column column-6 column-md-12 column-sm-12">
-                                    <ul className="quick-link-wrapper">
-                                        {quickLinks &&
-                                            quickLinks.map(({link, title}, index) => {
-                                                return (
-                                                    <li className="quick-link-item">
-                                                        <a href={link}>{title}</a>
-                                                    </li>
-                                                )
-                                            })}
-                                    </ul>
-                                </div>
-                                <div className="column column-6 column-md-12 column-sm-12">
-                                    <p>
-                                        Copyright © <a href="#">Valour</a> {new Date().getFullYear()}.
-                                        All rights reserved.
-                                    </p>
-                                </div>
+                            <ul className="reset-list-style site-footer-nav">
+                                {quickLinks &&
+                                    quickLinks.map(({link, title}, index) => {
+                                        return (
+                                            <li>
+                                                <a href={link}>{title}</a>
+                                            </li>
+                                        )
+                                    })}
+                            </ul>
+                            <div className="footer-copyright-area">
+                                Copyright © <a href="#">Valour</a> {new Date().getFullYear()}. All rights reserved.
                             </div>
                         </div>
                     </div>

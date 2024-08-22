@@ -3,6 +3,7 @@ import { FaQuoteLeft } from "react-icons/fa"
 import { FaStar } from "react-icons/fa6"
 function TestimonialItem({image, content, name, designation, sideImage
 }) {
+  console.log(sideImage);
   return (
     <div className="testimonial-content-detail">
     <div className="column-row">
