@@ -5,7 +5,7 @@ import PatternImage from "../../../common/assets/images/agency/blogs/pattern-1.j
 import { FaArrowLeft, FaArrowRightLong } from "react-icons/fa6"
 
 import { Navigation, Pagination } from "swiper/modules"
-import { Swiper, SwiperSlide, useSwiper } from "swiper/react"
+import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
@@ -15,7 +15,6 @@ import { FaArrowRight } from "react-icons/fa6";
 
 function Blog() {
 
-  const swiper = useSwiper();
 
   return (
     <BlogStyle id="blog">
