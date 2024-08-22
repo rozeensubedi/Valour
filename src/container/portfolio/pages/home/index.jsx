@@ -5,6 +5,8 @@ import PortfolioStyle from "../../portfolio.style"
 import AboutMe from "../../about-me/about-me"
 import RecentWork from "../../recent-works/recent-work"
 import Testimonials from "../../testimonial/testimonial"
+import ContactUs from "../../contact-us/contact-us"
+import Newsletter from "../../newsletter/newsletter"
 function Index() {
   return (
     <>
@@ -13,6 +15,8 @@ function Index() {
       <AboutMe/>
       <RecentWork/>
       <Testimonials/>
+      <ContactUs/>
+      <Newsletter/>
     </>
   )
 }
