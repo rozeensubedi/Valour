@@ -1,17 +1,18 @@
 import styled from "styled-components"
+
 export const TeamStyle = styled.div`
     .site-team-section .team-panel {
         display: flex;
         flex-wrap: wrap;
+        gap: 3rem;
     }
-    .site-team-section .column-6 p {
-        padding: 0 5rem;
-    }
+
     .icon-shape {
         background-color: transparent;
         background-image: linear-gradient(180deg, #d5d5d540 0%, #d5d5d540 100%);
         background-size: 0%;
     }
+
     .icon-shape:before {
         content: "";
         top: 50%;
@@ -25,36 +26,42 @@ export const TeamStyle = styled.div`
         z-index: 0;
         background-size: 100%;
     }
+
     .expandable-image {
+        border-radius: 1.5rem;
         height: 55rem;
         flex: 1;
         overflow: hidden;
         width: 100%;
-        margin-right: 2rem;
         transition: 0.8s cubic-bezier(0.29, 0, 0.2, 1);
         background-position: center center;
         background-repeat: no-repeat;
         background-size: cover;
         position: relative;
     }
+
     .expanded-image {
         flex: 2;
     }
+
     .team-person-name {
         position: absolute;
         bottom: 0;
-        padding: 1rem 0 3rem 2rem;
-        background-color: #f6f6f6;
+        padding: 3rem 1.5rem;
+        background: var(--site-seconadary-bg-color);
         transform: rotate(180deg) translateY(-1px);
         writing-mode: vertical-rl;
         text-align: start;
         display: flex;
         align-items: center;
+        min-height: 24rem;
         z-index: 2;
     }
+
     .team-person-name h3 {
         margin: 0;
     }
+
     .expandable-image:before {
         content: "";
         position: absolute;
@@ -65,31 +72,32 @@ export const TeamStyle = styled.div`
         display: block;
         background-color: rgba(0, 0, 0, 0.3);
     }
+
     .team-content-detail {
-        position: absolute;
-        bottom: -50rem;
-        left: 0;
         color: var(--site-alt-text-color);
+        position: absolute;
+        left: -100%;
+        bottom: 0;
         z-index: 2;
-        background: transparent;
-        vertical-align: baseline;
-        transition: 0.5s cubic-bezier(0.7, 0, 0.3, 1);
-        opacity: 1;
-        padding: 0 clamp(0.625rem, 0.1923rem + 1.9231vw, 2.5rem);
-        margin: 0 0 10px;
-    }
-    .expanded-image-content p {
-        max-width: 35rem;
+        padding: 2rem 6rem;
+        opacity: 0;
         width: 100%;
+        -webkit-transition: left .4s ease-in-out;
+        -moz-transition: left .4s ease-in-out;
+        -o-transition: left .4s ease-in-out;
+        -ms-transition: left .4s ease-in-out;
     }
+
     .expanded-image-content {
-        bottom: 3rem;
-        left: 5rem;
+        left: 0;
+        opacity: 1;
     }
+
     .social-links-selected {
         bottom: 0;
         opacity: 1;
     }
+
     .team-social-share {
         display: flex;
         position: relative;
@@ -97,10 +105,11 @@ export const TeamStyle = styled.div`
         height: 32px;
         cursor: pointer;
     }
+
     .share-icons {
         position: absolute;
-        left: 1rem;
-        bottom: -1rem;
+        left: 0;
+        top: 0;
         background-color: var(--site-primary-color);
         width: 4rem;
         height: 4rem;
@@ -115,6 +124,7 @@ export const TeamStyle = styled.div`
         -o-transition: all 0.3s linear;
         transition: all 0.3s linear;
     }
+
     .team-social-share .team-social-share-icon {
         position: absolute;
         top: 0;
@@ -122,11 +132,8 @@ export const TeamStyle = styled.div`
         z-index: 1;
         display: block;
         visibility: hidden;
-        padding-top: 2px;
-        padding-bottom: 2px;
         text-align: center;
         opacity: 0;
-        color: var(--site-alt-text-color);
         -webkit-transition: all 0.3s linear;
         -moz-transition: all 0.3s linear;
         -ms-transition: all 0.3s linear;
@@ -137,6 +144,7 @@ export const TeamStyle = styled.div`
         backface-visibility: hidden;
         -webkit-backface-visibility: hidden;
     }
+
     .team-social-share span {
         background-color: var(--site-primary-color);
         width: 4rem;
@@ -146,12 +154,14 @@ export const TeamStyle = styled.div`
         justify-content: center;
         padding: 1rem;
     }
+
     .team-social-share:hover .team-social-share-icon {
         z-index: 0;
         visibility: visible;
         opacity: 1;
         pointer-events: auto;
     }
+
     .team-social-share .team-social-share-icon:nth-child(1) {
         -webkit-transform: translate3d(60px, 0, 0);
         -moz-transform: translate3d(60px, 0, 0);
@@ -159,6 +169,7 @@ export const TeamStyle = styled.div`
         -o-transform: translate3d(60px, 0, 0);
         transform: translate3d(60px, 0, 0);
     }
+
     .team-social-share:hover .team-social-share-icon:nth-child(1) {
         -webkit-transition: all 0.3s linear;
         -moz-transition: all 0.3s linear;
@@ -166,6 +177,7 @@ export const TeamStyle = styled.div`
         -o-transition: all 0.3s linear;
         transition: all 0.3s linear;
     }
+
     .team-social-share .team-social-share-icon:nth-child(2) {
         z-index: 2;
         -webkit-transform: translate3d(60px, 0, 0);
@@ -174,6 +186,7 @@ export const TeamStyle = styled.div`
         -o-transform: translate3d(60px, 0, 0);
         transform: translate3d(60px, 0, 0);
     }
+
     .team-social-share:hover .team-social-share-icon:nth-child(2) {
         -webkit-transition: all 0.3s linear;
         -moz-transition: all 0.3s linear;
@@ -188,6 +201,7 @@ export const TeamStyle = styled.div`
         -o-transform: translateX(110px);
         transform: translateX(110px);
     }
+
     .team-social-share .team-social-share-icon:nth-child(3) {
         z-index: 3;
         -webkit-transform: translateX(110px);
@@ -196,6 +210,7 @@ export const TeamStyle = styled.div`
         -o-transform: translateX(110px);
         transform: translateX(110px);
     }
+
     .team-social-share:hover .team-social-share-icon:nth-child(3) {
         -webkit-transition-delay: 0.2s;
         transition-delay: 0.2s;
@@ -205,6 +220,7 @@ export const TeamStyle = styled.div`
         -o-transform: translateX(160px);
         transform: translateX(160px);
     }
+
     .team-social-share .team-social-share-icon:nth-child(4) {
         z-index: 4;
         -webkit-transform: translateX(160px);
@@ -213,6 +229,7 @@ export const TeamStyle = styled.div`
         -o-transform: translateX(160px);
         transform: translateX(160px);
     }
+
     .team-social-share:hover .team-social-share-icon:nth-child(4) {
         -webkit-transition-delay: 0.3s;
         transition-delay: 0.3s;
@@ -222,6 +239,7 @@ export const TeamStyle = styled.div`
         -o-transform: translate(210px);
         transform: translate(210px);
     }
+
     .team-social-share .team-social-share-icon:nth-child(5) {
         z-index: 5;
         -webkit-transform: translate(210px);
@@ -230,6 +248,7 @@ export const TeamStyle = styled.div`
         -o-transform: translate(210px);
         transform: translate(210px);
     }
+
     .team-social-share:hover .team-social-share-icon:nth-child(5) {
         -webkit-transition-delay: 0.4s;
         transition-delay: 0.4s;
@@ -239,33 +258,43 @@ export const TeamStyle = styled.div`
         -o-transform: translate(260px);
         transform: translate(260px);
     }
+
     .team-social-share .team-share-icon-facebook span {
         background-color: #4267b2;
     }
+
     .team-social-share .team-share-icon-twitter span {
         background-color: #1da1f2;
     }
+
     .team-social-share .team-share-icon-linkedin span {
         background-color: #0e76a8;
     }
+
     .team-social-share .team-share-icon-pinterest span {
         background-color: #e60023;
     }
+
     .team-social-share .team-share-icon-reddit span {
         background-color: #ff4500;
     }
+
     .team-social-share .team-share-icon-telegram span {
         background-color: #0088cc;
     }
+
     .team-social-share .team-share-icon-whatsapp span {
         background-color: #25d366;
     }
+
     .team-social-share .team-share-icon-telegram span {
         background-color: #0088cc;
     }
+
     .team-social-share .team-share-icon-whatsapp span {
         background-color: #25d366;
     }
+
     @media only screen and (max-width: 1150px) {
         .site-team-section .expandable-image {
             display: inherit;
@@ -275,6 +304,7 @@ export const TeamStyle = styled.div`
             scroll-snap-align: start;
             scroll-snap-stop: always;
         }
+
         .site-team-section .column-row:last-child {
             scroll-behavior: smooth;
             overflow-x: auto;
@@ -282,13 +312,16 @@ export const TeamStyle = styled.div`
             scroll-snap-type: x mandatory;
             scrollbar-width: none;
         }
+
         @media only screen and (max-width: 991px) {
             .site-team-section .column-6 p {
                 padding: 0;
             }
+
             .expanded-image-content p {
                 max-width: 30rem;
             }
+
             .site-team-section .expandable-image {
                 flex: 0 0 50%;
             }

@@ -31,12 +31,6 @@ export const BannerStyle = styled.div`
     .site-banner-section:hover .swiper-button-next {
         opacity: 1;
     }
-
-    .swiper-button-prev:after,
-    .swiper-button-next:after {
-        color: var(--site-alt-text-color);
-        font-weight: 800;
-    }
     
 
     @media only screen and (max-width: 600px) {

@@ -29,13 +29,14 @@ const GlobalStyle = createGlobalStyle`
         --color-light-green: #36C6F0;
         --color-secondary: #FB5343;
         --color-tertiary: #6549D5;
-
+        
+        --site-heading-color: #fff;
         --site-heading-weight: 400;
-        --site-font-size-normal: 1.8rem;
-        --site-font-size-small: 2.4rem;
-        --site-font-size-medium: 3.4rem;
-        --site-font-size-big: 5.4rem;
-        --site-font-size-large: 9.4rem;
+        --site-font-size-normal: 1.6rem;
+        --site-font-size-small: 2rem;
+        --site-font-size-medium: 3.2rem;
+        --site-font-size-big: 4.2rem;
+        --site-font-size-large: 8.2rem;
         --swiper-navigation-size: 2rem !important;
         --site-font-family-general: "Roboto", sans-serif;
         --site-font-family-heading: "Poppins", sans-serif;
@@ -47,10 +48,6 @@ const GlobalStyle = createGlobalStyle`
             padding-left: 7rem;
             padding-right: 7rem;
         }
-    }
-
-    .section-subtitle {
-        font-weight: 700;
     }
 `
 

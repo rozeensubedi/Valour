@@ -28,11 +28,10 @@ const VideoModalStyle = styled.div`
     z-index: -1;
   }
   .video-content-area .video-area-text {
-    color: var(--site-text-color);
-    font-size: var(--site-font-size-normal);
-    font-weight: 700;
     text-transform: uppercase;
     text-align: center;
+      letter-spacing: 0.5rem;
+      word-spacing: 1rem;
   }
   .video-content-area .video-icon {
     text-align: center;

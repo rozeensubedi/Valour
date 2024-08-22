@@ -1,34 +1,16 @@
 import styled from "styled-components"
-
 const ServiceItemStyle = styled.div`
-  .service-section-detail {
+    border-radius: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
     padding: 4rem;
-    background-color: var(--site-bg-color);
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
-    min-height: 35rem;
+    background: linear-gradient(180deg, var(--site-seconadary-bg-color) 20%, rgba(19, 19, 19, 0.4));
+    -webkit-backdrop-filter: blur(4px) opacity(0.95);
+    backdrop-filter: blur(4px) opacity(0.95);
+    min-height: 30rem;
     align-content: center;
-  }
-  .service-section-detail:hover {
-    background: -webkit-gradient(
-      linear,
-      left top,
-      right top,
-      from(#ff6809),
-      color-stop(50%, #ffc709),
-      to(#ffe709)
-    );
-    background: -webkit-linear-gradient(left, #ff6809, #ffc709, #ffe709);
-    background: -o-linear-gradient(left, #ff6809, #ffc709, #ffe709);
-    background: linear-gradient(to right, #ff6809, #ffc709, #ffe709);
-  }
-  .service-section-detail:before {
-    width: calc(50% + 10px);
-    height: calc(50% + 10px);
-    margin: 0px;
-  }
-  .icons-button svg {
-    width: 3rem;
-    height: 3rem;
-  }
+    text-align: center;
 `
 export default ServiceItemStyle

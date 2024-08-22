@@ -58,8 +58,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
         </div>
       </div>
       <div className="team-person-name">
-        <h3 className="site-title site-title-medium">{name}</h3>
-        <div></div>
+        <h3 className="site-title site-title-small">{name}</h3>
       </div>
     </div>
   )

@@ -1,77 +1,50 @@
 import styled from "styled-components"
-
 const CaseStudyStyle = styled.section`
-  .case-study-showcase,
-  .case-study-content {
-    height: 100%;
-    width: 100%;
-    border-radius: 1.5rem;
-  }
-
-  .case-study-showcase img {
-    height: 55rem;
-    max-width: 100%;
-    width: 100%;
-    border-radius: 1.2rem;
-    object-fit: cover;
-  }
-
-  .case-study-content {
-    background: var(--site-primary-bg-color);
-    padding: 4.5rem;
-    height: fit-content;
-  }
-  .column {
-    align-self: stretch;
-  }
-  .meta-tag {
-    display: inline;
-  }
-  .view-case-study,
-  .view-case-study:hover {
-    color: #fff !important;
-  }
-
-  .case-study-title {
-    padding-top: 18rem;
-    font-weight: 400;
-    position: relative;
-    display: inline-block !important;
-  }
-  .title-wrapper,
-  .title-wrapper:hover {
-    color: #000;
-  }
-  .case-study-title:after {
-    position: absolute;
-    background: #000;
-    content: "";
-    width: 0%;
-    height: 2px;
-    bottom: 0;
-    left: 0;
-    transition: all 0.5s ease-in-out;
-  }
-  .case-study-content:hover .case-study-title:after {
-    width: 100%;
-  }
-  .content {
-    font-weight: 400;
-    line-height: 3rem;
-    margin-bottom: 0;
-    margin-top: 0.3rem;
-  }
-  .button {
-    margin-top: 2em;
-  }
-
-  @media only screen and (max-width: 991px) {
-    .title-wrapper {
-      display: block;
+    .case-study-showcase,
+    .case-study-content {
+        height: 100%;
+        width: 100%;
+        border-radius: 1.5rem;
+        overflow: hidden;
     }
-    .case-study-title {
-      padding-top: 1.5rem;
+    .case-study-showcase img {
+        height: 55rem;
+        max-width: 100%;
+        width: 100%;
+        object-fit: cover;
     }
-  }
+    .case-study-content {
+        background: var(--site-seconadary-bg-color);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 4.5rem;
+        position: relative;
+        z-index: 1;
+    }
+    .case-study-content:before,
+    .case-study-content:after {
+        content: "";
+        border-radius: 1000px;
+        height: 500px;
+        position: absolute;
+        bottom: auto;
+        width: 500px;
+        opacity: 0.2;
+        filter: blur(100px);
+        z-index: -1;
+    }
+    .case-study-content:before {
+        background-image: linear-gradient(45deg, var(--color-primary), var(--color-light-green));
+        left: -250px;
+        top: 250px;
+        right: auto;
+    }
+    .case-study-content:after {
+        background-image: linear-gradient(45deg, var(--color-secondary), var(--color-tertiary));
+        left: auto;
+        top: -250px;
+        right: -250px;
+    }
 `
 export default CaseStudyStyle

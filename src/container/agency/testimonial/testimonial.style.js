@@ -13,7 +13,6 @@ export const TestimonialWrapper = styled.div`
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: var(--site-alt-text-color);
   }
   .block-section-image:before {
     content: "";

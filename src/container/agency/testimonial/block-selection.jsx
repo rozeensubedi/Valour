@@ -22,14 +22,13 @@ function BlockSelection({ testimonials }) {
         <div className="column-row">
         <div className="column column-5">
         <VideoModal 
-          videoPlaceholderText="WatchVideo"
+          videoPlaceholderText="Watch Video"
           videoPlaceholderIcon={ <IoPlayCircleOutline
             onClick={() => {
               setShowVideo(true)
             }}
             style={{ cursor: "pointer" }}
             size={35}
-            color="black"
             className="video-icon"
             aria-label="Play Video"
           />}

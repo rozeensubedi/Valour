@@ -8,13 +8,13 @@ const PricingCardStyle = styled.div`
     }
 
     .pricing-card-with-border:before {
+        background-color: var(--site-bg-color);
         content: "";
         position: absolute;
         width: 95%;
         height: 100%;
         top: 0;
         left: 2rem;
-        background-color: var(--site-bg-color);
         transition: 0.4s all;
         z-index: 10;
     }

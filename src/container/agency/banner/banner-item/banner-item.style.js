@@ -35,7 +35,6 @@ const BannerItemStyle = styled.div`
         left: 50%;
         transform: translate(-50%, -50%);
         width: 100%;
-        color: var(--site-alt-text-color);
         z-index: 12;
     }
 
@@ -47,7 +46,6 @@ const BannerItemStyle = styled.div`
         position: relative;
         display: inline-block;
         padding-left: 6rem;
-        color: var(--site-alt-text-color);
     }
 `
 export default BannerItemStyle
