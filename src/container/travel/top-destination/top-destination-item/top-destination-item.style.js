@@ -1,26 +1,17 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const TopDestinationItemStyle = styled.div`
- .top-destination-image img {
+  .top-destination-image img {
     width: 100%;
     height: 50rem;
     object-fit: cover;
     transition: all 500ms ease;
   }
-    .destination-title-price {
-    display: flex;
-    gap: 2rem;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 0;
-    border-bottom: 0.1rem solid #eae8e8;
+  .top-destination-content:hover .top-destination-image img {
+    webkit-transform: scale(1.1);
+    transform: scale(1.1);
   }
-    .destination-trip-time {
-    font-size: 2rem;
-    font-weight: 600;
-    padding: 0.5rem 0;
-  }
-     .top-destination-details {
+  .top-destination-details {
     position: absolute;
     bottom: 0;
     left: 0;
@@ -29,7 +20,7 @@ const TopDestinationItemStyle = styled.div`
     padding: 3rem;
     z-index: 1;
   }
-    .top-destination-details:before {
+  .top-destination-details:before {
     content: "";
     position: absolute;
     bottom: 0;
@@ -73,6 +64,25 @@ const TopDestinationItemStyle = styled.div`
       rgba(0, 0, 0, 0.9) 100%
     );
     z-index: -1;
-`;
+  }
+  .destination-title-price {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+    border-bottom: 0.1rem solid #eae8e8;
+  }
+  .destination-price {
+    display: block;
+    font-size: var(--site-font-size-medium);
+    font-weight: 500;
+  }
+  .destination-trip-time {
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 0.5rem 0;
+  }
+`
 
-export default TopDestinationItemStyle;
+export default TopDestinationItemStyle

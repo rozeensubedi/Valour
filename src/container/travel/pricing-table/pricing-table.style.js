@@ -8,7 +8,7 @@ const PricingTableStyling = styled.section`
     color: var(--site-alt-text-color);
   }
   .pricing-left-content {
-    background: var(--site-bg-color);
+    background: var(--site-secondary-bg-color);
     color: var(--site-text-color);
     transform: scale(0.97);
   }

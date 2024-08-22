@@ -40,7 +40,7 @@ function Testimonial({ testimonials }) {
               {testimonials &&
                 testimonials.map(
                   ({ image, content, name, designation }, index) => {
-                    
+                    let sideImage = testimonials[0].image
                     return (
                       <SwiperSlide key={`${name}-${index}`}>
                         <TestimonialItem
@@ -48,6 +48,7 @@ function Testimonial({ testimonials }) {
                           content={content}
                           name={name}
                           designation={designation}
+                          sideImage={sideImage}
                         />
                       </SwiperSlide>
                     )

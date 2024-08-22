@@ -1,14 +1,8 @@
 import styled from "styled-components"
 
 export const HighlightsWrapper = styled.div`
-    .rainbow-gradient-circle {
-        --color-primary: #059dff;
-        --color-light-green: #36C6F0;
-        --color-secondary: #FB5343;
-        --color-tertiary: #6549D5;
-    }
 
-    .rainbow-gradient-circle {
+    .site-gradient-circle {
         position: fixed;
         left: -250px;
         top: 250px;
@@ -24,7 +18,7 @@ export const HighlightsWrapper = styled.div`
         filter: blur(100px);
     }
 
-    .rainbow-gradient-circle.theme-pink {
+    .site-gradient-circle.gradient-circle-alt {
         left: auto;
         top: -250px;
         right: -250px;

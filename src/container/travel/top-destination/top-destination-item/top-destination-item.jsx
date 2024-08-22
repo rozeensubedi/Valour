@@ -11,7 +11,7 @@ function TopDestinationItem({image, destination, days, price}) {
       <div className="top-destination-details">
         <div className="destination-title-price">
           <h3 className="site-title site-title-medium">{destination}</h3>
-          <span className="site-title site-title-medium">${price}</span>
+          <span className="destination-price">${price}</span>
         </div>
         <div className="destination-trip-time">
           <TiLocationArrow aria-hidden="true" />

@@ -10,29 +10,41 @@ import StoreButton from "./store-button/store-button"
 function AppInfo() {
   return (
     <AppInfoStyle>
-      <div className="site-section site-app-section">
+      <div className="site-section section-spacing-medium site-app-section">
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="app-image-area mb-50">
                 <div className="app-image app-image-one">
-                <img src={AppImgOne} alt="App feature 1"  height={"100%"} width={"100%"}/>
+                  <img
+                    src={AppImgOne}
+                    alt="App feature 1"
+                    height={"100%"}
+                    width={"100%"}
+                  />
                 </div>
                 <div className="app-image app-image-two">
-                <img src={AppImgTwo} alt="App feature 2" height={"100%"} width={"100%"} />
+                  <img
+                    src={AppImgTwo}
+                    alt="App feature 2"
+                    height={"100%"}
+                    width={"100%"}
+                  />
                 </div>
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <div className="app-right-content">
-                <h3 className="site-title site-title-large mb-20">
+              <header>
+                <h2 className="site-title site-title-large mb-20">
                   Get 5% off on your First app booking Travel with us
-                </h3>
-                <p className="mb-20">
+                </h2>
+                <div className="section-subtitle">
                   We don’t just work with concrete and steel. We work with
                   people. We are Approachable, with even our highest work work
                   with concrete and steel. We work with people
-                </p>
+                </div>
+              </header>
+              <div className="app-right-content">
                 <div className="app-features-list  mb-20">
                   <div className="column-row">
                     <div className="column column-6 column-sm-12">
@@ -96,12 +108,9 @@ function AppInfo() {
                   />
                   <StoreButton
                     link=""
-                    icon={<IoLogoApple size={35} />
-                  }
+                    icon={<IoLogoApple size={35} />}
                     storeName="Apple  Store"
                   />
-                 
-                
                 </div>
               </div>
             </div>

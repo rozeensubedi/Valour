@@ -1,6 +1,54 @@
 import styled from "styled-components"
 
 const AppInfoStyle = styled.section`
+  .app-image-area {
+    margin-right: 7rem;
+    position: relative;
+  }
+  .app-image-one {
+    border: 0.8rem solid var(--site-tertiary-bg-color);
+    border-bottom: none;
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 5rem;
+    height: 60rem;
+    margin: 0 auto;
+    overflow: hidden;
+    max-width: 42rem;
+  }
+  .app-image-two {
+    border-radius: 2rem;
+    height: 30rem;
+    overflow: hidden;
+    max-width: 30rem;
+  }
+  .app-image.app-image-two {
+    position: absolute;
+    bottom: -5rem;
+    right: -6rem;
+  }
+  .app-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .app-image-area:before {
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    z-index: -1;
+    content: "";
+    width: 100%;
+    height: 50rem;
+    position: absolute;
+    -webkit-transition: all 1000ms ease;
+    transition: all 1000ms ease;
+    background: linear-gradient(
+      180deg,
+      rgba(162, 176, 91, 1) 10%,
+      rgba(0, 155, 19, 1) 100%
+    );
+    border-radius: 20rem 20rem 2rem 2rem;
+  }
   .app-features-list li {
     padding: 1rem 0;
     display: flex;
@@ -47,54 +95,6 @@ const AppInfoStyle = styled.section`
     align-self: center;
   }
 
-  .app-image-area {
-    position: relative;
-    margin-right: 7rem;
-  }
-  .app-image-one {
-    width: 42rem;
-    height: 60rem;
-    margin: 0 auto;
-    border: 0.8rem solid var(--site-seconadary-bg-color);
-    border-bottom: none;
-    border-top-left-radius: 50px;
-    border-top-right-radius: 50px;
-    overflow: hidden;
-  }
-  .app-image-two {
-    width: 30rem;
-    height: 30rem;
-    border-radius: 2rem;
-    overflow: hidden;
-  }
-  .app-image.app-image-two {
-    position: absolute;
-    bottom: -5rem;
-    right: -6rem;
-  }
-  .app-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  .app-image-area:before {
-    left: 50%;
-    bottom: 0;
-    transform: translate(-50%);
-    z-index: -1;
-    content: "";
-    width: 100%;
-    height: 50rem;
-    position: absolute;
-    -webkit-transition: all 1000ms ease;
-    transition: all 1000ms ease;
-    background: linear-gradient(
-      180deg,
-      rgba(162, 176, 91, 1) 10%,
-      rgba(0, 155, 19, 1) 100%
-    );
-    border-radius: 20rem 20rem 2rem 2rem;
-  }
   @media only screen and (min-width: 992px) and (max-width: 1200px) {
     .app-image-area: before {
       display: none;

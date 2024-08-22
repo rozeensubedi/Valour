@@ -1,29 +1,9 @@
 import styled from "styled-components"
 
 const AboutStyle = styled.section`
-  .features-image {
-    display: flex;
-    width: 12rem;
-    height: 12rem;
-    align-items: center;
-    justify-content: center;
-    border-radius: 100%;
-    background-color: var(--site-bg-color);
-  }
   .about-left-content {
     position: relative;
     margin-bottom: 7rem;
-  }
-  .features-image img {
-    object-fit: cover;
-  }
-  .features-content-detail .column-9 {
-    align-self: center;
-  }
-  .features-list-detail {
-    display: flex;
-    gap: 2rem;
-    align-items: center;
   }
   .about-image img {
     width: 100%;
@@ -49,13 +29,28 @@ const AboutStyle = styled.section`
   .shape-icon {
     display: none;
   }
+  .about-features-content .column-9 {
+    align-self: center;
+  }
+  .about-features-image {
+    display: flex;
+    width: 12rem;
+    height: 12rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background-color: var(--site-secondary-bg-color);
+  }
+  .about-features-image img {
+    object-fit: cover;
+  }
   @media only screen and (min-width: 1201px) {
-    .site-about-section .column-6:last-child {
+    .site-about-section .column-6 {
       align-self: center;
-      padding-left: 7rem;
+      padding-left: 6rem;
     }
     .shape-icon img {
-      width: 140px;
+      width: 14rem;
       height: auto;
       object-fit: contain;
       padding: 2rem;

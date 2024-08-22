@@ -22,6 +22,7 @@ const BookingSearchItemStyle = styled.div`
   }
   input[type="date"] {
     width: 55%;
+    background-color: var(--site-secondary-bg-color);
   }
   @media only screen and (max-width: 1100px) {
     .booking-icons {
