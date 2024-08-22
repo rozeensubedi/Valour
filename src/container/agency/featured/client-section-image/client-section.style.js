@@ -23,12 +23,7 @@ const ClientSectionStyle = styled.div`
     .featured-button-area {
         position: relative;
         text-align: center;
-        margin-top: -7rem;
-    }
-    .featured-button {
-        display: inline-block;
-        padding: 1rem 1rem 0px 1rem;
-        background: var(--site-tertiary-bg-color);
+        margin-top: -12rem;
     }
     @media only screen and (min-width: 1200px) {
         .featured-right-content .featured-section-image {

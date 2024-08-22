@@ -12,7 +12,7 @@ export const HighlightsWrapper = styled.div`
         width: 500px;
         height: 500px;
         border-radius: 1000px;
-        background-image: linear-gradient(45deg, var(--color-primary), var(--color-light-green));
+        background-image: linear-gradient(45deg, var(--site-color-accent-1), var(--site-color-accent-2));
         opacity: 0.25;
         -webkit-filter: blur(100px);
         filter: blur(100px);
@@ -23,6 +23,6 @@ export const HighlightsWrapper = styled.div`
         top: -250px;
         right: -250px;
         bottom: auto;
-        background-image: linear-gradient(45deg, var(--color-secondary), var(--color-tertiary));
+        background-image: linear-gradient(45deg, var(--site-color-accent-3), var(--site-color-accent-4));
     }
 `

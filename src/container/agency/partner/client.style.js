@@ -18,31 +18,31 @@ export const ClientWrapper = styled.section`
     }
 
     .site-partner-logos .partner-logo:nth-child(odd) {
-        background: #4fa1e4;
+        background: var(--site-color-accent-1);
     }
 
     .site-partner-logos .partner-logo:nth-child(even),
     .site-partner-logos .partner-logo:nth-child(5),
     .site-partner-logos .partner-logo:nth-child(7) {
-        background: var(--site-primary-color);
+        background: var(--site-color-accent-2);
     }
 
     .site-partner-logos .partner-logo:nth-child(6),
     .site-partner-logos .partner-logo:nth-child(8) {
-        background: var(--site-secondary-color);
+        background: var(--site-color-accent-3);
     }
 
     @media only screen and (max-width: 767px) {
         .site-partner-logos .partner-logo:nth-child(2),
         .site-partner-logos .partner-logo:nth-child(3),
         .site-partner-logos .partner-logo:nth-child(6) {
-            background: #658cec;
+            background: var(--site-color-accent-2);
         }
 
         .site-partner-logos .partner-logo:nth-child(1),
         .site-partner-logos .partner-logo:nth-child(4),
         .site-partner-logos .partner-logo:nth-child(5) {
-            background: #4fa1e4;
+            background: var(--site-color-accent-1);
         }
     }
 `
