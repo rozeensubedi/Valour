@@ -24,7 +24,7 @@ import { GiPeaceDove, GiOpenBook, GiHealthNormal } from "react-icons/gi"
 import { FaHandsHelping } from "react-icons/fa"
 import React from "react"
 import {
-  FaFacebookF,
+  FaFacebook,
   FaTwitter,
   FaWhatsapp,
   FaLinkedinIn,
@@ -196,7 +196,7 @@ const data = {
       designation: "Founder",
       image: TeamImgOne,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaTwitter /> },
         { link: "https://www.whatsapp.com", icon: <FaWhatsapp /> },
       ],
@@ -206,7 +206,7 @@ const data = {
       designation: "Co-Founder",
       image: TeamImgTwo,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaTwitter /> },
         { link: "https://www.whatsapp.com", icon: <FaWhatsapp /> },
         { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
@@ -217,7 +217,7 @@ const data = {
       designation: "Project Manager",
       image: TeamImgThree,
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaTwitter /> },
         { link: "https://www.instagram.com", icon: <FaInstagram /> },
         { link: "https://www.whatsapp.com", icon: <FaWhatsapp /> },

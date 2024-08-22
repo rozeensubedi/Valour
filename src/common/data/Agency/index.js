@@ -1,9 +1,10 @@
 import React from "react"
 //Icons
 import {
-  FaFacebookF,
+  FaFacebook,
   FaTwitter,
   FaLinkedinIn,
+  FaInstagram,
   FaPinterestP,
   FaWhatsapp,
 } from "react-icons/fa"
@@ -36,7 +37,7 @@ import SliderImageThree from "../../assets/images/agency/slider/slider-image-thr
 export const data = {
   socialLinks:[
     {
-      icon: <FaFacebookF/>, 
+      icon: <FaFacebook/>, 
       link: 'https://www.facebook.com',
       text: 'facebook'
     },
@@ -47,21 +48,13 @@ export const data = {
 
     },
     {
-      icon: <FaLinkedinIn/>, 
-      link: 'https://www.linkedin.com',
-      text: 'linkedin'
-
+      icon: <FaInstagram/>, 
+      link: 'https://www.instagram.com',
+      text: 'Instagram'
     },
     
   ],
-  icons: [
-    {
-      facebook: <FaFacebookF />,
-      twitter: <FaTwitter />,
-      linkedin: <FaLinkedinIn />,
-      gplus: <GrGooglePlus />,
-    },
-  ],
+  
   navbar: [
     { image: LogoImage },
     {
@@ -252,7 +245,7 @@ export const data = {
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
       links: [
         {
-          icon: <FaFacebookF />,
+          icon: <FaFacebook />,
           link: "https://www.facebook.com",
           title: "facebook",
         },
@@ -287,7 +280,7 @@ export const data = {
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
       links: [
         {
-          icon: <FaFacebookF />,
+          icon: <FaFacebook />,
           link: "https://www.facebook.com",
           title: "facebook",
         },
@@ -321,7 +314,7 @@ export const data = {
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
       links: [
         {
-          icon: <FaFacebookF />,
+          icon: <FaFacebook />,
           link: "https://www.facebook.com",
           title: "facebook",
         },
@@ -355,7 +348,7 @@ export const data = {
         "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
       links: [
         {
-          icon: <FaFacebookF />,
+          icon: <FaFacebook />,
           link: "https://www.facebook.com",
           title: "facebook",
         },

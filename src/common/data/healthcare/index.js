@@ -29,7 +29,7 @@ import PartnerImgThree from "../../assets/images/healthcare/partner/partner-img-
 import PartnerImgFour from "../../assets/images/healthcare/partner/partner-img-four.webp"
 import PartnerImgFive from "../../assets/images/healthcare/partner/partner-img-five.webp"
 import {
-  FaFacebookF,
+  FaFacebook,
   FaXTwitter,
   FaInstagram,
   FaLinkedinIn,
@@ -37,7 +37,7 @@ import {
 import { Link } from "gatsby"
 export const data = {
   socialLinks: [
-    { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+    { link: "https://www.facebook.com", icon: <FaFacebook /> },
     { link: "https://www.twitter.com", icon: <FaXTwitter /> },
     { link: "https://www.instagram.com", icon: <FaInstagram /> },
     { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
@@ -263,7 +263,7 @@ export const data = {
       image: TeamImgOne,
       animationAttribute: "zoom-in-up",
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaXTwitter /> },
         { link: "https://www.instagram.com", icon: <FaInstagram /> },
         { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
@@ -275,7 +275,7 @@ export const data = {
       image: TeamImgTwo,
       animationAttribute: "zoom-in-down",
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaXTwitter /> },
         { link: "https://www.instagram.com", icon: <FaInstagram /> },
         { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
@@ -287,7 +287,7 @@ export const data = {
       image: TeamImgThree,
       animationAttribute: "zoom-in-up",
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaXTwitter /> },
         { link: "https://www.instagram.com", icon: <FaInstagram /> },
         { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
@@ -299,7 +299,7 @@ export const data = {
       image: TeamImgFour,
       animationAttribute: "zoom-in-down",
       socialLinks: [
-        { link: "https://www.facebook.com", icon: <FaFacebookF /> },
+        { link: "https://www.facebook.com", icon: <FaFacebook /> },
         { link: "https://www.twitter.com", icon: <FaXTwitter /> },
         { link: "https://www.instagram.com", icon: <FaInstagram /> },
         { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },

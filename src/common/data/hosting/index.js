@@ -9,7 +9,7 @@ import EmployeeEight from "../../../common/assets/images/hosting/team/team-8.web
 
 import React from "react"
 import {
-    FaFacebookF,
+    FaFacebook,
     FaTwitter,
     FaLinkedinIn,
     FaWhatsapp,
@@ -51,7 +51,7 @@ export const data = {
   socialLinks: [
     { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
     { icon: <FaDribbble />, link: "https://www.dribbble.com" },
-    { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+    { icon: <FaFacebook />, link: "https://www.facebook.com" },
     { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
   ],
   team: [
@@ -63,7 +63,7 @@ export const data = {
       socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
@@ -76,7 +76,7 @@ export const data = {
       socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
@@ -89,7 +89,7 @@ export const data = {
       socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaDribbble />, link: "https://www.dribbble.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },
@@ -102,7 +102,7 @@ export const data = {
       socialLinks: [
         { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
         { icon: <FaGithub />, link: "https://www.github.com" },
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaWhatsapp />, link: "https://www.whatsapp.com" },
       ],
     },

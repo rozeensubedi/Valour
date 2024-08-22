@@ -10,7 +10,7 @@ import {
   FaRegCalendarDays,
 } from "react-icons/fa6"
 import {
-  FaFacebookF,
+  FaFacebook,
   FaTwitter,
   FaLinkedinIn,
   FaPinterestP,
@@ -244,7 +244,7 @@ const data = {
       designation: "Blockchain Architect",
       image: TeamOne, // Add the appropriate image URL or import he
       socialLinkOne: [
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
       ],
       socialLinkTwo: [
@@ -257,7 +257,7 @@ const data = {
       designation: "Lead  Contract Developer",
       image: TeamTwo, // Add the appropriate image URL or import here
       socialLinkOne: [
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
       ],
       socialLinkTwo: [
@@ -270,7 +270,7 @@ const data = {
       designation: "Chief Technology Officer",
       image: TeamThree, // Add the appropriate image URL or import here
       socialLinkOne: [
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
       ],
       socialLinkTwo: [
@@ -283,7 +283,7 @@ const data = {
       designation: "Marketing Strategist",
       image: TeamFour, // Add the appropriate image URL or import here
       socialLinkOne: [
-        { icon: <FaFacebookF />, link: "https://www.facebook.com" },
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
       ],
       socialLinkTwo: [
