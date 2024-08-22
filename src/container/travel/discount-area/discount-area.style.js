@@ -3,8 +3,22 @@ import styled from "styled-components"
 const DiscountAreaStyle = styled.section`
   .site-section.site-discount-section {
     position: relative;
-    background-color: #e6e9e4;
-    margin: 11rem 0rem;
+    background: linear-gradient(
+      278deg,
+      rgba(2, 0, 36, 1) 0%,
+      var(--site-primary-color) 0%,
+      var(--site-secondary-color) 46%,
+      rgba(32, 165, 40, 1) 89%
+    );
+    margin: 16rem 0rem;
+  }
+  .site-discount-section .section-header {
+    padding-right: 20rem;
+    margin-bottom: 0;
+  }
+  .site-discount-section .section-header .button {
+    background-color: var(--site-secondary-color);
+    border: none;
   }
   .discount-image {
     position: absolute;
@@ -18,31 +32,28 @@ const DiscountAreaStyle = styled.section`
     object-fit: cover;
     animation: bounce-y 5s infinite linear;
   }
-  .discount-right-content {
+  .discount-content-detail {
     display: flex;
     justify-content: flex-end;
     margin-top: -8rem;
-    width: 100%;
+    flex-direction: column;
+    align-items: flex-end;
   }
-  .discount-percentage .site-title-large {
+  .discount-content-detail .site-title-large {
     line-height: 1.2;
-    color: #181818;
     font-size: 19rem;
     font-weight: 800;
     text-transform: uppercase;
+    margin-bottom: 2rem;
   }
-  .discount-percentage sup {
+  .discount-content-detail sup {
     top: -7.5rem;
     left: 0.5rem;
-    color: #181818;
     font-size: 5rem;
-    font-weight: 800;
   }
-  .discount-percentage sub {
+  .discount-content-detail sub {
     left: -2.5rem;
     bottom: 3.5rem;
-    color: #181818;
-    font-weight: 800;
     font-size: 4rem;
   }
   .discount-items li {
@@ -54,9 +65,6 @@ const DiscountAreaStyle = styled.section`
     justify-content: flex-start;
     gap: 1.5rem;
   }
-  .spin-animation {
-    animation: spin 0.5s infinite;
-  }
   @keyframes bounce-y {
     0% {
       -webkit-transform: translateY(0);
@@ -64,7 +72,7 @@ const DiscountAreaStyle = styled.section`
     }
     50% {
       -webkit-transform: translateY(30px);
-      transform: translateY(30px);
+      transform: translateY(20px);
     }
     100% {
       -webkit-transform: translateY(0);
@@ -75,21 +83,20 @@ const DiscountAreaStyle = styled.section`
     .discount-image {
       display: none;
     }
+    .site-discount-section .section-header {
+      padding-right: 0;
+    }
     .site-section.site-discount-section {
       margin: 0;
     }
   }
-  @media only screen and (min-width: 992px) and (max-width: 1200px) {
-    .discount-left-content {
-      padding-right: 8rem;
-    }
-  }
   @media only screen and (max-width: 767px) {
-    .discount-right-content {
+    .discount-content-detail {
       justify-content: center;
+      align-items: center;
       margin-top: 0;
     }
-    .discount-left-content {
+    .section-header {
       text-align: center;
     }
   }

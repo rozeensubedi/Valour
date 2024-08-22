@@ -1,19 +1,20 @@
 import React from "react"
+import { Link } from "gatsby"
 
-function StoreButton({link, icon, storeName}) {
+function StoreButton({ link, icon, storeName }) {
   return (
-    <a className="button" href={link}  aria-label={`Get ${storeName}`} 
-    role="button">
-      <div className="column-row">
-        <div className="column column-4">
-         {icon}
-        </div>
-        <div className="column column-8 text-wrapper">
-          <span>Get it on</span>
-          <span>{storeName}</span>
-        </div>
+    <Link
+      className="button"
+      href={link}
+      aria-label={`Get ${storeName}`}
+      role="button"
+    >
+      <span>{icon}</span>
+      <div>
+        <span>Get it on</span>
+        <span>{storeName}</span>
       </div>
-    </a>
+    </Link>
   )
 }
 

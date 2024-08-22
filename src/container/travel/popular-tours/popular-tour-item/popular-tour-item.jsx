@@ -14,7 +14,7 @@ function PopularTourItem({image, title, duration, reviewCount, previousPrice, cu
         <Link to={link} aria-label={`View details of ${title}`}>
         <img src={image} loading="lazy" alt={`image of ${title}`}  height={"100%"} width={"100%"}/>
           </Link>{" "}
-          <div className="item-tags">{ribbon}</div>
+          <div className="popular-tour-categories">{ribbon}</div>
         </div>
         <div className="popular-tour-content">
           <h3 className="site-title site-title-medium mb-20">

@@ -88,28 +88,32 @@ const BannerStyle = styled.div`
   .banner-section-swiper .swiper {
     padding-bottom: 5rem;
   }
-  .swiper-slide.swiper-slide-active .banner-content-detail {
+  .swiper-slide.swiper-slide-prev .banner-content-detail {
     transform: none;
     writing-mode: horizontal-tb;
   }
-  @media only screen and (max-width: 900px) {
+  @media only screen and (max-width: 991px) {
     .banner-content-image img {
       height: 55rem;
     }
     .site-section.site-banner-section {
       padding-top: 5rem;
     }
+    .swiper-slide.swiper-slide-active .banner-content-detail {
+      transform: none;
+      writing-mode: horizontal-tb;
+    }
   }
-  @media only screen and (min-width: 1401px) {
+  @media only screen and (min-width: 1501px) {
     .swiper-slide {
-      width: 13.4rem !important;
       border-radius: 2rem;
     }
-    .swiper-slide.swiper-slide-active {
-      width: 55rem !important;
+    .swiper-slide.swiper-slide-active,
+    .swiper-slide.swiper-slide-next {
+      width: 17rem !important;
     }
     .swiper-slide.swiper-slide-prev {
-      margin-right: 15.8rem !important;
+      width: 50rem !important;
     }
   }
 `

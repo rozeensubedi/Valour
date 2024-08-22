@@ -1,10 +1,5 @@
 import React from "react"
 import TestimonialStyle from "./testimonial.style"
-import { FaQuoteLeft } from "react-icons/fa"
-import { FaStar } from "react-icons/fa6"
-import TestimonialImgOne from "../../../common/assets/images/travel/testimonial/testimonial-image-one.webp"
-import AuthorImgOne from "../../../common/assets/images/travel/testimonial/testimonial-image-two.webp"
-
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/effect-fade"
@@ -16,17 +11,17 @@ function Testimonial({ testimonials }) {
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
         <div className="wrapper">
-          <header className="text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">Testimonials </span>
             <h2 className="site-title site-title-big">
               What’s Our Clients Saying!
             </h2>
-            <p>
+            <div className="section-subtitle">
               Our clients rave about our exceptional the seamless experiences
               that exceeded their expectations.
-            </p>
+            </div>
           </header>
-          <div className="testimonial-swiper-content">
+          <div className="testimonial-section-swiper">
             <Swiper
               spaceBetween={30}
               effect={"fade"}

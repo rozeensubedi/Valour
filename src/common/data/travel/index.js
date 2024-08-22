@@ -33,9 +33,9 @@ import BlogImageOne from "../../assets/images/travel/news-articles/blog-image-on
 import BlogImageTwo from "../../assets/images/travel/news-articles/blog-image-two.webp"
 import BlogImageThree from "../../assets/images/travel/news-articles/blog-image-three.webp"
 
-import AccordianImageOne from "../../assets/images/travel/accordian/accordian-image-one.webp";
-import AccordianImageTwo from "../../assets/images/travel/accordian/accordian-image-two.webp";
-import AccordianImageThree from "../../assets/images/travel/accordian/accordian-image-three.webp";
+import AccordianImageOne from "../../assets/images/travel/accordian/accordian-image-one.webp"
+import AccordianImageTwo from "../../assets/images/travel/accordian/accordian-image-two.webp"
+import AccordianImageThree from "../../assets/images/travel/accordian/accordian-image-three.webp"
 
 export const data = {
   navLinks: [
@@ -54,22 +54,22 @@ export const data = {
     {
       image: BannerImgOne,
       activites: 30,
-      country: "Canada",
+      country: "Nepal",
     },
     {
       image: BannerImgTwo,
       activites: 15,
-      country: "Nepal",
+      country: "Venice",
     },
     {
       image: BannerImgThree,
       activites: 39,
-      country: "Venice",
+      country: "Brazil",
     },
     {
       image: BannerImgFour,
       activites: 25,
-      country: "Brazil",
+      country: "Canada",
     },
   ],
   aboutItems: [
@@ -292,20 +292,22 @@ export const data = {
       title: "What are the top attractions in Paris?",
       image: AccordianImageOne,
       content: "Paris is home to numerous world-famous attractions.",
-      contentList: ["Eiffel Tower views", "Louvre Museum masterpieces"]
+      contentList: ["Eiffel Tower views", "Louvre Museum masterpieces"],
     },
     {
       title: "What activities can I do in New Zealand?",
       image: AccordianImageTwo,
-      content: "New Zealand is known for its adventurous activities and beautiful landscapes.",
-      contentList: ["Bungee jumping Queenstown", "Milford Sound boat tour"]
+      content:
+        "New Zealand is known for its adventurous activities and beautiful landscapes.",
+      contentList: ["Bungee jumping Queenstown", "Milford Sound boat tour"],
     },
     {
       title: "Why should I visit Bali?",
       image: AccordianImageThree,
-      content: "Bali is a popular destination for its beaches and cultural experiences.",
-      contentList: ["Beaches of Nusa Dua", "Cultural hub Ubud"]
-    }
+      content:
+        "Bali is a popular destination for its beaches and cultural experiences.",
+      contentList: ["Beaches of Nusa Dua", "Cultural hub Ubud"],
+    },
   ],
   footerList: [
     {
@@ -313,8 +315,8 @@ export const data = {
       contentItems: [
         { text: "About Us", link: "/" },
         { text: "Careers", link: "/" },
-        { text: "Press & Media", link: "/" }
-      ]
+        { text: "Press & Media", link: "/" },
+      ],
     },
     {
       title: "Destinations",
@@ -325,24 +327,24 @@ export const data = {
         { text: "Africa", link: "/" },
         { text: "North America", link: "/" },
         { text: "South America", link: "/" },
-        { text: "Antarctica", link: "/" }
-      ]
+        { text: "Antarctica", link: "/" },
+      ],
     },
     {
       title: "Support",
       contentItems: [
         { text: "Contact Us", link: "/" },
         { text: "FAQs", link: "/" },
-        { text: "Help Center", link: "/" }
-      ]
+        { text: "Help Center", link: "/" },
+      ],
     },
     {
       title: "Resources",
       contentItems: [
         { text: "Blog", link: "/" },
         { text: "Travel Guides", link: "/" },
-        { text: "Destination Videos", link: "/" }
-      ]
-    }
-  ]
+        { text: "Destination Videos", link: "/" },
+      ],
+    },
+  ],
 }

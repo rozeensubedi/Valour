@@ -31,9 +31,9 @@ function Index() {
       <Suspense fallback={<></>}>
         <About aboutItems={data.aboutItems} />
         <Destination topDestinations={data.topDestination} />
-        <AppInfo />
         <DiscountArea />
         <PopularTours popularTours={data.popularTours} />
+        <AppInfo />
         <Testimonial testimonials={data.testimonials} />
         <PricingTable pricingTable={data.pricingTable} />
         <SubscribeArea />

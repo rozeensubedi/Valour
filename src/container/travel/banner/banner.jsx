@@ -33,12 +33,10 @@ function Banner({ bannerItems }) {
                   modules={[Pagination]}
                   spaceBetween={20}
                   slidesPerView={1}
+                  centeredSlides={true}
                   loop={true}
                   breakpoints={{
-                    900: {
-                      slidesPerView: 2,
-                    },
-                    1400: {
+                    991: {
                       slidesPerView: 3,
                     },
                   }}
@@ -52,22 +50,12 @@ function Banner({ bannerItems }) {
                         <SwiperSlide key={`${country}-${index}`}>
                           <div className="banner-section-content">
                             <div className="banner-content-image">
-                              {index > 1 ? (
-                                <img
-                                  src={image}
-                                  alt={country}
-                                  loading="lazy"
-                                  height={"100%"}
-                                  width={"100%"}
-                                />
-                              ) : (
-                                <img
-                                  src={image}
-                                  alt={country}
-                                  height={"100%"}
-                                  width={"100%"}
-                                />
-                              )}
+                              <img
+                                src={image}
+                                alt={country}
+                                height={"100%"}
+                                width={"100%"}
+                              />
                             </div>
                             <div className="banner-content-detail">
                               <h3 className="site-title site-title-big">

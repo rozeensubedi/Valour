@@ -2,7 +2,8 @@ import styled from "styled-components"
 
 const TestimonialStyle = styled.div`
   .site-section.site-testimonial-section {
-    background-color: var(--site-bg-color);
+    background-color: var(--site-secondary-bg-color);
+    margin: 6rem 0;
   }
   .testimonial-left-content {
     position: relative;

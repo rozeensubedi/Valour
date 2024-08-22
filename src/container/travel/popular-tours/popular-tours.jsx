@@ -10,14 +10,14 @@ import "swiper/css/navigation"
 
 function PopularTours({ popularTours }) {
   return (
-    <PopularToursStyle id="popular-tours"  aria-label="Popular Tours">
-      <div className="site-section site-popular-section">
+    <PopularToursStyle id="popular-tours" aria-label="Popular Tours">
+      <div className="site-section section-spacing-medium site-popular-section">
         <div className="wrapper">
-          <header className="text-center mb-40">
+          <header className="section-header section-header-center">
             <h2 className="site-title site-title-big">Popular Tours</h2>
-            <Link to="/">
-              <span className="link-text">View All Popular Tours</span>
-              <FaArrowRightLong size={16} aria-hidden="true"/>
+            <Link to="/" className="subtitle-link">
+              <span>View All Popular Tours</span>
+              <FaArrowRightLong size={16} aria-hidden="true" />
             </Link>
           </header>
           <div className="popular-tour-swiper">
@@ -49,14 +49,14 @@ function PopularTours({ popularTours }) {
                       previousPrice,
                       currentPrice,
                       link,
-                      ribbon
+                      ribbon,
                     },
                     index
                   ) => {
                     return (
                       <SwiperSlide key={`${title}-${index}`}>
                         <PopularTourItem
-                        ribbon={ribbon}
+                          ribbon={ribbon}
                           image={image}
                           title={title}
                           duration={duration}
