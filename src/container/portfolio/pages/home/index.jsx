@@ -8,12 +8,14 @@ import Testimonials from "../../testimonial/testimonial"
 import ContactUs from "../../contact-us/contact-us"
 import Newsletter from "../../newsletter/newsletter"
 import Blog from "../../blog/blog"
+import MySkills from "../../my-skills/my-skills"
 function Index() {
   return (
     <>
     <PortfolioStyle/>
       <Service />
       <AboutMe/>
+      <MySkills/>
       <RecentWork/>
       <Testimonials/>
       <Blog/>
