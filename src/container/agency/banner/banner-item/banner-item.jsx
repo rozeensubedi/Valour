@@ -21,7 +21,7 @@ function BannerItem({ idx, image, semiTitle, title, content }) {
               dangerouslySetInnerHTML={{ __html: title }}
             ></h2>
             <p dangerouslySetInnerHTML={{ __html: content }}></p>
-            <Link to="/" className="button button-big">
+            <Link to="/" className="button button-big button-gradient button-rounded-big">
               Discover more
             </Link>
           </div>

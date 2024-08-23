@@ -35,13 +35,13 @@ const CaseStudyStyle = styled.section`
         z-index: -1;
     }
     .case-study-content:before {
-        background-image: linear-gradient(45deg, var(--color-primary), var(--color-light-green));
+        background-image: linear-gradient(45deg, var(--site-color-accent-1), var(--site-color-accent-2));
         left: -250px;
         top: 250px;
         right: auto;
     }
     .case-study-content:after {
-        background-image: linear-gradient(45deg, var(--color-secondary), var(--color-tertiary));
+        background-image: linear-gradient(45deg, var(--site-color-accent-3), var(--site-color-accent-4));
         left: auto;
         top: -250px;
         right: -250px;

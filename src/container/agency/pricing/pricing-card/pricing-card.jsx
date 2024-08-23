@@ -26,7 +26,7 @@ function PricingCard({ price, pricingType, features }) {
               return <li key={`features${idx}`}>{feature}</li>
             })}
           </ul>
-          <Link to="/" className="button button-block">
+          <Link to="/" className="button button-medium button-block button-rounded-small">
             Choose Plan
           </Link>
           <p

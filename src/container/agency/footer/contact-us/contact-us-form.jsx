@@ -77,7 +77,7 @@ function ContactUsForm() {
           </div>
         </div>
         <div className="submit-button">
-          <input type="submit" onClick={() => {}} value={"Submit"} />
+          <input className="button button-medium button-gradient button-rounded-small" type="submit" onClick={() => {}} value={"Submit"} />
         </div>
       </form>
       {(errors.firstName ||

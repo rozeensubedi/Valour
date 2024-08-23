@@ -20,7 +20,7 @@ const About = memo(() => {
                                 </div>
                             </header>
 
-                            <Link to="/" className="button">
+                            <Link to="/" className="button button-big button-outline button-rounded-big">
                                 Discover More
                             </Link>
                         </div>

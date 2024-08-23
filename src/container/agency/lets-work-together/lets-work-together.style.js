@@ -19,7 +19,7 @@ const LetsWorkTogetherStyle = styled.section`
         width: 500px;
         height: 500px;
         border-radius: 1000px;
-        background-image: linear-gradient(45deg, var(--color-primary), var(--color-light-green));
+        background-image: linear-gradient(45deg, var(--site-color-accent-1), var(--site-color-accent-2));
         opacity: 0.2;
         filter: blur(100px);
         content: "";
@@ -37,7 +37,7 @@ const LetsWorkTogetherStyle = styled.section`
         top: -250px;
         right: -250px;
         bottom: auto;
-        background-image: linear-gradient(45deg, var(--color-secondary), var(--color-tertiary));
+        background-image: linear-gradient(45deg, var(--site-color-accent-3), var(--site-color-accent-4));
     }
 
     .lets-go-together-container .content {

@@ -1,14 +1,15 @@
 import styled from "styled-components"
+import bgImage from "../../../../common/assets/images/agency/pattern/bg-highlights.webp"
 
 const PricingCardStyle = styled.div`
     .pricing-card-with-border {
         position: relative;
         padding: 8rem;
-        z-index: 11;
+        z-index: 2;
     }
 
     .pricing-card-with-border:before {
-        background-color: var(--site-bg-color);
+        background: var(--site-bg-color) url(${bgImage}) no-repeat;
         content: "";
         position: absolute;
         width: 95%;
@@ -16,12 +17,15 @@ const PricingCardStyle = styled.div`
         top: 0;
         left: 2rem;
         transition: 0.4s all;
-        z-index: 10;
+        z-index: 1;
     }
 
     .pricing-card {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
         position: relative;
-        z-index: 12;
+        z-index: 3;
     }
 
     .pricing-card-with-border:hover::before {
@@ -52,20 +56,15 @@ const PricingCardStyle = styled.div`
 
     .pricing-card .pricing-card-price {
         color: #2da397;
-        font-size: 6rem;
-        font-weight: 600;
+        font-size: 7.2rem;
         line-height: 1em;
-        margin: 0 0 -1.5rem;
     }
 
     .pricing-card .pricing-card-name {
         font-size: var(--site-font-size-normal);
-        font-weight: 600;
-        color: #012237;
         text-transform: uppercase;
         letter-spacing: 0.2em;
         line-height: 1em;
-        margin: 3rem 0 4rem;
     }
 
     .pricing-card .pricing-card-list {

@@ -13,7 +13,7 @@ function LetsWorkTogether() {
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
                 dolores libero aut velit deserunt! Laudantium
               </p>
-              <a className="button button-rounded-small button-big" href="#">
+              <a className="button button-big button-gradient button-rounded-big" href="#">
                 Get in Touch
               </a>
             </div>

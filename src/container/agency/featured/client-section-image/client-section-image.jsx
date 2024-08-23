@@ -14,9 +14,7 @@ function ClientSectionImage({image, clientNo, text, buttonText}) {
                     <span>{text}</span>
                 </div>
                 <div className="featured-button-area">
-                    <div className="featured-button">
-                        <Link to="/" className="button">{buttonText}</Link>
-                    </div>
+                    <Link to="/" className="button button-gradient button-rounded-big">{buttonText}</Link>
                 </div>
             </div>
         </ClientSectionStyle>

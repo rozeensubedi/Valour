@@ -16,7 +16,7 @@ function CaseStudy() {
                             </div>
                             <div className="column column-5 column-sm-12">
                                 <div className="case-study-content">
-                                    <div className="meta-tag button button-outline button-small button-rounded-big">
+                                    <div className="meta-tag">
                                         <a href="#">Digital Art</a> ,<a href="#"> Drawings</a>
                                     </div>
                                     <header className="section-header">
@@ -29,7 +29,7 @@ function CaseStudy() {
                                             Pharmaceutics Intro Roof party 90’s glossier farm-to-table [...]
                                         </div>
                                     </header>
-                                    <a className="button button-rounded-medium button-big view-case-study" href="#">
+                                    <a className="button button-big button-outline button-rounded-small view-case-study" href="#">
                                         View Case Study
                                     </a>
                                 </div>

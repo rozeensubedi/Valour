@@ -59,7 +59,7 @@ const Navbar = React.memo(({navbarItems}) => {
                             )
                         })}
                     </ul>
-                    <a className="button" href="">
+                    <a className="button button-medium button-gradient button-rounded-medium" href="">
                         {navbarButton}
                     </a>
                 </div>

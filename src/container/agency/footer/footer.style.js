@@ -21,7 +21,7 @@ export const FooterStylingWrapper = styled.div`
         padding: 2rem 0;
     }
     .footer-logo > img {
-        width: 35rem;
+        width: 25rem;
         object-fit: cover;
     }
     .footer-logo:after {
