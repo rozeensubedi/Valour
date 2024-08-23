@@ -7,6 +7,7 @@ import RecentWork from "../../recent-works/recent-work"
 import Testimonials from "../../testimonial/testimonial"
 import ContactUs from "../../contact-us/contact-us"
 import Newsletter from "../../newsletter/newsletter"
+import Blog from "../../blog/blog"
 function Index() {
   return (
     <>
@@ -15,6 +16,7 @@ function Index() {
       <AboutMe/>
       <RecentWork/>
       <Testimonials/>
+      <Blog/>
       <ContactUs/>
       <Newsletter/>
     </>

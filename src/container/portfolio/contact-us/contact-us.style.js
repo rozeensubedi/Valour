@@ -15,6 +15,7 @@ const ContactUsStyle = styled.section`
     font-size: var(--site-font-size-small);
 
     }
+ 
   .info-group {
     gap: 3rem;
   }
@@ -25,7 +26,7 @@ const ContactUsStyle = styled.section`
     flex-direction: column;
     align-items: flex-start;
     justify-content: space-between;
-    height: 100%;
+    height: 85%;
     }
 `
 
