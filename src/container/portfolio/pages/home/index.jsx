@@ -9,6 +9,7 @@ import ContactUs from "../../contact-us/contact-us"
 import Newsletter from "../../newsletter/newsletter"
 import Blog from "../../blog/blog"
 import MySkills from "../../my-skills/my-skills"
+import WorkAndEducation from "../../work-and-education/work-and-education"
 function Index() {
   return (
     <>
@@ -16,6 +17,7 @@ function Index() {
       <Service />
       <AboutMe/>
       <MySkills/>
+      <WorkAndEducation/>
       <RecentWork/>
       <Testimonials/>
       <Blog/>
