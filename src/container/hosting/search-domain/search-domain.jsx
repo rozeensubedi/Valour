@@ -12,7 +12,7 @@ function SearchDomain({domainList}) {
             <div className="wrapper">
                 <div className="search-section-content">
                     <h2 className="site-title site-title-big mb-40">
-                        Find Your Best Domain Name
+                    Discover Your Perfect Domain Name
                     </h2>
                     <div className="search-bar">
                         <DomainSearchBar domainNames={domainNames}/>

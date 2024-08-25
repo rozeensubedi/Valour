@@ -8,7 +8,7 @@ import TeamStyle from "./team.style"
 import { Link } from "gatsby"
 
 function Team() {
-  const { ourDoctors} = data
+  const { ourDoctors } = data
   return (
     <TeamStyle>
       <div className="site-section site-team-section">
@@ -18,12 +18,14 @@ function Team() {
               <header>
                 <span className="sub-title">Our Doctors</span>
                 <h2 className="site-title site-title-big">
-                  Meet Our Specialists
+                  Meet Our Expert Specialists
                 </h2>
               </header>
             </div>
             <div className="column column-4 column-xs-12">
-              <Link className="button" to="/">See All Doctors</Link>
+              <Link className="button" to="/">
+                See All Doctors
+              </Link>
             </div>
           </div>
           <div className="team-section-slider">
@@ -50,12 +52,18 @@ function Team() {
               onSlideChange={() => {}}
             >
               {ourDoctors.map(
-                ({ name, designation, socialLinks, image ,animationAttribute}, index) => {
+                (
+                  { name, designation, socialLinks, image, animationAttribute },
+                  index
+                ) => {
                   return (
                     <SwiperSlide key={`ourdoctors-swiper-slide=${index}`}>
-                      <div className="team-section-content" data-aos={animationAttribute}>
+                      <div
+                        className="team-section-content"
+                        data-aos={animationAttribute}
+                      >
                         <div className="team-content-image">
-                          <img src={image} alt="Team"/>
+                          <img src={image} alt="Team" />
                         </div>
                         <div className="team-content-detail text-center">
                           <span className="team-sub-title">{designation}</span>
@@ -66,7 +74,9 @@ function Team() {
                             {socialLinks.map(({ link, icon }, index) => {
                               return (
                                 <li key={`socialLink-team-${index}`}>
-                                  <a href={link} aria-label="social-icon">{icon}</a>
+                                  <a href={link} aria-label="social-icon">
+                                    {icon}
+                                  </a>
                                 </li>
                               )
                             })}

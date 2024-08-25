@@ -9,14 +9,14 @@ import EmployeeEight from "../../../common/assets/images/hosting/team/team-8.web
 
 import React from "react"
 import {
-    FaFacebook,
-    FaTwitter,
-    FaLinkedinIn,
-    FaWhatsapp,
-    FaDribbble,
-    FaGithub,
+  FaFacebook,
+  FaTwitter,
+  FaLinkedinIn,
+  FaWhatsapp,
+  FaDribbble,
+  FaGithub,
 } from "react-icons/fa"
-import {FaCheck} from "react-icons/fa6"
+import { FaCheck } from "react-icons/fa6"
 
 import CloudHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/cloud-hosting.svg"
 import DedicatedHosting from "../../../common/assets/images/hosting/header/sub-menu/hosting/dedicated-hosting.svg"
@@ -108,77 +108,53 @@ export const data = {
     },
   ],
   domainListOne: [
-    {
-      name: ".ninja",
-      link: "/domain",
-    },
-    {
-      name: ".reviews",
-      link: "/domain",
-    },
-    {
-      name: ".wiki",
-      link: "/domain",
-    },
-    {
-      name: ".rentals",
-      link: "/domain",
-    },
+    { name: ".tech", link: "/domain" },
+    { name: ".design", link: "/domain" },
+    { name: ".studio", link: "/domain" },
+    { name: ".solutions", link: "/domain" },
   ],
   domainListTwo: [
-    {
-      name: ".nyx",
-      link: "/domain",
-    },
-    {
-      name: ".vegas",
-      link: "/domain",
-    },
-    {
-      name: ".website",
-      link: "/domain",
-    },
-    {
-      name: ".app",
-      link: "/domain",
-    },
+    { name: ".cloud", link: "/domain" },
+    { name: ".media", link: "/domain" },
+    { name: ".store", link: "/domain" },
+    { name: ".live", link: "/domain" },
   ],
   ourServices: [
     {
-      title: "Wordpress Hosting",
+      title: "WordPress Turbo Hosting",
       image: serviceImgOne,
       content:
-        "Optimized for WordPress, delivering fast, secure, and reliable performance tailored for your website.",
+        "Supercharge your WordPress site with ultra-fast load times, enhanced security features, and seamless updates, specifically designed for WordPress users.",
     },
     {
-      title: "Shared Hosting",
+      title: "Economy Hosting",
       image: serviceImgTwo,
       content:
-        "Affordable and beginner-friendly, it offers reliable performance for small websites and personal projects.",
+        "Get started with budget-friendly hosting that doesn’t compromise on reliability. Perfect for personal projects and small websites with easy scalability.",
     },
     {
-      title: "Cloud Servers",
+      title: "Enterprise Cloud Servers",
       image: serviceImgThree,
       content:
-        "Experience scalable, high-performance cloud servers, perfect for growing businesses.",
+        "Leverage the power of cloud computing with our enterprise-grade servers, offering unlimited scalability and top-tier performance for dynamic businesses.",
     },
     {
-      title: "Free Colocation ",
+      title: "Premium Colocation",
       image: serviceImgFour,
       content:
-        "Secure, reliable colocation services with 24/7 support, ensuring optimal performance and uptime.",
+        "Safeguard your data with our premium colocation services, featuring top-notch security, high redundancy, and 24/7 expert monitoring.",
     },
     {
-      title: "Virtual Private Server",
+      title: "Advanced VPS Hosting",
       image: serviceImgFive,
       content:
-        "Scalable and flexible, our VPS provides dedicated resources and control for growing businesses and applications.",
+        "Take control with our advanced Virtual Private Servers, delivering dedicated resources, full root access, and customizable configurations to meet your business needs.",
     },
     {
-      title: "Content Delivery Network",
+      title: "Global Content Delivery Network",
       image: serviceImgOne,
       content:
-        "Boost your website speed with our free CDN, ensuring faster, reliable content delivery worldwide.",
+        "Enhance your website’s global reach with our cutting-edge CDN, providing rapid content delivery and reduced latency across the world.",
     },
   ],
 
@@ -246,26 +222,26 @@ export const data = {
       imageAlt: "About Section Image",
       infoTitle: "Guaranteed Results",
       infoContent:
-        "Experience impactful results and expert support that drives your business forward, ensuring you achieve your goals confidently.",
+        "Unlock consistent growth with our cutting-edge hosting solutions, tailored to propel your business forward with unmatched reliability and speed.",
     },
     {
       image: aboutImgFour,
       imageAlt: "About Section Image",
       infoTitle: "Quality Services",
       infoContent:
-        "We deliver reliable, high-performance solutions with a focus on excellence and attention to detail, ensuring your business thrives confidently.",
+        "Experience unparalleled service with our state-of-the-art infrastructure, designed to deliver exceptional performance and elevate your online presence.",
     },
     {
       image: aboutImgFive,
       imageAlt: "About Section Image",
       infoTitle: "Dedicated 24/7 Support",
       infoContent:
-        "Get 24/7 expert assistance and solutions from our dedicated support team for seamless setup, troubleshooting, and ongoing assistance.",
+        "Our expert support team is available 24/7 to provide prompt, personalized assistance, ensuring your operations run smoothly at all times.",
     },
   ],
   bannerFeatureItems: [
-    { bannerSpan: "1M+", bannerTitle: "Active Website" },
-    { bannerSpan: "500K", bannerTitle: "Worldwide Website" },
+    { bannerSpan: "100+", bannerTitle: "Active Website" },
+    { bannerSpan: "500", bannerTitle: "Worldwide Website" },
     { bannerSpan: "48+", bannerTitle: "Web Apps" },
   ],
   blogItems: [
@@ -301,40 +277,29 @@ export const data = {
     {
       image: ctaImg,
       imageAlt: "CTA image",
-      title: "30 Days Refund",
+      title: "30-Day Refund",
       content:
-        "Share processes an data secure lona need to know basis without the need.",
-      buttonText: "We don't compromise",
+        "Try our service risk-free for 30 days. If you're not satisfied, get a full refund, no questions asked.",
+      buttonText: "Get Started",
     },
     {
       image: ctaImgTwo,
       imageAlt: "CTA image",
-      title: "Build and protect your brand",
+      title: "Protect Your Brand",
       content:
-        "Share processes an data secure lona need to know basis without the need.",
-      buttonText: "Know More",
+        "Ensure your brand'%E2%80%99's security and reliability with our hosting solutions.",
+      buttonText: "Learn More",
     },
   ],
+
   footerAcceptedPayments: [JCB, MasterCard, Paypal, Visa],
   domainList: [
-    { name: ".com", price: "$5.99", link: "/domain" },
-    { name: ".in", price: "$3.49", link: "/domain" },
-    { name: ".org", price: "$6.99", link: "/domain" },
-    {
-      name: ".net",
-      price: "$8.99",
-      link: "/domain",
-    },
-    {
-      name: ".biz",
-      price: "$7.49",
-      link: "/domain",
-    },
-    {
-      name: ".app",
-      price: "$4.99",
-      link: "/domain",
-    },
+    { name: ".tech", price: "$6.99", link: "/domain" },
+    { name: ".io", price: "$9.99", link: "/domain" },
+    { name: ".xyz", price: "$3.99", link: "/domain" },
+    { name: ".store", price: "$7.49", link: "/domain" },
+    { name: ".online", price: "$5.49", link: "/domain" },
+    { name: ".site", price: "$4.99", link: "/domain" },
   ],
   teamList: [
     {
@@ -342,81 +307,91 @@ export const data = {
       altImage: "Our Team",
       designation: "Chief Technology Officer",
       name: "Bethany Anthony",
-      description: "Oversees all technical aspects, driving innovation and ensuring robust, secure hosting solutions for our customers.",
+      description:
+        "Leads technical strategies and innovations, ensuring our hosting solutions are secure and cutting-edge.",
     },
     {
       image: EmployeeTwo,
-      designation: "Project Manager",
       altImage: "Our Team",
+      designation: "Project Manager",
       name: "Lucas Portus",
-      description: "Coordinates projects to deliver timely, efficient solutions, ensuring exceptional service and seamless user experiences.",
+      description:
+        "Manages projects to deliver efficient solutions and exceptional service, ensuring seamless user experiences.",
     },
     {
       image: EmployeeThree,
-      designation: "Chief Operating Officer",
       altImage: "Our Team",
+      designation: "Chief Operating Officer",
       name: "Sarah Lee",
-      description: "Manages daily operations, optimizing processes and ensuring smooth, efficient service delivery for our clients.",
+      description:
+        "Oversees daily operations, streamlining processes for efficient and smooth service delivery.",
     },
     {
       image: EmployeeFour,
-      designation: "HR Manager",
       altImage: "Our Team",
+      designation: "HR Manager",
       name: "James Smith",
-      description: "Handles recruitment, employee relations, and development, fostering a positive work environment and team growth.",
+      description:
+        "Leads recruitment and employee development, fostering a positive work environment and team growth.",
     },
     {
       image: EmployeeFive,
       altImage: "Our Team",
       designation: "Systems Administrator",
       name: "Claude C. Gray",
-      description: "Maintains and optimizes server infrastructure, ensuring reliable performance and security for uninterrupted hosting services.",
+      description:
+        "Maintains and optimizes our server infrastructure, ensuring reliable performance and security.",
     },
     {
       image: EmployeeSix,
-      designation: "Web Developer",
       altImage: "Our Team",
+      designation: "Web Developer",
       name: "Grace Fowler",
-      description: "Designs and builds user-friendly, responsive websites, enhancing functionality and performance for a seamless online experience.",
+      description:
+        "Creates user-friendly, responsive websites to enhance functionality and performance.",
     },
     {
       image: EmployeeSeven,
-      designation: "DevOps Engineer",
       altImage: "Our Team",
+      designation: "DevOps Engineer",
       name: "Robert P. Dunn",
-      description: "Integrates development and operations, automating processes and ensuring efficient deployment and reliability of our hosting services.",
+      description:
+        "Streamlines development and operations, automating processes for efficient deployment and service reliability.",
     },
     {
       image: EmployeeEight,
-      designation: "Network Engineer",
       altImage: "Our Team",
+      designation: "Network Engineer",
       name: "Milla Monckton",
-      description: "Designs and manages network infrastructure, ensuring robust connectivity and security for optimal hosting performance.",
+      description:
+        "Designs and manages network infrastructure, ensuring robust connectivity and optimal performance.",
     },
   ],
+
   testimonialItems: [
     {
       image: ClientImageOne,
       infoContent:
-        "Partnering with this company has transformed our online presence. Their hosting services are fast, secure, and incredibly reliable. The support team is always available, ensuring our website runs smoothly without any issues.",
+        "Working with this team has been a game changer for our online presence. Their hosting is not only fast and reliable but also backed by outstanding support. We feel confident knowing our website is in good hands.",
       title: "Jason Reynolds",
       semiTitle: "CEO, TechWave Innovations",
     },
     {
       image: ClientImageTwo,
       infoContent:
-        "Exceptional service and reliability! Our business relies heavily on uptime, and they've consistently delivered. Their cloud solutions are powerful and scalable, perfectly suiting our growing needs.",
+        "The service we've received is top-notch. With their reliable hosting and robust cloud solutions, we've never had to worry about downtime. Their scalability perfectly matches our expanding needs.",
       title: "Laura Kim",
       semiTitle: "COO, Nexus Global",
     },
     {
       image: ClientImageThree,
       infoContent:
-        "Switching to their services was the best decision we made. Our website is faster, more secure, and their support team is incredibly responsive. We've seen a significant improvement in our online performance.",
+        "Choosing their hosting services was a fantastic decision. We've experienced faster load times, improved security, and stellar support. Our online performance has greatly benefited from their expertise.",
       title: "Daniel Lewis",
       semiTitle: "Founder, NextGen Ventures",
     },
   ],
+
   pricing: [
     {
       type: "basic",

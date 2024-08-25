@@ -11,14 +11,14 @@ function Banner({ bannerFeatureItems }) {
         <div className="column-row">
           <div className="column column-6 column-sm-12">
             <header className="section-header">
-              <span className="sub-title">Fast WordPress Hosting</span>
+              <span className="sub-title">Premium WordPress Hosting</span>
               <h2 className="site-title site-title-big">
-                Establish Your Business Presence On The Internet.
+                Build a Powerful Online Presence with Valour.
               </h2>
               <div className="section-subtitle">
-                Experience lightning-fast speeds, unparalleled uptime, and
-                exceptional support with GoHost. Join thousands of satisfied
-                customers today!
+                Enjoy blazing-fast speeds, unbeatable uptime, and world-class
+                support with Valour. Join a community of thriving businesses
+                today!
               </div>
             </header>
 

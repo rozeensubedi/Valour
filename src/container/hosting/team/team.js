@@ -6,14 +6,13 @@ function TeamSection({ teamList }) {
   return (
     <TeamSectionWrapper className="site-section site-team-section">
       <div className="wrapper">
-        <header className="section-header section-header-center">
-          <span className="sub-title">Here to Help, Here to Host</span>
-          <h2 className="site-title site-title-big">Our Staff Members</h2>
-          <div className="section-subtitle">
-            Our skilled staff delivers excellence, ensuring your online journey
-            is seamless, successful, and stress-free.
-          </div>
-        </header>
+      <header className="section-header section-header-center">
+  <span className="sub-title">Dedicated to Your Success</span>
+  <h2 className="site-title site-title-big">Meet Our Team</h2>
+  <div className="section-subtitle">
+    Our expert team is committed to making your online experience smooth, successful, and stress-free.
+  </div>
+</header>
       </div>
       <div className="wrapper">
         <div className="column-row column-row-collapse ">

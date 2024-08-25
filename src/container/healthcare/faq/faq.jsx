@@ -16,7 +16,7 @@ function Faq() {
             <div className="column column-6 column-sm-12" data-aos="flip-up">
               <span className="sub-title">FAQS</span>
               <h2 className="site-title site-title-big mb-50">
-                Frequently Asked Have <br /> Any Question ?
+              Frequently Asked Questions <br /> Have Any Queries?
               </h2>
               <div className="faq-wrapper">
                 {faqs.map(

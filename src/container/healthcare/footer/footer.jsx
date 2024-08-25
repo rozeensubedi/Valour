@@ -7,7 +7,7 @@ import { IoIosArrowForward } from "react-icons/io"
 import { data } from "../../../common/data/healthcare/index.js"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healtcare-logo-light.webp"
 import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"
-import {Link} from "gatsby";
+import { Link } from "gatsby"
 
 function Footer() {
   const { navbar, blogs, socialLinks } = data
@@ -30,15 +30,15 @@ function Footer() {
                 </p>
                 <ul>
                   <li>
-                    <IoLocationOutline color={"#04CE78"}/>
+                    <IoLocationOutline color={"#04CE78"} />
                     2478 Street City Ohio 90255
                   </li>
                   <li>
-                    <CiMail color={"#04CE78"}/>
+                    <CiMail color={"#04CE78"} />
                     no-reply@wpmotif.com
                   </li>
                   <li>
-                    <FiPhone color={"#04CE78"}/>
+                    <FiPhone color={"#04CE78"} />
                     +(402) 763 282 46
                   </li>
                 </ul>
@@ -70,13 +70,13 @@ function Footer() {
                     <IoIosArrowForward /> Cardiology Care
                   </li>
                   <li>
-                    <IoIosArrowForward /> Cardiology Care
+                    <IoIosArrowForward /> Neurology Services
                   </li>
                   <li>
-                    <IoIosArrowForward /> Cardiology Care
+                    <IoIosArrowForward /> Pediatric Care
                   </li>
                   <li>
-                    <IoIosArrowForward /> Cardiology Care
+                    <IoIosArrowForward /> Orthopedic Treatments
                   </li>
                 </ul>
               </div>
@@ -92,16 +92,15 @@ function Footer() {
                     if (index < 2) {
                       return (
                         <FooterBlogItem
-                        key={`footerblog-${index}`}
-                        index={index}
-                        link={link}
-                        image={image}
-                        title={title}
-                        date={date}
+                          key={`footerblog-${index}`}
+                          index={index}
+                          link={link}
+                          image={image}
+                          title={title}
+                          date={date}
                         />
                       )
-                    }
-                    else return <></>;
+                    } else return <></>
                   }
                 )}
               </div>
@@ -111,7 +110,8 @@ function Footer() {
             <div className="column column-12">
               <div className="footer-bottom-area">
                 <p>
-                  Copyright {new Date().getFullYear()} <strong>Valour</strong>. All Rights Reserved.
+                  Copyright {new Date().getFullYear()} <strong>Valour</strong>.
+                  All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
                   {socialLinks.map(({ link, icon }, index) => {

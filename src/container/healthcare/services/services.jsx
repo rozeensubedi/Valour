@@ -15,7 +15,7 @@ function Service() {
               <header>
                 <span className="sub-title">OUR SERVICES</span>
                 <h2 className="site-title site-title-big">
-                  Our Most Popular Medical Services
+                Explore Our Most Popular Medical Services
                 </h2>
               </header>
             </div>
