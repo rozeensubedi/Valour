@@ -8,11 +8,8 @@ function Service() {
       <div className="site-section">
         <div className="wrapper">
           <span className="semi-title">Services</span>
-          <h3 className="site-title site-title-big">My specialties</h3>
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Harum odio
-            officia, eum quia sit nemo ipsa laudantium labore
-          </p>
+          <h3 className="site-title site-title-big mb-30">My specialties</h3>
+
           <div className="services-wrapper">
             <div className="column-row">
               <div className="column column-4">
