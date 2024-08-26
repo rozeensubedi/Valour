@@ -13,7 +13,7 @@ function ContactUs({ accordianList }) {
 
   return (
     <ContactUsStyle>
-      <div className="site-section site-contact-section">
+      <div className="site-section section-spacing-medium site-contact-section">
         <div className="wrapper">
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-sm-12">
@@ -28,7 +28,12 @@ function ContactUs({ accordianList }) {
                           content={
                             <div className="column-row">
                               <div className="column column-4">
-                              <img src={image} alt={title}  height={"100%"} width={"100%"}/>
+                                <img
+                                  src={image}
+                                  alt={title}
+                                  height={"100%"}
+                                  width={"100%"}
+                                />
                               </div>
                               <div className="column column-8">
                                 <h3 className="site-title site-title-small mb-10">
@@ -46,7 +51,6 @@ function ContactUs({ accordianList }) {
                                       </span>
                                     )
                                   })}
-                              
                               </div>
                             </div>
                           }

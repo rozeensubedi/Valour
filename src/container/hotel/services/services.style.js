@@ -64,6 +64,16 @@ const ServicesStyle = styled.section`
     position: absolute;
     bottom: -43rem;
   }
+  .service-content-details:hover .service-content-image:before {
+    transform: translate(0, 0);
+    width: calc(100% - 30px);
+    height: calc(100% - 30px);
+    margin: 5px;
+    top: 1rem;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
   @media only screen and (min-width: 1101px) {
     .services-section-content .swiper-slide-next .service-content-details {
       margin-top: 5rem;

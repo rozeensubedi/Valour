@@ -2,6 +2,8 @@ import React from "react"
 import AboutStyle from "./about.style"
 import AboutImg from "../../../common/assets/images/crypto/about/about-image.webp"
 import { FaSquare } from "react-icons/fa"
+import ShapeRight from "../shape-right/shape-right"
+import { Link } from "gatsby"
 
 function About({ aboutItems, aboutImage }) {
   return (
@@ -19,44 +21,41 @@ function About({ aboutItems, aboutImage }) {
               </div>
             </div>
             <div className="column column-6 column-md-12 column-sm-12">
-              <div className="about-content-detail">
+              <header className="section-header">
                 <span className="sub-title">About us</span>
-                <h3 className="site-title site-title-big">
+                <h2 className="site-title site-title-big">
                   Cryptoland Theme is the best for your ICO
-                </h3>
-                <p>
-                  Cryptocash is one of the most transformative technologies
-                  since the invention of the Internet. Cryptocash stands firmly
-                  in support of financial freedom and the liberty that Bitcoin
-                  provides globally for anyone to voluntarily participate in a
-                  permissionless and decentralized network. which empowers
-                  people to not be marginalized by governments and financial
-                  institutions. Bitcoin is freedom.
-                </p>
-                <div className="about-feature-list mb-30">
-                  <ul>
-                    {aboutItems &&
-                      aboutItems.map((item, index) => {
-                        return (
-                          <li>
-                            <FaSquare
-                              size={8}
-                              color="var(--site-primary-color)"
-                              aria-hidden="true"
-                            />
-                            {item}{" "}
-                          </li>
-                        )
-                      })}
-                  </ul>
+                </h2>
+                <div className="section-subtitle">
+                  Cryptocash champions financial freedom, empowering global
+                  participation in Bitcoin's decentralized, permissionless
+                  network against marginalization.
                 </div>
-                <a className="site-button" href="">
-                  let's start
-                </a>
+              </header>
+              <div className="about-feature-list mb-30">
+                <ul>
+                  {aboutItems &&
+                    aboutItems.map((item, index) => {
+                      return (
+                        <li>
+                          <FaSquare
+                            size={15}
+                            color="var(--site-primary-color)"
+                            aria-hidden="true"
+                          />
+                          {item}{" "}
+                        </li>
+                      )
+                    })}
+                </ul>
               </div>
+              <Link to="/" className="button button-rounded-small">
+                let's start
+              </Link>
             </div>
           </div>
         </div>
+        <ShapeRight />
       </div>
     </AboutStyle>
   )

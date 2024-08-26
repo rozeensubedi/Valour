@@ -25,13 +25,17 @@ const BlogStyle = styled.section`
     z-index: -1;
   }
   .event-section-content img {
-    height: 25rem;
+    height: 30rem;
     width: 100%;
     object-fit: cover;
     border-bottom: 0.1rem solid rgba(200, 200, 200, 0.3);
   }
   .event-content-detail {
-    padding: 3rem;
+    padding: 2rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 30rem;
   }
   .event-time-date span,
   .event-location {
@@ -45,14 +49,6 @@ const BlogStyle = styled.section`
     display: flex;
     align-items: center;
     justify-content: space-between;
-  }
-  .event-content-button .site-button {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    justify-content: center;
-    width: 100%;
-    text-align: center;
   }
   @media only screen and (min-width: 992px) and (max-width: 1100px) {
     .event-content-button .site-button {

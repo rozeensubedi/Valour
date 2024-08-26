@@ -2,11 +2,6 @@ import React from "react"
 import OurPartnersStyle from "./our-partners.style"
 import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay } from "swiper/modules"
-import PartnerImgOne from "../../../common/assets/images/crypto/partners/partner-image-one.webp"
-import PartnerImgTwo from "../../../common/assets/images/crypto/partners/partner-image-two.webp"
-import PartnerImgThree from "../../../common/assets/images/crypto/partners/partner-image-three.webp"
-import PartnerImgFour from "../../../common/assets/images/crypto/partners/partner-image-four.webp"
-import PartnerImgFive from "../../../common/assets/images/crypto/partners/partner-image-five.webp"
 
 // Import Swiper styles
 import "swiper/css"

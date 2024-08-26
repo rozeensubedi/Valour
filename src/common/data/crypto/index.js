@@ -39,13 +39,17 @@ import TeamOne from "../../assets/images/crypto/team/team-image-one.webp"
 import TeamTwo from "../../assets/images/crypto/team/team-image-two.webp"
 import TeamThree from "../../assets/images/crypto/team/team-image-three.webp"
 import TeamFour from "../../assets/images/crypto/team/team-image-four.webp"
+import TeamFive from "../../assets/images/crypto/team/team-image-five.webp"
+import TeamSix from "../../assets/images/crypto/team/team-image-six.webp"
+import TeamSeven from "../../assets/images/crypto/team/team-image-seven.webp"
+import TeamEight from "../../assets/images/crypto/team/team-image-eight.webp"
 import { FiMinus } from "react-icons/fi"
 import EventOne from "../../assets/images/crypto/events/event-image-one.webp"
 import EventTwo from "../../assets/images/crypto/events/event-image-two.webp"
 import EventThree from "../../assets/images/crypto/events/event-image-three.webp"
 
-import GraphDownImage from "../../assets/images/crypto/market-update/graph-down.webp";
-import GraphUpImage from "../../assets/images/crypto/market-update/graph-up.webp";
+import GraphDownImage from "../../assets/images/crypto/market-update/graph-down.webp"
+import GraphUpImage from "../../assets/images/crypto/market-update/graph-up.webp"
 
 const data = {
   navList: [
@@ -175,6 +179,8 @@ const data = {
     PartnerImgThree,
     PartnerImgFour,
     PartnerImgFive,
+    PartnerImgOne,
+    PartnerImgTwo,
   ],
   tokenSaleList: [
     "Investment Opportunity",
@@ -239,7 +245,7 @@ const data = {
   ],
   teamList: [
     {
-      name: "Emily Zhang",
+      name: "Li Qin Kuo",
 
       designation: "Blockchain Architect",
       image: TeamOne, // Add the appropriate image URL or import he
@@ -253,7 +259,7 @@ const data = {
       ],
     },
     {
-      name: "Rajesh Kumar",
+      name: "Kent S. Galloway",
       designation: "Lead  Contract Developer",
       image: TeamTwo, // Add the appropriate image URL or import here
       socialLinkOne: [
@@ -282,6 +288,58 @@ const data = {
       name: "Yuvhen Oleksiy",
       designation: "Marketing Strategist",
       image: TeamFour, // Add the appropriate image URL or import here
+      socialLinkOne: [
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+      ],
+      socialLinkTwo: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaPinterestP />, link: "https://www.pinterest.com" },
+      ],
+    },
+    {
+      name: "Gerardo Arambula",
+      designation: "Marketer",
+      image: TeamFive, // Add the appropriate image URL or import he
+      socialLinkOne: [
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+      ],
+      socialLinkTwo: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaPinterestP />, link: "https://www.pinterest.com" },
+      ],
+    },
+    {
+      name: "Candida Young",
+      designation: "Entrepreneur",
+      image: TeamSix, // Add the appropriate image URL or import here
+      socialLinkOne: [
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+      ],
+      socialLinkTwo: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaPinterestP />, link: "https://www.pinterest.com" },
+      ],
+    },
+    {
+      name: "Matthew Hudgins",
+      designation: "Blockchain Entrepreneur",
+      image: TeamSeven, // Add the appropriate image URL or import here
+      socialLinkOne: [
+        { icon: <FaFacebook />, link: "https://www.facebook.com" },
+        { icon: <FaTwitter />, link: "https://www.twitter.com" },
+      ],
+      socialLinkTwo: [
+        { icon: <FaLinkedinIn />, link: "https://www.linkedin.com" },
+        { icon: <FaPinterestP />, link: "https://www.pinterest.com" },
+      ],
+    },
+    {
+      name: "Sherry Buttram",
+      designation: "Fin-Tech Investor",
+      image: TeamEight, // Add the appropriate image URL or import here
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -368,26 +426,27 @@ const data = {
   ],
   getInTouch: [
     {
-      text: "123 Main Street, Suite 100, Anytown, CA 12345, USA",
+      text: "123 Main Street, Suite 100 <br/> Anytown, CA 12345, USA",
       icon: <FaRegAddressCard size={40} color="var(--site-primary-color)" />,
     },
     {
-      text: "Monday - Friday: 9:00 AM - 6:00 PM, Saturday - Sunday: Closed",
+      text: "Monday - Friday: 9:00 AM - 6:00 PM <br/> Saturday - Sunday: Closed",
       icon: <FaRegCalendarDays size={40} color="var(--site-primary-color)" />,
     },
     {
-      text: "Phone: +1 234 567 890, Email: support@example.com, Response within 24 hours",
+      text: "Phone: +1 234 567 890 <br/> Email: support@example.com, <br/> Response within 24 hours",
       icon: <FaPhoneAlt size={40} color="var(--site-primary-color)" />,
     },
   ],
   blogItems: [
     {
       location: "London, UK",
-      title: "Blockchain Revolution: How Decentralization is Changing the World",
+      title:
+        "Blockchain Revolution: How Decentralization is Changing the World",
       date: "30/08/2024",
       time: "11:00 AM",
       link: "/",
-      image: EventOne
+      image: EventOne,
     },
     {
       location: "Singapore",
@@ -395,8 +454,7 @@ const data = {
       date: "05/09/2024",
       time: "2:00 PM",
       link: "/",
-      image: EventTwo
-
+      image: EventTwo,
     },
     {
       location: "Tokyo, Japan",
@@ -404,11 +462,10 @@ const data = {
       date: "12/09/2024",
       time: "10:00 AM",
       link: "/",
-      image: EventThree
-
+      image: EventThree,
     },
   ],
-   footerList : [
+  footerList: [
     {
       title: "Company",
       content: [
@@ -436,7 +493,6 @@ const data = {
         { link: "/", text: "Our Location" },
       ],
     },
-  ]
-  
+  ],
 }
 export default data

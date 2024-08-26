@@ -1274,6 +1274,7 @@ input[type="submit"]:hover {
 .site-section {
     padding-top: 9rem;
     padding-bottom: 9rem;
+    position: relative;
 }
 
 .section-header {

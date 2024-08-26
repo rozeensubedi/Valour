@@ -25,14 +25,14 @@ function SaleCountdownSectionOne() {
         <p className="mb-30">Price 1(DDT) = $0.000139 per (USD)</p>
         <div className="progress-bar-area">
           <div className="total-and-targeted">
-            <p>Total Raise: 25,555 USD (26%)</p>
-            <p>Targeted Raise: 100,000 USD</p>
+            <span>Total Raise: 25,555 USD (26%)</span>
+            <span>Targeted Raise: 100,000 USD</span>
           </div>
-          <div className="progress-bar mb-30">
+          <div className="progress-bar mb-40">
             <div className="active-progress-bar"></div>
           </div>
         </div>
-        <Link className="site-button" to="/" aria-label="Buy Token">
+        <Link className="button button-rounded-small" to="/" aria-label="Buy Token">
           Buy Token
         </Link>
       </div>

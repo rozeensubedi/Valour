@@ -17,7 +17,9 @@ function MarketUpdate({ tableItems }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-8">
-              <h2 className="site-title site-title-big">Market Update</h2>
+              <header className="section-header">
+                <h2 className="site-title site-title-big">Market Update</h2>
+              </header>
             </div>
             <div className="column column-4">
               <a href="#" aria-label="See all coins">

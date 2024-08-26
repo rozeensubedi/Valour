@@ -1,8 +1,8 @@
 import styled from "styled-components"
 
 const ContactUsStyle = styled.section`
-  .site-section.site-contact-section {
-    padding: 0 0 10rem;
+  .site-section.site-contact-section{
+    margin-bottom: 6rem;
   }
   .contact-content.contact-left-content{
     background-color: #f8f4f1;

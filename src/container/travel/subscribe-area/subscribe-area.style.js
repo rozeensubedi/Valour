@@ -5,6 +5,10 @@ const SubscribeAreaStyle = styled.section`
   .site-section.site-subscribe-section {
     padding: 0;
     background-color: #e6e9e4;
+    margin: 6rem 0;
+  }
+  .site-subscribe-section .wrapper-fluid {
+    padding: 0;
   }
   .subscribe-left-content {
     background-image: url(${SubscribeImg});
@@ -38,20 +42,16 @@ const SubscribeAreaStyle = styled.section`
   }
   .subscribe-form {
     display: flex;
-    align-items: end;
-    gap: 2rem;
+    align-items: stretch;
   }
   .subscribe-form input[type="email"] {
     outline: none;
     background: transparent;
     border-radius: 0;
-    font-size: 1.8rem !important;
-    padding: 1.2rem 0 !important;
-    margin: 0 !important;
-    border-bottom: 0.1rem solid #c3c3c3 !important;
-  }
-  input[type="submit"] {
-    border-radius: 0.4rem;
+    font-size: 1.6rem;
+    padding: 1.2rem 2rem ;
+    margin: 0;
+    border: 0.1rem solid #c3c3c3;
   }
   @media only screen and (max-width: 991px) {
     .subscribe-content {
@@ -65,7 +65,7 @@ const SubscribeAreaStyle = styled.section`
       padding-right: 5rem;
     }
   }
-  @media only screen and (min-width: 992px) and (max-width:1500px){
+  @media only screen and (min-width: 992px) and (max-width: 1500px) {
     .subscribe-content.subscribe-right-content,
     .subscribe-content.subscribe-left-content {
       padding-left: 8rem;

@@ -7,7 +7,7 @@ const AboutStyle = styled.section`
     grid-template-columns: auto auto;
     margin: 0;
   }
-  .site-about-section .column-6{
+  .site-about-section .column-6 {
     align-self: center;
   }
   .about-image-content {
@@ -18,10 +18,13 @@ const AboutStyle = styled.section`
     gap: 1rem;
     align-items: center;
     margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
   }
   @media only screen and (min-width: 1201px) {
-    .about-content-detail {
-      padding-left: 8rem;
+    .site-about-section .column-6:last-child {
+      padding-left: 4rem;
     }
   }
 `

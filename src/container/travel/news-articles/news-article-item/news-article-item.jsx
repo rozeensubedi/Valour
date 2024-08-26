@@ -9,8 +9,8 @@ import { FaExternalLinkAlt } from "react-icons/fa"
 function NewsArticleItem({ title, content, date, author, image, link }) {
   return (
     <NewsArticleItemStyle>
-      <div className="blog-item">
-        <div className="blog-item-image-hover">
+      <div className="blog-content-detail">
+        <div className="blog-content-image">
           <img src={image} alt={title} loading="lazy" height={"100%"} width={"100%"} />
           <Link
             to={link}
