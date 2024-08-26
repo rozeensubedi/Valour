@@ -5,7 +5,7 @@ function StartedContentInfo({image, title, content}) {
     <div className="started-content-info">
     <img src={image} alt='started-content-alt' loading='lazy'/>
     <div className="started-content-detail">
-      <h3 className="site-title site-title-xs-small mb-10">
+      <h3 className="site-title site-title-medium mb-10">
         {title}
       </h3>
       <p>

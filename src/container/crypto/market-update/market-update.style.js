@@ -6,7 +6,7 @@ const MarketUpdateStyle = styled.section`
     gap: 2rem;
     flex-wrap: wrap;
     align-items: center;
-    margin: 3rem 0 5rem;
+    margin: 0 0 5rem;
   }
   .market-tables-detail li {
     padding: 0.6rem 2rem;
@@ -14,10 +14,10 @@ const MarketUpdateStyle = styled.section`
     font-size: 1.4rem;
     font-weight: 600;
     cursor: pointer;
-    background: linear-gradient(to right, #2e64fe, #4184fc);
+    background-color: var(--site-primary-color);
   }
   .market-tables-detail li a {
-    color: var(--site-text-color);
+    color: var(--site-alt-text-color);
   }
   .site-market-section .column-4 {
     text-align: right;
@@ -44,7 +44,11 @@ const MarketUpdateStyle = styled.section`
   .market-table tbody tr {
     height: 9rem;
     vertical-align: middle;
+    background-color: #28213b;
     border-bottom: 0.1rem solid rgba(255, 255, 255, 0.2);
+  }
+  .market-table tbody tr:nth-child(even) {
+    background-color: #285266;
   }
   .market-table tbody tr:hover {
     background: rgba(55, 114, 255, 0.1);
@@ -78,7 +82,7 @@ const MarketUpdateStyle = styled.section`
   }
   .table-button a {
     padding: 0.8rem 3rem;
-    border: 0.2rem solid #2e64fe;
+    border: 0.2rem solid var(--site-primary-color);
     border-radius: 2.4rem;
     font-size: 1.4rem;
     color: var(--site-text-color);

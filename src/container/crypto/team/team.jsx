@@ -7,10 +7,13 @@ function Team({ teamList }) {
     <TeamStyle id="team">
       <div className="site-section site-team-section">
         <div className="wrapper">
-          <header className="site-header text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">Team Member</span>
             <h2 className="site-title site-title-big">Our Dedicated Team</h2>
-            <p>Always ready our team to help you</p>
+            <div className="section-subtitle">
+              Our team player alway finds effective ways to improve the product
+              and process
+            </div>
           </header>
           <div className="team-section-content">
             <div className="column-row">
@@ -21,7 +24,7 @@ function Team({ teamList }) {
                     index
                   ) => {
                     return (
-                      <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
+                      <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-50">
                         <TeamItem
                           image={image}
                           name={name}

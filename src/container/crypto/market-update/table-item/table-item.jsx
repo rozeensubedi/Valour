@@ -1,3 +1,4 @@
+import { Link } from "gatsby"
 import React from "react"
 import { FaRegStar } from "react-icons/fa"
 
@@ -15,7 +16,7 @@ function TableItem({
   return (
     <tr>
       <td className="table-icons">
-        <FaRegStar aria-label="Favorite"/>
+        <FaRegStar aria-label="Favorite" />
       </td>
       <td className="table-number">{number}</td>
       <td className="table-name">
@@ -38,13 +39,17 @@ function TableItem({
       <td className="table-cap">{marketCap}</td>
       <td
         className={
-          percentage.startsWith(0) == "+" ? "table-graph-up" : "table-graph-down"
+          percentage.startsWith(0) == "+"
+            ? "table-graph-up"
+            : "table-graph-down"
         }
       >
-        <img src={graph} alt="graph placeholder"/>
+        <img src={graph} alt="graph placeholder" />
       </td>
       <td className="table-button">
-        <a href={coinLink} aria-label={`Trade ${coinName}`}>Trade</a>
+        <Link to="/" className="button button-transparent">
+          Trade
+        </Link>
       </td>
     </tr>
   )

@@ -7,11 +7,13 @@ function Blogs({ blogItems }) {
     <BlogStyle>
       <div className="site-section site-events-section">
         <div className="wrapper">
-          <header className="site-header text-center mb-40">
+          <header className="section-header section-header-center">
             <h2 className="site-title site-title-big">Latest Blog Posts</h2>
-            <p>
+            <div className="section-subtitle">
               Sed aliquet leo eget accumsan commodo. Phasellus commodo gravida
               vestibulum. Aenean a semper neque, sit.
+            </div>
+            <p>
             </p>
           </header>
           <div className="events-content-wrapper">

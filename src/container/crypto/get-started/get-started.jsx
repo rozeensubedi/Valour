@@ -1,24 +1,22 @@
 import React from "react"
 import GetStartedStyling from "./get-started.style"
-import { Link } from "gatsby"
 import { FiUserPlus } from "react-icons/fi"
-import ContainerOne from "../../../common/assets/images/crypto/get-started/started-image-one.webp"
 import GSContainerOne from "./gs-container-one/gs-container-one"
 import StartedContentInfo from "./started-content-info/started-content-info"
-import { Container } from "@mui/material"
+import ShapeLeft from "../shape-left/shape-left"
 
 function GetStarted({ getStartedSteps }) {
   return (
     <GetStartedStyling>
       <div className="site-section site-started-section">
         <div className="wrapper">
-          <header className="site-header text-center mb-40">
+          <header className="section-header section-header-center">
             <span className="sub-title">Get Started</span>
             <h2 className="site-title site-title-big ">Step by Step Process</h2>
-            <p>
+            <div className="section-subtitle">
               Can’t wait to try ICO Crypto? You don’t have to! Getting started
               is a matter of minutes.
-            </p>
+            </div>
           </header>
           <div className="started-section-content">
             <div className="column-row">
@@ -29,7 +27,7 @@ function GetStarted({ getStartedSteps }) {
                   }
                   title="Create Account"
                   content="Create your account today to unlock a world of possibilities in the
-        cryptocurrency and decentralized finance space."
+                          cryptocurrency and decentralized finance space."
                   btnContent="Signup"
                   link="/"
                 />
@@ -49,6 +47,7 @@ function GetStarted({ getStartedSteps }) {
             </div>
           </div>
         </div>
+        <ShapeLeft />
       </div>
     </GetStartedStyling>
   )

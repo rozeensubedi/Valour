@@ -13,10 +13,10 @@ function BlogItem({image, location, title, date, time, buttonText, link}) {
           <FaMapLocationDot size={20} color="#c1c7de" />
           <span>{location}</span>
         </div>
-        <h3 className="site-title site-title-xs-small mb-20">
+        <h3 className="site-title site-title-small mb-20">
           {title}
         </h3>
-        <div className="event-time-date mb-30">
+        <div className="event-time-date mb-20">
           <span>
             <MdOutlineDateRange />
             {date}
@@ -26,8 +26,8 @@ function BlogItem({image, location, title, date, time, buttonText, link}) {
             {time}
           </span>
         </div>
-        <div className="event-content-button">
-          <Link to={link} className="site-button">
+        <div className="event-content-button text-center">
+          <Link to={link} className="button button-block button-rounded-medium">
             <span date-text="Find our more">{buttonText}</span>{" "}
             <GoArrowUpRight size={20} />
           </Link>

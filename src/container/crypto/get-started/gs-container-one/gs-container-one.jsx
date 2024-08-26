@@ -12,7 +12,7 @@ function GSContainerOne({icon, title, content, btnContent, link}) {
         {content}
       </p>
       <div className="link-wrapper">
-        <Link to={link} className="site-button">
+        <Link to={link} className="button button-rounded-small">
           {btnContent}
         </Link>
       </div>

@@ -6,6 +6,7 @@ import Banner from "../../banner/banner"
 import Header from "../../header/header"
 import { Seo } from "../../../../common/components/seo"
 import data from "../../../../common/data/crypto"
+import Highlights from "../../highlights/highlights"
 
 // Lazy load components
 const GetStarted = lazy(() => import("../../get-started/get-started"))
@@ -26,7 +27,7 @@ function Home() {
     <>
       <CryptoGlobalStyle />
       <Seo />
-
+      <Highlights/>
       <Header navList={data.navList} logoImage={data.LogoImage} />
       <Banner cryptoLogo={data.cryptoLogo} bannerImage={data.bannerImage} />
       <Suspense fallback={<div>Loading...</div>}>

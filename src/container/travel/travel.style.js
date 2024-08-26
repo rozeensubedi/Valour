@@ -8,8 +8,8 @@ const TravelStyle = createGlobalStyle`
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
   --site-link-color: #020617;
-  --site-primary-color: #009b13;
-  --site-secondary-color: #a2b05b;
+  --site-primary-color: #702fff;
+  --site-secondary-color: #000248;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);

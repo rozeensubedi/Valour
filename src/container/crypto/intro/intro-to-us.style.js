@@ -1,25 +1,26 @@
 import styled from "styled-components"
 
 const IntroToUsStyle = styled.section`
-  .intro-left-content > p {
-    font-size: 2rem;
-  }
-  .site-intro-section .column-6{
+  .site-intro-section .column-6 {
     align-self: center;
-  } 
-  .intro-feature-list h4 {
+  }
+  .intro-feature-list h3 {
     display: flex;
     gap: 1rem;
     align-items: center;
-    font-size: 2.4rem;
-    font-weight: 700;
+  }
+  .site-intro-section .section-header {
+    color: #888e9e;
   }
   .intro-feature-list svg {
+    align-items: center;
     background: var(--site-primary-color);
-    display: block;
-    width: 2rem;
-    height: 2rem;
+    display: flex;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
     padding: 0.5rem;
+    fill: var(--site-alt-text-color);
     border-radius: 50%;
   }
   .intro-image-content {
@@ -30,14 +31,14 @@ const IntroToUsStyle = styled.section`
     object-fit: cover;
   }
   .intro-feature-content p {
-    padding-left: 3rem;
+    padding-left: 4rem;
   }
   @media only screen and (min-width: 992px) {
     .intro-image-content {
       text-align: right;
     }
     .intro-feature-content {
-      padding: 1rem 0 1rem 2rem;
+      padding-bottom: 2rem;
     }
   }
 `

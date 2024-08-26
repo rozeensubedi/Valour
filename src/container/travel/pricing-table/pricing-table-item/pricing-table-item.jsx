@@ -6,14 +6,14 @@ function PricingTableItem({ title, align, pricing, features }) {
     <div className="column column-4 column-sm-6 column-xs-12 mb-30">
     <div className={`pricing-content pricing-${align}-content`}>
       <h4 className="site-title site-title-medium">{title}</h4>
-      <h2 className="pricing-area mb-30">
+      <h3 className="pricing-area mb-20">
         <strong className="site-title site-title-large">
           {pricing}
         </strong>{" "}
         / Day
-      </h2>
-      <div className="pricing-features-wrapper mb-20">
-        <ul className="pricing-features">
+      </h3>
+      <div className="pricing-features-list mb-20">
+        <ul>
           {features &&
             features.map((featureItem, index) => {
               return (

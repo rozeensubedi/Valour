@@ -1,6 +1,5 @@
 import React from "react"
 import ContactUsStyle from "./contact-us.style"
-import { FaRegAddressCard } from "react-icons/fa"
 import GetInTouchItem from "./get-in-touch-item/get-in-touch-item"
 
 function ContactUs({ getInTouch }) {
@@ -19,17 +18,15 @@ function ContactUs({ getInTouch }) {
                     getInTouch.map(({ text, icon }, index) => {
                       return <GetInTouchItem text={text} icon={icon} />
                     })}
-                 
-                
                 </div>
               </div>
               <div className="column column-6 column-sm-12">
                 <div className="contact-us-form">
-                  <h4 className="site-title site-title-medium mb-30">
+                  <h3 className="site-title site-title-big mb-30">
                     Let's Get in touch with us
-                  </h4>
+                  </h3>
                   <form>
-                    <div className="form-item">
+                    <div className="form-item mb-20">
                       <label htmlFor="name">
                         <input
                           type="text"
@@ -39,7 +36,7 @@ function ContactUs({ getInTouch }) {
                         />
                       </label>
                     </div>
-                    <div className="form-item">
+                    <div className="form-item mb-20">
                       <label htmlFor="email">
                         <input
                           type="text"
@@ -49,7 +46,7 @@ function ContactUs({ getInTouch }) {
                         />
                       </label>
                     </div>
-                    <div className="form-item mb-30">
+                    <div className="form-item mb-20">
                       <label htmlFor="text">
                         <textarea
                           name="Message"
@@ -61,7 +58,7 @@ function ContactUs({ getInTouch }) {
                     <input
                       type="submit"
                       value="Send Message"
-                      className="button"
+                      className="button button-rounded-small"
                     />
                   </form>
                 </div>

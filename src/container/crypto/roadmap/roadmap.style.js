@@ -12,18 +12,18 @@ const RoadmapStyle = styled.section`
   .roadmap-line-content {
     width: 100%;
     height: 0.8rem;
-    background: #fff;
-    opacity: 0.1;
+    background: var(--site-primary-color);
+    opacity: 0.5;
     margin-top: -5.8rem;
   }
   .roadmap-top-items:before {
     content: "";
-    height: 24rem;
-    width: 0.1rem;
+    height: 16rem;
+    width: 0.6rem;
     position: absolute;
-    left: 4.8rem;
-    top: 1rem;
-    background: var(--site-secondary-color);
+    left: 4.5rem;
+    top: 0rem;
+    background: #388292;
   }
   .roadmap-top-content {
     display: flex;
@@ -36,10 +36,11 @@ const RoadmapStyle = styled.section`
     padding-left: 3rem;
     padding-bottom: 2rem;
   }
-  .roadmap-top-items ul {
-    padding-left: 9.2rem;
-    padding-bottom: 6.7rem;
+  .roadmap-top-items p {
+    padding-left: 7rem;
+    padding-bottom: 5rem;
     margin: 0;
+    max-width: 30rem;
   }
   .roadmap-bottom-content .roadmap-top-items ul {
     padding-bottom: 0;
@@ -48,10 +49,8 @@ const RoadmapStyle = styled.section`
     list-style: disc;
   }
   .roadmap-top-items h3 {
-    font-size: 2.2rem;
     line-height: 4.2rem;
     padding-left: 7rem;
-    padding-bottom: 1rem;
   }
   .roadmap-year-detail span {
     font-size: 1.4rem;
@@ -63,7 +62,7 @@ const RoadmapStyle = styled.section`
   .roadmap-year-detail .roadmap-circle span {
     width: 1.6rem;
     height: 1.6rem;
-    background: var(--site-secondary-color);
+    background: var(--site-primary-color);
     border-radius: 50%;
   }
   .roadmap-year-detail .roadmap-circle {
@@ -74,7 +73,7 @@ const RoadmapStyle = styled.section`
     align-items: center;
     justify-content: center;
     margin-left: 3.2rem;
-    background: rgba(165, 93, 255, 0.3);
+    background: rgba(95, 251, 255, 0.5);
   }
   .roadmap-content-details {
     margin-top: 10rem;
@@ -93,7 +92,7 @@ const RoadmapStyle = styled.section`
     margin-top: -7.2rem;
   }
   .roadmap-bottom-content .roadmap-top-items:before {
-    top: 6.8rem;
+    top: 8rem;
   }
   .roadmap-bottom-content .roadmap-top-items h3 {
     padding-top: 6.8rem;
@@ -138,7 +137,7 @@ const RoadmapStyle = styled.section`
     .roadmap-top-items: before {
       left: 0;
     }
-    .roadmap-top-items h3{
+    .roadmap-top-items h3 {
       padding-left: 2rem;
     }
     .roadmap-top-items ul {

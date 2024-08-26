@@ -16,7 +16,7 @@ function SubscribeArea() {
                 <p>
                   Make sure to check out these special <br /> promotions.
                 </p>
-                <Link className="site-button" to="/" aria-label="See our tours">
+                <Link className="button button-big" to="/" aria-label="See our tours">
                   See Tours
                 </Link>
               </div>
