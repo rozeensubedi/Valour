@@ -5,7 +5,7 @@ function ContactLeftContent() {
     <div className="contact-left-content">
       <span className="sub-title">Book With Us Now</span>
       <h2 className="site-title site-title-big">Get an Appointment</h2>
-      <p>Molestiae non recusandae itaque earum rerum sarien.</p>
+      <p>Discomforts should not be rejected, therefore things of this kind.</p>
       <form>
         <div className="column-row">
           <div className="column column-6">
@@ -44,12 +44,14 @@ function ContactLeftContent() {
                 className="from-items"
                 placeholder="Choose Your Department"
               >
-                <option value="Choose Your Department">
+                <option value="" disabled selected hidden>
                   Choose Your Department
                 </option>
+                
                 <option value="Department 1">Department 1</option>
                 <option value="Department 2">Department 2</option>
                 <option value="Department 3">Department 3</option>
+                {/* <option value="Department 4">Department 4</option> */}
               </select>
             </div>
           </div>
@@ -63,10 +65,11 @@ function ContactLeftContent() {
                 className="from-items"
                 placeholder="Choose Your Doctors"
               >
-                <option value=" Choose Doctor">Choose doctor</option>
+                <option value="" disabled selected hidden>Choose Your Doctor</option>
                 <option value="Doctor 1">Doctor 1</option>
                 <option value="Doctor 2">Doctor 2</option>
                 <option value="Doctor 3">Doctor 3</option>
+                {/* <option value="Doctor 4">Doctor 4</option> */}
               </select>
             </div>
           </div>
@@ -75,7 +78,7 @@ function ContactLeftContent() {
               <label htmlFor="date"></label>
 
               <input
-                type="text"
+                type="date"
                 id="date"
                 name="date"
                 className="from-items"

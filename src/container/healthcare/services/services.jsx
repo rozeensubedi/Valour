@@ -10,7 +10,7 @@ function Service({services}) {
         <div className="wrapper">
           <div className="column-row mb-40">
             <div className="column column-12">
-              <header>
+              <header className="text-center mb-50">
                 <span className="sub-title">OUR SERVICES</span>
                 <h2 className="site-title site-title-big">
                 Explore Our Most Popular Medical Services
