@@ -25,7 +25,7 @@ function CaseStudy() {
                                             <a href="#">The Blade's Illusion</a>
                                         </h3>
                                         <div className="section-subtitle">
-                                            Service Brading, Marketindg Client Umbrella Corp. Industry
+                                            Service Brading, Marketing Client Umbrella Corp. Industry
                                             Pharmaceutics Intro Roof party 90’s glossier farm-to-table [...]
                                         </div>
                                     </header>
