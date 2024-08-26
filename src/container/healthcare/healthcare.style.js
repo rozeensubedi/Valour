@@ -6,7 +6,6 @@ const HealthcareStyle = createGlobalStyle`
   --site-secondary-bg-color: #000;
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
-  --site-heading-color: #fff;
   --site-link-color: #020617;
   --site-primary-color: #4e4feb;
   --site-secondary-color: #248ac5;

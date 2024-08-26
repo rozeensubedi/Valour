@@ -11,7 +11,7 @@ function Team({ourDoctors}) {
     <TeamStyle>
       <div className="site-section site-team-section">
         <div className="wrapper">
-          <div className="column-row mb-40">
+          <div className="column-row mb-40 ">
             <div className="column column-8 column-xs-12 mb-xs-30">
               <header>
                 <span className="sub-title">Our Doctors</span>
@@ -21,7 +21,7 @@ function Team({ourDoctors}) {
               </header>
             </div>
             <div className="column column-4 column-xs-12">
-              <Link className="button" to="/">
+              <Link className="button " to="/">
                 See All Doctors
               </Link>
             </div>

@@ -96,15 +96,15 @@ export const data = {
         <ul>
           <li>
             <span>Monday – Friday</span>
-            <span>08:00 - 18:00</span>
+            <span>08:00 AM - 18:00 PM</span>
           </li>
           <li>
             <span>Saturday</span>
-            <span>09:30 - 17:30</span>
+            <span>09:30 AM - 17:30 PM</span>
           </li>
           <li>
             <span>Sunday</span>
-            <span>09:00 - 15:30</span>
+            <span>10:00 AM - 15:30 PM</span>
           </li>
           <li>
             <span>24/7 Service Available</span>
@@ -218,7 +218,7 @@ export const data = {
       openingIcon: <IoIosArrowDown size={14} />,
       closingIcon: <IoIosArrowDown size={14} />,
       content:
-        "Our clinic operates Monday to Friday from 8 AM to 6 PM and Saturday from 9 AM to 1 PM. We are closed on Sundays and public holidays.",
+        "Our clinic operates Monday to Friday from 8 AM to 6 PM, Saturday from 9:30 AM to 5:30 PM, and Sunday from 10:00 AM to 3:30 PM. We are closed on public holidays.",
     },
   ],
   testimonials: [

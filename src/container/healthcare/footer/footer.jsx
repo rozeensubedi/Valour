@@ -22,7 +22,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   </Link>
                 </div>
                 <p>
-                  Subscribe to out newsletter today to receive latest news
+                  Subscribe to our newsletter today to receive latest news
                   administrate cost effective for tactical data.
                 </p>
                 <ul>
