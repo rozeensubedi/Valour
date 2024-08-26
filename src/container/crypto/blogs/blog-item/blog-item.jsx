@@ -13,7 +13,7 @@ function BlogItem({image, location, title, date, time, buttonText, link}) {
           <FaMapLocationDot size={20} color="#c1c7de" />
           <span>{location}</span>
         </div>
-        <h3 className="site-title site-title-xs-small mb-20">
+        <h3 className="site-title site-title-small mb-20">
           {title}
         </h3>
         <div className="event-time-date mb-20">

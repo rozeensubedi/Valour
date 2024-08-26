@@ -11,6 +11,10 @@ const TestimonialStyle = styled.section`
     color: var(--site-alt-text-color);
     z-index: 1;
   }
+    .site-testimonial-section .site-title{
+        color: var(--site-alt-text-color);
+
+    }
   .site-section.site-testimonial-section:before {
     content: "";
     position: absolute;
@@ -18,7 +22,7 @@ const TestimonialStyle = styled.section`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: var(--site-seconadary-bg-color);
+    background-color: var(--site-secondary-bg-color);
     opacity: 0.6;
     z-index: -1;
   }

@@ -31,11 +31,11 @@ const BlogStyle = styled.section`
     border-bottom: 0.1rem solid rgba(200, 200, 200, 0.3);
   }
   .event-content-detail {
-    padding: 2rem 3rem;
+    padding: 3rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 30rem;
+    min-height: 32rem;
   }
   .event-time-date span,
   .event-location {
@@ -45,6 +45,9 @@ const BlogStyle = styled.section`
     font-weight: 500;
     color: #c1c7de;
   }
+  .event-section-content h3{
+    font-size: 2.4rem;
+  } 
   .event-time-date {
     display: flex;
     align-items: center;

@@ -8,7 +8,6 @@ import {
   FaPinterestP,
   FaWhatsapp,
 } from "react-icons/fa"
-import { GrGooglePlus } from "react-icons/gr"
 //Image
 import LogoImage from "../../assets/images/agency/icon/logo.webp"
 import featuredImgOne from "../../assets/images/agency/icon/icons-one.webp"
@@ -79,29 +78,29 @@ export const data = {
     {
       img: featuredImgOne,
       title: "Digital Strategy",
-      content:
-        "Bibendum libero enim donec elementum inc eptos feugiat praesent parturient pote susp endisse. Dapibus eros sapien blandit nibher scelerisque ullamcorper",
+    content:
+      "We craft comprehensive digital strategies that drive business growth and enhance online presence. Our approach integrates market research, data analysis, and targeted campaigns to achieve measurable results.",
     },
     {
       img: featuredImgTwo,
 
       title: "Audience Analysis",
-      content:
-        "Aliquam euismod, nisi quis bibendum suscipit, risus nulla dapibus nisl, et dictum lorem arcu a turpis. Morbi consectetur urna libero, et fermentum massa gravida nec.",
+    content:
+      "Our audience analysis services help you understand your target market's behavior, preferences, and needs. By leveraging advanced analytics and segmentation, we tailor strategies to effectively reach and engage your audience.",
     },
     {
       img: featuredImgThree,
 
       title: "Content Strategy",
-      content:
-        "Vivamus luctus magna quis bibendum. Ut convallis, nulla a lobortis condimentum, risus ante suscipit massa. Quisque cursus, metus vitae pharetra auctor.",
+    content:
+      "We develop robust content strategies that align with your business goals and resonate with your audience. From content creation to distribution, we ensure your message is impactful and consistent across all channels.",
     },
     {
       img: featuredImgFour,
 
       title: "Social Media Engagement",
       content:
-        "Facilisis volutpat est velit egestas dui id ornare arcu odio ut. Fusce id velit ut tortor pretium viverra suspendisse potenti. Arcu risus feugiat in ante metus dictum.",
+        "Our social media engagement strategies boost your brand’s visibility and foster meaningful interactions with your audience. We utilize data-driven tactics to create compelling content and manage your social media presence effectively.",
     },
   ],
   ourClient: [
@@ -116,118 +115,118 @@ export const data = {
   ],
   ourServices: [
     {
-      title: "Website Pro",
+      title: "Professional Website Design",
       content:
-        "We build professional responsive websites optimized for the most popular search engines.",
+        "We craft stunning, responsive websites optimized for search engines to enhance your online presence.",
     },
     {
-      title: "SEO Mastery",
+      title: "Expert SEO Services",
       content:
-        "Our SEO experts will help you achieve top rankings in search engines, driving more traffic to your site.",
+        "Our SEO specialists work to improve your search engine rankings, driving more organic traffic to your site.",
     },
     {
-      title: "Social Media Boost",
+      title: "Social Media Management",
       content:
-        "Enhance your social media presence with our tailored strategies designed to increase engagement and brand awareness.",
+        "Boost your social media engagement with our customized strategies that elevate your brand's visibility and interaction.",
     },
     {
-      title: "Content Creation",
+      title: "High-Impact Content Creation",
       content:
-        "We create high-quality content tailored to your audience, ensuring your message is clear and impactful.",
+        "We produce compelling content tailored to your audience, ensuring your messaging is effective and engaging.",
     },
     {
-      title: "E-commerce Solutions",
+      title: "E-commerce Development",
       content:
-        "Develop user-friendly e-commerce platforms that drive sales and enhance the shopping experience for your customers.",
+        "Create seamless, user-friendly e-commerce platforms that increase sales and deliver an exceptional shopping experience.",
     },
-
     {
-      title: "Brand Strategy",
+      title: "Strategic Brand Development",
       content:
-        "Develop a strong brand identity with our expert strategy services, ensuring your brand stands out in the market.",
+        "Build a distinct and powerful brand identity with our strategic services, helping your brand stand out in a competitive market.",
     },
   ],
   testimonial: [
     {
       id: 1,
       content:
-        "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
-      name: "ALEX REGELMAN",
-      designation: "CO-FOUNDER, COLABRIO",
+        "The website development services provided were exceptional. Our site is now more user-friendly and visually appealing, thanks to their expertise.",
+      name: "Jessica Miller",
+      designation: "CEO, Tech Innovators",
       img: Port1,
     },
     {
       id: 2,
       content:
-        "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
-      name: "ALEX REGELMAN",
-      designation: "CO-FOUNDER, COLABRIO",
+        "The team delivered a top-notch website that exceeded our expectations. Their attention to detail and commitment to quality are truly impressive.",
+      name: "Michael Brown",
+      designation: "CTO, Future Solutions",
       img: Port2,
     },
     {
       id: 3,
       content:
-        "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaaccusamus ipsum voluptates modi",
-      name: "ALEX REGELMAN",
-      designation: "CO-FOUNDER, COLABRIO",
+        "Working with this agency has been a game-changer for our online presence. They transformed our ideas into a stunning and functional website.",
+      name: "Sarah Johnson",
+      designation: "Marketing Director, BrightTech",
       img: Port3,
     },
   ],
+  
   pricing: [
     {
       id: 1,
-      price: "$20.00",
-      pricingType: "BASIC PACK",
+      price: "$500.00",
+      pricingType: "STARTER PACKAGE",
       features: [
-        "3 Full Courses",
-        "Lifetime free support",
-        "Upgrade options",
-        "9 Days Time",
+        "Basic Website Design",
+        "Mobile Optimization",
+        "1 Month Free Support",
+        "2 Weeks Delivery Time",
       ],
     },
     {
       id: 2,
-      price: "$30.00",
-      pricingType: "MEDIUM PACK",
+      price: "$1,000.00",
+      pricingType: "STANDARD PACKAGE",
       features: [
-        "3 Full Courses",
-        "Lifetime free support",
-        "Upgrade options",
-        "9 Days Time",
+        "Custom Website Design",
+        "SEO Optimization",
+        "3 Months Free Support",
+        "4 Weeks Delivery Time",
       ],
     },
     {
       id: 3,
-      price: "$40.00",
-      pricingType: "PREMIUM PACK",
+      price: "$2,000.00",
+      pricingType: "PREMIUM PACKAGE",
       features: [
-        "3 Full Courses",
-        "Lifetime free support",
-        "Upgrade options",
-        "9 Days Time",
+        "Advanced Website Design",
+        "SEO & Performance Optimization",
+        "6 Months Free Support",
+        "6 Weeks Delivery Time",
       ],
     },
   ],
   faqs: [
     {
-      title: "01. How to get free immigration?",
+      title: "01. What is included in your basic website development package?",
       content:
-        "Sed rhoncus facilisis purus, at accumsan purus sagittis vitae. Nullam acelit at eros imperdiet. Pellentesque sit.",
+        "Our basic package includes a professional website design with up to 5 pages, mobile optimization, and 1 month of free support. It’s ideal for small businesses looking to establish an online presence.",
     },
     {
-      title: "02. Which country is good for residents?",
+      title: "02. How long does it take to complete a website?",
       content:
-        "Sed rhoncus facilisis purus, at accumsan purus sagittis vitae. Nullam acelit at eros imperdiet. Pellentesque sit.",
+        "The time required depends on the package you choose and the complexity of your website. Typically, our basic package takes around 2 weeks, while more comprehensive projects may take up to 6 weeks.",
     },
     {
-      title: "03. Canada study visa requirements?",
+      title: "03. Do you offer SEO services?",
       content:
-        "Sed rhoncus facilisis purus, at accumsan purus sagittis vitae. Nullam acelit at eros imperdiet. Pellentesque sit.",
+        "Yes, our standard and premium packages include SEO optimization to help improve your website's visibility in search engines. This includes keyword research, on-page SEO, and performance enhancements.",
     },
     {
-      title: "04. How to get free immigration?",
+      title: "04. Can I make updates to my website after it's launched?",
       content:
-        "Sed rhoncus facilisis purus, at accumsan purus sagittis vitae. Nullam acelit at eros imperdiet. Pellentesque sit.",
+        "Absolutely! You will have access to a content management system (CMS) that allows you to make updates and changes to your website easily. We also offer ongoing support and maintenance services if needed.",
     },
   ],
   importantLinks: [
@@ -238,164 +237,163 @@ export const data = {
   ],
   expandableImages: [
     {
-      name: "Mitchek Johnson",
+      name: "Daniel Green",
       image: teamImgOne,
       isExpanded: true,
       content:
-        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+        "Daniel Green is our lead developer with a passion for crafting seamless and dynamic web experiences. With expertise in both front-end and back-end technologies, he ensures that every project is both visually appealing and highly functional.",
       links: [
         {
           icon: <FaFacebook />,
-          link: "https://www.facebook.com",
-          title: "facebook",
+          link: "https://www.facebook.com/emilycarterdev",
+          title: "Facebook",
         },
         {
           icon: <FaTwitter />,
-          link: "https://www.twitter.com",
-          title: "twitter",
+          link: "https://www.twitter.com/emilycarterdev",
+          title: "Twitter",
         },
         {
           icon: <FaPinterestP />,
-          link: "https://www.Pinterest.com",
-          title: "pinterest",
+          link: "https://www.pinterest.com/emilycarterdev",
+          title: "Pinterest",
         },
         {
           icon: <FaWhatsapp />,
-          link: "https://www.whatsapp.com",
-          title: "whatsapp",
+          link: "https://www.whatsapp.com/emilycarterdev",
+          title: "WhatsApp",
         },
         {
           icon: <FaLinkedinIn />,
-          link: "https://www.linkedin.com",
-          title: "linkedin",
+          link: "https://www.linkedin.com/in/emilycarterdev",
+          title: "LinkedIn",
         },
       ],
     },
     {
       image: teamImgTwo,
       isExpanded: false,
-      name: "Elida Miles",
-
+      name: "Emily Carter",
       content:
-        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+        "Emily Carter is our UX/UI designer who specializes in creating intuitive and engaging user interfaces. Her focus is on understanding user behavior and designing experiences that not only meet but exceed client expectations.",
       links: [
         {
           icon: <FaFacebook />,
-          link: "https://www.facebook.com",
-          title: "facebook",
+          link: "https://www.facebook.com/danielgreendesign",
+          title: "Facebook",
         },
         {
           icon: <FaTwitter />,
-          link: "https://www.twitter.com",
-          title: "twitter",
+          link: "https://www.twitter.com/danielgreendesign",
+          title: "Twitter",
         },
         {
           icon: <FaPinterestP />,
-          link: "https://www.Pinterest.com",
-          title: "pinterest",
+          link: "https://www.pinterest.com/danielgreendesign",
+          title: "Pinterest",
         },
         {
           icon: <FaWhatsapp />,
-          link: "https://www.whatsapp.com",
-          title: "whatsapp",
+          link: "https://www.whatsapp.com/danielgreendesign",
+          title: "WhatsApp",
         },
         {
           icon: <FaLinkedinIn />,
-          link: "https://www.linkedin.com",
-          title: "linkedin",
+          link: "https://www.linkedin.com/in/danielgreendesign",
+          title: "LinkedIn",
         },
       ],
     },
     {
       image: teamImgThree,
       isExpanded: false,
-      name: "Thomas Davis",
+      name: "Liam Roberts",
       content:
-        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+        "Liam Roberts is our digital marketing strategist. He excels in developing effective marketing campaigns that drive traffic and engagement. Her expertise in SEO, social media, and content strategy helps our clients reach their target audiences effectively.",
       links: [
         {
           icon: <FaFacebook />,
-          link: "https://www.facebook.com",
-          title: "facebook",
+          link: "https://www.facebook.com/sophiamartinezmarketing",
+          title: "Facebook",
         },
         {
           icon: <FaTwitter />,
-          link: "https://www.twitter.com",
-          title: "twitter",
+          link: "https://www.twitter.com/sophiamartinezmarketing",
+          title: "Twitter",
         },
         {
           icon: <FaPinterestP />,
-          link: "https://www.Pinterest.com",
-          title: "pinterest",
+          link: "https://www.pinterest.com/sophiamartinezmarketing",
+          title: "Pinterest",
         },
         {
           icon: <FaWhatsapp />,
-          link: "https://www.whatsapp.com",
-          title: "whatsapp",
+          link: "https://www.whatsapp.com/sophiamartinezmarketing",
+          title: "WhatsApp",
         },
         {
           icon: <FaLinkedinIn />,
-          link: "https://www.linkedin.com",
-          title: "linkedin",
+          link: "https://www.linkedin.com/in/sophiamartinezmarketing",
+          title: "LinkedIn",
         },
       ],
     },
     {
       image: teamImgFour,
       isExpanded: false,
-      name: "Billie Watson",
+      name: "Sophia Martinez",
       content:
-        "Quisque id diam vel quam elementum. Mauris a diam maecenas sed enim ut. Tincidunt ornare massa eget egestas purus viverra. Ultrices eros  in cursus turpis massa tincidunt dui.",
+        "Sophia Martinez is our front-end developer who brings designs to life with clean, efficient code. Her skills in JavaScript, React, and responsive design ensure that our websites not only look great but also function flawlessly across all devices.",
       links: [
         {
           icon: <FaFacebook />,
-          link: "https://www.facebook.com",
-          title: "facebook",
+          link: "https://www.facebook.com/liamrobertsdev",
+          title: "Facebook",
         },
         {
           icon: <FaTwitter />,
-          link: "https://www.twitter.com",
-          title: "twitter",
+          link: "https://www.twitter.com/liamrobertsdev",
+          title: "Twitter",
         },
         {
           icon: <FaPinterestP />,
-          link: "https://www.Pinterest.com",
-          title: "pinterest",
+          link: "https://www.pinterest.com/liamrobertsdev",
+          title: "Pinterest",
         },
         {
           icon: <FaWhatsapp />,
-          link: "https://www.whatsapp.com",
-          title: "whatsapp",
+          link: "https://www.whatsapp.com/liamrobertsdev",
+          title: "WhatsApp",
         },
         {
           icon: <FaLinkedinIn />,
-          link: "https://www.linkedin.com",
-          title: "linkedin",
+          link: "https://www.linkedin.com/in/liamrobertsdev",
+          title: "LinkedIn",
         },
       ],
     },
   ],
   headerBanner: [
     {
-      semiTitle: "Solutions for your businesses",
-      title: "IT Solutions <br/><span>& </span>Technology",
+      semiTitle: "Innovative Web Solutions",
+      title: "Custom Web Design <br/><span>& </span>Development",
       content:
-        "There are many of passages of lorem Ipsum, but the majori have</br> suffered alteration in some form.",
+        "Transform your online presence with our tailored web design and development services, crafted to meet your unique business needs.</br> Experience cutting-edge technology and creative design.",
       image: SliderImage,
     },
     {
-      semiTitle: "Expert Business Guidance",
-      title: "Business Consulting <br/><span>& </span>Strategy",
+      semiTitle: "Strategic Digital Growth",
+      title: "Digital Strategy <br/><span>& </span>Consulting",
       content:
-        "Expert guidance for business growth, with customized strategies</br> to maximize efficiency and profitability.",
+        "Gain a competitive edge with our expert digital strategy consulting. We provide insights and solutions to enhance your online visibility and drive business growth.</br> Let us guide you to success.",
       image: SliderImageTwo,
     },
     {
-      semiTitle: "Boost Your Online Presence",
-      title: "Digital Marketing <br/><span>& </span>SEO",
+      semiTitle: "Maximize Your Reach",
+      title: "SEO & Online Marketing <br/><span>& </span>Services",
       content:
-        "Increase your online presence with tailored digital marketing</br> campaigns and effective SEO techniques.",
+        "Boost your website's ranking and attract more visitors with our comprehensive SEO and online marketing services. We tailor strategies to meet your goals and grow your brand.</br> Achieve measurable results with us.",
       image: SliderImageThree,
     },
-  ],
+  ]
 }

@@ -11,7 +11,7 @@ function DomainListWrapper({ domainList }) {
         New domains <span>available</span>
       </h3>
       <ul className="domain-list">
-        {domainList.map(({name, link}, index) => {
+        {domainList && domainList.map(({name, link}, index) => {
           return (
             <li key={`domainList${index}`}>
               <span>{name}</span>

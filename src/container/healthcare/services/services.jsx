@@ -1,10 +1,8 @@
 import React from "react"
 import ServiceStyle from "./services.style"
-import { data } from "../../../common/data/healthcare"
 import ServiceItem from "./service-item/service-item"
 
-function Service() {
-  const { services } = data
+function Service({services}) {
 
   return (
     <ServiceStyle>
@@ -12,10 +10,10 @@ function Service() {
         <div className="wrapper">
           <div className="column-row mb-40">
             <div className="column column-12">
-              <header>
+              <header className="text-center mb-50">
                 <span className="sub-title">OUR SERVICES</span>
                 <h2 className="site-title site-title-big">
-                  Our Most Popular Medical Services
+                Explore Our Most Popular Medical Services
                 </h2>
               </header>
             </div>

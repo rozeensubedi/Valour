@@ -2,7 +2,11 @@ import styled from "styled-components"
 
 const FooterStyle = styled.footer`
   .site-section.site-footer-section {
+<<<<<<< HEAD
     background-color: var(--site-tertiary-bg-color);
+=======
+    background-color: var(--site-secondary-bg-color);
+>>>>>>> 417fe75fb036dbcf2bd38cf0ff48b54d93246331
     color: var(--site-alt-text-color);
     padding: 8rem 0 6rem;
   }

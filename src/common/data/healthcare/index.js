@@ -49,28 +49,41 @@ export const data = {
     { title: "Blog", link: "/blog-list" },
     { title: "Contact", link: "/contact" },
   ],
+  navbar: [
+    { title: "Home", link: "/" },
+    { title: "About", link: "/about" },
+    { title: "Service", link: "/service" },
+    { title: "Blog", link: "/blog-list" },
+    { title: "Contact", link: "/contact" },
+  ],
+  popularServices: [
+    { title: "Cardiology Care", link: "/" },
+    { title: "Neurology Services", link: "/" },
+    { title: "Pediatric Care", link: "/" },
+    { title: "Orthopedic Treatments", link: "/" },
+  ],
   bannerContent: [
     {
-      title: "Protect Your Health And Take Care Your Health",
+      title: "Prioritize Your Health with Expert Care",
       content:
-        " Contrary to popular belief, Lorem Ipsum is not simply random text It has roots in a piece of classical.",
-      buttonText: "Get Appointment",
+        "Explore tailored health solutions and expert care designed to meet your needs. Our team is dedicated to supporting your well-being with personalized services.",
+      buttonText: "Schedule an Appointment",
       link: "#",
       image: BannerImageOne,
     },
     {
-      title: "Essential Steps for Safeguarding Your Health",
+      title: "Key Strategies for Maintaining Your Health",
       content:
-        "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in piece of classical.",
-      buttonText: "Get Appointment",
+        "Discover essential practices and expert advice for safeguarding your health. Our resources are designed to help you stay informed and proactive about your well-being.",
+      buttonText: "Book Your Visit",
       link: "#",
       image: BannerImageTwo,
     },
     {
-      title: "Healthcare Habits: How to Care for Your Well-being",
+      title: "Healthy Habits for a Better Life",
       content:
-        "Contrary to popular belief, Lorem Ipsum is not simply random text It has roots in a piece of classical.",
-      buttonText: "Get Appointment",
+        "Learn about effective healthcare habits and lifestyle changes to improve your overall well-being. Our guidance is rooted in the latest health research and practices.",
+      buttonText: "Make an Appointment",
       link: "#",
       image: BannerImageThree,
     },
@@ -83,15 +96,15 @@ export const data = {
         <ul>
           <li>
             <span>Monday – Friday</span>
-            <span>08:00 - 18:00</span>
+            <span>08:00 AM - 18:00 PM</span>
           </li>
           <li>
             <span>Saturday</span>
-            <span>09:30 - 17:30</span>
+            <span>09:30 AM - 17:30 PM</span>
           </li>
           <li>
             <span>Sunday</span>
-            <span>09:00 - 15:30</span>
+            <span>10:00 AM - 15:30 PM</span>
           </li>
           <li>
             <span>24/7 Service Available</span>
@@ -109,7 +122,9 @@ export const data = {
             Search our locations to find the one nearest you Get the answers and
             assurance you deserve with accuracy you can trust.
           </p>
-          <Link className="button" to="/">Get DIRECTIONS</Link>
+          <Link className="button" to="/">
+            Get DIRECTIONS
+          </Link>
         </>
       ),
       icon: <FaLocationDot />,
@@ -141,12 +156,12 @@ export const data = {
   ],
 
   aboutSectionFeatures: [
-    { icon: <BiSolidCheckCircle />, item: "Monthly Checkups" },
-    { icon: <BiSolidCheckCircle />, item: "Cosmetic Filling" },
-    { icon: <BiSolidCheckCircle />, item: "Caring Medical Team" },
-    { icon: <BiSolidCheckCircle />, item: "Dental X-Ray" },
-    { icon: <BiSolidCheckCircle />, item: "Proactive and Fast Results" },
-    { icon: <BiSolidCheckCircle />, item: "Complete Crown" },
+    { icon: <BiSolidCheckCircle />, item: "Comprehensive Monthly Checkups" },
+    { icon: <BiSolidCheckCircle />, item: "Advanced Cosmetic Dentistry" },
+    { icon: <BiSolidCheckCircle />, item: "Dedicated Medical Team" },
+    { icon: <BiSolidCheckCircle />, item: "State-of-the-Art Dental X-Rays" },
+    { icon: <BiSolidCheckCircle />, item: "Efficient and Accurate Results" },
+    { icon: <BiSolidCheckCircle />, item: "Complete Crown Restoration" },
   ],
   services: [
     {
@@ -156,7 +171,7 @@ export const data = {
       name: "Dr. Lenin Michel",
       title: "Health & Research",
       content:
-        "Exploring intersections of health and research to advance medicine, improve treatments, and enhance well-being globally through innovative studies.",
+        "Advancing medical science through cutting-edge research and innovative studies. Our focus is on improving treatments and global health outcomes.",
       buttonText: "Read More",
       link: "#",
     },
@@ -167,7 +182,7 @@ export const data = {
       name: "Dr. Sophia Carter",
       title: "Public Health Initiatives",
       content:
-        "Driving community health improvements through evidence-based programs, policy advocacy, and collaborative efforts to tackle global health challenges.",
+        "Enhancing community health through strategic programs and advocacy. We work collaboratively to address global health challenges and improve public health.",
       buttonText: "Learn More",
       link: "#",
     },
@@ -178,7 +193,7 @@ export const data = {
       name: "Dr. Mark Thompson",
       title: "Clinical Innovations",
       content:
-        "Pioneering new clinical practices and technologies to enhance patient care, optimize treatment outcomes, and elevate healthcare standards worldwide.",
+        "Implementing advanced clinical practices and technologies to optimize patient care and treatment outcomes. We strive to set new standards in healthcare.",
       buttonText: "Discover More",
       link: "#",
     },
@@ -203,18 +218,13 @@ export const data = {
       openingIcon: <IoIosArrowDown size={14} />,
       closingIcon: <IoIosArrowDown size={14} />,
       content:
-        "Our clinic operates Monday to Friday from 8 AM to 6 PM and Saturday from 9 AM to 1 PM. We are closed on Sundays and public holidays.",
+        "Our clinic operates Monday to Friday from 8 AM to 6 PM, Saturday from 9:30 AM to 5:30 PM, and Sunday from 10:00 AM to 3:30 PM. We are closed on public holidays.",
     },
   ],
   testimonials: [
     {
       stars: "3.5",
-      content: `Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur
-        mollitia incidunt accusamus et dignissimos libero, officiis cumque eaque
-        aliquid distinctio obcaecati ratione ut dicta quibusdam porro autem
-        maxime saepe id. Saepe modi maiores eum rem, accusantium, excepturi quia
-        culpa quae a laboriosam adipisci natus vel enim. Molestiae, quia sit
-        itaque sed vitae alias amet id numquam, iure ipsa explicabo adipisci?`,
+      content: `Dr. Pelican Steve provided excellent care and really took the time to understand my condition. Their attention to detail and compassionate approach made a big difference in my treatment.`,
       image: TestimonialImgOne,
       name: "Pelican Steve",
       imageQuote: Quote,
@@ -223,7 +233,7 @@ export const data = {
     },
     {
       stars: "4.5",
-      content: `Ut enim ad minima veniam, quis Mauris sagittis rhoncus sociosqu lectus euismod lobortis aliquam molestie non pharetra sagittis eros. Amet tellus ornare aptent senectus aptent eget consequat felis nullam mattis tellus. Fames urna imperdiet mus sociosqu.`,
+      content: `I had a fantastic experience with Dr. John Doe. Their expertise in dermatology and thoroughness in addressing my concerns were top-notch. Highly recommended for anyone seeking quality skin care.`,
       image: TestimonialImgTwo,
       name: "John Doe",
       imageQuote: Quote,
@@ -232,17 +242,16 @@ export const data = {
     },
     {
       stars: "4.2",
-      content: `Quam Ornare commodo erat integer odio condimentum enim ultrices maecenas in sollicitudin ipsum orci montes massa nostra phasellus ipsum adipiscing. A dis litora vitae, erat, cubilia. Vel nullam neque. Phasellus.`,
+      content: `Dr. Emily Brown's insights and treatment strategies have been incredibly effective. Their empathetic approach and thorough evaluations have greatly improved my mental health.`,
       image: TestimonialImgThree,
       name: "Emily Brown",
       imageQuote: Quote,
       designation: "Psychiatrist",
       animationAttribute: "fade-down",
     },
-
     {
       stars: "4.7",
-      content: `Leo posuere interdum cubilia molestie etiam dui habitasse cras fermentum semper risus ornare, consequat sagittis, ac orci, fringilla amet accumsan class eros sapien, nostra parturient. Massa maecenas nascetur dictumst blandit.`,
+      content: `Dr. Laura Wilson provided exceptional care for my endocrine issues. Their professional demeanor and the effectiveness of the treatment plan were remarkable. I’m very pleased with the results.`,
       image: TestimonialImgFour,
       name: "Laura Wilson",
       imageQuote: Quote,
@@ -250,11 +259,12 @@ export const data = {
       animationAttribute: "fade-up",
     },
   ],
+
   counterContent: [
-    { number: 69, suffix: "k+", text: "Satisfied Patients" },
+    { number: 69, suffix: "K+", text: "Satisfied Patients" },
     { number: 150, suffix: "+", text: "Experienced Doctors" },
-    { number: 8, suffix: "+", text: "Year Experiences" },
-    { number: 120, suffix: "k+", text: "Successful Surgeries" },
+    { number: 8, suffix: "Years", text: "In Practice" },
+    { number: 120, suffix: "K+", text: "Successful Surgeries" },
   ],
   ourDoctors: [
     {
@@ -311,39 +321,32 @@ export const data = {
       title: "Transplantation Techniques & Heart Surgery",
       link: "/blog-item",
       date: "June 11, 2024",
-      author: "Admin",
-      tags: "medical",
+      author: "Dr. Emily Carter",
+      tags: "Heart Surgery, Transplantation",
       image: BlogImgOne,
       animationAttribute: "fade-right",
-      content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                        sed do eiusmod tempor inci ut labore et dolore magna
-                        aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
+      content: `Explore the latest advancements in transplantation techniques and heart surgery. This article delves into innovative methods improving patient outcomes and recovery times, highlighting cutting-edge practices in the field.`,
     },
     {
       title: "Advancements in Neurological Treatments",
       link: "/blog-item",
       date: "July 5, 2024",
-      author: "Admin",
-      tags: "neurology",
+      author: "Dr. Michael Chen",
+      tags: "Neurology, Treatments",
       image: BlogImgTwo,
       animationAttribute: "zoom-out",
-      content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-      sed do eiusmod tempor inci ut labore et dolore magna
-      aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
+      content: `Discover groundbreaking developments in neurological treatments. This blog post covers new therapies and technologies that are enhancing the diagnosis and management of neurological disorders, offering hope for better patient care.`,
     },
     {
       title: "Innovative Approaches to Pediatric Care",
       link: "/blog-item",
       date: "August 20, 2024",
-      author: "Admin",
-      tags: "pediatrics",
+      author: "Dr. Lisa Kumar",
+      tags: "Pediatrics, Healthcare",
       image: BlogImgThree,
       animationAttribute: "fade-left",
-      content: `Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-      sed do eiusmod tempor inci ut labore et dolore magna
-      aliqua. Quis ipsum susp endisse ultrices gravida tempor.`,
+      content: `Learn about the latest innovations in pediatric care. This article discusses new approaches and techniques designed to improve healthcare delivery for children, from preventive care to advanced treatments.`,
     },
-    ,
   ],
   ourPartners: [
     PartnerImgOne,

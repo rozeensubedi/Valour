@@ -24,7 +24,7 @@ const ServicesStyle = styled.section`
     opacity: 0.6;
     z-index: -1;
   }
-  .site-service-section .section-header {
+  .site-service-section .section-header , .section-header  .site-title {
     color: var(--site-alt-text-color);
   }
   .service-items-list {

@@ -1,8 +1,10 @@
 import styled from "styled-components"
 
 const ServiceStyle = styled.section`
+background: var(--site-bg-color);
+
   .service-item {
-    background: linear-gradient(145deg, #e2e8ec, #ffffff);
+    background: linear-gradient(145deg, #b7c2c9, #ffffff);
     padding: 2rem 3rem;
     border-radius: 1.5rem;
     box-shadow: 5px 5px 15px #d1d9e6, -5px -5px 15px #ffffff;

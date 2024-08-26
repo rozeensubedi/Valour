@@ -13,6 +13,9 @@ const BannerStyle = styled.div`
     padding: 30rem 0 18rem;
     margin-bottom: 5.5rem;
   }
+  .site-banner-section .site-title {
+    color: var(--site-alt-text-color);
+  }
   .site-section.site-banner-section:before {
     content: "";
     position: absolute;

@@ -26,15 +26,11 @@ function About() {
                   YOUR COMFORT IS OUR PRIORITY
                 </h2>
                 <div className="section-subtitle mb-40">
-                  Tempora netus usus te vel eventus nec-clari ullo te dui minori
-                  te vel fretus. Iure continue dynamicus colubros d delenit
-                  propria, lacus modi vel mirum louor. Rem labore praesentes et
-                  Eiusdem Mirum Arcu te se aequitate sem. Gaudere lorem vero ut
-                  aut viverra nam-nulla iste ut qui noctis id hic victum. Iure
-                  abiuravi parabolas gestarum.
+                At our resort, every detail is designed with your relaxation in mind. Whether you're here to unwind or explore, we ensure a stay that's both luxurious and memorable. Immerse yourself in comfort, and let us take care of the rest.
+
                 </div>
                 <Link to="/" className="button button-transparent button-outline">
-                  View More
+                Discover More
                 </Link>
               </header>
             </div>

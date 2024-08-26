@@ -3,7 +3,6 @@ import BannerStyle from "./banner.style"
 import { Pagination, EffectFade, Autoplay } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
-import { data } from "../../../common/data/healthcare"
 
 // Import Swiper styles
 import "swiper/css"
@@ -12,9 +11,7 @@ import "swiper/css/navigation"
 import "swiper/css/pagination"
 import BannerItem from "./banner-item/banner-item"
 
-function Banner() {
-  const { bannerContent } = data
-
+function Banner({ bannerContent }) {
   return (
     <BannerStyle>
       <div className="site-section site-banner-section">
@@ -47,7 +44,6 @@ function Banner() {
                       link={link}
                       image={image}
                       alt={`Banner ${index + 1}`}
-
                     />
                   </SwiperSlide>
                 )

@@ -4,14 +4,11 @@ import { IoLocationOutline } from "react-icons/io5"
 import { CiMail } from "react-icons/ci"
 import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
-import { data } from "../../../common/data/healthcare/index.js"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healtcare-logo-light.webp"
 import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"
-import {Link} from "gatsby";
+import { Link } from "gatsby"
 
-function Footer() {
-  const { navbar, blogs, socialLinks } = data
-
+function Footer({ navbar, blogs, socialLinks, popularServices }) {
   return (
     <FooterStyleWrapper>
       <div className="site-footer-section">
@@ -25,20 +22,20 @@ function Footer() {
                   </Link>
                 </div>
                 <p>
-                  Subscribe to out newsletter today to receive latest news
+                  Subscribe to our newsletter today to receive latest news
                   administrate cost effective for tactical data.
                 </p>
                 <ul>
                   <li>
-                    <IoLocationOutline color={"#04CE78"}/>
+                    <IoLocationOutline color={"#04CE78"} />
                     2478 Street City Ohio 90255
                   </li>
                   <li>
-                    <CiMail color={"#04CE78"}/>
+                    <CiMail color={"#04CE78"} />
                     no-reply@wpmotif.com
                   </li>
                   <li>
-                    <FiPhone color={"#04CE78"}/>
+                    <FiPhone color={"#04CE78"} />
                     +(402) 763 282 46
                   </li>
                 </ul>
@@ -52,8 +49,9 @@ function Footer() {
                     return (
                       <li key={`navItem-${index}`}>
                         {" "}
-                        <IoIosArrowForward />
-                        {title}
+                       <Link to={link}>
+                       <IoIosArrowForward />
+                       {title}</Link>
                       </li>
                     )
                   })}
@@ -66,18 +64,16 @@ function Footer() {
                   Popular Service
                 </h3>
                 <ul>
-                  <li>
-                    <IoIosArrowForward /> Cardiology Care
-                  </li>
-                  <li>
-                    <IoIosArrowForward /> Cardiology Care
-                  </li>
-                  <li>
-                    <IoIosArrowForward /> Cardiology Care
-                  </li>
-                  <li>
-                    <IoIosArrowForward /> Cardiology Care
-                  </li>
+                  {popularServices &&
+                    popularServices.map(({ link, title }, index) => {
+                      return (
+                        <li key={`${title}-${index}`}>
+                          <Link to={link}>
+                            <IoIosArrowForward /> {title}
+                          </Link>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>
@@ -92,16 +88,15 @@ function Footer() {
                     if (index < 2) {
                       return (
                         <FooterBlogItem
-                        key={`footerblog-${index}`}
-                        index={index}
-                        link={link}
-                        image={image}
-                        title={title}
-                        date={date}
+                          key={`footerblog-${index}`}
+                          index={index}
+                          link={link}
+                          image={image}
+                          title={title}
+                          date={date}
                         />
                       )
-                    }
-                    else return <></>;
+                    } else return <></>
                   }
                 )}
               </div>
@@ -111,7 +106,8 @@ function Footer() {
             <div className="column column-12">
               <div className="footer-bottom-area">
                 <p>
-                  Copyright {new Date().getFullYear()} <strong>Valour</strong>. All Rights Reserved.
+                  Copyright {new Date().getFullYear()} <strong>Valour</strong>.
+                  All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
                   {socialLinks.map(({ link, icon }, index) => {

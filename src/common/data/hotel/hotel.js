@@ -96,30 +96,30 @@ export const data = {
   rooms: [
     {
       title: "River Suite",
-      people: "1-5",
-      beds: 4,
-      price: "$840",
+      people: "1-3",
+      beds: 2,
+      price: "$450",
       image: RoomImageOne,
     },
     {
       title: "Marble Apartment",
-      people: "1-5",
-      beds: 4,
-      price: "$840",
+      people: "1-4",
+      beds: 3,
+      price: "$620",
       image: RoomImageTwo,
     },
     {
-      title: "River Suite",
+      title: "Ocean View Suite",
       people: "1-5",
       beds: 4,
-      price: "$840",
+      price: "$980",
       image: RoomImageThree,
     },
     {
       title: "Family Penthouse",
-      people: "1-5",
-      beds: 4,
-      price: "$840",
+      people: "1-6",
+      beds: 5,
+      price: "$1,250",
       image: RoomImageFour,
     },
   ],
@@ -143,33 +143,28 @@ export const data = {
   services: [
     {
       image: ServiceImageOne,
-      title: "Gastronomic Dine",
-      content: `Our restaurants use fresh, organic ingredients that are
-                        locally produced and sourced. Delicious flavors and a
-                        warm atmosphere are the perfect way to unwind.`,
+      title: "Gastronomic Dining",
+      content: `Our restaurants feature fresh, organic ingredients sourced locally. Enjoy delicious flavors and a warm atmosphere as you unwind.`,
       link: "/",
     },
     {
-      image:  ServiceImageTwo ,
+      image: ServiceImageTwo,
       title: "Spa & Wellness",
-      content: `Set in lush jungle, our modern spa embodies the calm of
-        nature, offering extraordinary visual and auditory
-        experiences that pamper and heal.`,
+      content: `Nestled in lush greenery, our modern spa offers a tranquil escape with exceptional visual and auditory experiences for relaxation and rejuvenation.`,
       link: "/",
     },
     {
-      image: ServiceImageThree ,
-      title: "Island Activities",
-      content: ` A playground for the over-and-underwater world
-        adventurers. Surfing, diving, snorkeling, fishing,
-        sailing, nature trails & villages to explore.`,
+      image: ServiceImageThree,
+      title: "Island Adventures",
+      content: `Explore a world of activities, both above and below the water. Enjoy surfing, diving, snorkeling, fishing, sailing, and scenic nature trails.`,
       link: "/",
     },
-    {image:ServiceImageFour,
-    title:"Yoga Day",
-    content:`Indulge in our holistic wellness experience with
-        expert-led yoga classes, serene outdoor sessions, and
-        private instruction`,
-    link:"/"},
+    {
+      image: ServiceImageFour,
+      title: "Yoga Retreat",
+      content: `Immerse yourself in holistic wellness with expert-led yoga classes, serene outdoor sessions, and personalized instruction.`,
+      link: "/",
+    },
   ],
+  
 }

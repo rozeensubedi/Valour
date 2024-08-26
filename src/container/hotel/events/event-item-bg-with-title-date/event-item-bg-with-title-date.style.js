@@ -29,7 +29,7 @@ const EventDateContentStyle = styled.div`
     margin-bottom: 1rem;
   }
   .event-date-details a,
-  .event-date-details {
+  .event-date-details , .event-date-details .site-title {
     color: var(--site-alt-text-color);
   }
 `

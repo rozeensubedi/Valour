@@ -11,6 +11,10 @@ const CtaStyle = styled.section`
     padding: 10rem 0;
     color: var(--site-alt-text-color);
   }
+    .site-cta-section .site-title{
+        color: var(--site-alt-text-color);
+
+    }
   .site-section.site-cta-section:before {
     content: "";
     position: absolute;

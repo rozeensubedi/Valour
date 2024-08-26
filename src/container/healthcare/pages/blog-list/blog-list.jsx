@@ -8,7 +8,7 @@ import { FaRegCalendarAlt, FaRegUserCircle } from "react-icons/fa"
 import BlogListStyle from "./blog-list.style"
 
 function BlogList({ pageContext }) {
-  const { blogItemInfo, blogs } = data
+  const { blogs } = data
   console.log(blogs)
 
   return (

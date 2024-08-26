@@ -66,7 +66,7 @@ const FooterStyleWrapper = styled.section`
         padding-bottom: 1rem;
         border-top: 0.1rem solid rgba(255, 255, 255, 0.35);
     }
-    .footer-bottom-area a {
+     a {
         color: var(--site-alt-text-color);
     }
     .social-links-wrapper {

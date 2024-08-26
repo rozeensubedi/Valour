@@ -14,7 +14,7 @@ const CaseStudyStyle = styled.section`
         object-fit: cover;
     }
     .case-study-content {
-        background: var(--site-seconadary-bg-color);
+        background: var(--site-secondary-bg-color);
         display: flex;
         flex-direction: column;
         justify-content: space-between;

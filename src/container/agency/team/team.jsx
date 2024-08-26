@@ -18,13 +18,10 @@ function Team({expandableImages}) {
                             </header>
                         </div>
                         <div className="column column-6 column-sm-12">
-                            <div className="section-subtitle">
-                                Senectus egestas dui penatibus fames euismod tincidunt laoreet
-                                magnis molestie montes Suscipit imperdiet cras, eros magna netus
-                                rutrum taciti. Adipiscing nostra. Tellus mattis hac mattis
-                                condimentum torquent metus. Adipiscing isEauctor nisi mattis
-                                augue congue montes lorem habitasse augue arcu tortor.
-                            </div>
+                        <div className="section-subtitle">
+  Meet our talented team of professionals dedicated to delivering exceptional web solutions. With a passion for innovation and a commitment to excellence, we work collaboratively to create impactful and user-centric websites. Discover the expertise and creativity behind our success and learn how we can help bring your vision to life.
+</div>
+
                             <span className="icon-shape"></span>
                         </div>
                     </div>

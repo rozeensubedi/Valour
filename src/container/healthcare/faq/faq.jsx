@@ -2,12 +2,10 @@ import React, { useState } from "react"
 import FaqImage from "../../../common/assets/images/healthcare/faq/faq-image.webp"
 import FaqStyleWrapper from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
-import { data } from "../../../common/data/healthcare"
 
-function Faq() {
+function Faq({faqs}) {
   const [expanded, setExpanded] = useState("panel0")
 
-  const { faqs } = data
   return (
     <FaqStyleWrapper>
       <div className="site-section site-faq-section">
@@ -16,7 +14,7 @@ function Faq() {
             <div className="column column-6 column-sm-12" data-aos="flip-up">
               <span className="sub-title">FAQS</span>
               <h2 className="site-title site-title-big mb-50">
-                Frequently Asked Have <br /> Any Question ?
+              Frequently Asked Questions <br /> Have Any Queries?
               </h2>
               <div className="faq-wrapper">
                 {faqs.map(

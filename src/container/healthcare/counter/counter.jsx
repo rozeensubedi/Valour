@@ -1,10 +1,8 @@
 import React from "react"
 import CounterItem from "./counter-item"
 import CounterItemStyleWrapper from "./counter.style"
-import { data } from "../../../common/data/healthcare"
 
-function Counter() {
-  const { counterContent } = data
+function Counter({counterContent}) {
 
   return (
     <CounterItemStyleWrapper>

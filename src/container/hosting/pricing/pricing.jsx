@@ -7,15 +7,15 @@ function Pricing({ pricing }) {
   return (
     <PricingStyleWrapper className="site-section site-pricing-section">
       <div className="wrapper-small">
-        <header className="section-header section-header-center">
-          <h2 className="site-title site-title-big">
-            Affordable Plans to Fit Your Needs
-          </h2>
-          <div className="section-subtitle">
-            Get the best value for your investment with our competitive rates
-            and comprehensive features.
-          </div>
-        </header>
+      <header className="section-header section-header-center">
+  <h2 className="site-title site-title-big">
+    Tailored Plans for Every Budget
+  </h2>
+  <div className="section-subtitle">
+    Discover great value with our flexible pricing and feature-rich options, designed to meet your unique needs.
+  </div>
+</header>
+
       </div>
 
       <div className="wrapper">

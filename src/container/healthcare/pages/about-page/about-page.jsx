@@ -14,11 +14,11 @@ function AboutPage({pageContext}) {
     bannerTitle={'About Us'}
     pageContext={pageContext}
     >
-      <About />
-      <Team />
+        <About aboutSectionFeatures={data.aboutSectionFeatures}/>
+        <Team ourDoctors={data.ourDoctors}/>
       <ContactUs />
-      <Counter />
-    </HealthcareLayout>
+      <Counter counterContent={data.counterContent}/>
+      </HealthcareLayout>
   )
 }
 

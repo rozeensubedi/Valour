@@ -3,7 +3,7 @@ import { createGlobalStyle } from "styled-components"
 const HostingStyle = createGlobalStyle`
     :root {
         --site-bg-color: #fff;
-        --site-seconadary-bg-color: #000;
+        --site-secondary-bg-color: #000;
         --site-text-color: #212529;
         --site-alt-text-color: #fff;
         --site-link-color: #020617;

@@ -9,11 +9,10 @@ function RegisterNewDomain({domainListOne, domainListTwo}) {
             <div className="wrapper">
                 <header className="section-header section-header-center">
                     <h2 className="site-title site-title-big">
-                        Wanna get new domains that fits right for you?
+                    Looking to secure the ideal domain for your brand? 
                     </h2>
                     <div className="section-subtitle">
-                        Looking to secure the perfect domain for your brand? Discover new, tailored domain options that
-                        align with your vision and goals.
+                    Explore customized domain options that perfectly align with your vision and goals.
                     </div>
                 </header>
             </div>

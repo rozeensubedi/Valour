@@ -10,8 +10,8 @@ function LetsWorkTogether() {
             <div className="content">
               <h3 className="site-title site-title-big">Let's work together</h3>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore
-                dolores libero aut velit deserunt! Laudantium
+              We're passionate about driving success for your business. Let's collaborate and create something extraordinary together.
+
               </p>
               <a className="button button-big button-gradient button-rounded-big" href="#">
                 Get in Touch

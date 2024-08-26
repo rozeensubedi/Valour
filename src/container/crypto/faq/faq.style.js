@@ -13,6 +13,7 @@ const FaqStyle = styled.div`
   .faq-accordian-item .accordian-question {
     text-transform: uppercase;
     font-weight: 800;
+    min-width: 2rem;
   }
   .faq-accordian-item .accordian-content {
     color: #888e9e;
