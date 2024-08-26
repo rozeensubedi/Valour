@@ -3,7 +3,7 @@ import { createGlobalStyle } from "styled-components"
 const CharityGlobalStyle = createGlobalStyle`
   :root {
   --site-bg-color: #fff;
-  --site-seconadary-bg-color: #000;
+  --site-secondary-bg-color: #000;
   --site-tertiary-bg-color: #f1f6f7;
   --site-text-color: #000;
   --site-alt-text-color: #fff;

@@ -21,7 +21,7 @@ export const FeaturedStyle = styled.section`
 
     .featured-left-content .featured-content-info:hover,
     .featured-left-content .featured-content-info:focus {
-        background: var(--site-seconadary-bg-color) url(${bgImage}) no-repeat;
+        background: var(--site-secondary-bg-color) url(${bgImage}) no-repeat;
         background-position: top center;
         background-size: cover;
     }

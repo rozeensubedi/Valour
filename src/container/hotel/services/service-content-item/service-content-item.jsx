@@ -4,8 +4,8 @@ import { Link } from "gatsby"
 
 function ServiceContentItem({image, title, content, link}) {
   return (
-      <ServiceContentItemStyle className="service-content-details">
-      <div className="service-content-image mb-30">
+      <ServiceContentItemStyle>
+      <div className="service-content-image service-content-details mb-30 ">
         <img src={image} alt={`${title}`}  loading="lazy"/>
       </div>
       <div className="service-content-info text-center">

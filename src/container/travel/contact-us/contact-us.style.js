@@ -42,7 +42,7 @@ const ContactUsStyle = styled.section`
     font-weight: 500;
   }
   .contact-submit {
-    background-color: var(--site-seconadary-bg-color);
+    background-color: var(--site-secondary-bg-color);
     display: inline-block;
     border: none;
     border-radius: 0.4rem;

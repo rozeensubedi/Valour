@@ -3,9 +3,10 @@ import { createGlobalStyle } from "styled-components"
 const HealthcareStyle = createGlobalStyle`
   :root {
   --site-bg-color: #fff;
-  --site-seconadary-bg-color: #000;
+  --site-secondary-bg-color: #000;
   --site-text-color: #212529;
   --site-alt-text-color: #fff;
+  --site-heading-color: #fff;
   --site-link-color: #020617;
   --site-primary-color: #4e4feb;
   --site-secondary-color: #248ac5;

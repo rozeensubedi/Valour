@@ -15,11 +15,11 @@ function Services({ services, activities }) {
           <header className="section-header section-header-center">
             <span className="sub-title">Our Services & Activites</span>
             <h2 className="site-title site-title-big">
-              One of the World's Most Desirable Locations
+            Explore a Premier Destination
             </h2>
             <div className="section-subtitle">
-              A superior, 5-star resort embodying the very best of Fiji Islands
-              luxury, tranquility & sophistication.
+            Enjoy unparalleled luxury at our 5-star resort in the Fiji Islands. Experience tranquility and sophistication in an exclusive paradise.
+
             </div>
           </header>
           <div className="service-items-list">

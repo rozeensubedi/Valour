@@ -7,6 +7,7 @@ const NewsletterStyle = styled.section`
     margin: 7rem 0;
     padding: 0 !important;
   }
+ 
   .site-newsletter-section .column-6 {
     align-self: center;
   }
@@ -35,10 +36,10 @@ const NewsletterStyle = styled.section`
   form {
     display: flex;
     align-items: stretch;
-    background: var(--site-seconadary-bg-color);
+    background: var(--site-secondary-bg-color);
   }
   .button {
-    background: var(--site-seconadary-bg-color);
+    background: var(--site-secondary-bg-color);
     border: none;
     color: var(--site-alt-text-color);
     border-radius: 0;

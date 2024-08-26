@@ -23,8 +23,8 @@ function Events() {
             <span className="sub-title">Hotel News & Events</span>
             <h2 className="site-title site-title-big">Stay Tuned</h2>
             <div className="section-subtitle">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc orci
-              nisl, tempus ut sem a, scelerisque sollicitudin arcu.
+                   Discover the latest updates, special events, and exclusive offers from our hotel. Stay informed about what's happening and never miss out on exciting opportunities.
+
             </div>
           </header>
           <div className="event-section-content">
@@ -35,8 +35,8 @@ function Events() {
                     image={EventImageOne}
                     date="March 14, 2022"
                     title="Benefits of Swimming"
-                    content={`Phasellus enim libero, blandit vel sapien vitae, condimentum
-            ultricies magna et. Quisque euismod orci utet.`}
+                    content={`Explore the numerous benefits of swimming, from improving cardiovascular health to enhancing mental well-being. Dive into our detailed insights and get inspired.`}
+
                   />
                 </div>
                 <EventLinkContent
@@ -50,7 +50,7 @@ function Events() {
                 <div className="mb-30">
                   <EventLinkContent
                     image={EventImageThree}
-                    text="Follow our Resort Luxury Hotels"
+                    text="Follow Our Luxury Resort"
                     link={"#"}
                     icon={<RiDoubleQuotesL size={30} />}
                   />
@@ -59,8 +59,8 @@ function Events() {
                   image={EventImageFour}
                   date="March 14, 2022"
                   title="Around Us"
-                  content={`Phasellus enim libero, blandit vel sapien vitae, condimentum
-            ultricies magna et. Quisque euismod orci utet.`}
+                  content={`Discover what’s happening around our resort, including local attractions and activities. Stay connected and make the most of your visit.`}
+
                 />
               </div>
               <div className="column column-4 column-sm-12 column-xs-12">

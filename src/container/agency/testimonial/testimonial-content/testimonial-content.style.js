@@ -19,7 +19,7 @@ const TestimonialContentStyle = styled.div`
         top: 0;
         right: 0;
         bottom: 0;
-        background: var(--site-seconadary-bg-color) url(${bgImage}) no-repeat;
+        background: var(--site-secondary-bg-color) url(${bgImage}) no-repeat;
         background-size: cover;
         z-index: -1;
     }

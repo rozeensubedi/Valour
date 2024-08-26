@@ -3,7 +3,7 @@ import { createGlobalStyle } from "styled-components"
 const CryptoGlobalStyle = createGlobalStyle`
   :root {
   --site-bg-color: #0b1822;
-  --site-seconadary-bg-color: #000;
+  --site-secondary-bg-color: #000;
   --site-text-color: #fff;
   --site-alt-text-color: #212529;
   --site-link-color: #888e9e;

@@ -11,16 +11,13 @@ function Cta({ paymentOptions }) {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-50">
               <header className="section-header">
-              <span className="sub-title">BUS STATION NEAR</span>
+              <span className="sub-title"> Conveniently Located </span>
               <h2 className="site-title site-title-big">
-                Best City Position
+              Prime City Location
               </h2>
               <div className="section-subtitle">
-                Suspendisse commodo bibendum purus at hendrerit. Vivamus aliquam
-                bibendum fringilla. Praesent cursus felis nunc, quis vulputate
-                sapien posuere vitae. Aliquam erat volutpat. Cras egestas porta
-                massa eget pulvinar. Cras non enim et dui pharetra hendrerit
-                mattis.
+              Our hotel is strategically situated near major bus stations, making it easy to explore the city. Enjoy seamless access to local attractions, shopping, and dining, all just a short walk or ride away. Experience the best the city has to offer from the perfect starting point.
+
               </div>
               </header>
               <div className="payment-option-info">

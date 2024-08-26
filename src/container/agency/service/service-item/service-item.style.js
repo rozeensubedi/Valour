@@ -6,7 +6,7 @@ const ServiceItemStyle = styled.div`
     justify-content: space-between;
     align-items: center;
     padding: 4rem;
-    background: linear-gradient(180deg, var(--site-seconadary-bg-color) 20%, rgba(19, 19, 19, 0.4));
+    background: linear-gradient(180deg, var(--site-secondary-bg-color) 20%, rgba(19, 19, 19, 0.4));
     -webkit-backdrop-filter: blur(4px) opacity(0.95);
     backdrop-filter: blur(4px) opacity(0.95);
     min-height: 30rem;

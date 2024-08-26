@@ -10,6 +10,12 @@ const NewsletterStyle = styled.section`
     color: var(--site-alt-text-color);
     z-index: 1;
   }
+
+  .site-newsletter-section .site-title{
+      color: var(--site-alt-text-color);
+
+  }
+
   .site-section.site-newsletter-section:before {
     content: "";
     position: absolute;
@@ -17,7 +23,7 @@ const NewsletterStyle = styled.section`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: var(--site-seconadary-bg-color);
+    background-color: var(--site-secondary-bg-color);
     opacity: 0.4;
     z-index: -1;
   }

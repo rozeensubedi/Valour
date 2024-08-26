@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const LetsWorkTogetherStyle = styled.section`
     .lets-go-together-container {
-        background: var(--site-seconadary-bg-color);
+        background: var(--site-secondary-bg-color);
         padding: 15rem 5rem;
         text-align: center;
         border-radius: 1.5rem;

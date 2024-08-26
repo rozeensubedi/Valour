@@ -15,15 +15,11 @@ function RoomWrapper({ rooms }) {
         <div className="wrapper">
           <header className="section-header">
             <h2 className="site-title site-title-big">
-              Accommodation At Hoteller Suites
+            Experience Luxury at Hoteller Suites
             </h2>
             <div className="section-subtitle">
-              Indulge in elegance and relaxation as you step into our
-              beautifully appointed rooms and suites. Whether you’re here for
-              business or leisure, our accommodations offer the perfect blend of
-              modern amenities and classic charm. From cozy standard rooms to
-              spacious suites with breathtaking views, we have a space to suit
-              every traveler’s needs.
+            Step into a world of elegance and comfort with our exquisitely designed rooms and suites. Whether visiting for business or pleasure, our accommodations provide the perfect balance of contemporary luxury and timeless charm. From intimate standard rooms to expansive suites with stunning views, we have the ideal space for every guest.
+
             </div>
           </header>
         </div>

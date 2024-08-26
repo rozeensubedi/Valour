@@ -10,32 +10,32 @@ function Video() {
           <div className="column-row">
             <div className="column column-4 column-sm-12 mb-sm-30">
               <header className="section-header">
-                <span className="sub-title">See travellers video</span>
+                <span className="sub-title">Watch Traveler Experiences</span>
                 <h2 className="site-title site-title-big">
-                  Best Summer Vacation For The Travellers
+                The Ultimate Summer Getaway
                 </h2>
                 <div className="section-subtitle">
-                  Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
-                  voluptas sit aspernaturaut odit aut fugit, sed quia.
+                Discover why our guests return year after year. From stunning beaches to unforgettable dining, experience the magic of a perfect vacation.
+
                 </div>
               </header>
               <div className="video-content-detail">
                 <h3 className="site-title site-title-medium mb-30">
-                  What are best about us
+                Why Choose Us?
                 </h3>
                 <div className="column-row">
                   <div className="column column-6 column-xs-12">
                     <ul className="video-content-list">
-                      <li>Best beach resort</li>
-                      <li>Onsen pool on the rooftop</li>
-                      <li>Tea as soulful as you</li>
+                    <li>Luxury beach resort</li>
+          <li>Rooftop onsen pool</li>
+          <li>Tranquil tea lounge</li>
                     </ul>
                   </div>
                   <div className="column column-6 column-xs-12">
                     <ul className="video-content-list">
-                      <li>Give yourself space</li>
-                      <li>Regional nature cuisine</li>
-                      <li>Ski-in and ski-out</li>
+                    <li>Spacious accommodations</li>
+          <li>Regional gourmet cuisine</li>
+          <li>Ski-in, ski-out access</li>
                     </ul>
                   </div>
                 </div>

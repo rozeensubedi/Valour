@@ -11,10 +11,10 @@ function Banner() {
             <div className="column column-12">
               <header className="section-header section-header-center">
                 <h1 className="site-title site-title-large">
-                  Boutique Private Island Resort
+                Luxurious Private Island Retreat
                 </h1>
                 <div className="section-subtitle">
-                  The seaside haven of warmth, tranquility and restoration
+                Escape to your personal paradise where elegance meets serenity.
                 </div>
               </header>
             </div>

@@ -1,5 +1,5 @@
 import React from "react"
-import {  FaTwitter, FaLinkedinIn } from "react-icons/fa"
+import { FaTwitter, FaLinkedinIn } from "react-icons/fa"
 import SocialIconComponent from "./social-icon-component/social-icon-component"
 
 function ContactUsInfo({ socialLinks }) {
@@ -8,8 +8,8 @@ function ContactUsInfo({ socialLinks }) {
       <div className="contact-right-content">
         <h3 className="site-title site-title-big">Say Hello!</h3>
         <p>
-          Duis convallis convallis pretium nibh ipsumtellus id interdum velit
-          laoreet.
+          We're here to assist you with any questions or inquiries. Reach out,
+          and let's start a conversation that matters.
         </p>
         <div className="contact-detail-info">
           <h4 className="site-title site-title-medium">Enquries</h4>

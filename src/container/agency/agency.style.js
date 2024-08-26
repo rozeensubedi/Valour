@@ -5,7 +5,7 @@ const GlobalStyle = createGlobalStyle`
     :root {
         --site-bg-color: #060606;
         --site-primary-bg-color: #f4f6f8;
-        --site-seconadary-bg-color: #111111;
+        --site-secondary-bg-color: #111111;
         --site-tertiary-bg-color: #4fa1e4;
         --site-text-color: #acacac;
         --site-alt-text-color: #fff;
