@@ -7,7 +7,7 @@ const BannerStyle = styled.div`
     padding: 15rem 0 6rem;
     background-color: #ecf7ff;
   }
-  .site-banner-section button a {
+  .site-banner-section button > a {
     color: var(--site-alt-text-color);
   }
   .site-banner-section .column-6:first-child {

@@ -97,11 +97,11 @@ const HeaderStyle = styled.div`
         visibility: visible;
         transition: all ease 0.4s;
     }
-    .search-backdrop button,
+    .search-backdrop > button,
     .search-backdrop form {
         position: absolute;
     }
-    .search-backdrop button {
+    .search-backdrop > button {
         top: 40px;
         right: 40px;
         width: 60px;
@@ -147,7 +147,7 @@ const HeaderStyle = styled.div`
     form button {
         transform: scale(1.1);
         position: absolute;
-        top: -10px !important;
+        top: 0px !important;
         background: transparent;
         border: none !important;
         font-size: 24px;
@@ -182,6 +182,9 @@ const HeaderStyle = styled.div`
         .top-header-section {
             display: none;
         }
+            .header-right-content > a{
+            display: none;
+            }
     }
 `
 export default HeaderStyle

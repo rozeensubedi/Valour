@@ -21,7 +21,7 @@ function BlogList({ pageContext }) {
         <div className="site-section blog-list-content">
           <div className="wrapper">
             <div className="column-row">
-              <div className="column column-8">
+              <div className="column column-8 column-sm-12">
                 <div className="blog-list-content">
                   <article className="mb-50">
                     <div className="blog-list-image mb-20">
@@ -58,7 +58,7 @@ function BlogList({ pageContext }) {
                       </a>
                     </div>
                   </article>
-                  <article>
+                  <article className="mb-50">
                     <div className="blog-list-image mb-20">
                       <img src={BlogListImgOne} alt="Blog list image" />
                       <div class="blog-list-category">
