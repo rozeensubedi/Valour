@@ -1,5 +1,4 @@
 import React, {useState } from "react"
-import { IoRemoveOutline } from "react-icons/io5"
 import { FaCircle } from "react-icons/fa"
 import { MdOutlineError } from "react-icons/md"
 

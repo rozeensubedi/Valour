@@ -1,10 +1,8 @@
 import React from "react"
 import CategoriesStyle from "./categories.style"
-import { data } from "../../../common/data/healthcare/index"
 import CategoryItem from "./category-item/category-item"
 
-function Categories() {
-  const { category } = data
+function Categories({category}) {
   return (
     <CategoriesStyle>
       <div className="site-section site-categories-section">

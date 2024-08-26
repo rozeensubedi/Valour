@@ -20,6 +20,7 @@ function VideoModal({videoPlaceholderText, videoPlaceholderIcon, showVideo, clos
               {closeVideoIcon}
             </button>
             <iframe
+            title="Vimeo Link"
               width="460"
               height="230"
               src={embedLink}

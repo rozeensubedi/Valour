@@ -7,14 +7,11 @@ import { CiSearch } from "react-icons/ci"
 import { IoIosClose, IoIosArrowDown } from "react-icons/io"
 import { Link } from "gatsby"
 import HeaderStyle from "./header.style"
-import { data } from "../../../common/data/healthcare/index"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healthcare-logo.webp"
 
-function Header() {
-  const { navbar } = data
-
+function Header({ navbar }) {
   const openSearchBar = () => {
     let backdrop = document.querySelector(`.search-backdrop`)
     backdrop.classList.toggle("active")
@@ -113,7 +110,7 @@ function Header() {
               </div>
               <div className="header-section header-center-content">
                 <ul>
-                  {navbar.map((item, index) => {
+                  {navbar && navbar.map((item, index) => {
                     return (
                       <li key={item + index + "header"}>
                         <Link to={item.link}>{item.title}</Link>
@@ -130,12 +127,14 @@ function Header() {
                 >
                   <CiSearch color={"#333"} />
                 </button>
-                <Link to="/contact" className="button">Appointment</Link>
+                <Link to="/contact" className="button">
+                  Appointment
+                </Link>
                 <div className="hamburger-wrapper">
                   {/*  */}
                   <SwipeableTemporaryDrawer>
                     <ul className="drawer-list">
-                      {navbar.map(({ title, link, dropdownList }, index) => {
+                      {navbar && navbar.map(({ title, link, dropdownList }, index) => {
                         return (
                           <li key={`navbarContent${index}`}>
                             <a className="nav-item" href={link}>

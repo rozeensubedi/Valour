@@ -2,12 +2,10 @@ import React, { useState } from "react"
 import FaqImage from "../../../common/assets/images/healthcare/faq/faq-image.webp"
 import FaqStyleWrapper from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
-import { data } from "../../../common/data/healthcare"
 
-function Faq() {
+function Faq({faqs}) {
   const [expanded, setExpanded] = useState("panel0")
 
-  const { faqs } = data
   return (
     <FaqStyleWrapper>
       <div className="site-section site-faq-section">

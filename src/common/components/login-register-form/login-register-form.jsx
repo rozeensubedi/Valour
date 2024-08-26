@@ -29,12 +29,12 @@ export default function BasicModal({ buttonClass }) {
     let tab2 = document.querySelector(`.tab-2`)
 
     if (window.innerWidth < 900) {
-      if (clickedFrom == "login" && activeTab != "login") {
+      if (clickedFrom === "login" && activeTab !== "login") {
         line.style.left = "0"
         loginRegisterWrapper.style.marginLeft = "0%"
         tab2.style.color = "red !important"
         setActiveTab("login")
-      } else if (clickedFrom == "register" && activeTab != "register") {
+      } else if (clickedFrom === "register" && activeTab !== "register") {
         line.style.left = "50%"
         loginRegisterWrapper.style.marginLeft = "-100%"
         tab1.style.color = "red !important"
@@ -43,12 +43,12 @@ export default function BasicModal({ buttonClass }) {
         return
       }
     } else {
-      if (clickedFrom == "login" && activeTab != "login") {
+      if (clickedFrom === "login" && activeTab !== "login") {
         line.style.left = "0"
         loginRegisterWrapper.style.marginLeft = "0"
         tab2.style.color = "red !important"
         setActiveTab("login")
-      } else if (clickedFrom == "register" && activeTab != "register") {
+      } else if (clickedFrom === "register" && activeTab !== "register") {
         line.style.left = "200px"
         loginRegisterWrapper.style.marginLeft = "-400px"
         tab1.style.color = "red !important"

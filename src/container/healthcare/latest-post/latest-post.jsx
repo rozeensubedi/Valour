@@ -1,10 +1,8 @@
 import React from "react"
 import LatestBlogStyle from "./latest-post.style"
-import { data } from "../../../common/data/healthcare"
 import LatestPostItem from "./latest-post-item/latest-post-item"
 
-function LatestBlog() {
-  const { blogs } = data
+function LatestBlog({blogs}) {
 
   return (
     <LatestBlogStyle>

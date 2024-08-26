@@ -1,9 +1,7 @@
 import React from "react"
 import PartnerStyle from "./partner.style"
-import { data } from "../../../common/data/healthcare"
 
-function Partner() {
-  const { ourPartners } = data
+function Partner({ourPartners}) {
   return (
     <PartnerStyle>
       <div className="site-section site-partner-section">

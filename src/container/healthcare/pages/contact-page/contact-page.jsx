@@ -13,7 +13,7 @@ function ContactPage({pageContext}) {
     bannerContent={'Reach out to us today'}
     pageContext={pageContext}
     >
-        <Categories/>
+        <Categories category={data.category}/>
         <ContactUs/>
         <Cta/>
     </HealthcareLayout>

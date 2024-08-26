@@ -3,11 +3,9 @@ import AboutImgOne from "../../../common/assets/images/healthcare/about/about-on
 import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.webp"
 import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.webp"
 import AboutStyle from "./about.style"
-import { data } from "../../../common/data/healthcare"
 import { Link } from "gatsby"
 
-function About() {
-  const { aboutSectionFeatures } = data
+function About({aboutSectionFeatures}) {
 
   return (
     <AboutStyle>

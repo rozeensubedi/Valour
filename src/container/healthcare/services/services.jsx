@@ -1,10 +1,8 @@
 import React from "react"
 import ServiceStyle from "./services.style"
-import { data } from "../../../common/data/healthcare"
 import ServiceItem from "./service-item/service-item"
 
-function Service() {
-  const { services } = data
+function Service({services}) {
 
   return (
     <ServiceStyle>

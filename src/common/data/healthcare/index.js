@@ -49,6 +49,19 @@ export const data = {
     { title: "Blog", link: "/blog-list" },
     { title: "Contact", link: "/contact" },
   ],
+  navbar: [
+    { title: "Home", link: "/" },
+    { title: "About", link: "/about" },
+    { title: "Service", link: "/service" },
+    { title: "Blog", link: "/blog-list" },
+    { title: "Contact", link: "/contact" },
+  ],
+  popularServices: [
+    { title: "Cardiology Care", link: "/" },
+    { title: "Neurology Services", link: "/" },
+    { title: "Pediatric Care", link: "/" },
+    { title: "Orthopedic Treatments", link: "/" },
+  ],
   bannerContent: [
     {
       title: "Prioritize Your Health with Expert Care",

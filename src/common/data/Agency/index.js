@@ -8,7 +8,6 @@ import {
   FaPinterestP,
   FaWhatsapp,
 } from "react-icons/fa"
-import { GrGooglePlus } from "react-icons/gr"
 //Image
 import LogoImage from "../../assets/images/agency/icon/logo.webp"
 import featuredImgOne from "../../assets/images/agency/icon/icons-one.webp"

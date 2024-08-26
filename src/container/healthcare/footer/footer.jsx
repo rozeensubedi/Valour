@@ -4,14 +4,11 @@ import { IoLocationOutline } from "react-icons/io5"
 import { CiMail } from "react-icons/ci"
 import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
-import { data } from "../../../common/data/healthcare/index.js"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healtcare-logo-light.webp"
 import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"
 import { Link } from "gatsby"
 
-function Footer() {
-  const { navbar, blogs, socialLinks } = data
-
+function Footer({ navbar, blogs, socialLinks, popularServices }) {
   return (
     <FooterStyleWrapper>
       <div className="site-footer-section">
@@ -52,8 +49,9 @@ function Footer() {
                     return (
                       <li key={`navItem-${index}`}>
                         {" "}
-                        <IoIosArrowForward />
-                        {title}
+                       <Link to={link}>
+                       <IoIosArrowForward />
+                       {title}</Link>
                       </li>
                     )
                   })}
@@ -66,18 +64,16 @@ function Footer() {
                   Popular Service
                 </h3>
                 <ul>
-                  <li>
-                    <IoIosArrowForward /> Cardiology Care
-                  </li>
-                  <li>
-                    <IoIosArrowForward /> Neurology Services
-                  </li>
-                  <li>
-                    <IoIosArrowForward /> Pediatric Care
-                  </li>
-                  <li>
-                    <IoIosArrowForward /> Orthopedic Treatments
-                  </li>
+                  {popularServices &&
+                    popularServices.map(({ link, title }, index) => {
+                      return (
+                        <li key={`${title}-${index}`}>
+                          <Link to={link}>
+                            <IoIosArrowForward /> {title}
+                          </Link>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>

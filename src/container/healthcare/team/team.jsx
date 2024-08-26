@@ -2,13 +2,11 @@ import React from "react"
 import { Pagination, Autoplay } from "swiper/modules"
 
 import { Swiper, SwiperSlide } from "swiper/react"
-import { data } from "../../../common/data/healthcare"
 
 import TeamStyle from "./team.style"
 import { Link } from "gatsby"
 
-function Team() {
-  const { ourDoctors } = data
+function Team({ourDoctors}) {
   return (
     <TeamStyle>
       <div className="site-section site-team-section">

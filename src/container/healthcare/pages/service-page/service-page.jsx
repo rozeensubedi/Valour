@@ -15,11 +15,11 @@ function ServicePage({pageContext}) {
     bannerContent={'More about our Services'}
     pageContext={pageContext}
   >
-        <Service/>
-        <Faq/>
-        <Team/>
-        <Partner/>
-        <LatestBlog/>
+        <Service services={data.services}/>
+        <Faq faqs={data.faqs}/>
+        <Team ourDoctors={data.ourDoctors}/>
+        <Partner ourPartners={data.ourPartners}/>
+        <LatestBlog blogs={data.blogs}/>
     </HealthcareLayout>
   )
 }

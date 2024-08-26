@@ -7,11 +7,9 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
-import { data } from "../../../common/data/healthcare"
 import TestimonialStyleWrapper from "./testimonial.style"
 
-function Testimonials() {
-  const { testimonials } = data
+function Testimonials({testimonials}) {
   return (
     <TestimonialStyleWrapper>
       <div className="site-section site-testimonial-section">
