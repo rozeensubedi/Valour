@@ -15,8 +15,8 @@ function DiscountArea() {
               <header className="section-header">
                 <h2 className="site-title site-title-big">Get Special Offer</h2>
                 <div className="section-subtitle mb-30">
-                  Lorem ipsum dolor sit amet consectetur adipiscing elit. Mauris
-                  nullam the Lorem ipsum dolor sit amet
+                Discover unbeatable deals on your next adventure. Book now and enjoy extraordinary savings on top destinations.
+
                 </div>
                 <Link
                   to="/booking"
@@ -37,11 +37,11 @@ function DiscountArea() {
                 <ul className="discount-items">
                   <DiscountItem
                     icon={<IoRibbonSharp size={30} />}
-                    text="Unlimited Fonts"
+                    text="Access to Premium Features"
                   />
                   <DiscountItem
                     icon={<IoRibbonSharp size={30} />}
-                    text="Free Fixes & Updates"
+                    text="Lifetime Free Updates"
                   />
                 </ul>
               </div>

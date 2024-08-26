@@ -42,7 +42,7 @@ function Cta({ paymentOptions }) {
                 <span aria-hidden="true">on selected rooms</span>
               </div>
               <div className="cta-section-image">
-                <img src={CtaImgOne} alt="Cta image section" loading="lazy"/>
+                <img src={CtaImgOne} alt="Cta section" loading="lazy"/>
               </div>
             </div>
           </div>

@@ -9,7 +9,7 @@ function Destination({ topDestinations }) {
         <div className="wrapper">
           <header className="section-header section-header-center">
             <span className="sub-title">Get to know us</span>
-            <h2 className="site-title site-title-big">Top Destination</h2>
+            <h2 className="site-title site-title-big">Explore Top Destinations</h2>
           </header>
           <div className="column-row">
             {topDestinations &&

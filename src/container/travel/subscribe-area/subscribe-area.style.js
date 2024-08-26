@@ -6,6 +6,9 @@ const SubscribeAreaStyle = styled.section`
     padding: 0;
     background-color: #e6e9e4;
   }
+    .subscribe-left-content .site-title{
+    color: var(--site-alt-text-color);
+    }
   .subscribe-left-content {
     background-image: url(${SubscribeImg});
     background-size: cover;

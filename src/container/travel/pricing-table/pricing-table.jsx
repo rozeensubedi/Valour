@@ -13,9 +13,8 @@ function PricingTable({ pricingTable }) {
               Affordable Travel Packages
             </h3>
             <p>
-              We believe that everyone deserves to experience their dream
-              vacation without breaking the bank. That's why we offer a price
-              section on our website that features a range of affordable travel
+            We believe that everyone deserves to experience their dream vacation without breaking the bank. That’s why we offer a variety of affordable travel packages to suit every budget and preference.
+
             </p>
           </header>
           <div className=" column-row">

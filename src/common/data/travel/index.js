@@ -53,36 +53,35 @@ export const data = {
   bannerItems: [
     {
       image: BannerImgOne,
-      activites: 30,
-      country: "Nepal",
-    },
-    {
-      image: BannerImgTwo,
-      activites: 15,
+      activities: 30,
       country: "Venice",
     },
     {
+      image: BannerImgTwo,
+      activities: 15,
+      country: "Nepal",
+    },
+    {
       image: BannerImgThree,
-      activites: 39,
+      activities: 39,
       country: "Brazil",
     },
     {
       image: BannerImgFour,
-      activites: 25,
+      activities: 25,
       country: "Canada",
     },
   ],
   aboutItems: [
     {
       image: AboutIconOne,
-      title: "Best of Hotel",
-      content: `We don’t just work with concrete and steel. We work. We are
-            Approachable, with even our highest`,
+      title: "Top-Tier Hotels",
+      content: `We collaborate with the finest hotels, ensuring that every stay offers unparalleled comfort and luxury.`,
     },
     {
       image: AboutIconTwo,
       title: "Affordable Pricing",
-      content: `Our services are priced competitively to ensure you get the best value without compromising on quality.`,
+      content: `Our competitive pricing guarantees that you receive exceptional value without sacrificing quality.`,
     },
   ],
   topDestination: [
@@ -109,7 +108,7 @@ export const data = {
     {
       image: TourImageOne,
       ribbon: "Best Seller",
-      title: "Venice Rome and Milan - 9 Days 8 Nights",
+      title: "Venice, Rome & Milan - 9 Days, 8 Nights",
       duration: 9,
       reviewCount: 1,
       previousPrice: 4300,
@@ -119,7 +118,7 @@ export const data = {
     {
       image: TourImageTwo,
       ribbon: "Best Seller",
-      title: "Switzerland - 4 Days 5 Nights",
+      title: "Explore Switzerland - 5 Days, 4 Nights",
       duration: 5,
       reviewCount: 14,
       previousPrice: 3000,
@@ -129,7 +128,7 @@ export const data = {
     {
       image: TourImageThree,
       ribbon: "Best Seller",
-      title: "Japan - 9 Days 8 Nights",
+      title: "Discover Japan - 9 Days, 8 Nights",
       duration: 9,
       reviewCount: 12,
       previousPrice: 6000,
@@ -139,7 +138,7 @@ export const data = {
     {
       image: TourImageFour,
       ribbon: "Best Seller",
-      title: "India - 9 Days 8 Nights",
+      title: "Experience India - 9 Days, 8 Nights",
       duration: 9,
       reviewCount: 1,
       previousPrice: 2000,
@@ -149,7 +148,7 @@ export const data = {
     {
       image: TourImageFive,
       ribbon: "Best Seller",
-      title: "Switzerland - 5 Days 6 Nights",
+      title: "Switzerland Adventure - 6 Days, 5 Nights",
       duration: 5,
       reviewCount: 45,
       previousPrice: 8000,
@@ -159,7 +158,7 @@ export const data = {
     {
       image: TourImageSix,
       ribbon: "Best Seller",
-      title: "Rome - 4 Days 5 Nights",
+      title: "Rome Getaway - 5 Days, 4 Nights",
       duration: 4,
       reviewCount: 18,
       previousPrice: 3000,
@@ -167,69 +166,51 @@ export const data = {
       link: "/",
     },
   ],
+
   testimonials: [
     {
       image: TestimonialImageOne,
-      content: `Booking with this travel agency was a game changer.
-            Their meticulous planning and personalized approach
-            made our trip not just a vacation but a collection of
-            unforgettable moments. From seamless logistics to
-            hidden gems, they turned our travel dreams into a
-            reality, earning our trust and loyalty.`,
+      content: `Booking with this travel agency transformed our vacation into an unforgettable adventure. Their meticulous planning and personalized approach ensured every detail was perfect. From seamless logistics to discovering hidden gems, they made our travel dreams come true, earning our trust and loyalty.`,
       name: "Tasha Stewart",
       designation: "Web Developer at Valour",
     },
     {
       image: TestimonialImageTwo,
-      content: `I've never experienced such a hassle-free trip before. The travel
-            agency took care of every little detail, allowing us to truly relax and
-            enjoy our vacation. Their knowledge of local culture and attractions
-            added a unique touch to our journey. Highly recommended!`,
+      content: `This travel agency made our trip completely hassle-free. They took care of every detail, allowing us to fully relax and enjoy our vacation. Their insights into local culture and attractions added a special touch to our journey. Highly recommended!`,
       name: "Michael Brown",
       designation: "Graphic Designer at CreativeWorks",
     },
     {
       image: TestimonialImageThree,
-      content: `Exceptional service from start to finish! The team at this travel
-            agency went above and beyond to ensure our honeymoon was
-            perfect. Their recommendations were spot-on, and their support
-            throughout the trip was greatly appreciated. We couldn't have asked
-            for a better experience.`,
+      content: `The service from this travel agency was exceptional from start to finish. They went above and beyond to ensure our honeymoon was perfect. Their recommendations were spot-on, and their support throughout the trip was greatly appreciated. We couldn’t have asked for a better experience.`,
       name: "Sarah Johnson",
       designation: "Marketing Manager at Innovatech",
     },
     {
       image: TestimonialImageFour,
-      content: `Our family vacation was an absolute delight, thanks to the
-            excellent services provided by this travel agency. They tailored the
-            itinerary to suit all our preferences, making sure everyone had a
-            great time. The personal touches and attention to detail were
-            impressive.`,
+      content: `Our family vacation was a delight, thanks to the excellent services provided by this travel agency. They crafted an itinerary that suited all our preferences, ensuring everyone had a great time. The personal touches and attention to detail were truly impressive.`,
       name: "David Smith",
       designation: "Product Manager at TechSavvy",
     },
     {
       image: TestimonialImageFive,
-      content: `Planning our corporate retreat was a breeze with this travel
-            agency. They understood our needs perfectly and organized
-            everything flawlessly. From accommodations to activities, everything
-            was top-notch. The whole team was extremely satisfied with the
-            experience.`,
+      content: `Planning our corporate retreat was effortless with this travel agency. They understood our needs perfectly and organized everything flawlessly. From accommodations to activities, everything was top-notch. Our entire team was extremely satisfied with the experience.`,
       name: "Emily Davis",
       designation: "HR Director at SynergyCorp",
     },
   ],
+
   pricingTable: [
     {
       title: "Half Board",
       align: "left",
       pricing: "$50",
       features: [
-        "Transfers from Airport",
-        "Minimum 3 Star Hotel",
-        "Alcoholic beverages",
-        "Incl. Museum Tickets",
-        "Meals in Restaurants",
+        "Airport Transfers",
+        "Minimum 3-Star Hotel",
+        "Alcoholic Beverages",
+        "Includes Museum Tickets",
+        "Meals at Selected Restaurants",
       ],
     },
     {
@@ -237,10 +218,10 @@ export const data = {
       align: "center",
       pricing: "$80",
       features: [
-        "Transfers from Airport",
-        "Minimum 4 Star Hotel",
-        "Alcoholic beverages",
-        "All Museum Tickets",
+        "Airport Transfers",
+        "Minimum 4-Star Hotel",
+        "Alcoholic Beverages",
+        "All Museum Tickets Included",
         "All Meals Included",
       ],
     },
@@ -249,29 +230,30 @@ export const data = {
       align: "right",
       pricing: "$120",
       features: [
-        "Transfers from Airport",
-        "Minimum 5 Star Hotel",
-        "Premium Alcoholic beverages",
-        "All Museum Tickets",
+        "Airport Transfers",
+        "Minimum 5-Star Hotel",
+        "Premium Alcoholic Beverages",
+        "All Museum Tickets Included",
         "All Meals and Snacks",
         "Spa and Wellness Access",
       ],
     },
   ],
+
   blogs: [
     {
-      title: "Island Hopping and Weather",
+      title: "Island Hopping and Weather Tips",
       content:
-        "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veritatis, quis reprehenderit quas, id recusandae ipsum earum placeat",
+        "Explore the best practices for island hopping and how weather conditions can impact your travel plans. Our tips will help you make the most of your tropical adventures.",
       date: "July 24, 2024",
       author: "Emma Mark",
       image: BlogImageOne,
       link: "/",
     },
     {
-      title: "Top 10 Beaches to Visit",
+      title: "Top 10 Beaches You Must Visit",
       content:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent vehicula dapibus lorem, id vestibulum metus auctor id.",
+        "Discover the top 10 must-visit beaches around the world. From hidden gems to popular spots, our guide will help you find your perfect beach getaway.",
       date: "August 1, 2024",
       author: "John Doe",
       image: BlogImageTwo,
@@ -280,13 +262,14 @@ export const data = {
     {
       title: "Cultural Events You Shouldn’t Miss",
       content:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce vitae nisi sit amet dui tempor varius. Sed at mauris at purus gravida posuere.",
+        "Dive into the most exciting cultural events happening around the globe. Our curated list will ensure you don’t miss out on unique experiences and festivals.",
       date: "August 3, 2024",
       author: "Jane Smith",
       image: BlogImageThree,
       link: "/",
     },
   ],
+
   accordians: [
     {
       title: "What are the top attractions in Paris?",

@@ -6,9 +6,15 @@ const FooterStyle = styled.footer`
     color: var(--site-alt-text-color);
     padding: 8rem 0 6rem;
   }
-  .site-section.site-footer-section a {
-    color: var(--site-alt-text-color);
+   
+  .site-section.site-footer-section a , .site-section.site-footer-section p{
+    color: #000;
   }
+.site-section.site-footer-section p{
+    margin: 0;
+
+}
+
   .footer-bottom-content {
     display: flex;
     gap: 4rem;

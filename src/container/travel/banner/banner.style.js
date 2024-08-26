@@ -4,6 +4,9 @@ const BannerStyle = styled.div`
   .site-section.site-banner-section {
     padding-top: 0;
   }
+    .banner-content-detail .site-title{
+    color: var(--site-alt-text-color);
+    }
   .banner-sub-title {
     background-color: var(--site-secondary-bg-color);
     border-radius: 2rem;

@@ -14,7 +14,7 @@ function About() {
               <div className="about-image about-left-image">
                 <img
                   src={AboutImgOne}
-                  alt="About section image"
+                  alt="About section"
                   loading="lazy"
                 />
               </div>
