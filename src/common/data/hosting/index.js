@@ -287,7 +287,7 @@ export const data = {
       imageAlt: "CTA image",
       title: "Protect Your Brand",
       content:
-        "Ensure your brand'%E2%80%99's security and reliability with our hosting solutions.",
+        "Ensure your brand's security and reliability with our hosting solutions.",
       buttonText: "Learn More",
     },
   ],
