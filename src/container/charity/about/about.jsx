@@ -30,8 +30,8 @@ function About() {
                   <a href="#" aria-label="Play video about our mission">
                   <FaPlay size={25} />
                   </a>
-                  Always Support Us!
-                </div>
+                  Watch Our Story!
+                  </div>
               </div>
               <div className="about-shape-one">
               <img
@@ -49,12 +49,11 @@ function About() {
             <div className="column column-6 column-md-12 column-sm-12">
               <span className="sub-title">About us</span>
               <h2 className="site-title site-title-big">
-                We Believe This Lifes About Give For Poor People.
+              We Believe in Making a Difference for Those in Need.
               </h2>
               <p>
-                Poor address a range of simply application and infrastructure
-                this of passages of available, but the majority have suffered
-                poor alteration in some form.
+              We address a wide range of needs, from essential services to long-term support. Our mission is to create lasting change by helping those who need it the most.
+
               </p>
               <div className="about-featured-detail">
                 <ul>
@@ -62,13 +61,13 @@ function About() {
                     <span className="featured-icons">
                       <GiReceiveMoney size={30} />
                     </span>
-                    <span className="featured-title">Treatment Help</span>
+                    <span className="featured-title">Financial Assistance</span>
                   </li>
                   <li>
                     <span className="featured-icons">
                       <FaHandHoldingHeart size={30} />
                     </span>
-                    <span className="featured-title">Treatment Help</span>
+                    <span className="featured-title">Healthcare Support</span>
                   </li>
                   <li>
                     <span className="featured-tick-icons">
@@ -78,7 +77,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      No matter what you you have.
+                    Every contribution makes a difference.
                     </span>
                   </li>
                   <li>
@@ -89,7 +88,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      No matter what you you have.
+                    We value your support, no matter how big or small.
                     </span>
                   </li>
                 </ul>
@@ -105,8 +104,8 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      We help companies develop powerful corporate social
-                      Responsibility,
+                    We empower companies to develop impactful corporate social responsibility programs.
+
                     </span>
                   </li>
                   <li>
@@ -117,7 +116,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      Helped fund 3,265 Project powerful corporate poor.
+                    Successfully funded 3,265 projects for those in need.
                     </span>
                   </li>
                 </ul>
@@ -126,6 +125,7 @@ function About() {
                 Learn More
               </a>
             </div>
+            {/*  */}
           </div>
         </div>
       </div>

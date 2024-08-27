@@ -42,38 +42,39 @@ import BlogImgTwo from "../../assets/images/charity/blog/blog-image-two.webp"
 const data = {
   banner: [
     {
-      subTitle: "Non Profit Charity Fundation",
-      title: "Raise Your Hands for Educations",
+      subTitle: "Non-Profit Charity Foundation",
+      title: "Empower Children Through Education",
       description:
-        "Being an overt behavior, student hand-raising might, therefore, provide relevant diagnostic information about whether students",
+        "Join us in providing quality education to underprivileged children. Together, we can break the cycle of poverty and build a brighter future.",
       image: BannerImgOne,
       link: "/",
     },
     {
-      subTitle: "Non Profit Charity Fundation",
-      title: "Hunger is stalking the globe",
+      subTitle: "Non-Profit Charity Foundation",
+      title: "Fight Global Hunger",
       description:
-        "Hundreds of thousands of children experiencing or witnessing assault",
+        "Millions of people go to bed hungry every day. Your support can help provide nutritious meals to those in need and combat the hunger crisis.",
       image: BannerImgTwo,
       link: "/",
     },
     {
-      subTitle: "Non Profit Charity Fundation",
-      title: "Raise Your Hands for Educations",
+      subTitle: "Non-Profit Charity Foundation",
+      title: "Support Education for All",
       description:
-        "Being an overt behavior, student hand-raising might, therefore, provide relevant diagnostic information about whether students",
+        "Every child deserves a chance to learn. Your donation can help us bring education to remote areas and ensure no child is left behind.",
       image: BannerImgThree,
       link: "/",
     },
     {
-      subTitle: "Non Profit Charity Fundation",
-      title: "Raise Your Hands for Educations",
+      subTitle: "Non-Profit Charity Foundation",
+      title: "Raise Your Hands for Education",
       description:
-        "Being an overt behavior, student hand-raising might, therefore, provide relevant diagnostic information about whether students",
+        "Help us provide essential learning materials and resources to children in need. Together, we can create a world where every child thrives.",
       image: BannerImgFour,
       link: "/",
     },
   ],
+  
   navList: [
     { text: "Home", link: "/" },
     { text: "Causes", link: "#causes" },
@@ -85,35 +86,35 @@ const data = {
   services: [
     {
       image: ServiceImgOne,
-      title: "Fund Poor Raised",
+      title: "Fundraising for the Needy",
       description:
         "Support communities in need by providing essential resources and education to improve living conditions.",
       link: "/",
     },
     {
       image: ServiceImgTwo,
-      title: "Money This Treatment",
+      title: "Medical Treatment Assistance",
       description:
         "Provide financial assistance for medical treatments to those who cannot afford critical healthcare services.",
       link: "/",
     },
     {
       image: ServiceImgThree,
-      title: "Fund Hand Children",
+      title: "Helping Hands for Children",
       description:
-        "Offer a helping hand to children in need by funding educational programs and providing access to quality learning.",
+        "Offer a helping hand to children by funding educational programs and providing access to quality learning.",
       link: "/",
     },
     {
       image: ServiceImgFour,
-      title: "Inspire Help Raised",
+      title: "Inspiring Change Through Fundraising",
       description:
         "Inspire change by raising funds for initiatives that empower individuals and strengthen communities.",
       link: "/",
     },
     {
       image: ServiceImgFive,
-      title: "Child Education Raised",
+      title: "Raising Funds for Child Education",
       description:
         "Raise funds to ensure that every child has access to education, fostering growth and opportunity.",
       link: "/",
@@ -126,12 +127,14 @@ const data = {
       link: "/",
     },
   ],
+  
   popularCauses: [
     {
       image: CausesImgOne,
       progress: 10,
       total: 1800,
-      title: "Feed Nutritious Meals to a Poor Rural Child",
+      title: "Nutritious Meals for Rural Children",
+      description: "Help provide healthy and nutritious meals to children in rural areas who are facing food insecurity.",
       nextStep: 500,
       link: "/",
     },
@@ -139,7 +142,8 @@ const data = {
       image: CausesImgTwo,
       progress: 40,
       total: 2500,
-      title: "Provide Clean Drinking Water to a Village",
+      title: "Clean Water for Rural Communities",
+      description: "Support the installation of clean drinking water systems in villages lacking access to safe water.",
       nextStep: 800,
       link: "/",
     },
@@ -147,7 +151,8 @@ const data = {
       image: CausesImgThree,
       progress: 65,
       total: 3000,
-      title: "Support Education for Underprivileged Children",
+      title: "Educational Support for Underprivileged Kids",
+      description: "Contribute to educational programs that empower underprivileged children with knowledge and skills.",
       nextStep: 1200,
       link: "/",
     },
@@ -155,7 +160,8 @@ const data = {
       image: CausesImgFour,
       progress: 20,
       total: 1500,
-      title: "Fund Medical Care for a Child in Need",
+      title: "Medical Assistance for Vulnerable Children",
+      description: "Provide critical medical care to children who are in desperate need of treatment and healthcare.",
       nextStep: 600,
       link: "/",
     },
@@ -163,37 +169,40 @@ const data = {
       image: CausesImgFive,
       progress: 50,
       total: 2000,
-      title: "Build a Shelter for Homeless Families",
+      title: "Shelter for Homeless Families",
+      description: "Help build safe and secure shelters for families who have lost their homes due to natural disasters or poverty.",
       nextStep: 700,
       link: "/",
     },
   ],
+  
   counter: [
     {
-      number: 30,
-      text: "No of supporters",
+      number: 1500,
+      text: "Supporters Worldwide",
       icon: <GiPeaceDove size={50} color="var(--site-secondary-color)" />,
     },
     {
-      number: 120,
-      text: "Books Distributed",
+      number: 5000,
+      text: "Books Distributed to Children",
       icon: <GiOpenBook size={50} color="var(--site-secondary-color)" />,
     },
     {
-      number: 200,
-      text: "Health Camps Organized",
+      number: 300,
+      text: "Health Camps Conducted",
       icon: <GiHealthNormal size={50} color="var(--site-secondary-color)" />,
     },
     {
-      number: 50,
-      text: "Volunteers Engaged",
+      number: 800,
+      text: "Active Volunteers",
       icon: <FaHandsHelping size={50} color="var(--site-secondary-color)" />,
     },
   ],
+  
   teamList: [
     {
       name: "Ethel Daley",
-      designation: "Founder",
+      designation: "Founder & CEO",
       image: TeamImgOne,
       socialLinks: [
         { link: "https://www.facebook.com", icon: <FaFacebook /> },
@@ -203,7 +212,7 @@ const data = {
     },
     {
       name: "James Smith",
-      designation: "Co-Founder",
+      designation: "Co-Founder & CTO",
       image: TeamImgTwo,
       socialLinks: [
         { link: "https://www.facebook.com", icon: <FaFacebook /> },
@@ -227,83 +236,77 @@ const data = {
   ],
   testimonials: [
     {
-      title:
-        "She is easy communicating with me and sent me many pics and videos during the stay !!",
-      description:
-        "On the other hand denounce righteous indignation and dislike men who beguile and demoralize charms pleasure the moment blinded desire cannot foresee pain and trouble that are bound to ensue.",
+      title: "Excellent communication and timely updates throughout our stay!",
+      description: "The team’s dedication to keeping me informed with regular updates, including pictures and videos, truly enhanced my experience. Their commitment to clear communication and support was remarkable.",
       name: "Somalia D. Silva",
       designation: "Business Manager",
       authorImage: AuthorImgOne,
     },
     {
-      title:
-        "The team exceeded my expectations, providing excellent service and communication!",
-      description:
-        "Far from the negative opinions, I found this service to be extremely professional and caring. Their attention to detail and commitment to customer satisfaction is truly commendable.",
+      title: "Exceptional service that surpassed all expectations!",
+      description: "The team’s professionalism and attentive service were outstanding. They demonstrated a high level of care and detail that went above and beyond, making the entire process smooth and satisfactory.",
       name: "Johnathan M. Lee",
       designation: "Project Coordinator",
       authorImage: AuthorImgTwo,
     },
     {
-      title:
-        "I was thoroughly impressed by the level of dedication and care provided!",
-      description:
-        "It is a long-established fact that a reader will be distracted by the readable content of a page. But their service kept me fully engaged and confident in their abilities throughout.",
+      title: "Impressed by their dedication and quality of care!",
+      description: "From start to finish, their service was impeccable. They kept me engaged and assured with their thorough approach and dedication, making sure every detail was attended to with care.",
       name: "Emma L. Williams",
       designation: "Marketing Director",
       authorImage: AuthorImgThree,
     },
     {
-      title:
-        "Their service is second to none, and they really go above and beyond to satisfy their clients!",
-      description:
-        "In a world where many promise and few deliver, this team stands out by always keeping their promises. Their work ethic and dedication are simply unmatched.",
+      title: "Outstanding service that consistently exceeds expectations!",
+      description: "This team truly delivers on their promises. Their exceptional work ethic and commitment to client satisfaction make them stand out in a crowded field. Their dedication is truly unmatched.",
       name: "Michael R. Scott",
       designation: "CEO, Tech Innovators",
       authorImage: AuthorImgFour,
     },
   ],
+  
   faqs: [
     {
-      question: "Why is our cause important?",
+      question: "Why is our cause so important?",
       content:
-        "Our cause is crucial because it addresses pressing issues that impact our community and beyond. By supporting our mission, you contribute to meaningful change and help improve lives.",
+        "Our cause addresses critical issues affecting our community and beyond. Supporting our mission helps drive meaningful change, improve lives, and create a positive impact in the areas we serve.",
     },
     {
-      question: "How can I get involved with your charity?",
+      question: "How can I contribute to your charity?",
       content:
-        "You can get involved by donating, volunteering, or participating in our events. Visit our 'Get Involved' page for more details on how you can make a difference.",
+        "You can contribute by making a donation, volunteering your time, or joining our events. Visit our 'Get Involved' page for more information on how you can participate and make a difference.",
     },
     {
-      question: "How are donations used?",
+      question: "How are my donations utilized?",
       content:
-        "Donations are used directly to support our programs and services. We ensure that funds are allocated efficiently to maximize impact and transparency. For a detailed breakdown, visit our 'Financials' page.",
+        "Donations directly support our programs and services, with a focus on efficiency and transparency. We allocate funds to maximize impact and provide detailed reports on our 'Financials' page for full transparency.",
     },
     {
-      question: "What is the impact of your programs?",
+      question: "What impact do your programs have?",
       content:
-        "Our programs have made significant strides in areas such as education, health, and community support. We provide regular updates and reports to showcase the positive changes and successes achieved through your support.",
+        "Our programs achieve significant results in areas like education, health, and community support. We regularly share updates and success stories to demonstrate the positive changes your support helps us achieve.",
     },
   ],
+  
   blogs: [
     {
       image: BlogImgOne,
       date: "January 22, 2024",
-      title: "Pets Charity's Latest Initiatives for Animal Well-being!",
+      title: "New Initiatives to Enhance Animal Well-being",
       description:
-        "Learn about our projects and initiatives aimed at making a positive impact on animal welfare.",
+        "Explore our latest efforts to improve the lives of animals through innovative projects and dedicated outreach.",
       link: "/",
     },
     {
       image: BlogImgTwo,
-
       date: "February 15, 2024",
-      title: "How Your Donations Are Changing Lives",
+      title: "The Impact of Your Donations: Success Stories",
       description:
-        "Discover the tangible effects of your generosity and how your contributions are making a difference in our community.",
+        "See how your contributions are making a real difference in the lives of those we support. Discover success stories and the positive changes made possible by your generosity.",
       link: "/",
     },
   ],
+  
   footerList: [
     {
       title: "Our Programs",
