@@ -10,8 +10,8 @@ function Blogs({ blogItems }) {
           <header className="section-header section-header-center">
             <h2 className="site-title site-title-big">Latest Blog Posts</h2>
             <div className="section-subtitle">
-              Sed aliquet leo eget accumsan commodo. Phasellus commodo gravida
-              vestibulum. Aenean a semper neque, sit.
+            Stay updated with the latest insights and developments in the cryptocurrency world. Our blog covers trends, tips, and news to keep you informed and ahead of the curve.
+
             </div>
             <p>
             </p>

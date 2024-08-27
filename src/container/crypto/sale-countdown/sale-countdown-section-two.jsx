@@ -6,9 +6,8 @@ function SaleCountdownSectionTwo({ tokenSaleList }) {
       <header className="section-header">
         <h2 className="site-title site-title-big">Token Sale Countdown</h2>
         <div className="section-subtitle">
-          Token Sale Countdowns serve as powerful marketing tools in the
-          cryptocurrency industry, driving interest, engagement, and investment
-          in new projects.
+        A Token Sale Countdown creates excitement and urgency, boosting interest and engagement while driving investment in upcoming cryptocurrency projects.
+
         </div>
       </header>
       <ul className="token-feature-list">
@@ -24,7 +23,7 @@ function SaleCountdownSectionTwo({ tokenSaleList }) {
             )
           })}
       </ul>
-      <p className="mb-20">Sign up, trade, and earn up to 100 USDT</p>
+      <p className="mb-20">Sign up now, start trading, and earn up to 100 USDT!</p>
       <form
         className="input-button-wrapper"
         aria-label="Register for Token Sale"

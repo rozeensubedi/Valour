@@ -13,9 +13,8 @@ function Faq({ faqOne, faqTwo }) {
             <span className="sub-title">Faq's</span>
             <h2 className="site-title site-title-big">Have Any Questions?</h2>
             <div className="section-subtitle">
-              Frequently asked questions (FAQ) or Questions and Answers (Q&A),
-              are listed questions and answers, all supposed to be commonly
-              asked in some context.
+            Frequently Asked Questions (FAQ) or Questions and Answers (Q&A) provide a list of common queries and their answers, addressing the most common concerns in a given context.
+
             </div>
             <p></p>
           </header>
@@ -28,7 +27,6 @@ function Faq({ faqOne, faqTwo }) {
                       { titleText, openingIcon, closingIcon, content },
                       index
                     ) => {
-                      console.log(`panel1${index}`)
                       return (
                         <div
                           key={`${titleText}-${index}`}

@@ -12,7 +12,7 @@ function Team({ teamList }) {
             <h2 className="site-title site-title-large">
             Meet Our Dedicated Team            </h2>
             <p>
-            Our team of passionate professionals is committed to making a difference. With diverse backgrounds and expertise, they work together to bring positive change and empower communities.
+            Our passionate professionals bring diverse expertise to drive positive change and empower communities.
 
             </p>
           </div>

@@ -46,7 +46,6 @@ function Banner({ bannerItems }) {
                 >
                   {bannerItems &&
                     bannerItems.map(({ image, activities, country }, index) => {
-                      console.log(bannerItems);
                       return (
                         <SwiperSlide key={`${country}-${index}`}>
                           <div className="banner-section-content">

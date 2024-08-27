@@ -11,13 +11,11 @@ function OurApp({ourAppFeatures, appsLogo}) {
         <div className="wrapper">
           <header className="section-header section-header-center">
             <h2 className="site-title site-title-big">
-              Get Started with our Crypto Apps today !!!
+            Start Using Our Crypto Apps Today!
             </h2>
             <div className="section-subtitle">
-              Simply download the app from your preferred app store, create an
-              account, & explore real-time cryptocurrency prices, news, &
-              portfolio tracking features to stay informed & manage your
-              investments effectively.
+            Download our app from your favorite app store, create an account, and dive into real-time cryptocurrency prices, news updates, and portfolio tracking. Stay informed and manage your investments with ease.
+
             </div>
           </header>
           <div className="app-section-content">

@@ -16,7 +16,7 @@ function Footer({ footerList, socialLinks }) {
           footerList.map(({ title, contentItems }, index) => {
             return (
               <div className="acrd-container">
-                <div class="acrd">
+                <div className="acrd">
                   <AccordianItem
                     expanded={panel}
                     closingIcon={<MdKeyboardArrowDown size={25} />}
@@ -33,6 +33,7 @@ function Footer({ footerList, socialLinks }) {
                           contentItems.map(({ text, link }, index) => {
                             return (
                               <ListItem
+                              key={`${text}-${index}`}
                                 listClass={"acrd-list-item"}
                                 link={link}
                                 text={text}
@@ -67,6 +68,7 @@ function Footer({ footerList, socialLinks }) {
                               contentItems.map(({ text, link }, index) => {
                                 return (
                                   <ListItem
+                                  key={`${text}-${index}`}
                                     listClass={"list-item"}
                                     link={link}
                                     text={text}

@@ -17,9 +17,8 @@ function IntroToUs({ introList }) {
                   What is Valour Crypto ?
                 </h2>
                 <div className="section-subtitle">
-                  Experience a variety of trading on Bitcost. You can use
-                  various types of coin transactions such as Spot Trade, Futures
-                  Trade, P2P, Staking, Mining, and margin.
+                Discover diverse trading options with Valour Crypto. Engage in Spot Trades, Futures Trades, P2P transactions, Staking, Mining, and Margin trading to maximize your crypto experience.
+
                 </div>
               </header>
               <div className="intro-feature-content">

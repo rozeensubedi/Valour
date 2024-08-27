@@ -68,7 +68,7 @@ function AppInfo() {
                   link=""
                   icon={
                     <svg
-                      class="kOqhQd"
+                      className="kOqhQd"
                       aria-hidden="true"
                       viewBox="0 0 40 40"
                       xmlns="http://www.w3.org/2000/svg"

@@ -1,4 +1,4 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const BlogListStyle = styled.div`
   .blog-list-image img {
@@ -16,6 +16,11 @@ const BlogListStyle = styled.div`
   .blog-list-meta {
     gap: 3rem;
   }
+
+  article {
+    position: relative;
+  }
+
   .blog-list-detail h3 {
     font-size: 3.5rem;
   }
@@ -23,6 +28,8 @@ const BlogListStyle = styled.div`
     position: absolute;
     right: 4rem;
     top: 2rem;
+  }
+  .blog-list-category > a {
     color: var(--site-alt-text-color);
     background: #2ac28e;
     padding: 0.4rem 1.5rem;
@@ -31,7 +38,7 @@ const BlogListStyle = styled.div`
   .blog-list-content .blog-sidebar {
     border-radius: 2rem;
   }
-  
+
   .blog-list-detail p {
     display: -webkit-box;
     -webkit-line-clamp: 2;
