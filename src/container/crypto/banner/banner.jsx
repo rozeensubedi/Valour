@@ -2,49 +2,116 @@ import React from "react"
 import BannerStyle from "./banner.style"
 import CounterItemTime from "./counter-time-item/counter-time-item"
 import SiteButton from "./site-button/site-button"
+import { Link } from "gatsby"
+import Box from "@mui/material/Box"
+import Slider from "@mui/material/Slider"
+import { styled } from "@mui/material/styles"
 
 function Banner({ cryptoLogo, bannerImage }) {
+  function valuetext(value) {
+    return `${value}°C`
+  }
+
+  const CustomSlider = styled(Slider)({
+    "& .MuiSlider-thumb": {
+      display: "none",
+    },
+    "& .MuiSlider-track": {
+      height: 18,
+      border: "none",
+      borderRadius: "0",
+      backgroundColor: "var(--site-primary-color)", // Rail color
+    },
+
+    "& .MuiSlider-rail": {
+      height: 20,
+      opacity: 0.5,
+      border: "none",
+      backgroundColor: "#FFFFFF26", // Rail color
+      borderRadius: "0",
+    },
+  })
+
   return (
     <BannerStyle>
       <div className="site-section site-banner-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-5 column-md-6 column-sm-12 mb-sm-50">
-              <h1 className="site-title site-title-big mb-30">
-                <span>Bitcoin</span> is peer to peer innovative{" "}
-                <span>network</span>
-              </h1>
-              <h3 className="site-title site-title-small mb-20">
-                Token Presale is Live
-              </h3>
-              <div className="counter-time text-center mb-30">
-                <CounterItemTime number={"00"} title={"days"} />
-                <CounterItemTime number={"00"} title={"hours"} />
-                <CounterItemTime number={"00"} title={"minutes"} />
-                <CounterItemTime number={"00"} title={"seconds"} />
-              </div>
-              <div className="banner-section">
-                <SiteButton link={"/"} content={"BUY TOKENS -25% OFF"} />
-                <SiteButton link={"/"} content={"WHITEPAPER"} />
-              </div>
-              <div className="banner-payment">
-                <span className="banner-title">We accept :</span>
-                <ul>
-                  {cryptoLogo &&
-                    cryptoLogo.map(({ icon, text }, index) => {
-                      return (
-                        <li key={`${text}-index`}>
-                          <span>{icon}</span>
-                          <span>{text}</span>
-                        </li>
-                      )
-                    })}
-                </ul>
-              </div>
+            <div className="column column-6 column-sm-12">
+              <header className="section-header">
+                <h2 className="site-title site-title-large">
+                  Bitcoin is peer to peer <span>innovative</span> network
+                </h2>
+                <div className="section-subtitle mb-30">
+                  Ultricies vestibulum faucibus arcu sit. In elit id justo
+                  turpis condimentum odio amet vel. Fames pretium gravida semper
+                  porta nec.
+                </div>
+                <Link to="/" className="button button-rounded-small">
+                  Get Started
+                </Link>
+              </header>
             </div>
-            <div className="column column-7 column-md-6 column-sm-12">
-              <div className="banner-image-content text-center">
-                <img src={bannerImage} alt="Banner" />
+            <div className="column column-6 column-sm-12">
+              <div className="banner-content-detail ">
+                <h3 className="site-title site-title-medium text-center mb-40">
+                  Token Presale is Live
+                </h3>
+                <div className="counter-time text-center mb-40">
+                  <CounterItemTime
+                    numberone={"0"}
+                    numbertwo={"0"}
+                    title={"days"}
+                  />
+                  <CounterItemTime
+                    numberone={"0"}
+                    numbertwo={"0"}
+                    title={"hours"}
+                  />
+                  <CounterItemTime
+                    numberone={"0"}
+                    numbertwo={"0"}
+                    title={"minutes"}
+                  />
+                  <CounterItemTime
+                    numberone={"0"}
+                    numbertwo={"0"}
+                    title={"seconds"}
+                  />
+                </div>
+                <h4 className="site-title site-title-small mb-40">
+                  $25,256,432 contribution received
+                </h4>
+                <div className="token-progress-bar mb-40">
+                  <div className="token-price-goal">
+                    <span>$5M</span>
+                    <span>$55M</span>
+                  </div>
+                  <Box>
+                    <CustomSlider
+                      disabled
+                      aria-label="Donation Progress"
+                      value={50}
+                      getAriaValueText={valuetext}
+                      color="secondary"
+                    />
+                  </Box>
+                  <div className="token-title-detail">
+                    <span>Softcap in 1069 days</span>
+                    <span>Hardcap</span>
+                  </div>
+                </div>
+                <div className="token-button">
+                  <Link to="/" className="button button-rounded-small">
+                    Buy tokens
+                  </Link>
+                  <Link
+                    to="/"
+                    className="button button-rounded-small button-transparent"
+                  >
+                    Read White Paper
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

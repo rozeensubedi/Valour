@@ -7,6 +7,9 @@ const TopDestinationItemStyle = styled.div`
     object-fit: cover;
     transition: all 500ms ease;
   }
+  .destination-title-price .site-title {
+    color: var(--site-alt-text-color);
+  }
   .top-destination-content:hover .top-destination-image img {
     webkit-transform: scale(1.1);
     transform: scale(1.1);

@@ -71,7 +71,7 @@ function Footer({ quickLinks, extraLinks, address, number }) {
           </div>
         </div>
         <div className="footer-bottom">
-          <p> &copy; Valour is Prodly Owned by WpMotif</p>
+          <p> &copy; Valour is Proudly Owned by WpMotif</p>
         </div>
       </div>
     </FooterStyle>

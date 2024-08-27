@@ -1,17 +1,18 @@
 import styled from "styled-components"
 
 const NewsArticleItemStyle = styled.article`
-  .blog-item {
-    overflow: hidden;
+  .blog-content-detail {
     border-radius: 2rem;
-    background-color: var(--site-bg-color);
+    background-color: var(--site-secondary-bg-color);
+    min-height: 50rem;
+    overflow: hidden;
     position: relative;
   }
-  .blog-item:hover .blog-item-image-hover {
+  .blog-content-detail:hover .blog-content-image {
     -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0 105%);
   }
-  .blog-item .blog-item-image-hover {
+  .blog-content-detail .blog-content-image {
     position: absolute;
     height: 100%;
     width: 100%;
@@ -25,7 +26,7 @@ const NewsArticleItemStyle = styled.article`
     z-index: 10;
     background: #333;
   }
-  .blog-item-image-hover img {
+  .blog-content-image img {
     opacity: 0.7;
     height: 100%;
     width: 100%;
@@ -128,15 +129,15 @@ const NewsArticleItemStyle = styled.article`
     .author-and-date {
       width: 90%;
     }
-    .blog-description-content{
+    .blog-description-content {
       padding: 2rem;
     }
   }
-  @media only screen and (max-width: 767px){
+  @media only screen and (max-width: 767px) {
     .author-and-date {
       width: 65%;
     }
-    .blog-description-content{
+    .blog-description-content {
       padding: 4rem 3rem;
     }
   }

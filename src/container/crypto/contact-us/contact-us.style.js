@@ -1,14 +1,11 @@
 import styled from "styled-components"
 
 const ContactUsStyle = styled.section`
-  .site-section.site-contact-section {
-    padding: 0;
-  }
   .contact-section-content {
     position: relative;
     background-color: #0b1935;
     padding: 12rem 0;
-    margin-bottom: 7rem;
+    margin-bottom: 9rem;
     overflow: hidden;
     z-index: 1;
   }
@@ -38,6 +35,9 @@ const ContactUsStyle = styled.section`
   .contact-info-text {
     font-weight: 500;
   }
+  .contact-info-item .column{
+    align-self: center;
+  }
   .contact-us-form input[type="text"],
   .contact-us-form input[type="email"],
   .contact-us-form textarea {
@@ -66,15 +66,11 @@ const ContactUsStyle = styled.section`
   .contact-us-form textarea:focus::placeholder {
     color: var(--site-text-color);
   }
-  input[type="submit"] {
-    border-radius: 1rem;
-    color: var(--site-text-color);
-  }
   input[type="submit"]:hover {
     color: var(--site-text-color);
   }
   .subscribe-to-us {
-    padding-top: 7rem;
+    padding-top: 9rem;
   }
   .subscribe-to-us .wrapper {
     background-color: rgba(74, 84, 119, 0.15);
@@ -100,7 +96,6 @@ const ContactUsStyle = styled.section`
   }
   .subscribe-input-wrapper input[type="submit"] {
     background: transparent;
-    color: var(--site-text-color);
     height: 100%;
     padding: 0 !important;
     margin: 0 !important;

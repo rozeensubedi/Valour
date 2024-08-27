@@ -4,6 +4,7 @@ const OurAppStyle = styled.section`
   .app-section-content {
     position: relative;
     padding-top: 6rem;
+    padding-bottom: 6rem;
   }
   .app-screenshot-image {
     width: 100%;

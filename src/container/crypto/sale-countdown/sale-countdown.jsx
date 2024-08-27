@@ -2,6 +2,7 @@ import React from "react"
 import SaleCountdownStyle from "./sale-countdown.style"
 import SaleCountdownSectionOne from "./sale-countdown-section-one"
 import SaleCountdownSectionTwo from "./sale-countdown-section-two"
+import ShapeRight from "../shape-right/shape-right"
 
 function SaleCountdown({tokenSaleList}) {
   return (
@@ -10,10 +11,10 @@ function SaleCountdown({tokenSaleList}) {
         <div className="wrapper">
           <div className="column-row">
           <SaleCountdownSectionOne/>
-          <SaleCountdownSectionTwo tokenSaleList={tokenSaleList}/>
-          
+          <SaleCountdownSectionTwo tokenSaleList={tokenSaleList}/> 
           </div>
         </div>
+        <ShapeRight />
       </div>
     </SaleCountdownStyle>
   )

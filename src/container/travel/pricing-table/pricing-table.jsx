@@ -5,29 +5,29 @@ import PricingTableItem from "./pricing-table-item/pricing-table-item"
 function PricingTable({ pricingTable }) {
   return (
     <PricingTableStyling>
-      <div className="site-section site-pricing-section">
+      <div className="site-section section-spacing-medium site-pricing-section">
         <div className="wrapper">
-          <header className="site-header text-center">
-            <span className="sub-title">Pricing</span>
-            <h3 className="site-title site-title-big">
+          <header className="section-header section-header-center">
+            <span className="sub-title">Pricing Table</span>
+            <h2 className="site-title site-title-big">
               Affordable Travel Packages
-            </h3>
-            <p>
-              We believe that everyone deserves to experience their dream
+            </h2>
+            <div className="section-subtitle">
+              We believe that everyone deserves to exdiverience their dream
               vacation without breaking the bank. That's why we offer a price
               section on our website that features a range of affordable travel
-            </p>
+            </div>
           </header>
           <div className=" column-row">
             {pricingTable &&
               pricingTable.map(({ title, align, pricing, features }, index) => {
                 return (
                   <PricingTableItem
-                  key={`${title}-${index}`}
-                  title={title}
-                  align={align}
-                  pricing={pricing}
-                  features={features}
+                    key={`${title}-${index}`}
+                    title={title}
+                    align={align}
+                    pricing={pricing}
+                    features={features}
                   />
                 )
               })}

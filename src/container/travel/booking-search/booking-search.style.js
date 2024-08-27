@@ -17,7 +17,7 @@ const BookingSearchStyle = styled.div`
     border-right: 0.2rem solid #f5f5f5;
   }
   .booking-search-items button {
-    padding: 4rem 5rem;
+    padding: 4rem 6rem;
     border-radius: 0;
     line-height: 1.2;
   }

@@ -36,32 +36,31 @@ function AppInfo() {
             <div className="column column-6 column-sm-12">
               <header className="section-header">
                 <h2 className="site-title site-title-large mb-20">
-                  Get 5% off on your First app booking Travel with us
+                Get 5% Off Your First Booking with Us!
                 </h2>
                 <div className="section-subtitle">
-                  We don’t just work with concrete and steel. We work with
-                  people. We are Approachable, with even our highest work work
-                  with concrete and steel. We work with people
+                 We don’t just build travel experiences; we craft memorable journeys. Our commitment is to provide personalized, approachable service for all your travel needs.
+
                 </div>
               </header>
               <div className="app-features-list  mb-20">
                 <ul>
-                  <AppInfoItem
-                    title="Generation"
-                    icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-                  />
-                  <AppInfoItem
-                    title="Audio Performance"
-                    icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-                  />
-                  <AppInfoItem
-                    title="Generation"
-                    icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-                  />
-                  <AppInfoItem
-                    title="Audio Performance"
-                    icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-                  />
+                <AppInfoItem
+      title="Fast Generation"
+      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
+    />
+    <AppInfoItem
+      title="Superior Audio "
+      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
+    />
+    <AppInfoItem
+      title="Intuitive Interface"
+      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
+    />
+    <AppInfoItem
+      title="Customizable Features"
+      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
+    />
                 </ul>
               </div>
               <div className="app-button-list">

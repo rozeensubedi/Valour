@@ -51,7 +51,8 @@ module.exports = {
           `Poppins\:300,400,500,600,700,800,900,`, // Add Poppins font with specified weights
           `Marcellus\:400`, // Add Marcellus font with specified weights
           `Jost\:300,400,500,600,700,800,900`, // Add Jost font with specified weights
-          `Playfair Display\:300,400,500,600,700,800,900`, // Add Jost font with specified weights
+          `Playfair Display\:300,400,500,600,700,800,900`, // Add Playfair font with specified weights
+          `Outfit\:300,400,500,600,700,800,900`, // Add Outfit font with specified weights
           // Add your custom font here similar to above fonts
         ],
         display: "swap",

@@ -38,7 +38,7 @@ function Header({ navbar }) {
                       <HiOutlineMail />
                     </span>
                     <span className="title-items" aria-hidden="true">
-                      medifix@gmail.com
+                    no-reply@wpmotif.com
                     </span>
                   </li>
                   <li>

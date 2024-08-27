@@ -8,35 +8,33 @@ const FaqStyle = styled.div`
   }
   .accordian-title-content h3 {
     margin-bottom: 0;
-    font-weight: 600;
+    font-weight: 500;
   }
   .faq-accordian-item .accordian-question {
     text-transform: uppercase;
     font-weight: 800;
+    min-width: 2rem;
   }
   .faq-accordian-item .accordian-content {
-    color: var(--site-text-color);
-    font-size: 1.8rem;
-    border: 1px solid #fff;
-    border-radius: 1rem;
-    border-top: none;
-    border-top-right-radius: 0;
-    border-top-left-radius: 0;
-    margin-top: -1rem;
+    color: #888e9e;
+    font-size: 1.7rem;
+    background-color: rgba(242, 242, 254, 0.09);
   }
   .faq-accordian-item .MuiAccordionDetails-root {
     padding: 2.5rem 3rem 3rem;
+  }
+  .faq-accordian-item .MuiPaper-root {
+    border-radius: 1.5rem;
+    overflow: hidden;
   }
   .faq-accordian-item .accordian-item {
     background-color: transparent;
   }
   .accordian-title {
-    background-color: transparent;
+    background-color: rgba(242, 242, 254, 0.2);
     padding: 0 3rem;
-    color: #fff;
-    border-radius: 1rem;
+    color: var(--site-text-color);
     font-size: var(--site-font-size-small);
-    border: 0.1rem solid var(--site-text-color);
   }
   .accordian-title > div {
     display: flex;

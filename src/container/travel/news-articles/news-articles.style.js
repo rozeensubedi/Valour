@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const NewsArticlesSectionStyle = styled.section`
   .site-blog-section a {
-    color: #fff;
+    color: var(--site-alt-text-color);
   }
   img {
     object-position: 5% 40%;
@@ -11,7 +11,7 @@ const NewsArticlesSectionStyle = styled.section`
     object-fit: cover;
   }
   @media only screen and (min-width: 992px) {
-    .site-blog-section .column-7 p {
+    .site-blog-section .section-subtitle {
       padding-left: 18rem;
     }
   }

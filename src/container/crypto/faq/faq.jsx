@@ -9,14 +9,15 @@ function Faq({ faqOne, faqTwo }) {
     <FaqStyle id="faq">
       <div className="site-section site-faq-section">
         <div className="wrapper">
-          <header className="site-header text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">Faq's</span>
             <h2 className="site-title site-title-big">Have Any Questions?</h2>
-            <p>
+            <div className="section-subtitle">
               Frequently asked questions (FAQ) or Questions and Answers (Q&A),
               are listed questions and answers, all supposed to be commonly
-              asked in some context
-            </p>
+              asked in some context.
+            </div>
+            <p></p>
           </header>
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-10">
@@ -27,11 +28,12 @@ function Faq({ faqOne, faqTwo }) {
                       { titleText, openingIcon, closingIcon, content },
                       index
                     ) => {
-                      console.log(`panel1${index}`);
+                      console.log(`panel1${index}`)
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item ${index = faqOne.length-1 ? "" : "mb-10"}`}
+                          className={`faq-accordian-item mb-20 ${(index =
+                            faqOne.length - 1 ? "" : "mb-10")}`}
                         >
                           <AccordianItem
                             title={
@@ -59,8 +61,7 @@ function Faq({ faqOne, faqTwo }) {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="faq-right-content">
-               
-              {faqTwo &&
+                {faqTwo &&
                   faqTwo.map(
                     (
                       { titleText, openingIcon, closingIcon, content },
@@ -69,7 +70,8 @@ function Faq({ faqOne, faqTwo }) {
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item ${index = faqTwo.length-1 ? "" : "mb-10"}`}
+                          className={`faq-accordian-item mb-20 ${(index =
+                            faqTwo.length - 1 ? "" : "mb-10")}`}
                         >
                           <AccordianItem
                             title={
@@ -93,9 +95,6 @@ function Faq({ faqOne, faqTwo }) {
                       )
                     }
                   )}
-               
-              
-              
               </div>
             </div>
           </div>

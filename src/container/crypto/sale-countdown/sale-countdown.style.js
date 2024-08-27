@@ -36,7 +36,6 @@ const SaleCountdownStyle = styled.section`
     align-items: center;
     justify-content: center;
   }
- 
   .divider {
     display: inline-block;
     font-size: var(--site-font-size-medium);
@@ -46,10 +45,8 @@ const SaleCountdownStyle = styled.section`
   .total-and-targeted {
     display: flex;
     justify-content: space-between;
-  }
-  .total-and-targeted p {
-    margin: 0;
-    margin-bottom: 1rem !important;
+    margin-bottom: 1rem;
+    font-weight: 600;
   }
   .token-countdown-section .wrapper > .column-row > .column-6:last-child {
     align-self: center;
@@ -73,14 +70,6 @@ const SaleCountdownStyle = styled.section`
     width: 35%;
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
-  }
-  .tick-icons svg {
-    background: var(--site-primary-color);
-    display: block;
-    width: 2rem;
-    height: 2rem;
-    padding: 0.5rem;
-    border-radius: 50%;
   }
   .countdown-left-content .site-button {
     border: 0.1rem solid var(--site-text-color) !important;
@@ -108,39 +97,45 @@ const SaleCountdownStyle = styled.section`
     background: none;
   }
   .token-feature-list {
-    margin: 0 !important;
-    margin-bottom: 3rem !important;
-    padding: 0;
+    display: grid;
+    row-gap: 1.5rem;
+    grid-template-columns: auto auto;
+    margin-bottom: 4rem;
   }
   .token-feature-list li {
-    padding: 1rem 0;
-    font-size: var(--site-font-size-normal);
+    font-size: 1.8rem;
     font-weight: 600;
     display: flex;
     align-items: center;
     gap: 0.8rem;
   }
+  .tick-icons svg {
+    background: var(--site-primary-color);
+    display: block;
+    width: 2rem;
+    height: 2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+  }
   .input-button-wrapper {
     border-radius: 1rem;
-    background: #fff;
+    background-color: #fff;
     position: relative;
   }
   .input-button-wrapper input[type="email"] {
     height: 5.6rem;
     background: #fff;
     border-radius: 0.5rem;
-    padding-left: 2rem !important;
-    padding-right: 2rem !important;
+    padding-left: 2rem;
+    padding-right: 2rem;
     line-height: 1.5;
     transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
-    border: none !important;
+    border: none;
     outline: none;
-    font-size: var(--site-font-size-small);
+    font-size: var(--site-font-size-noraml);
     font-weight: 400;
   }
   .input-button-wrapper .button {
-    background-color: var(--site-primary-color);
-    color: #fff;
     position: absolute;
     font-weight: 500;
     top: 0;
@@ -152,13 +147,11 @@ const SaleCountdownStyle = styled.section`
     .countdown-left-content {
       padding: 6rem 3rem;
     }
-    
   }
   @media only screen and (max-width: 700px) {
     .countdown-left-content {
       padding: 4rem 3rem;
     }
-    
   }
   @media only screen and (min-width: 1201px) {
     .token-countdown-section .wrapper > .column-row > .column-6:last-child {

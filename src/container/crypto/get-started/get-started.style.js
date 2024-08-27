@@ -10,7 +10,7 @@ const GetStartedStyling = styled.section`
   }
   .started-content-info {
     border: 0.1rem solid #262933;
-    background-color: #0b1426;
+    background-color: rgba(242, 242, 254, 0.1);
     border-radius: 2rem;
     padding: 0;
     overflow: hidden;
@@ -33,7 +33,7 @@ const GetStartedStyling = styled.section`
     font-size: 1.8rem;
     margin-bottom: 0;
     display: -webkit-box;
-    -webkit-line-clamp: 5;
+    -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
@@ -62,8 +62,8 @@ const GetStartedStyling = styled.section`
     .started-content-info img {
       height: 23rem;
     }
-    .started-content-detail{
-       padding: 3.5rem;
+    .started-content-detail {
+      padding: 3.5rem;
     }
   }
 `

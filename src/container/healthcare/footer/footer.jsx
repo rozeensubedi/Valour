@@ -28,15 +28,15 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                 <ul>
                   <li>
                     <IoLocationOutline color={"#04CE78"} />
-                    2478 Street City Ohio 90255
-                  </li>
+                    36D Street Brooklyn, New York
+                    </li>
                   <li>
                     <CiMail color={"#04CE78"} />
                     no-reply@wpmotif.com
                   </li>
                   <li>
                     <FiPhone color={"#04CE78"} />
-                    +(402) 763 282 46
+                    +(4+1 (700) 230-003502)
                   </li>
                 </ul>
               </div>

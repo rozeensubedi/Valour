@@ -1,65 +1,45 @@
 import styled from "styled-components"
 
 const TeamItemStyle = styled.div`
-
   .team-image-content img {
-    height: 15rem;
-    width: 15rem;
+    height: 22rem;
+    width: 22rem;
+    padding: 1.5rem;
+    margin-left: auto;
+    margin-right: auto;
     border-radius: 50%;
     object-fit: cover;
-    margin: 3rem 0;
-    filter: grayscale(95%);
-    transition: 0.3s;
+    filter: grayscale(100%);
+    transition: all 0.3s ease-in-out;
+  }
+  .team-image-content:before {
+    content: "";
+    left: 0;
+    right: 0;
+    top: 0;
+    width: 22rem;
+    height: 22rem;
+    margin: 0 auto;
+    background: transparent;
+    border: 2px dashed var(--site-primary-color);
+    border-radius: 50%;
+    position: absolute;
+    transition: opacity 0.3s linear;
+    animation: rotate 10s linear infinite;
+    opacity: 0;
   }
   .team-content-info span {
     color: #888e9e;
     display: block;
-    font-weight: 500;
+    font-weight: 400;
     margin-bottom: 2rem;
-  }
-  .team-rating {
-    border: 0.2rem solid var(--site-alt-text-color);
-    position: absolute;
-    padding: 0rem 1rem;
-    top: 1rem;
-    right: 1rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
   }
   .team-social-icons {
     display: flex;
+    gap: 1rem;
     justify-content: center;
     position: relative;
     align-items: center;
-  }
-  .team-social-icons .social-left {
-    transform: translateX(20px);
-    opacity: 0;
-    transition: all 0.5s ease-in-out;
-  }
-  .team-social-icons .social-right {
-    transform: translateX(-20px);
-    opacity: 0;
-    transition: all 0.5s ease-in-out;
-  }
-  .social-trigger {
-    background: #fff;
-    position: relative;
-    color: #000;
-    font-size: 2.5rem;
-    padding: 0.1rem 1rem;
-    transition: all 0.5s ease-in-out;
-    -webkit-clip-path: polygon(
-      0 25%,
-      50% 0,
-      100% 25%,
-      99% 75%,
-      50% 100%,
-      0 75%
-    );
-    clip-path: polygon(0 25%, 50% 0, 100% 25%, 99% 75%, 50% 100%, 0 75%);
   }
   .social-right,
   .social-left {
@@ -69,26 +49,29 @@ const TeamItemStyle = styled.div`
   }
   .social-right > span,
   .social-left > span {
-    border: 2px solid var(--site-alt-text-color);
-    background: transparent;
-    padding: 0.1rem 0.5rem;
-   
-    height: 4rem;
-    width: 4rem;
+    background-color: rgba(242, 242, 254, 0.1);
+    padding: 0.8rem;
+    height: 3rem;
+    width: 3rem;
     border-radius: 50%;
   }
-    .social-right a, .social-left a{
-     display: flex;
+  .social-right a,
+  .social-left a {
+    display: flex;
     justify-content: center;
     align-items: center;
     height: 100%;
     width: 100%;
-    }
-  .social-right {
-    padding-left: 1rem;
   }
-  .social-left {
-    padding-right: 1rem;
+  @keyframes rotate {
+    from {
+      -webkit-transform: rotate(0deg);
+      transform: rotate(0deg);
+    }
+    to {
+      -webkit-transform: rotate(360deg);
+      transform: rotate(360deg);
+    }
   }
 `
 

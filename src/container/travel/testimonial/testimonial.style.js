@@ -1,9 +1,29 @@
 import styled from "styled-components"
+import TestimonialBgImg from "../../../common/assets/images/travel/testimonial/testimonial-bg-image.webp"
 
 const TestimonialStyle = styled.div`
   .site-section.site-testimonial-section {
     background-color: var(--site-secondary-bg-color);
+    background-image: url(${TestimonialBgImg});
     margin: 6rem 0;
+    position: relative;
+    color: var(--site-alt-text-color);
+    background-position: center center;
+    background-size: cover;
+    z-index: 1;
+  }
+  .site-section.site-testimonial-section:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    background: linear-gradient(302deg, rgba(2, 0, 36, 0.9) 0%, rgba(32, 165, 40, 0.9) 100%);
+    opacity: 0.9;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+    z-index: -1;
   }
   .testimonial-left-content {
     position: relative;
@@ -24,7 +44,7 @@ const TestimonialStyle = styled.div`
   }
   .testimonial-left-content:after {
     content: "";
-    z-index: -1;
+    z-index: -2;
     bottom: -3rem;
     left: -1rem;
     right: auto;
@@ -32,7 +52,7 @@ const TestimonialStyle = styled.div`
     height: 100%;
     position: absolute;
     border-radius: 2rem;
-    background-color: rgba(143, 206, 214, 0.2);
+    background-color: rgba(143, 206, 214, 0.4);
   }
   .swiper-slide-active .testimonial-left-content:before {
     width: 95%;
@@ -66,11 +86,6 @@ const TestimonialStyle = styled.div`
     -webkit-transition-delay: 500ms;
     transition-delay: 500ms;
   }
-  .quote-icon svg {
-    width: 6rem;
-    height: 6rem;
-    color: var(--site-secondary-color);
-  }
   .testimonial-right-content {
     opacity: 0;
     padding-left: 2rem;
@@ -101,10 +116,9 @@ const TestimonialStyle = styled.div`
     display: flex;
     gap: 1.5rem;
     align-items: center;
-    margin: 0;
-    color: #f2994a;
+    color: #ffa11a;
   }
-  .testimonial-author {
+  .testimonial-author-info {
     display: flex;
     gap: 2rem;
     align-items: center;
@@ -115,13 +129,13 @@ const TestimonialStyle = styled.div`
     height: 7rem;
     overflow: hidden;
     border-radius: 100%;
-    border: 1.5px solid #0088bc;
+    border: 1.5px solid var(--site-secondary-color);
   }
   .testimonial-author-image img {
     height: 100%;
     object-fit: cover;
     border-radius: 100%;
-    border: 4px solid #fff;
+    border: 0.4rem solid var(--site-secondary-bg-color);
   }
   @media only screen and (min-width: 992px) {
     .testimonial-right-content p {

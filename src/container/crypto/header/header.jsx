@@ -8,16 +8,19 @@ function Header({ navList, logoImage }) {
     <HeaderStyle id="home">
       <div className="site-header site-header-section">
         <div className="wrapper-fluid">
-          <div className="section-header-wrapper">
-            <div className="section-header header-left-section">
-              <Link to="/" aria-label="Homepage">
-                <img src={logoImage} alt="Site Logo" />
-              </Link>
+          <div className="site-header-wrapper">
+            <div className="header-section header-section-left">
+              <div className="header-branding">
+                <Link
+                  to="/"
+                  className="brand-logo"
+                  aria-label="Valour Crypto Home"
+                >
+                  <img src={logoImage} alt="Crypto Logo" loading="lazy" />
+                </Link>
+              </div>
             </div>
-            <nav
-              className="section-header header-center-section"
-              aria-label="Main Navigation"
-            >
+            <div className="header-section header-section-middle hide-on-small">
               <ul>
                 {navList &&
                   navList.map(({ link, title }, index) => {
@@ -28,9 +31,9 @@ function Header({ navList, logoImage }) {
                     )
                   })}
               </ul>
-            </nav>
-            <div className="section-header header-right-section">
-              <BasicModal />
+            </div>
+            <div className="header-section header-section-right">
+              <BasicModal buttonClass={"button-small button-rounded-small hide-on-small"}/>
             </div>
           </div>
         </div>
