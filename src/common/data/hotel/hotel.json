@@ -1,9 +1,9 @@
 {
     "navbarItems": [
       { "title": "Home", "link": "#home" },
-      { "title": "Stay", "link": "#stay" },
-      { "title": "Pages", "link": "#pages" },
-      { "title": "News", "link": "#news" }
+      { "title": "Rooms", "link": "#rooms" },
+      { "title": "Services", "link": "#services" },
+      { "title": "Testimonials", "link": "#testimonials" }
     ],
   
     "testimonials": [
