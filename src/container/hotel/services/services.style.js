@@ -64,7 +64,7 @@ const ServicesStyle = styled.section`
     position: absolute;
     bottom: -43rem;
   }
-  .service-content-details:hover .service-content-image:before {
+  .service-content-details:hover.service-content-image:before {
     transform: translate(0, 0);
     width: calc(100% - 30px);
     height: calc(100% - 30px);
