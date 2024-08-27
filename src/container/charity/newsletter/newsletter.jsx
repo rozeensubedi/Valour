@@ -20,10 +20,10 @@ function Newsletter() {
             </div>
             <div className="column column-6 column-xs-12">
               <div className="newsletter-content-right">
-                <h2 className="site-title site-title-large">Newsletter</h2>
+                <h2 className="site-title site-title-large">Subscribe to Our Newsletter</h2>
                 <p>
-                  Sign up for our monthly newsletter to get the latest news,
-                  volunteer opportunities.
+                Stay informed and connected by signing up for our monthly newsletter. Receive updates on our latest news, upcoming volunteer opportunities, and more ways to get involved.
+
                 </p>
                 <form onSubmit={handleSubmit}>
                 <input

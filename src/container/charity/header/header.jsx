@@ -61,7 +61,7 @@ function Header({ navList }) {
                   {navList &&
                     navList.map(({ text, link }, index) => {
                       return (
-                        <li>
+                        <li key={`${text}-${index}`}>
                         <a href={link} aria-label={text}>
                         {text}</a>
                         </li>

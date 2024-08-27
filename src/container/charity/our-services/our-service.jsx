@@ -12,17 +12,15 @@ function OurService({ services }) {
             <div className="column column-6 column-sm-12 mb-sm-30">
               <span className="sub-title">OUR BEST SERVICE</span>
               <h2 className="site-title site-title-big">
-                We Help Poor This Lifes Service Now
+              We Provide Lifesaving Support to Those in Need
               </h2>
             </div>
             <div className="column column-6 column-sm-12 mb-sm-30">
               <p>
-                Sit vel cursus interdum. Quam hac. Hymenaeos, sagittis nonummy
-                ridiculus et. Netus nisi facilisis luctus inceptos inceptos sit
-                sociosqu inceptos semper, morbi suscipit erat at velit tempus
-                enim Risus. Sagittis tristique viverra accumsan mi nonummy.
-                Aliquam. Vitae pellentesque, primis nulla blandit risus dui id
-                egestas. Potenti, laoreet faucibus litora fermentum.
+              Our mission is to offer essential services to those facing hardships. From
+      providing daily necessities to ensuring long-term support, we are dedicated
+      to making a real difference in the lives of the underprivileged. Your support
+      enables us to reach more people and create a lasting impact.
               </p>
             </div>
           </div>

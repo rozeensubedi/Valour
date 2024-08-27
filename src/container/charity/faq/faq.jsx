@@ -17,14 +17,13 @@ function Faq({ faqs }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12 mb-md-30 mb-sm-30">
-              <span className="sub-title">our faq now</span>
+              <span className="sub-title">FAQs</span>
               <h2 className="site-title site-title-big">
-                There's Donation of Center Can Do Question.
+              Frequently Asked Questions About Our Donation Center
               </h2>
               <p>
-                Poor address a range of simply application and infrastructure
-                this of passages of available, but the majority have suffered
-                poor alteration in some form.
+              Explore our FAQs to find answers to common questions about our donation process, how we support those in need, and how you can get involved. We're here to provide clarity and support every step of the way.
+
               </p>
               <div className="faq-accordian-wrapper">
                 {faqs &&
@@ -56,13 +55,13 @@ function Faq({ faqs }) {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-content-image">
                 <div className="faq-image faq-image-one">
-                <img src={FaqImgOne} alt="FAQ section image one" loading="lazy"/>
+                <img src={FaqImgOne} alt="FAQ section one" loading="lazy"/>
                 </div>
                 <div className="faq-image faq-image-two">
-                  <img src={FaqImgTwo} alt="Faq section image" loading="lazy"/>
+                  <img src={FaqImgTwo} alt="Faq section" loading="lazy"/>
                 </div>
                 <div className="faq-image faq-image-three">
-                  <img src={FaqImgThree} alt="Faq section image" loading="lazy"/>
+                  <img src={FaqImgThree} alt="Faq section" loading="lazy"/>
                 </div>
                 <div className="faq-shape-image"></div>
               </div>

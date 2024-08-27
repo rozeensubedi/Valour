@@ -13,15 +13,14 @@ function LatestBlog({ blogs }) {
             <div className="column column-4 column-sm-6 column-xs-12 mb-sm-40">
               <span className="sub-title">Blog & news</span>
               <h2 className="site-title site-title-large">
-                Latest News Blog Articles & Tips
+              Discover Our Latest Articles
               </h2>
               <p>
-                Course of study directed toward to persons seeking to become
-                physicians the knowledge and skills required for the prevention
-                and treatment of disease.
+              Stay updated with our latest blog posts, news articles, and expert tips. Our content covers important topics related to our mission, providing insights and updates to keep you informed and engaged.
+
               </p>
               <a className="site-button" href="#">
-                Learn More
+              Explore More
               </a>
             </div>
             {blogs &&
@@ -30,7 +29,7 @@ function LatestBlog({ blogs }) {
                   <div key={`${title}-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
                     <div className="blog-content-detail">
                       <div className="blog-content-image">
-                      <img src={image} alt={`Image for blog post titled ${title}`} />
+                      <img src={image} alt={`blog post titled ${title}`} />
                       </div>
                       <div className="blog-content-info">
                         <div className="blog-date-comment">

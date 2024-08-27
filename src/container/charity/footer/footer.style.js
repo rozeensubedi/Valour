@@ -43,6 +43,9 @@ const FooterStyle = styled.footer`
   .footer-bottom a {
     display: inline-block;
   }
+    .footer-bottom p{
+    text-align: right;
+    }
   .footer-bottom > div > div > a {
     padding: 0 2.8rem;
   }

@@ -91,7 +91,8 @@ function Footer({ footerList }) {
             <div className="column-row">
               <div className="column column-6">
                 <Link to="/">Terms of use</Link>
-                <Link to="/">Privacy Environmental Policy</Link>
+                <Link to="/">Privacy </Link>
+                <Link to="/">Environmental Policy </Link>
               </div>
               <div className="column column-6">
                 <p>

@@ -15,13 +15,13 @@ function Testimonial({ testimonials }) {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="testimonial-section-image">
-              <img src={TestimonialImg} alt="Testimonial section image" loading="lazy"/> {/* Added alt text */}
+              <img src={TestimonialImg} alt="Testimonial section" loading="lazy"/> {/* Added alt text */}
               </div>
             </div>
             <div className="column column-6 column-sm-12">
               <span className="sub-title">Testimonial</span>
               <h2 className="site-title site-title-big">
-                What Our People’s Say About Risehands
+              What Our Supporters Are Saying About Risehands
               </h2>
               <div className="testimonial-section-swiper">
                 <Swiper

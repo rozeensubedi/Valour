@@ -12,25 +12,21 @@ function DonateNow() {
               <div className="donate-content-left">
                 <span className="sub-title">Donate Now</span>
                 <h2 className="site-title site-title-big mb-30">
-                  Give a helping hand for a needy people.
+                Extend a Helping Hand to Those in Need
                 </h2>
                 <p className="mb-40">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                  Curabitur in lacus non lorem vestibulum tincidunt. Praesent
-                  efficitur, justo non facilisis interdum, enim velit cursus
-                  leo, nec sodales enim augue eget eros. Fusce sed neque sed
-                  justo interdum convallis. Sed et nisl non odio suscipit
-                  fermentum.
+                Your contribution can make a real difference in the lives of people who are struggling. By donating, you help provide essential resources, education, and support to those who need it most. Every donation, big or small, helps us continue our mission to create positive change.
+
                 </p>
                 <div className="donation-contact-info">
                   <span className="donation-icon">
                     <FaPhoneVolume size={20} color="#fff" />
                   </span>
                   <div className="donation-info">
-                    <p>Have any question about donation?</p>
+                    <p>Have questions about making a donation?</p>
                     <span className="donation-number">
                       Call us now:
-                      <a href="tel:666-888-0000">666-888 0000</a>
+                      <a href="tel:666-888-0000">+123 456 780</a>
                     </span>
                   </div>
                 </div>
@@ -46,8 +42,8 @@ function DonateNow() {
                   </div>
                   <div className="donate-form-content">
                     <p>
-                      Lorem ipsum dolor sit amet, conse ctetur adipisicing elit
-                      sed do eiusm od tempor ut labore.
+                    Make a meaningful impact by contributing to our cause. Your donation will help us provide essential services and support to those in need.
+
                     </p>
                     <form>
                       <div className="form-group mb-30">
