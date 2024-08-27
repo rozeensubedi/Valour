@@ -16,6 +16,7 @@ export const CtaStyle = styled.section`
         justify-content: space-between;
         align-items: center;
         padding: 3rem;
+        height: 100%;
     }
 
     .cta-button {
