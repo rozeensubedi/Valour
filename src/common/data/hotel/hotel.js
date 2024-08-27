@@ -33,12 +33,14 @@ import ServiceImageTwo from "../../assets/images/hotel/service/service-image-two
 import ServiceImageThree from "../../assets/images/hotel/service/service-image-three.webp"
 import ServiceImageFour from "../../assets/images/hotel/service/service-image-four.webp"
 
+
+
 export const data = {
   navbarItems: [
     { title: "Home", link: "#home" },
-    { title: "Stay", link: "#stay" },
-    { title: "Pages", link: "#pages" },
-    { title: "News", link: "#news" },
+    { title: "Rooms", link: "#rooms" },
+    { title: "Services", link: "#services" },
+    { title: "Testimonials", link: "#testimonials" },
   ],
 
   testimonials: [

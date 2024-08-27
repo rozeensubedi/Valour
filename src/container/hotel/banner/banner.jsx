@@ -4,7 +4,7 @@ import CheckIn from '../check-date/check-date'
 
 function Banner() {
   return (
-    <BannerStyle>
+    <BannerStyle id='home'>
       <div className="site-section site-banner-section">
         <div className="wrapper">
           <div className="column-row">

@@ -9,7 +9,7 @@ import ServiceContentItem from "./service-content-item/service-content-item"
 
 function Services({ services, activities }) {
   return (
-    <ServicesStyle>
+    <ServicesStyle id='services'>
       <div className="site-section site-service-section">
         <div className="wrapper">
           <header className="section-header section-header-center">

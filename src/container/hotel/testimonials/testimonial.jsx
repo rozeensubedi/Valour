@@ -8,7 +8,7 @@ import TestimonialItem from "./testimonial-item/testimonial-item"
 
 function Testimonials({ testimonials }) {
   return (
-    <TestimonialStyle>
+    <TestimonialStyle id='testimonials'>
       <div className="site-section site-testimonial-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
