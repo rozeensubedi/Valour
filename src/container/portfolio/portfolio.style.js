@@ -2,13 +2,13 @@ import { createGlobalStyle } from "styled-components"
 
 const PortfolioStyle = createGlobalStyle`
   :root {
-  --site-bg-color: #fff;
-  --site-secondary-bg-color: #000;
-  --site-text-color: #212529;
-  --site-alt-text-color: #fff;
-  --site-link-color: #020617;
-  --site-primary-color: #C19870;
-  --site-secondary-color: #c0ad9a;
+  --site-bg-color:#e9eef1;
+  --site-secondary-bg-color: #54595F;
+  --site-text-color: #7A7A7A;
+  --site-alt-text-color: #8750F7;
+  --site-link-color: #050709;
+  --site-primary-color: #6EC1E4;
+  --site-secondary-color:#54595F;
   --swiper-site-color: var(--site-primary-color) !important;
   --swiper-navigation-sides-offset: 30px;
   --preloader-throbber-bg: var(--site-text-color);

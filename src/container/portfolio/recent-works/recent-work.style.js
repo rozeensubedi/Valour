@@ -21,6 +21,9 @@ const RecentWorkStyle = styled.section`
     transform: rotate(0deg);
     transition: transform 0.5s ease-in-out;
   }
+    .recent-work-item{
+    position: relative;
+    }
 
   .recent-work-item-content:hover.recent-work-item-content svg {
     transform: rotate(360deg);

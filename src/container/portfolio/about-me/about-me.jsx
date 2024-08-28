@@ -1,6 +1,7 @@
 import React from "react"
 import AboutMeStyle from "./about-me.style"
 import { MdArrowOutward } from "react-icons/md"
+import IntroImage from "../../../common/assets/images/portfolio/intro/intro-profile.jpg";
 
 function AboutMe() {
   return (
@@ -10,6 +11,7 @@ function AboutMe() {
           <div className="column-row">
             <div className="column column-6">
                 <div className="about-me-image-section">
+                  <img className="about-me-image" src={IntroImage}/>
                     <div className="about-me-image-absolute">
                     <span className="number-wrapper">12+</span>
                     <span className="about-me-image-absolute-text">Years of <br/> experience</span>

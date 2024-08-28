@@ -1,6 +1,7 @@
 import React from "react"
 import ServiceStyle from "./service.style"
 import { FaArrowRightLong } from "react-icons/fa6"
+import { IoPhonePortraitSharp } from "react-icons/io5"
 
 function Service() {
   return (
@@ -14,9 +15,9 @@ function Service() {
             <div className="column-row">
               <div className="column column-4">
                 <div className="service-item">
-                  <span className="service-item-image mb-20">
-                    <FaArrowRightLong size={75} color="red" />
-                  </span>
+                  <div className="service-item-image mb-30">
+                    <IoPhonePortraitSharp size={60} color="red" />
+                  </div>
 
                   <h4 className="site-title site-title-medium">
                     Mobile Apps design
@@ -25,16 +26,16 @@ function Service() {
                     I throw myself down among the tall grass by the stream as
                     llie close to the earth.
                   </p>
-                  <div className="icon-wrapper">
-                    <FaArrowRightLong />
-                  </div>
+                  <a href="#" className="icon-wrapper">
+                    <FaArrowRightLong size={30} />
+                  </a>
                 </div>
               </div>
               <div className="column column-4">
                 <div className="service-item">
-                  <span className="service-item-image mb-20">
-                    <FaArrowRightLong size={75} color="red" />
-                  </span>
+                  <div className="service-item-image mb-30">
+                    <IoPhonePortraitSharp size={60} color="red" />
+                  </div>
 
                   <h4 className="site-title site-title-medium">
                     Mobile Apps design
@@ -43,16 +44,16 @@ function Service() {
                     I throw myself down among the tall grass by the stream as
                     llie close to the earth.
                   </p>
-                  <div className="icon-wrapper">
-                    <FaArrowRightLong />
-                  </div>
+                  <a href="#" className="icon-wrapper">
+                    <FaArrowRightLong size={30} />
+                  </a>
                 </div>
               </div>
               <div className="column column-4">
                 <div className="service-item">
-                  <span className="service-item-image mb-20">
-                    <FaArrowRightLong size={75} color="red" />
-                  </span>
+                  <div className="service-item-image mb-30">
+                    <IoPhonePortraitSharp size={60} color="red" />
+                  </div>
 
                   <h4 className="site-title site-title-medium">
                     Mobile Apps design
@@ -61,9 +62,9 @@ function Service() {
                     I throw myself down among the tall grass by the stream as
                     llie close to the earth.
                   </p>
-                  <div className="icon-wrapper">
-                    <FaArrowRightLong />
-                  </div>
+                  <a href="#" className="icon-wrapper">
+                    <FaArrowRightLong size={30} />
+                  </a>
                 </div>
               </div>
             </div>

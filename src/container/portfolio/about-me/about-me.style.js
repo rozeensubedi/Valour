@@ -37,10 +37,15 @@ const AboutMeStyle = styled.section`
     animation: moveUp 0.5s linear;
   }
   .about-me-image-section {
-  background: red;
   min-height: 100%;
   min-width: 100%;
   position: relative;
+  }
+  .about-me-image{
+     height: 50rem;
+    min-width: 100%;
+    object-fit: cover;
+    object-position: top;
   }
   .about-me-image-absolute{
   position: absolute;
