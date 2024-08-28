@@ -5,6 +5,7 @@ const PricingTableStyling = styled.section`
     padding: 7rem 5rem;
     border-radius: 2rem;
     text-align: center;
+    height: 100%;
     min-height: 65rem;
     color: var(--site-alt-text-color);
   }

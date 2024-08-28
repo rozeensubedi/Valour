@@ -27,8 +27,8 @@ function SubscribeArea() {
                   Don't miss a thing
                 </h3>
                 <p>
-                  Get update to special deals and exclusive offers
-                  <br /> Sign up to our newsletter!
+                Get updates on special deals and exclusive offers
+                  <br /> Sign up for our newsletter!
                 </p>
                 <form className="subscribe-form">
                 <label htmlFor="email" className="visually-hidden">

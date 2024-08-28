@@ -39,7 +39,7 @@ function AppInfo() {
                 Get 5% Off Your First Booking with Us!
                 </h2>
                 <div className="section-subtitle">
-                 We don’t just build travel experiences; we craft memorable journeys. Our commitment is to provide personalized, approachable service for all your travel needs.
+                 We don’t just build travel experiences, we craft memorable journeys. Our commitment is to provide personalized, approachable service for all your travel needs.
 
                 </div>
               </header>
