@@ -11,10 +11,9 @@ function NewsArticles({ blogs }) {
             <div className="column column-5 column-sm-12">
               <header className="section-header">
               <span className="sub-title">Blog & news</span>
-              <h2 className="site-title site-title-big">
-                Get More Update News and Blog
-              </h2>
-              </header>
+              <h3 className="site-title site-title-big">
+                Stay Updated with Our Latest News and Blog Posts
+              </h3>
             </div>
             <div className="column column-7 column-sm-12 mb-sm-50">
               <div className="section-subtitle">

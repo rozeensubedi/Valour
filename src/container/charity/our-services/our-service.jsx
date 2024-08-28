@@ -13,7 +13,7 @@ function OurService({ services }) {
               <header className="section-header">
               <span className="sub-title">OUR BEST SERVICE</span>
               <h2 className="site-title site-title-big">
-                We Help Poor This Lifes Service Now
+              We Provide Lifesaving Support to Those in Need
               </h2>
               </header>
             </div>

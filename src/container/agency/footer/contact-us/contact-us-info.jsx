@@ -18,14 +18,14 @@ function ContactUsInfo({ socialLinks }) {
               <div className="contact-info-group">
                 <h4>New York</h4>
                 <span>New York, USA</span>
-                <span>London, UK</span>
+                <span> London, UK</span>
               </div>
             </div>
             <div className="column column-6">
               <div className="contact-info-group">
                 <h4>Phone</h4>
-                <span>+1 (123) 456 78 90</span>
-                <span>+012 345 67 89</span>
+                <span>(+09)555 234-8765</span>
+                <span>(+09)555 234-8765</span>
               </div>
             </div>
           </div>
@@ -56,7 +56,7 @@ function ContactUsInfo({ socialLinks }) {
             </div>
             <div className="email-wrapper">
               <h4>Email</h4>
-              <a href="mailto:no-reply@wpmotif.com">no-reply@wpmotif.com</a>
+              <a href="mailto:no-reply@wpmotif.com">contact@klane.com</a>
             </div>
           </div>
         </div>

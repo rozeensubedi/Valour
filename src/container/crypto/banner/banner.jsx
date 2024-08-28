@@ -43,9 +43,9 @@ function Banner({ cryptoLogo, bannerImage }) {
                   Bitcoin is peer to peer <span>innovative</span> network
                 </h2>
                 <div className="section-subtitle mb-30">
-                  Ultricies vestibulum faucibus arcu sit. In elit id justo
-                  turpis condimentum odio amet vel. Fames pretium gravida semper
-                  porta nec.
+                  Discover how Bitcoin's innovative network transforms financial
+                  transactions. Simplify your investments and stay ahead with
+                  secure, decentralized solutions.
                 </div>
                 <Link to="/" className="button button-rounded-small">
                   Get Started
@@ -84,32 +84,32 @@ function Banner({ cryptoLogo, bannerImage }) {
                 </h4>
                 <div className="token-progress-bar mb-40">
                   <div className="token-price-goal">
-                    <span>$5M</span>
-                    <span>$55M</span>
+                    <span>$5M Goal</span>
+                    <span>$55M Cap</span>
                   </div>
                   <Box>
                     <CustomSlider
                       disabled
-                      aria-label="Donation Progress"
-                      value={50}
+                      aria-label="Funding Progress"
+                      value={(5/55)*100}
                       getAriaValueText={valuetext}
                       color="secondary"
                     />
                   </Box>
                   <div className="token-title-detail">
-                    <span>Softcap in 1069 days</span>
-                    <span>Hardcap</span>
+                    <span>Softcap Achieved in 1069 Days</span>
+                    <span>Hardcap Target</span>
                   </div>
                 </div>
                 <div className="token-button">
                   <Link to="/" className="button button-rounded-small">
-                    Buy tokens
+                    Purchase Tokens
                   </Link>
                   <Link
                     to="/"
                     className="button button-rounded-small button-transparent"
                   >
-                    Read White Paper
+                    View White Paper
                   </Link>
                 </div>
               </div>

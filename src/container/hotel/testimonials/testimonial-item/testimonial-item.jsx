@@ -9,7 +9,7 @@ function TestimonialItem({image, date, name, content}) {
             <div className="testimonial-image">
             <img
                 src={image}
-                alt={`${name}'s testimonial image`}
+                alt={`${name}'s testimonial`}
                 loading="lazy"
               />
             </div>

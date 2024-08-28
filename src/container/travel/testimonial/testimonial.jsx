@@ -17,8 +17,8 @@ function Testimonial({ testimonials }) {
               What’s Our Clients Saying!
             </h2>
             <div className="section-subtitle">
-              Our clients rave about our exceptional the seamless experiences
-              that exceeded their expectations.
+            Our clients rave about the exceptional experiences we provide, highlighting how we consistently exceed their expectations.
+
             </div>
           </header>
           <div className="testimonial-section-swiper">

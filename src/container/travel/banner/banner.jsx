@@ -17,11 +17,11 @@ function Banner({ bannerItems }) {
               <header>
                 <span className="banner-sub-title">Book With Us!</span>
                 <h2 className="site-title site-title-large">
-                  Find Next Place To <span>Visit</span>
+                Discover Your Next <span>Adventure</span>
                 </h2>
                 <div className="section-subtitle">
-                  Discover amzaing places at exclusive deals. Eat, Shop, Visit
-                  interesting places around the world.
+                Uncover incredible destinations with unbeatable offers. Whether you're looking to dine, shop, or explore, find the most exciting places around the globe.
+
                 </div>
               </header>
               <p></p>

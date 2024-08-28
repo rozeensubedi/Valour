@@ -1,6 +1,6 @@
 import React from "react"
 import ServicesStyle from "./services.style"
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import { Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/pagination"
@@ -9,17 +9,18 @@ import ServiceContentItem from "./service-content-item/service-content-item"
 
 function Services({ services, activities }) {
   return (
-    <ServicesStyle>
+    <ServicesStyle id='services'>
       <div className="site-section site-service-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
             <span className="sub-title">Our Services & Activites</span>
             <h2 className="site-title site-title-big">
-            Explore a Premier Destination
+              Explore a Premier Destination
             </h2>
             <div className="section-subtitle">
-            Enjoy unparalleled luxury at our 5-star resort in the Fiji Islands. Experience tranquility and sophistication in an exclusive paradise.
-
+              Enjoy unparalleled luxury at our 5-star resort in the Fiji
+              Islands. Experience tranquility and sophistication in an exclusive
+              paradise.
             </div>
           </header>
           <div className="service-items-list">
@@ -39,7 +40,7 @@ function Services({ services, activities }) {
           <div className="services-section-content">
             <div className="wrapper">
               <Swiper
-                modules={[ Pagination ]}
+                modules={[Pagination]}
                 loop={true}
                 nextbutton={".swiper-button-next"}
                 prevbutton={".swiper-button-prev"}
@@ -63,7 +64,7 @@ function Services({ services, activities }) {
                 {services &&
                   services.map(({ image, title, content, link }, index) => {
                     return (
-                      <SwiperSlide>
+                      <SwiperSlide key={`${title}-${index}`}>
                         <ServiceContentItem
                           key={`${title}-${index}`}
                           image={image}

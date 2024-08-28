@@ -28,7 +28,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                 <ul>
                   <li>
                     <IoLocationOutline color={"#04CE78"} />
-                    2478 Street City Ohio 90255
+                    36D Street Brooklyn, New York
                   </li>
                   <li>
                     <CiMail color={"#04CE78"} />
@@ -36,7 +36,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   </li>
                   <li>
                     <FiPhone color={"#04CE78"} />
-                    +(402) 763 282 46
+                    +(4+1 (700) 230-003502)
                   </li>
                 </ul>
               </div>
@@ -49,9 +49,10 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                     return (
                       <li key={`navItem-${index}`}>
                         {" "}
-                       <Link to={link}>
-                       <IoIosArrowForward />
-                       {title}</Link>
+                        <Link to={link}>
+                          <IoIosArrowForward />
+                          {title}
+                        </Link>
                       </li>
                     )
                   })}
@@ -80,25 +81,23 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="recent-posts">
                 <h3 className="site-title site-title-medium">Recent Posts</h3>
-                {blogs.map(
-                  (
-                    { title, link, date, author, tags, image, content },
-                    index
-                  ) => {
-                    if (index < 2) {
-                      return (
-                        <FooterBlogItem
-                          key={`footerblog-${index}`}
-                          index={index}
-                          link={link}
-                          image={image}
-                          title={title}
-                          date={date}
-                        />
-                      )
-                    } else return <></>
-                  }
-                )}
+                {blogs
+                  .slice(0, 2)
+                  .map(
+                    (
+                      { title, link, date, author, tags, image, content },
+                      index
+                    ) => (
+                      <FooterBlogItem
+                        key={`footerblog-${index}`}
+                        index={index}
+                        link={link}
+                        image={image}
+                        title={title}
+                        date={date}
+                      />
+                    )
+                  )}
               </div>
             </div>
           </div>

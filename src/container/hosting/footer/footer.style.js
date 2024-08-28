@@ -1,6 +1,7 @@
 import styled from "styled-components"
 
 const FooterStyleWrapper = styled.footer`
+padding-top:2rem;
     .footer-branding
     .brand-logo
     img {

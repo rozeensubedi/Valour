@@ -33,46 +33,43 @@ import ServiceImageTwo from "../../assets/images/hotel/service/service-image-two
 import ServiceImageThree from "../../assets/images/hotel/service/service-image-three.webp"
 import ServiceImageFour from "../../assets/images/hotel/service/service-image-four.webp"
 
+
+
 export const data = {
   navbarItems: [
     { title: "Home", link: "#home" },
-    { title: "Stay", link: "#stay" },
-    { title: "Pages", link: "#pages" },
-    { title: "News", link: "#news" },
+    { title: "Rooms", link: "#rooms" },
+    { title: "Services", link: "#services" },
+    { title: "Testimonials", link: "#testimonials" },
   ],
 
   testimonials: [
     {
       image: TestimonialImageOne,
       date: "14 July",
-      content: `Urna ornare conubia tincidunt cras pellentesque dui dictum mattis
-              morbi pede penatibus facilisis dignissim suspendisse montes. Enim
-              facilisis pulvinar platea.`,
+      content: `The serene atmosphere and impeccable service at the resort exceeded all my expectations. I left feeling rejuvenated and can't wait to return.`,
       name: "Lula C. Davila",
     },
     {
       image: TestimonialImageTwo,
       date: "05 August",
-      content: `Duis neque. Suscipit at non lorem taciti convallis
-        placerat dictumst sagittis dis molestie pellentesque
-        nunc interdum litora. Purus curae; volutpat.`,
+      content: `A perfect getaway! The attention to detail in every aspect of the stay, from the rooms to the activities, made this an unforgettable experience.`,
       name: "Mary Callahan",
     },
     {
       image: TestimonialImageThree,
       date: "19 August",
-      content: `Nullam per suscipit praesent, tincidunt id faucibus
-                          auctor nisl dapibus metus erat bibendum. Ornare sit
-                          vulputate vehicula accumsan volutpat litora.`,
+      content: `The resort offers a unique blend of luxury and tranquility. Every moment spent here was pure bliss. Highly recommended for anyone seeking relaxation.`,
       name: "Bobby Chapman",
     },
     {
       image: TestimonialImageFour,
       date: "20 July",
-      content: `Etiam massa fusce. Orci auctor sollicitudin duis sodales nam sapien varius id purus purus commodo senectus curabitur duis. Mus fringilla.`,
+      content: `An incredible stay! The staff went above and beyond to ensure our comfort, and the amenities were top-notch. We'll definitely be back.`,
       name: "Bobby Chapman",
     },
   ],
+  
   quickLinks: [
     { title: "About Us", link: "/" },
     { title: "Ocean Fanatics", link: "/" },

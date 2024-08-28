@@ -17,8 +17,10 @@ function Footer({ quickLinks, extraLinks, address, number }) {
                   </Link>
                 </div>
                 <p>
-                  Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
-                  voluptas sit aspernaturaut odit aut fugit, sed quia.
+                  {/* Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
+                  voluptas sit aspernaturaut odit aut fugit, sed quia. */}
+                  Discover the perfect blend of style and relaxation 
+                  at Valour. Your unforgettable getaway starts here.
                 </p>
                 {/* <p>Social Links</p> */}
               </div>
@@ -71,7 +73,7 @@ function Footer({ quickLinks, extraLinks, address, number }) {
           </div>
         </div>
         <div className="footer-bottom">
-          <p> &copy; Valour is Prodly Owned by WpMotif</p>
+          <p> &copy; Valour is Proudly Owned by WpMotif</p>
         </div>
       </div>
     </FooterStyle>

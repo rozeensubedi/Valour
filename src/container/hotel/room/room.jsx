@@ -10,7 +10,7 @@ import RoomCard from "./room-card/room-card.jsx"
 
 function RoomWrapper({ rooms }) {
   return (
-    <RoomStyle>
+    <RoomStyle id="rooms">
       <div className="site-section site-room-section">
         <div className="wrapper">
           <header className="section-header">

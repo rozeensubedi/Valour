@@ -45,7 +45,7 @@ function About({ aboutItems }) {
                 <header className="section-header">
                   <span className="sub-title">About our company</span>
                   <h2 className="site-title site-title-big">
-                    Experience the World with Our Company
+                    Journey Beyond Expectations with Us
                   </h2>
                 </header>
                 <div className="about-features-content mb-40">

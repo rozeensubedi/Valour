@@ -33,8 +33,8 @@ function About() {
                   <a href="#" aria-label="Play video about our mission">
                     <FaPlay size={25} />
                   </a>
-                  Always Support Us!
-                </div>
+                  Watch Our Story!
+                  </div>
               </div>
               <div className="about-shape-one">
                 <img
@@ -69,13 +69,13 @@ function About() {
                     <span className="featured-icons">
                       <GiReceiveMoney size={30} />
                     </span>
-                    <span className="featured-title">Treatment Help</span>
+                    <span className="featured-title">Financial Assistance</span>
                   </li>
                   <li>
                     <span className="featured-icons">
                       <FaHandHoldingHeart size={30} />
                     </span>
-                    <span className="featured-title">Treatment Help</span>
+                    <span className="featured-title">Healthcare Support</span>
                   </li>
                   <li>
                     <span className="featured-tick-icons">
@@ -85,7 +85,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      No matter what you you have.
+                    Every contribution makes a difference.
                     </span>
                   </li>
                   <li>
@@ -96,7 +96,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      No matter what you you have.
+                    We value your support, no matter how big or small.
                     </span>
                   </li>
                 </ul>
@@ -112,8 +112,8 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      We help companies develop powerful corporate social
-                      Responsibility,
+                    We empower companies to develop impactful corporate social responsibility programs.
+
                     </span>
                   </li>
                   <li>
@@ -124,7 +124,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                      Helped fund 3,265 Project powerful corporate poor.
+                    Successfully funded 3,265 projects for those in need.
                     </span>
                   </li>
                 </ul>
@@ -133,6 +133,7 @@ function About() {
                Learn more
               </Link>
             </div>
+            {/*  */}
           </div>
         </div>
       </div>

@@ -12,7 +12,7 @@ function DonateNow() {
               <header className="section-header">
                 <span className="sub-title">Donate Now</span>
                 <h2 className="site-title site-title-big mb-30">
-                  Give a helping hand for a needy people.
+                Extend a Helping Hand to Those in Need
                 </h2>
                 <div className="section-subtitle">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
