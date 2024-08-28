@@ -53,6 +53,7 @@ module.exports = {
           `Jost\:300,400,500,600,700,800,900`, // Add Jost font with specified weights
           `Playfair Display\:300,400,500,600,700,800,900`, // Add Playfair font with specified weights
           `Outfit\:300,400,500,600,700,800,900`, // Add Outfit font with specified weights
+          `Montserrat\:300,400,500,600,700,800,900`, // Add Montserrat font with specified weights
           // Add your custom font here similar to above fonts
         ],
         display: "swap",
