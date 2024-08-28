@@ -14,7 +14,7 @@ const path = require("path")
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
 
-    let route = portfolioRoutes
+    let route = hostingRoutes
 
   route.forEach(({ path, component }) => {
     createPage({

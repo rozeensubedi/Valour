@@ -39,17 +39,6 @@ const SearchBarStyle = styled.form`
     line-height: 1.5;
     transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   }
-     @media (max-width: 991px) {
-    .search-bar input {
-      width: 70%;
-    }
-    .domain-select {
-      width: 30%;
-    }
-    .search-bar a {
-      width: 100%;
-      border-radius: 0;
-    }
-  }
+    
 `;
 export default SearchBarStyle;
