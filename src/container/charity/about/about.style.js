@@ -1,6 +1,7 @@
 import styled from "styled-components"
 
 const AboutStyle = styled.section`
+  margin-bottom: 6rem;
   .about-image-one img {
     width: 100%;
     height: 55rem;
@@ -12,7 +13,7 @@ const AboutStyle = styled.section`
     height: 30rem;
     object-fit: cover;
     border-radius: 2rem;
-    border: 1rem solid #fff;
+    border: 1rem solid var(--site-bg-color);
   }
   .about-image-two {
     position: absolute;
@@ -75,7 +76,7 @@ const AboutStyle = styled.section`
     background: orange;
     border-radius: 50%;
     padding: 1rem;
-    color: #fff;
+    color: var(--site-alt-text-color);
   }
   .about-featured-detail ul li {
     width: 50%;

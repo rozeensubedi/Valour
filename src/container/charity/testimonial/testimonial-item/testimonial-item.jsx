@@ -31,7 +31,7 @@ function TestimonialItem({title, description, authorImage, name, designation}) {
         </div>
         <div className="testimonial-author-detail">
           <h4 className="site-title site-title-small">{name}</h4>
-          <p>{designation}</p>
+          <span>{designation}</span>
         </div>
       </div>
     </div>

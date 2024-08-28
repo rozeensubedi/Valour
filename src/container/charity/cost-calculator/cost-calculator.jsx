@@ -39,7 +39,7 @@ function CostCalculator() {
     <CostCalculatorStyle>
       <div className="site-section site-cost-section">
         <div className="wrapper">
-          <header className="site-header text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">COST CALCULATOR</span>
             <h3 className="site-title site-title-big">
               Find out the Service Cost

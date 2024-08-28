@@ -17,7 +17,7 @@ const FaqStyle = styled.section`
   }
   .faq-image.faq-image-three img {
     height: 22rem;
-    border: 1rem solid #fff;
+    border: 1rem solid var(--site-bg-color);
     animation: moveleftright 3s linear 0s infinite;
   }
   .faq-image.faq-image-two img {
@@ -64,7 +64,6 @@ const FaqStyle = styled.section`
   }
   .faq-accordian-content {
     display: flex;
-    gap: 1.5rem;
     align-items: center;
   }
   .faq-accordian-content span {
