@@ -7,6 +7,7 @@ import { FaHandHoldingHeart } from "react-icons/fa6"
 import { FaRegCheckCircle, FaPlay } from "react-icons/fa"
 import AboutShapeOne from "../../../common/assets/images/charity/about/about-shape-one.webp"
 import AboutShapeTwo from "../../../common/assets/images/charity/about/about-shape-two.webp"
+import { Link } from "gatsby"
 
 function About() {
   return (
@@ -16,46 +17,52 @@ function About() {
           <div className="column-row">
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-image-one">
-              <img
+                <img
                   src={AboutImgOne}
                   alt="Our mission to support those in need"
                   loading="lazy"
-                />              </div>
+                />{" "}
+              </div>
               <div className="about-image-two">
-              <img
+                <img
                   src={AboutImgTwo}
                   alt="Volunteers working together"
                   loading="lazy"
-                />                <div className="about-video-detail">
+                />{" "}
+                <div className="about-video-detail">
                   <a href="#" aria-label="Play video about our mission">
-                  <FaPlay size={25} />
+                    <FaPlay size={25} />
                   </a>
                   Always Support Us!
                 </div>
               </div>
               <div className="about-shape-one">
-              <img
+                <img
                   src={AboutShapeOne}
                   alt="Decorative shape"
                   loading="lazy"
-                />              </div>
+                />{" "}
+              </div>
               <div className="about-shape-two">
-              <img
+                <img
                   src={AboutShapeTwo}
                   alt="Decorative shape"
                   loading="lazy"
-                />              </div>
+                />{" "}
+              </div>
             </div>
             <div className="column column-6 column-md-12 column-sm-12">
-              <span className="sub-title">About us</span>
-              <h2 className="site-title site-title-big">
-                We Believe This Lifes About Give For Poor People.
-              </h2>
-              <p>
-                Poor address a range of simply application and infrastructure
-                this of passages of available, but the majority have suffered
-                poor alteration in some form.
-              </p>
+              <header className="section-header">
+                <span className="sub-title">About us</span>
+                <h2 className="site-title site-title-big">
+                  We Believe This Lifes About Give For Poor People.
+                </h2>
+                <div className="section-subtitle">
+                  Poor address a range of simply application and infrastructure
+                  this of passages of available, but the majority have suffered
+                  poor alteration in some form.
+                </div>
+              </header>
               <div className="about-featured-detail">
                 <ul>
                   <li>
@@ -122,9 +129,9 @@ function About() {
                   </li>
                 </ul>
               </div>
-              <a className="site-button" href="#" aria-label="Learn more about us">
-                Learn More
-              </a>
+              <Link to="/" className="button button-rounded-medium">
+               Learn more
+              </Link>
             </div>
           </div>
         </div>

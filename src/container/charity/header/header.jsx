@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from "react"
 import HeaderStyle from "./header.style"
 import { Link } from "gatsby"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
+import LogoImg from "../../../common/assets/images/charity/header/logo.webp"
 
 function Header({ navList }) {
   const [isSticky, setIsSticky] = useState(false)
@@ -30,15 +31,19 @@ function Header({ navList }) {
     <HeaderStyle>
       <div className={`site-header-section ${isSticky ? "sticky" : ""}`}>
         <div className="wrapper-fluid">
-          <div className="section-header-wrapper">
-            <div className="section-header header-left-section">
-              <h2 className="site-title site-title-big">
-                <Link to="/" aria-label="Homepage">
-                  Charity
+          <div className="site-header-wrapper">
+            <div className="header-section header-section-left">
+              <div className="header-branding">
+                <Link
+                  to="/"
+                  className="brand-logo"
+                  aria-label="Valour Charity Home"
+                >
+                  <img src={LogoImg} alt="Charity Logo" loading="lazy" />
                 </Link>
-              </h2>
+              </div>
             </div>
-            <div className="section-header header-center-section">
+            <div className="header-section header-section-middle hide-on-small">
               <ul>
                 {navList &&
                   navList.map(({ text, link }, index) => {
@@ -52,18 +57,22 @@ function Header({ navList }) {
                   })}
               </ul>
             </div>
-            <div className="section-header header-right-section">
-            <a className="site-button" href="" aria-label="Donate now">
-            Donate now
-              </a>
+            <div className="header-section header-section-right">
+              <Link
+                to="/"
+                className="button button-rounded-medium hide-on-small"
+              >
+                Donate now
+              </Link>
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
                   {navList &&
                     navList.map(({ text, link }, index) => {
                       return (
                         <li>
-                        <a href={link} aria-label={text}>
-                        {text}</a>
+                          <a href={link} aria-label={text}>
+                            {text}
+                          </a>
                         </li>
                       )
                     })}

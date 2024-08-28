@@ -26,16 +26,16 @@ function PopularCauses({ popularCauses }) {
     <PopularCausesStyle id="causes">
       <div className="site-section site-cause-section">
         <div className="wrapper">
-          <header className="site-header text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">Popular Causes</span>
             <h2 className="site-title site-title-big">
               Give Donations for Latest Causes
             </h2>
-            <p>
+            <div className="section-subtitle">
               Your generous donation is crucial in fostering positive change,
               bringing hope to those in need, and making a lasting impact on
               communities.
-            </p>
+            </div>
           </header>
           <div className="causes-swiper-wrapper">
             <Swiper
@@ -60,24 +60,27 @@ function PopularCauses({ popularCauses }) {
                     { image, progress, total, title, nextStep, link },
                     index
                   ) => {
-                  const progressPercentage = ((progress / total) * 100).toFixed(2);
+                    const progressPercentage = (
+                      (progress / total) *
+                      100
+                    ).toFixed(2)
                     return (
                       <SwiperSlide key={`${title}-${index}`}>
                         <div className="cause-content-detail">
                           <div className="cause-content-image">
-                          <img src={image} alt={title} loading="lazy" />
+                            <img src={image} alt={title} loading="lazy" />
                           </div>
                           <div className="cause-progress-bar">
                             <span className="progress-bar-number">
-                            {progressPercentage}%
+                              {progressPercentage}%
                             </span>
                             <Box>
                               <CustomSlider
-                                 disabled
-                                 aria-label="Donation Progress"
-                                 value={Number(progressPercentage)}
-                                 getAriaValueText={valuetext}
-                                 color="secondary"
+                                disabled
+                                aria-label="Donation Progress"
+                                value={Number(progressPercentage)}
+                                getAriaValueText={valuetext}
+                                color="secondary"
                               />
                             </Box>
                             <p>
@@ -109,9 +112,16 @@ function PopularCauses({ popularCauses }) {
                                 <span className="donation-title">To Go</span>
                               </div>
                             </div>
-                            <Link to={link} className="button" aria-label={`Donate to ${title}`}>
-                            <span>Donate Now</span>
-                            <IoMdArrowRoundForward size={20} aria-hidden="true" />
+                            <Link
+                              to={link}
+                              className="button button-block button-rounded-medium"
+                              aria-label={`Donate to ${title}`}
+                            >
+                              <span>Donate Now</span>
+                              <IoMdArrowRoundForward
+                                size={20}
+                                aria-hidden="true"
+                              />
                             </Link>
                           </div>
                         </div>

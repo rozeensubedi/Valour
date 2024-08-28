@@ -4,15 +4,15 @@ const DonateNowStyle = styled.section`
   .site-donate-section .column-6 {
     align-self: center;
   }
-  .donate-content-left .donation-icon {
+  .donation-contact-info .donation-icon {
     align-items: center;
     background-color: var(--site-primary-color);
     border-radius: 50%;
     color: var(--site-alt-text-color);
     display: flex;
     height: 5rem;
-    justify-content: center;
     width: 5rem;
+    justify-content: center;
   }
   .donation-contact-info {
     display: flex;
@@ -86,10 +86,8 @@ const DonateNowStyle = styled.section`
     width: 60%;
   }
   @media only screen and (min-width: 1201px) {
-    .donate-content-left {
+    .site-donate-section .column-6:first-child {
       padding-right: 10rem;
-    }
-    .donate-form-content p {
     }
   }
   @media only screen and (min-width: 992px) and (max-width: 1200px) {

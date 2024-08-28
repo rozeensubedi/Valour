@@ -7,15 +7,18 @@ const TestimonialStyle = styled.section`
     gap: 1.5rem;
   }
   .testimonial-content-detail {
-    padding: 2rem 3rem;
-    margin-top: 2rem;
-    border-radius: 2rem;
     border: 0.1rem solid #eeee;
+    border-radius: 2rem;
+    min-height: 42rem;
+    padding: 2rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
   .testimonial-content-detail h3 {
-    font-weight: 500;
+    font-weight: 600;
   }
-  .site-testimonial-section .column-6{
+  .site-testimonial-section .column-6 {
     align-self: center;
   }
   .testimonial-author-image img {
@@ -31,8 +34,13 @@ const TestimonialStyle = styled.section`
     padding-top: 2rem;
     border-top: 0.1rem solid #eeee;
   }
-  .testimonial-author-content p {
-    margin: 0;
+  .testimonial-section-swiper .swiper {
+    padding-bottom: 6rem;
+  }
+  @media only screen and (max-width: 991px) {
+    .testimonial-section-image {
+      text-align: center;
+    }
   }
 `
 

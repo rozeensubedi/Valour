@@ -4,15 +4,21 @@ const NewsletterStyle = styled.section`
   .site-section.site-newsletter-section {
     background-color: var(--site-primary-color);
     color: var(--site-alt-text-color);
-    margin: 7rem 0;
     padding: 0 !important;
   }
- 
+  .site-newsletter-section .wrapper-fluid {
+    padding: 0;
+  }
   .site-newsletter-section .column-6 {
     align-self: center;
   }
   .newsletter-content-image {
     position: relative;
+  }
+  .newsletter-content-image img {
+    width: 100%;
+    height: 40rem;
+    object-fit: cover;
   }
   .newsletter-content-image:before {
     content: "";
@@ -21,13 +27,8 @@ const NewsletterStyle = styled.section`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: var(--site-secondary-bg-color);
     opacity: 0.25;
-  }
-  .newsletter-content-image img {
-    width: 100%;
-    height: 40rem;
-    object-fit: cover;
   }
   .newsletter-content-right {
     padding-left: 6rem;
@@ -44,14 +45,10 @@ const NewsletterStyle = styled.section`
     color: var(--site-alt-text-color);
     border-radius: 0;
   }
-  .button:hover {
-    border: none;
-    color: var(--site-alt-text-color);
-    border-radius: 0;
-  }
   input[type="email"] {
     padding: 1rem;
     margin: 0;
+    font-size: var(--site-font-size-normal);
     border: none;
     border-radius: 0;
     outline: none;

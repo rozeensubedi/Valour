@@ -8,7 +8,6 @@ const CostCalculatorStyle = styled.section`
     background-attachment: fixed;
     background-size: cover;
     color: var(--site-alt-text-color);
-    margin: 7rem 0;
     padding: 10rem 0 !important;
     position: relative;
     z-index: 1;
@@ -20,9 +19,12 @@ const CostCalculatorStyle = styled.section`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: var(--site-secondary-bg-color);
     opacity: 0.55;
     z-index: -1;
+  }
+  .site-cost-section .section-header .site-title {
+    color: var(--site-alt-text-color);
   }
   .cost-number-items,
   .cost-payment-option,
@@ -46,7 +48,7 @@ const CostCalculatorStyle = styled.section`
     color: #9c9393;
   }
   .cost-calculator-container {
-    background-color: var(--site-alt-text-color);
+    background-color: var(--site-bg-color);
     color: var(--site-text-color);
     padding: 3rem;
   }
@@ -64,16 +66,16 @@ const CostCalculatorStyle = styled.section`
   }
   .select-people {
     background: transparent;
-    color: #000;
+    color: var(--site-text-color);
   }
   .cost-calculator-container h3 {
     font-weight: 600;
     font-size: 2.4rem;
   }
-    .selected-btn{
+  .selected-btn {
     background: var(--site-primary-color);
-    color: #fff;
-    }
+    color: var(--site-alt-text-color);
+  }
   @media only screen and (max-width: 1200px) {
     .cost-number-items {
       display: block;

@@ -8,22 +8,24 @@ function OurService({ services }) {
     <OurServiceStyle>
       <div className="site-section site-service-section" aria-labelledby="service-section-title">
         <div className="wrapper">
-          <div className="column-row mb-40">
-            <div className="column column-6 column-sm-12 mb-sm-30">
+          <div className="column-row">
+            <div className="column column-6 column-sm-12">
+              <header className="section-header">
               <span className="sub-title">OUR BEST SERVICE</span>
               <h2 className="site-title site-title-big">
                 We Help Poor This Lifes Service Now
               </h2>
+              </header>
             </div>
-            <div className="column column-6 column-sm-12 mb-sm-30">
-              <p>
+            <div className="column column-6 column-sm-12 mb-sm-50">
+              <div className="section-subtitle">
                 Sit vel cursus interdum. Quam hac. Hymenaeos, sagittis nonummy
                 ridiculus et. Netus nisi facilisis luctus inceptos inceptos sit
                 sociosqu inceptos semper, morbi suscipit erat at velit tempus
                 enim Risus. Sagittis tristique viverra accumsan mi nonummy.
-                Aliquam. Vitae pellentesque, primis nulla blandit risus dui id
+                Aliquam. Vitae pellentesque primis nulla blandit risus dui id
                 egestas. Potenti, laoreet faucibus litora fermentum.
-              </p>
+              </div>
             </div>
           </div>
           <div className="column-row">

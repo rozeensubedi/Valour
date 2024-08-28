@@ -1374,6 +1374,21 @@ input[type="submit"]:hover {
     box-shadow: inset 0 0 0 2px var(--site-primary-color);
 }
 
+.swiper-button-prev,
+.swiper-button-next{
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    background-color: var(--site-primary-color);
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after{
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--site-alt-text-color);
+}
+
 .header-branding .brand-logo img {
     max-height: 4.5rem;
     max-width: 32rem;

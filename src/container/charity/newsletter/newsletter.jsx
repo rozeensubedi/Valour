@@ -3,10 +3,9 @@ import NewsletterStyle from "./newsletter.style"
 import NewsletterImage from "../../../common/assets/images/charity/newsletter/newsletter.jpg"
 
 function Newsletter() {
-
-  const handleSubmit = (event) => {
-    event.preventDefault();
-  };
+  const handleSubmit = event => {
+    event.preventDefault()
+  }
 
   return (
     <NewsletterStyle>
@@ -15,24 +14,26 @@ function Newsletter() {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-xs-12">
               <div className="newsletter-content-image">
-              <img src={NewsletterImage} alt="Newsletter Signup" />
+                <img src={NewsletterImage} alt="Newsletter Signup" />
               </div>
             </div>
             <div className="column column-6 column-xs-12">
               <div className="newsletter-content-right">
-                <h2 className="site-title site-title-large">Newsletter</h2>
-                <p>
-                  Sign up for our monthly newsletter to get the latest news,
-                  volunteer opportunities.
-                </p>
+                <header className="section-header">
+                  <h2 className="site-title site-title-large">Newsletter</h2>
+                  <div className="section-subtitle">
+                    Sign up for our monthly newsletter to get the latest news,
+                    volunteer opportunities.
+                  </div>
+                </header>
                 <form onSubmit={handleSubmit}>
-                <input
-                      type="email"
-                      name="email"
-                      id="email"
-                      placeholder="Enter your email"
-                      required
-                    />
+                  <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                  />
                   <input type="submit" className="button" value="Subscribe" />
                 </form>
               </div>

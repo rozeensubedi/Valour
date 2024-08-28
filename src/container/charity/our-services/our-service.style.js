@@ -4,17 +4,12 @@ const OurServiceStyle = styled.section`
   .site-section.site-service-section {
     background-color: var(--site-tertiary-bg-color);
     padding: 10rem 0 !important;
-    margin: 7rem 0;
   }
-  .site-service-section .column-6 > p {
+  .site-service-section .column-6 .section-subtitle {
     display: -webkit-box;
     -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    margin: 0;
-  }
-  .site-service-section .column-6 {
-    align-self: center;
   }
   .service-content-image img {
     width: 100%;
@@ -32,15 +27,14 @@ const OurServiceStyle = styled.section`
   }
   .service-section-content .service-content-detail {
     text-align: center;
-    padding: 3rem 3rem 5rem;
+    padding: 3rem 2rem 5rem;
+    min-height: 22rem;
   }
-  .service-button {
+  .service-content-detail .button {
     display: flex;
-    background-color: var(--site-primary-color);
     align-items: center;
     justify-content: center;
     padding: 1.7rem 2rem;
-    color: var(--site-alt-text-color);
     border-top-left-radius: 2rem;
     position: absolute;
     bottom: 0;
@@ -48,6 +42,10 @@ const OurServiceStyle = styled.section`
   }
   .service-content-detail p {
     margin-bottom: 1rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .service-section-content:after {
     position: absolute;
@@ -69,13 +67,9 @@ const OurServiceStyle = styled.section`
     opacity: 1;
     transform: translate3d(0px, 0%, 0px);
   }
-  .service-section-content:hover {
+  .service-section-content:hover,
+  .service-section-content:hover .site-title {
     color: var(--site-alt-text-color);
-  }
-  @media only screen and (min-width: 992px) {
-    .site-service-section .column-6 > p {
-      padding-left: 9rem;
-    }
   }
   @media only screen and (max-width: 1200px) {
     .service-section-content .service-content-detail {
