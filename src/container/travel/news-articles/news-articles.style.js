@@ -14,6 +14,16 @@ const NewsArticlesSectionStyle = styled.section`
     .site-blog-section .section-subtitle {
       padding-left: 18rem;
     }
+      .section-header .sub-title .site-title{
+       text-align: center; 
+       justify-content: center;
+
+      }
+  }
+      @media only screen and (max-width: 1024px) {
+      .section-header{
+       text-align: center; 
+       justify-content: center;
   }
 `
 

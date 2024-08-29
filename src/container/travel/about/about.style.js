@@ -59,6 +59,7 @@ const AboutStyle = styled.section`
       display: inline-block;
       margin-left: 12rem;
     }
+     
   }
   @media only screen and (max-width: 630px) {
     .about-image.about-image-one {
@@ -74,5 +75,12 @@ const AboutStyle = styled.section`
       height: 25rem;
     }
   }
+
+  @media only screen and (max-width: 1024px) {
+        .section-header  {
+          text-align: center;
+        }
+}
+
 `
 export default AboutStyle

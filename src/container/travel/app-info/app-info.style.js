@@ -103,11 +103,14 @@ const AppInfoStyle = styled.section`
     }
     .app-image-two {
       max-width: 30rem;
+      
     }
     .app-image.app-image-two {
       position: absolute;
       bottom: -5rem;
       right: -6rem;
+      
+      
     }
   }
   @media only screen and (max-width: 767px) {
@@ -125,6 +128,12 @@ const AppInfoStyle = styled.section`
       align-self: center;
       padding-left: 4rem;
     }
+      
   }
+    @media (max-width: 1200px) {
+    .app-image {
+        margin-bottom: 4rem;
+      }
+      }
 `
 export default AppInfoStyle

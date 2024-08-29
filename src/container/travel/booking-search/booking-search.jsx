@@ -17,13 +17,13 @@ function BookingSearch() {
                 icon={<FaLocationDot size={20} />}
               >
                 <select>
-                  <option value="">Where To Next?</option>
+                  <option value="" disabled selected hidden>Where To Next?</option>
                   <option value="canada">Canada</option>
-                  <option value="emirates3">Emirates</option>
+                  <option value="emirates3">Brazil</option>
                   <option value="europe">Europe</option>
                   <option value="france">France</option>
                   <option value="london">London</option>
-                  <option value="italty">Italty</option>
+                  <option value="italty">Italy</option>
                   <option value="new-york">New York</option>
                 </select>
               </BookingSearchItem>
@@ -32,11 +32,11 @@ function BookingSearch() {
                 icon={<FaPersonSwimming size={20} />}
               >
                 <select>
-                  <option value="">Select Activity</option>
+                  <option value="" disabled selected hidden>Select Activity</option>
                   <option value="boating">Boating</option>
                   <option value="city-tour">City Tour</option>
                   <option value="kayaking">Kayaking</option>
-                  <option value="nayagra-falls">Nayagra Falls</option>
+                  <option value="nayagra-falls">Niagara Falls</option>
                 </select>
               </BookingSearchItem>
               <BookingSearchItem
@@ -50,7 +50,7 @@ function BookingSearch() {
                 icon={<MdOutlineFlight size={25} />}
               >
                 <select>
-                  <option value="">Select Type</option>
+                  <option value="" disabled selected hidden>Select Type</option>
                   <option value="luxury">Luxury</option>
                   <option value="premium">Premium</option>
                   <option value="standard">Standard</option>

@@ -128,6 +128,13 @@ const FooterStyle = styled.footer`
     .acrd-container {
       display: block;
     }
+      .footer-list-second{
+       text-align: center;
+        
+      }
+     .social-links-wrapper{
+       justify-content: center;
+     }
   }
 `
 
