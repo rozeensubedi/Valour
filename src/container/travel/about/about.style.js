@@ -80,12 +80,6 @@ const AboutStyle = styled.section`
         .section-header  {
           text-align: center;
         }
-        .about-features-content,{
-         text-align: center;
-        }
-        .about-features-content mb-40 image{
-          text-align: center;
-        }
 }
 
 `

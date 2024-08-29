@@ -50,7 +50,6 @@ const PopularTourItemStyle = styled.div`
     display: flex;
     gap: 1rem;
     align-items: center;
-    height: 100px;
     max-height: 100%;
   }
   .popular-tour-content .site-title-medium svg {
