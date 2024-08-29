@@ -8,16 +8,16 @@ function Roadmap() {
       <div className="site-section site-roadmap-section">
         <div className="wrapper-fluid">
           <header className="section-header section-header-center">
-            <span className="sub-title">Roadmap</span>
+            <span className="sub-title">Our Roadmap</span>
             <h2 className="site-title site-title-big">
-              Bigtech Strategy and Project Plan
+            Bigtech: Strategic Vision & Project Milestones
             </h2>
           </header>
           <div className="roadmap-content-details">
             <div className="roadmap-top-content">
               <div className="roadmap-top-items">
                 <h3 className="site-title site-title-small">Project idea</h3>
-                <p>Kickstarter project, it was launched a few years ago.</p>
+                <p>Launched as a Kickstarter project a few years ago.</p>
                 <div className="roadmap-year-detail">
                   <div className="roadmap-circle">
                     <span></span>
@@ -27,7 +27,7 @@ function Roadmap() {
               </div>
               <div className="roadmap-top-items">
                 <h3 className="site-title site-title-small">Token Sales</h3>
-                <p>Online crypto payments industry growth to boom</p>
+                <p>Anticipating significant growth in the crypto payments industry.</p>
                 <div className="roadmap-year-detail">
                   <div className="roadmap-circle">
                     <span></span>
@@ -46,10 +46,9 @@ function Roadmap() {
                   </div>
                 </div>
                 <h3 className="site-title site-title-small">
-                  Start ICO platform
-                </h3>
-                <p>We created an plan to develope an ico platform</p>
-              </div>
+                ICO Platform Launch                </h3>
+                <p>Developing and launching our ICO platform.</p>
+                </div>
               <div className="roadmap-top-items">
                 <div className="roadmap-year-detail">
                   <span>Mid of Q4 2024</span>
@@ -58,10 +57,9 @@ function Roadmap() {
                   </div>
                 </div>
                 <h3 className="site-title site-title-small">
-                  Business Conception
-                </h3>
-                <p>ICO preparation and launched mobile application</p>
-              </div>
+                Business Development                </h3>
+                <p>Preparing for ICO and launching our mobile application.</p>
+                </div>
               <div className="roadmap-top-items">
                 <div className="roadmap-year-detail">
                   <span>Mid of Q4 2024</span>
@@ -70,12 +68,11 @@ function Roadmap() {
                   </div>
                 </div>
                 <h3 className="site-title site-title-small">
-                  Start ICO platform
-                </h3>
-                <p>Team meeting and commercial preparation and take action</p>
+                Commercial Preparation                </h3>
+                <p>Final team meetings and commercial action plans.</p>
               </div>
             </div>
-          </div>
+          </div>//
         </div>
         <ShapeLeft />
       </div>

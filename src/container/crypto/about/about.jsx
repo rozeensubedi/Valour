@@ -24,12 +24,11 @@ function About({ aboutItems, aboutImage }) {
               <header className="section-header">
                 <span className="sub-title">About us</span>
                 <h2 className="site-title site-title-big">
-                  Cryptoland Theme is the best for your ICO
+                ValourCrypto: The Ultimate Theme for Your ICO
                 </h2>
                 <div className="section-subtitle">
-                  Cryptocash champions financial freedom, empowering global
-                  participation in Bitcoin's decentralized, permissionless
-                  network against marginalization.
+                ValourCrypto is dedicated to promoting financial freedom. We enable global participation in Bitcoin’s decentralized, permissionless network, fighting against financial exclusion.
+
                 </div>
               </header>
               <div className="about-feature-list mb-30">

@@ -44,18 +44,20 @@ const BannerStyle = styled.section`
     text-align: center;
     box-sizing: border-box;
   }
-  .site-button:last-child:hover {
-    border-color: var(--site-secondary-color);
+  .banner-content-detail .site-title {
+    color: var(--site-alt-text-color);
   }
-  .site-button:last-child {
-    baclground: transparent;
-    background: none;
-    border: 0.2rem solid var(--site-primary-color);
+  .banner-button-list{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
   }
-  @media only screen and (min-width: 1200px) {
-    .banner-content-detail .wrapper {
-      padding: 0 15rem;
-    }
+  .banner-button-list .button {
+    border-width: 0.2rem;
+  }
+  .banner-button-list .button-outline:not(:hover) {
+    border-color: var(--site-primary-color);
   }
 `
 

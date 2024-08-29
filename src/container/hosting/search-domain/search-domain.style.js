@@ -57,6 +57,18 @@ const SearchDomainStylingWrapper = styled.section`
       padding: 5rem;
     }
   }
+     @media (max-width: 991px) {
+    .search-bar input {
+      width: 70%;
+    }
+    .domain-select {
+      width: 30%;
+    }
+    .search-bar a {
+      width: 100%;
+      border-radius: 0;
+    }
+  }
 `
 
 export default SearchDomainStylingWrapper

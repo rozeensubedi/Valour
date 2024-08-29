@@ -1,8 +1,6 @@
 import React from "react"
-
 import { PiQuotesBold } from "react-icons/pi"
 import { BiSolidLeftArrow } from "react-icons/bi"
-
 function TestimonialItem({
     itemClass, imageWrapperClass, image, altImage, infoClass,infoContent, titleClass, title, semiTitleClass, semiTitle }) {
   return (
@@ -22,5 +20,4 @@ function TestimonialItem({
       </div>
   )
 }
-
 export default TestimonialItem

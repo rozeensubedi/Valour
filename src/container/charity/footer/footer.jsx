@@ -7,32 +7,41 @@ import { Link } from "gatsby"
 import { IoLocationSharp } from "react-icons/io5"
 import { MdEmail } from "react-icons/md"
 import { FaPhoneAlt } from "react-icons/fa"
+import FooterLogo from "../../../common/assets/images/charity/header/logo.webp"
 
 function Footer({ footerList }) {
   return (
     <FooterStyle>
       <div className="site-section site-footer-section">
         <div className="wrapper">
-          <div className="column-row mb-40">
+          <div className="column-row mb-50">
             <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
-              <h3>Big Hearts</h3>
-              <p>
+              <div className="footer-branding mb-30">
+                <Link to="/" className="brand-logo">
+                  <img src={FooterLogo} alt="Hosting"></img>
+                </Link>
+              </div>
+              <p className="mb-30">
                 We're curious, passionate, and committed to helping nonprofits
                 learn and grow. Donate now !
               </p>
-              <a href="#" className="button" aria-label="Donate Now">
+              <Link
+                href="#"
+                className="button button-rounded-medium button-outline"
+                aria-label="Donate Now"
+              >
                 <span>Donate Now</span>
                 <FaHandHoldingHeart
                   color="var(--site-primary-color)"
                   size={18}
                 />
-              </a>
+              </Link>
             </div>
             <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
               <FooterList
                 footerClass="footer-list"
-                titleClass={"site-title site-title-medium"}
-                title={"CONTACTS"}
+                titleClass={"site-title site-title-medium mb-20"}
+                title={"Contact"}
                 childElement={
                   <>
                     <div>
@@ -66,7 +75,7 @@ function Footer({ footerList }) {
                   >
                     <FooterList
                       footerClass="footer-list"
-                      titleClass={"site-title site-title-medium"}
+                      titleClass={"site-title site-title-medium mb-20"}
                       title={title}
                       childElement={
                         <ul>
@@ -88,18 +97,15 @@ function Footer({ footerList }) {
               })}
           </div>
           <div className="footer-bottom">
-            <div className="column-row">
-              <div className="column column-6">
-                <Link to="/">Terms of use</Link>
-                <Link to="/">Privacy </Link>
-                <Link to="/">Environmental Policy </Link>
-              </div>
-              <div className="column column-6">
-                <p>
-                  Copyright © {new Date().getFullYear()} by Valour. All Rights
-                  Reserved.
-                </p>
-              </div>
+            <div className="footer-bottom-left">
+              <Link to="/">Terms of use</Link>
+              <Link to="/">Privacy Environmental Policy</Link>
+            </div>
+            <div className="footer-bottom-right">
+              <p>
+                Copyright © {new Date().getFullYear()} by Valour. All Rights
+                Reserved.
+              </p>
             </div>
           </div>
         </div>

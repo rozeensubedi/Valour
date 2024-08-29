@@ -17,8 +17,8 @@ function Footer({ logoImage, footerList }) {
                 </Link>
               </div>
               <p>
-                Discover NFTs by category, track the latest drops, and follow
-                the collections you love to enjoy it!
+              Explore NFTs by category, stay updated on the latest drops, and follow your favorite collections to experience the world of digital assets like never before!
+
               </p>
               <div className="social-icons"></div>
             </div>

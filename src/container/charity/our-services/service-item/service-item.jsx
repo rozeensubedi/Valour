@@ -11,7 +11,7 @@ function ServiceItem({ image, title, description, link }) {
       <div className="service-content-detail">
         <h3 className="site-title site-title-medium">{title}</h3>
         <p>{description}</p>
-        <Link className="service-button" to={link} aria-label={`Learn more about ${title}`}>
+        <Link className="button" to={link} aria-label={`Learn more about ${title}`}>
           <FiArrowRightCircle size={20} />
         </Link>
       </div>

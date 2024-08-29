@@ -72,12 +72,12 @@ const data = {
   LogoImage: LogoImg,
 
   aboutItems: [
-    "Blockchain Strategy",
-    "ICO Progress",
-    "Financial Services",
-    "Smart Contracts Development",
-    "Cryptocurrency Consulting",
-    "Regulatory Compliance",
+    "Strategic Blockchain Solutions",
+    "ICO Management",
+    "Financial Advisory",
+    "Contract Development",
+    "Crypto Guidance",
+    "Compliance Services",
   ],
   tableItems: [
     {
@@ -163,14 +163,14 @@ const data = {
   ],
   introList: [
     {
-      title: "View on real-time cryptocurrency prices",
+      title: "Real-Time Crypto Prices",
       content:
-        "Experience a variety of trading on Bitcost. You can use various types of coin transactions such as Spot Trade, Futures Trade, P2P, Staking, Mining, and margin.",
+        "Track live cryptocurrency prices and explore various trading options including Spot Trade, Futures Trade, P2P, Staking, Mining, and Margin trading.",
     },
     {
       title: "Secure Wallet Integration",
       content:
-        "Easily integrate your secure cryptocurrency wallets for seamless transactions and trading. Stay safe with our advanced encryption and security protocols.",
+        "Connect your cryptocurrency wallets effortlessly with advanced encryption for secure transactions and trading.",
     },
   ],
   ourPartners: [
@@ -183,72 +183,45 @@ const data = {
     PartnerImgTwo,
   ],
   tokenSaleList: [
-    "Investment Opportunity",
-    "Token Allocation Details",
-    "Roadmap and Milestones",
-    "Whitelist Registration",
-    "Early Bird Discounts",
-    "Staking Rewards and Benefits",
+    "Exclusive Investment Access",
+    "Detailed Token Distribution",
+    "Project Roadmap & Key Dates",
+    "Whitelist Enrollment",
+    "Early Bird Incentives",
+    "Staking Benefits & Rewards",
   ],
   ourAppFeatures: [
     {
-      title: "Real-time Cryptocurrency Prices",
-      content: `The app provides real-time updates on cryptocurrency prices,
-                allowing users to track the value of their favorite digital
-                assets and make informed trading decisions.`,
+      "title": "Live Crypto Prices",
+      "content": "Get instant updates on cryptocurrency prices to monitor the value of your assets in real time and make smart trading decisions."
     },
     {
-      title: "Secure Wallet Integration",
-      content: `Easily connect and manage your cryptocurrency wallets within the app.
-                Our platform ensures the highest level of security with advanced encryption
-                to protect your digital assets.`,
+      "title": "Secure Wallet Management",
+      "content": "Link and manage your crypto wallets securely within the app, with top-notch encryption to keep your digital assets safe."
     },
     {
-      title: "Advanced Trading Tools",
-      content: `Utilize a suite of powerful trading tools, including chart analysis,
-                automated trading strategies, and real-time market alerts to maximize
-                your trading efficiency and success.`,
+      "title": "Powerful Trading Tools",
+      "content": "Access advanced tools like interactive charts, automated trading setups, and live market alerts to enhance your trading strategy."
     },
     {
-      title: "Comprehensive Transaction History",
-      content: `Access detailed records of all your transactions, trades, and transfers
-                within the app. Easily track your financial activities and generate reports
-                for better financial management.`,
-    },
+      "title": "Detailed Transaction Records",
+      "content": "View comprehensive records of all your transactions and trades. Easily track your financial activities and generate reports for better oversight."
+    }
   ],
+  
   appsLogo: [
     { image: GooglePlay, text: "Google Play" },
     { image: AndroidImage, text: "Android" },
     { image: AppStoreImage, text: "App Store" },
     { image: WindowsImage, text: "Windows" },
   ],
-  getStartedSteps: [
-    {
-      image: ContainerOne,
-      title: "Verify Your Identity",
-      content: `Complete the identity verification process to ensure
-                compliance and unlock full access to our platform's
-                features.`,
-    },
-    {
-      image: ContainerTwo,
-      title: "Secure Your Account",
-      content: `Set up two-factor authentication (2FA) and create a strong, unique password
-                to ensure the highest level of security for your account.`,
-    },
-    {
-      image: ContainerThree,
-      title: "Fund Your Wallet",
-      content: `Deposit funds into your cryptocurrency wallet using your preferred payment method,
-                enabling you to start trading and investing in digital assets right away.`,
-    },
-  ],
-  teamList: [
+  getStartedSteps: [  {    image: ContainerOne,    title: "Verify Your Identity",    content: `Complete KYC to access all features and comply with regulations.`,  },  {    image: ContainerTwo,    title: "Secure Your Account",    content: `Enable 2FA and use a strong password to protect your account.`,  },  {    image: ContainerThree,    title: "Deposit Funds",    content: `Add funds to your wallet to start trading and investing.`,  },],
+  
+  teamList :[
     {
       name: "Li Qin Kuo",
-
       designation: "Blockchain Architect",
-      image: TeamOne, // Add the appropriate image URL or import he
+      image: TeamOne,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -260,8 +233,8 @@ const data = {
     },
     {
       name: "Kent S. Galloway",
-      designation: "Lead  Contract Developer",
-      image: TeamTwo, // Add the appropriate image URL or import here
+      designation: "Lead Contract Developer",
+      image: TeamTwo,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -274,7 +247,7 @@ const data = {
     {
       name: "Sophia Martinez",
       designation: "Chief Technology Officer",
-      image: TeamThree, // Add the appropriate image URL or import here
+      image: TeamThree,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -287,7 +260,7 @@ const data = {
     {
       name: "Yuvhen Oleksiy",
       designation: "Marketing Strategist",
-      image: TeamFour, // Add the appropriate image URL or import here
+      image: TeamFour,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -300,7 +273,7 @@ const data = {
     {
       name: "Gerardo Arambula",
       designation: "Marketer",
-      image: TeamFive, // Add the appropriate image URL or import he
+      image: TeamFive,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -313,7 +286,7 @@ const data = {
     {
       name: "Candida Young",
       designation: "Entrepreneur",
-      image: TeamSix, // Add the appropriate image URL or import here
+      image: TeamSix,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -326,7 +299,7 @@ const data = {
     {
       name: "Matthew Hudgins",
       designation: "Blockchain Entrepreneur",
-      image: TeamSeven, // Add the appropriate image URL or import here
+      image: TeamSeven,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -339,7 +312,7 @@ const data = {
     {
       name: "Sherry Buttram",
       designation: "Fin-Tech Investor",
-      image: TeamEight, // Add the appropriate image URL or import here
+      image: TeamEight,
       socialLinkOne: [
         { icon: <FaFacebook />, link: "https://www.facebook.com" },
         { icon: <FaTwitter />, link: "https://www.twitter.com" },
@@ -352,97 +325,96 @@ const data = {
   ],
   faqsOne: [
     {
-      titleText: "What is FOX token?",
+      titleText: "What is Valour Token?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "FOX token is a decentralized cryptocurrency that can be used for transactions within our platform. It provides users with lower fees and faster transactions.",
+        "Valour Token is a digital currency used on our platform for various transactions. It offers benefits such as reduced fees and faster processing times.",
     },
     {
-      titleText: "How to create a wallet for FOX token?",
+      titleText: "How do I create a Valour Token wallet?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "To create a wallet, log in to your account and navigate to the wallet section. Click on 'Create Wallet' and follow the instructions provided.",
+        "To create a wallet, log in to your account and navigate to the 'Wallet' section. Click on 'Create Wallet' and follow the on-screen instructions.",
     },
     {
-      titleText: "How to sell FOX token?",
+      titleText: "How can I sell Valour Tokens?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "To sell FOX tokens, go to the trading section of your account. Select the FOX token, enter the amount you wish to sell, and confirm the transaction.",
+        "To sell Valour Tokens, go to the trading section of your account. Select Valour Token, enter the amount you wish to sell, and confirm the transaction.",
     },
     {
-      titleText: "Can I stake FOX tokens?",
+      titleText: "Can I stake Valour Tokens?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "Yes, you can stake FOX tokens to earn rewards. Go to the staking section of your account, choose the amount of FOX tokens you want to stake, and follow the staking instructions.",
+        "Yes, you can stake Valour Tokens to earn rewards. Navigate to the staking section of your account, choose the amount you want to stake, and follow the instructions.",
     },
     {
-      titleText: "What are the fees for trading FOX token?",
+      titleText: "What are the trading fees for Valour Token?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "Trading fees for FOX tokens vary depending on the trading pair and the type of transaction. Please check the fee schedule in the trading section for detailed information.",
+        "Trading fees for Valour Tokens vary based on the trading pair and transaction type. Please check the fee schedule in the trading section for detailed information.",
     },
   ],
   faqsTwo: [
     {
-      titleText: "How to transfer FOX tokens to another wallet?",
+      titleText: "How do I transfer Valour Tokens to another wallet?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "To transfer FOX tokens, go to the wallet section of your account, select the FOX token, enter the recipient's wallet address, and confirm the transfer.",
+        "To transfer Valour Tokens, go to the wallet section of your account, select Valour Token, enter the recipient's wallet address, and confirm the transfer.",
     },
     {
-      titleText: "What is the minimum amount to buy FOX token?",
+      titleText: "What is the minimum amount to buy Valour Token?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "The minimum amount to buy FOX token is 10 FOX. You can purchase FOX tokens through the trading section of your account.",
+        "The minimum amount to buy Valour Token is 10 VAL. Purchase Valour Tokens through the trading section of your account.",
     },
     {
-      titleText: "Is there a mobile app for managing FOX tokens?",
+      titleText: "Is there a mobile app for managing Valour Tokens?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "Yes, our mobile app is available for both iOS and Android devices. You can download it from the App Store or Google Play to manage your FOX tokens on the go.",
+        "Yes, our mobile app is available for iOS and Android. Download it from the App Store or Google Play to manage your Valour Tokens on the go.",
     },
     {
-      titleText: "How to contact support for FOX token issues?",
+      titleText: "How do I contact support for Valour Token issues?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "If you encounter any issues with FOX tokens, you can contact our support team via the support section in your account or by emailing support@example.com.",
+        "For issues with Valour Tokens, contact our support team via the support section in your account or email support@example.com.",
     },
     {
-      titleText: "What are the benefits of holding FOX tokens?",
+      titleText: "What are the benefits of holding Valour Tokens?",
       openingIcon: <FiMinus size={20} />,
       closingIcon: <FaPlus size={20} />,
       content:
-        "Holding FOX tokens provides various benefits, including lower transaction fees, access to exclusive services, and eligibility for special promotions.",
+        "Holding Valour Tokens offers benefits like reduced transaction fees, access to exclusive features, and eligibility for special promotions.",
     },
   ],
   getInTouch: [
     {
-      text: "123 Main Street, Suite 100 <br/> Anytown, CA 12345, USA",
+      text: "123 Main Street, Suite 100<br/>Anytown, CA 12345, USA",
       icon: <FaRegAddressCard size={40} color="var(--site-primary-color)" />,
     },
     {
-      text: "Monday - Friday: 9:00 AM - 6:00 PM <br/> Saturday - Sunday: Closed",
+      text: "Monday - Friday: 9:00 AM - 6:00 PM<br/>Saturday - Sunday: Closed",
       icon: <FaRegCalendarDays size={40} color="var(--site-primary-color)" />,
     },
     {
-      text: "Phone: +1 234 567 890 <br/> Email: support@example.com, <br/> Response within 24 hours",
+      text: "Phone: +1 234 567 890<br/>Email: no-reply@wpmotif.com<br/>We respond within 24 hours",
       icon: <FaPhoneAlt size={40} color="var(--site-primary-color)" />,
     },
   ],
   blogItems: [
     {
       location: "London, UK",
-      title:
-        "Blockchain Revolution: How Decentralization is Changing the World",
+      title: "Decentralization Unleashed: The Impact of Blockchain on Global Industries",
       date: "30/08/2024",
       time: "11:00 AM",
       link: "/",
@@ -450,7 +422,7 @@ const data = {
     },
     {
       location: "Singapore",
-      title: "Crypto Regulations: Navigating the Legal Landscape in 2024",
+      title: "Understanding Crypto Regulations: What You Need to Know for 2024",
       date: "05/09/2024",
       time: "2:00 PM",
       link: "/",
@@ -458,13 +430,14 @@ const data = {
     },
     {
       location: "Tokyo, Japan",
-      title: "The Future of NFTs: Beyond Art and Gaming",
+      title: "NFTs Beyond Art: Exploring Emerging Use Cases and Innovations",
       date: "12/09/2024",
       time: "10:00 AM",
       link: "/",
       image: EventThree,
     },
   ],
+  
   footerList: [
     {
       title: "Company",

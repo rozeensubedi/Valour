@@ -11,48 +11,57 @@ function LatestBlog({ blogs }) {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-4 column-sm-6 column-xs-12 mb-sm-40">
-              <span className="sub-title">Blog & news</span>
-              <h2 className="site-title site-title-large">
-              Discover Our Latest Articles
-              </h2>
-              <p>
-              Stay updated with our latest blog posts, news articles, and expert tips. Our content covers important topics related to our mission, providing insights and updates to keep you informed and engaged.
-
-              </p>
-              <a className="site-button" href="#">
-              Explore More
-              </a>
+              <header className="section-header">
+                <span className="sub-title">Blog & news</span>
+                <h2 className="site-title site-title-large">
+                  Latest News Blog Articles & Tips
+                </h2>
+                <div className="section-subtitle">
+                  Course of study directed toward to persons seeking to become
+                  physicians the knowledge and skills required for the
+                  prevention and treatment of disease.
+                </div>
+              </header>
+              <Link to="/" className="button button-rounded-medium">Learn More</Link>
             </div>
             {blogs &&
-              blogs.map(({title, date, description,link, image}, index) => {
+              blogs.map(({ title, date, description, link, image }, index) => {
                 return (
-                  <div key={`${title}-${index}`} className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+                  <div
+                    key={`${title}-${index}`}
+                    className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
+                  >
                     <div className="blog-content-detail">
                       <div className="blog-content-image">
-                      <img src={image} alt={`blog post titled ${title}`} />
+                        <img
+                          src={image}
+                          alt={`Image for blog post titled ${title}`}
+                        />
                       </div>
                       <div className="blog-content-info">
                         <div className="blog-date-comment">
-                        <div className="blog-date" aria-label={`Date of blog post ${title}`}>
-                        <span>
+                          <div
+                            className="blog-date"
+                            aria-label={`Date of blog post ${title}`}
+                          >
+                            <span>
                               <FaRegCalendarAlt size={18} />
                             </span>
                             <span>{date}</span>
                           </div>
-                          <div className="blog-comment" aria-label={`Number of comments on blog post ${title}`}>
+                          <div
+                            className="blog-comment"
+                            aria-label={`Number of comments on blog post ${title}`}
+                          >
                             <span>
                               <GoComment size={18} />
                             </span>
                             <span>0 Comments</span>
                           </div>
                         </div>
-                        <h3 className="site-title site-title-small">
-                          {title}
-                        </h3>
-                        <p>
-                          {description}
-                        </p>
-                        <Link className="site-button" to={'/'}>
+                        <h3 className="site-title site-title-small">{title}</h3>
+                        <p>{description}</p>
+                        <Link className="button" to={"/"}>
                           Read more
                         </Link>
                       </div>

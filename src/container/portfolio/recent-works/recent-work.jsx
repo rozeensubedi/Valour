@@ -1,6 +1,7 @@
 import React from "react"
 import RecentWorkStyle from "./recent-work.style"
 import { MdArrowOutward } from "react-icons/md"
+import WorkImageOne from "../../../common/assets/images/portfolio/recent-works/work-1.jpg"
 
 function RecentWork() {
   return (
@@ -18,7 +19,7 @@ function RecentWork() {
             <div className="column-row">
               <div className="column column-6">
                 <div className="recent-work-item">
-                  <img />
+                  <img src={WorkImageOne} />
                   <div className="recent-work-item-content">
                     <div className="column-row">
                       <div className="column column-8">

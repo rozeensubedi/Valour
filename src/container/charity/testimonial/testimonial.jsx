@@ -15,14 +15,21 @@ function Testimonial({ testimonials }) {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="testimonial-section-image">
-              <img src={TestimonialImg} alt="Testimonial section" loading="lazy"/> {/* Added alt text */}
+                <img
+                  src={TestimonialImg}
+                  alt="Testimonial section image"
+                  loading="lazy"
+                />{" "}
+                {/* Added alt text */}
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <span className="sub-title">Testimonial</span>
-              <h2 className="site-title site-title-big">
-              What Our Supporters Are Saying About Risehands
-              </h2>
+              <header className="section-header">
+                <span className="sub-title">Testimonial</span>
+                <h2 className="site-title site-title-big">
+                  What Our People’s Say About Risehands
+                </h2>
+              </header>
               <div className="testimonial-section-swiper">
                 <Swiper
                   // install Swiper modules
@@ -34,22 +41,26 @@ function Testimonial({ testimonials }) {
                   onSwiper={swiper => console.log(swiper)}
                   onSlideChange={() => console.log("slide change")}
                   aria-label="Testimonials carousel"
-
                 >
                   {testimonials &&
-                    testimonials.map(({title, description, authorImage, name, designation}, index) => {
-                      return (
-                        <SwiperSlide key={`${title}-${index}`}>
-                          <TestimonialItem
-                          title={title}
-                          description={description}
-                          authorImage={authorImage}
-                          name={name}
-                          designation={designation}
-                          />
-                        </SwiperSlide>
-                      )
-                    })}
+                    testimonials.map(
+                      (
+                        { title, description, authorImage, name, designation },
+                        index
+                      ) => {
+                        return (
+                          <SwiperSlide key={`${title}-${index}`}>
+                            <TestimonialItem
+                              title={title}
+                              description={description}
+                              authorImage={authorImage}
+                              name={name}
+                              designation={designation}
+                            />
+                          </SwiperSlide>
+                        )
+                      }
+                    )}
                 </Swiper>
               </div>
             </div>

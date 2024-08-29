@@ -116,17 +116,14 @@ const PopularCausesStyle = styled.section`
     bottom: 0;
     margin: auto;
   }
-  .button {
-    color: var(--site-alt-text-color);
+  .cause-donation-content .button {
     display: flex;
-    padding: 2rem 1rem !important;
     justify-content: center;
     align-items: center;
     gap: 2rem;
-    font-size: var(--site-font-size-small);
   }
   @media only screen and (max-width: 991px) {
-    .cause-content-detail h3{
+    .cause-content-detail h3 {
       font-size: 2.5rem;
     }
   }

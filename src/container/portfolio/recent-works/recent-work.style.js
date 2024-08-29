@@ -12,6 +12,9 @@ const RecentWorkStyle = styled.section`
     width: 37%;
     margin: auto;
   }
+    .column-4{
+    text-align: right;
+    }
   .tab-container button {
     background: transparent;
     color: #000;
@@ -21,8 +24,18 @@ const RecentWorkStyle = styled.section`
     transform: rotate(0deg);
     transition: transform 0.5s ease-in-out;
   }
+    .recent-work-item{
+    position: relative;
+    overflow: hidden;
+        border-radius: 1.5rem;
 
-  .recent-work-item-content:hover.recent-work-item-content svg {
+    }
+
+    .recent-work-item:hover.recent-work-item .recent-work-item-content{
+    bottom: 0;
+    }
+
+  .recent-work-item:hover.recent-work-item .recent-work-item-content svg {
     transform: rotate(360deg);
   }
   .recent-work-item-paragraph {
@@ -33,6 +46,11 @@ const RecentWorkStyle = styled.section`
     padding: 1.5rem;
     border-radius: 1.5rem;
     background: var(--site-primary-color);
+    position: absolute;
+    bottom: -150px;
+    right: 0;
+    width: 100%;
+    transition: all 0.4s ease-in;
   }
 `
 

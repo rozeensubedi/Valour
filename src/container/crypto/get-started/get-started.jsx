@@ -12,10 +12,10 @@ function GetStarted({ getStartedSteps }) {
         <div className="wrapper">
           <header className="section-header section-header-center">
             <span className="sub-title">Get Started</span>
-            <h2 className="site-title site-title-big ">Step by Step Process</h2>
+            <h2 className="site-title site-title-big ">Simple Steps to Begin</h2>
             <div className="section-subtitle">
-              Can’t wait to try ICO Crypto? You don’t have to! Getting started
-              is a matter of minutes.
+            Ready to dive into Valour Crypto? It’s quick and easy to start. Follow these simple steps to get up and running in just minutes.
+
             </div>
           </header>
           <div className="started-section-content">

@@ -21,7 +21,7 @@ function Cta({ ctaItems }) {
               ({ image, imageAlt, title, content, buttonText }, index) => {
                 return (
                   <div
-                    className="column column-6 column-xs-12"
+                    className="column column-6 column-xs-12 mb-sm-20"
                     key={`cta${index}`}
                   >
                     <CtaItem
