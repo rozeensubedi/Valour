@@ -15,6 +15,9 @@ const ContactUsStyle = styled.section`
     font-size: var(--site-font-size-small);
 
     }
+    input.button{
+    color: #fff;
+    }
  
   .info-group {
     gap: 3rem;
