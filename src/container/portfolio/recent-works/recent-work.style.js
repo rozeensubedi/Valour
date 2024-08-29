@@ -47,7 +47,7 @@ const RecentWorkStyle = styled.section`
     border-radius: 1.5rem;
     background: var(--site-primary-color);
     position: absolute;
-    bottom: -150px;
+    bottom: -250px;
     right: 0;
     width: 100%;
     transition: all 0.4s ease-in;

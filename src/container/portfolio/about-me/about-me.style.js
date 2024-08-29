@@ -28,6 +28,7 @@ const AboutMeStyle = styled.section`
     align-items: center;
     justify-content: center;
     transition: all 0.5s ease-in;
+    color: #fff;
   }
     .download-resume:hover{
         background: transparent;
