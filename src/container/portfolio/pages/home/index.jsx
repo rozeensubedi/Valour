@@ -11,6 +11,7 @@ import Blog from "../../blog/blog"
 import MySkills from "../../my-skills/my-skills"
 import WorkAndEducation from "../../work-and-education/work-and-education"
 import Banner from "../../banner/banner"
+import Footer from "../../footer/footer"
 function Index() {
   return (
     <>
@@ -25,6 +26,7 @@ function Index() {
       <Blog/>
       <ContactUs/>
       <Newsletter/>
+      <Footer/>
     </>
   )
 }

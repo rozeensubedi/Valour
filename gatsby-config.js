@@ -25,19 +25,11 @@ module.exports = {
         path: `${__dirname}/src/common/assets/images`,
       },
     },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `data`,
-        path: `${__dirname}/src/common/data`,
-        ignore: [`**/\.*`],
-      },
-    },
     `gatsby-transformer-json`,
     {
       resolve: `gatsby-source-filesystem`,
       options: {
-        path: `./src/common/data/`,
+        path: `./src/common/data/agency-data/`,
       },
     },
     `gatsby-transformer-sharp`,
