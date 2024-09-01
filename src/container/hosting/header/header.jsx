@@ -6,11 +6,37 @@ import NavItem from "../../../common/components/nav-item"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
 import { data } from "../../../common/data/hosting/index.js"
 import "./navbar.css"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import hostingLogo from "../../../common/assets/images/hosting/header/hosting-logo.webp"
 import BasicModal from "../../../common/components/login-register-form/login-register-form.jsx"
 import Button from "../../../common/components/button.jsx"
-function Header({ navItems }) {
+import { svgImages } from "../../../common/data/hosting-data/svg-images.js"
+
+function Header( ) {
+  const data = useStaticQuery(graphql`
+    query hostingHeader {
+      allHostingJson {
+        edges {
+          node {
+            hostingNavItems {
+              link
+              subMenu {
+                description
+                link
+                title
+                imageVariable
+              }
+              subMenuType
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { hostingNavItems } = data.allHostingJson.edges[0].node
+
   const changeSubMenuSetting = div => {
     div.nextElementSibling.classList.toggle("submenu-show")
   }
@@ -35,41 +61,53 @@ function Header({ navItems }) {
               aria-label="Main Navigation"
             >
               <ul className="nav-list">
-                {navItems && navItems.map(
-                  ({ text, link, subMenu = [], subMenuType = "" }, index) => {
-                    return (
-                      <NavItem
-                        key={`headernavItems${index}`}
-                        itemClass="nav-item"
-                        linkClass=""
-                        link={link}
-                        itemName={text}
-                        itemIcon={
-                          subMenu.length > 0 && <MdOutlineKeyboardArrowDown />
-                        }
-                      >
-                        {subMenu.length > 0 &&
-                          subMenuType === "multi-layout" && (
-                            <SubMenu
-                              key={`headersubMenu${index}`}
-                              subMenuList={subMenu}
-                            />
+                {hostingNavItems &&
+                  hostingNavItems.map(
+                    ({ text, link, subMenu = [], subMenuType = "" }, index) => {
+                      if (subMenu == null) {
+                        subMenu = []
+                      } else {
+                        subMenu.forEach((subMenuItem, index) => {
+                          subMenuItem.image =
+                            svgImages[subMenuItem.imageVariable]
+                        })
+                      }
+                      return (
+                        <NavItem
+                          key={`headernavItems${index}`}
+                          itemClass="nav-item"
+                          linkClass=""
+                          link={link}
+                          itemName={text}
+                          itemIcon={
+                            subMenu &&
+                            subMenu.length > 0 && <MdOutlineKeyboardArrowDown />
+                          }
+                        >
+                          {subMenu &&
+                            subMenu.length > 0 &&
+                            subMenuType === "multi-layout" && (
+                              <SubMenu
+                                key={`headersubMenu${index}`}
+                                subMenuList={subMenu}
+                              />
+                            )}
+                          {subMenu.length > 0 && subMenuType === "simple" && (
+                            <ul className="simple-sub-menu">
+                              {subMenu &&
+                                subMenu.map(({ title, link }, iddx) => {
+                                  return (
+                                    <li key={`simpleSubMenu-${iddx}`}>
+                                      <Link to={link}>{title}</Link>
+                                    </li>
+                                  )
+                                })}
+                            </ul>
                           )}
-                        {subMenu.length > 0 && subMenuType === "simple" && (
-                          <ul className="simple-sub-menu">
-                            {subMenu && subMenu.map(({ title, link }, iddx) => {
-                              return (
-                                <li key={`simpleSubMenu-${iddx}`}>
-                                  <Link to={link}>{title}</Link>
-                                </li>
-                              )
-                            })}
-                          </ul>
-                        )}
-                      </NavItem>
-                    )
-                  }
-                )}
+                        </NavItem>
+                      )
+                    }
+                  )}
               </ul>
             </nav>
             <div className="header-section header-section-right">
@@ -85,47 +123,48 @@ function Header({ navItems }) {
               />
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
-                  {data && data.navItems.map((item, index) => {
-                    return (
-                      <div key={`swipeableNavItem${index}`} className="">
-                        <li
-                          onKeyDown={e => {
-                            changeSubMenuSetting(e.currentTarget)
-                          }}
-                          onClick={e => {
-                            changeSubMenuSetting(e.currentTarget)
-                          }}
-                          className="sub-nav-item"
-                        >
-                          <a href={item.link}>{item.text}</a>
-                          {item.subMenu && <MdOutlineKeyboardArrowDown />}
-                        </li>
-                        {item.subMenu && (
-                          <ul className="submenu-list">
-                            {item.subMenu.map((subMenuItem, index) => {
-                              return (
-                                <li key={`itemSubMenu${index}`}>
-                                  <Link
-                                    to={subMenuItem.link}
-                                    className="submenu-item"
-                                  >
-                                    <img
-                                      src={subMenuItem.image}
-                                      alt={subMenuItem.title}
-                                      loading="lazy"
-                                    />
-                                    <div className="submenu-content">
-                                      <p>{subMenuItem.title}</p>
-                                    </div>
-                                  </Link>
-                                </li>
-                              )
-                            })}
-                          </ul>
-                        )}
-                      </div>
-                    )
-                  })}
+                  {hostingNavItems &&
+                    hostingNavItems.map((item, index) => {
+                      return (
+                        <div key={`swipeableNavItem${index}`} className="">
+                          <li
+                            onKeyDown={e => {
+                              changeSubMenuSetting(e.currentTarget)
+                            }}
+                            onClick={e => {
+                              changeSubMenuSetting(e.currentTarget)
+                            }}
+                            className="sub-nav-item"
+                          >
+                            <a href={item.link}>{item.text}</a>
+                            {item.subMenu && <MdOutlineKeyboardArrowDown />}
+                          </li>
+                          {item.subMenu && (
+                            <ul className="submenu-list">
+                              {item.subMenu.map((subMenuItem, index) => {
+                                return (
+                                  <li key={`itemSubMenu${index}`}>
+                                    <Link
+                                      to={subMenuItem.link}
+                                      className="submenu-item"
+                                    >
+                                      <img
+                                        src={subMenuItem.image}
+                                        alt={subMenuItem.title}
+                                        loading="lazy"
+                                      />
+                                      <div className="submenu-content">
+                                        <p>{subMenuItem.title}</p>
+                                      </div>
+                                    </Link>
+                                  </li>
+                                )
+                              })}
+                            </ul>
+                          )}
+                        </div>
+                      )
+                    })}
                 </ul>
               </SwipeableTemporaryDrawer>
             </div>

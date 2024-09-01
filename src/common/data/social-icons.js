@@ -7,6 +7,7 @@ import {
   FaInstagram,
   FaPinterestP,
   FaWhatsapp,
+  FaDribbble
 } from "react-icons/fa"
 
 
@@ -16,5 +17,6 @@ export const socialIcons = {
   "linkedin": <FaLinkedinIn/>,
   "instagram": <FaInstagram/>,
   "pinterest": <FaPinterestP/>,
-  "whatsapp": <FaWhatsapp/>
+  "whatsapp": <FaWhatsapp/>,
+  "dribbble": <FaDribbble />
 };

@@ -1,6 +1,6 @@
 [
     {
-        "socialLinks": [
+        "hostingSocialLinks": [
             {
                 "name": "LinkedIn",
                 "link": "https://www.linkedin.com"
@@ -18,7 +18,7 @@
                 "link": "https://www.whatsapp.com"
             }
         ],
-        "team": [
+        "hostingTeam": [
             {
                 "image": "../../../common/assets/images/hosting/team/team-1.webp",
                 "altImage": "Our Team",
@@ -116,7 +116,7 @@
                 ]
             }
         ],
-        "domainListOne": [
+        "hostingDomainListOne": [
             {
                 "name": ".tech",
                 "link": "/domain"
@@ -134,7 +134,7 @@
                 "link": "/domain"
             }
         ],
-        "domainListTwo": [
+        "hostingDomainListTwo": [
             {
                 "name": ".cloud",
                 "link": "/domain"
@@ -152,7 +152,7 @@
                 "link": "/domain"
             }
         ],
-        "ourServices": [
+        "hostingOurServices": [
             {
                 "title": "WordPress Turbo Hosting",
                 "image": "../../../common/assets/images/hosting/service/service-icon-one.webp",
@@ -184,7 +184,7 @@
                 "content": "Enhance your website’s global reach with our cutting-edge CDN, providing rapid content delivery and reduced latency across the world."
             }
         ],
-        "navItems": [
+        "hostingNavItems": [
             {
                 "link": "/",
                 "text": "Home"
@@ -195,37 +195,37 @@
                 "subMenuType": "multi-layout",
                 "subMenu": [
                     {
-                        "image": "../../../common/assets/images/hosting/header/sub-menu/hosting/shared-hosting.svg",
+                        "imageVariable": "cloud-hosting",
                         "title": "Shared Hosting",
                         "description": "Manage Shared Hosting",
                         "link": "/shared-hosting"
                     },
                     {
-                        "image": "../../../common/assets/images/hosting/header/sub-menu/hosting/dedicated-hosting.svg",
+                        "imageVariable": "dedicated-hosting",
                         "title": "Dedicated Hosting",
                         "description": "Hosting that gives you tools",
                         "link": "/dedicated-hosting"
                     },
                     {
-                        "image": "../../../common/assets/images/hosting/header/sub-menu/hosting/reseller-hosting.svg",
+                        "imageVariable": "reseller-hosting",
                         "title": "Reseller Hosting",
                         "description": "Earn additional revenue",
                         "link": "/reseller-hosting"
                     },
                     {
-                        "image": "../../../common/assets/images/hosting/header/sub-menu/hosting/vpn-hosting.svg",
+                        "imageVariable": "vps-hosting",
                         "title": "Vps Hosting",
                         "description": "",
                         "link": "/vps-hosting"
                     },
                     {
-                        "image": "../../../common/assets/images/hosting/header/sub-menu/hosting/wordpress-hosting.svg",
+                        "imageVariable": "wordpress-hosting",
                         "title": "Wordpress Hosting",
                         "description": "WordPress Hosting speed",
                         "link": "/wordpress-hosting"
                     },
                     {
-                        "image": "../../../common/assets/images/hosting/header/sub-menu/hosting/cloud-hosting.svg",
+                        "imageVariable": "cloud-hosting",
                         "title": "Cloud Hosting",
                         "description": "Manage Cloud Hosting",
                         "link": "/cloud-hosting"
@@ -256,7 +256,7 @@
                 ]
             }
         ],
-        "aboutFeatureItems": [
+        "hostingAboutFeatureItems": [
             {
                 "image": "../../../common/assets/images/hosting/about/guarantee-icon.webp",
                 "imageAlt": "About Section Image",
@@ -276,7 +276,7 @@
                 "infoContent": "Our expert support team is available 24/7 to provide prompt, personalized assistance, ensuring your operations run smoothly at all times."
             }
         ],
-        "bannerFeatureItems": [
+        "hostingBannerFeatureItems": [
             {
                 "bannerSpan": "100+",
                 "bannerTitle": "Active Website"
@@ -290,7 +290,7 @@
                 "bannerTitle": "Web Apps"
             }
         ],
-        "blogItems": [
+        "hostingBlogItems": [
             {
                 "image": "../../../common/assets/images/hosting/blog/blog-img-three.webp",
                 "link": "/blog-item",
@@ -319,10 +319,10 @@
                 "buttonText": "View Full Post"
             }
         ],
-        "ctaItems": [
+        "hostingCtaItems": [
             {
-                "image": "ctaImg",
-                "imageAlt": "../../../common/assets/images/hosting/cta/cta-image.webp",
+                "imageAlt": "ctaImg",
+                "image": "../../../common/assets/images/hosting/cta/cta-image.webp",
                 "title": "30-Day Refund",
                 "content": "Try our service risk-free for 30 days. If you're not satisfied, get a full refund, no questions asked.",
                 "buttonText": "Get Started"
@@ -335,13 +335,13 @@
                 "buttonText": "Learn More"
             }
         ],
-        "footerAcceptedPayments": [
+        "hostingFooterAcceptedPayments": [
             "../../../common/assets/images/hosting/footer/payment/jcb.webp",
             "../../../common/assets/images/hosting/footer/payment/master-card.webp",
             "../../../common/assets/images/hosting/footer/payment/paypal.webp",
             "../../../common/assets/images/hosting/footer/payment/visa.webp"
         ],
-        "domainList": [
+        "hostingDomainList": [
             {
                 "name": ".tech",
                 "price": "$6.99",
@@ -373,7 +373,7 @@
                 "link": "/domain"
             }
         ],
-        "teamList": [
+        "hostingTeamList": [
             {
                 "image": "../../../common/assets/images/hosting/team/team-1.webp",
                 "altImage": "Our Team",
@@ -431,7 +431,7 @@
                 "description": "Designs and manages network infrastructure, ensuring robust connectivity and optimal performance."
             }
         ],
-        "testimonialItems": [
+        "hostingTestimonialItems": [
             {
                 "image": "../../../common/assets/images/hosting/testimonials/client-one.webp",
                 "infoContent": "Working with this team has been a game changer for our online presence. Their hosting is not only fast and reliable but also backed by outstanding support. We feel confident knowing our website is in good hands.",
@@ -451,7 +451,7 @@
                 "semiTitle": "Founder, NextGen Ventures"
             }
         ],
-        "pricing": [
+        "hostingPricing": [
             {
                 "type": "basic",
                 "price": {
@@ -580,7 +580,7 @@
                 "isPopular": false
             }
         ],
-        "faq": [
+        "hostingFaq": [
             {
                 "title": "Why buy a domain name from us?",
                 "content": "Buying a domain from us ensures reliable service, competitive pricing, secure management, and 24/7 expert support for your website."
@@ -598,7 +598,7 @@
                 "content": "Domain registration usually takes just a few minutes, with the domain becoming active within 24-48 hours after registration."
             }
         ],
-        "blogItemInfo": {
+        "hostingBlogItemInfo": {
             "title": "How Does Website Hosting Work?",
             "content": "<p>Website hosting is the backbone of your online presence, enabling your website to be accessible to users across the internet.</p><p>Understanding how website hosting works is essential for anyone looking to establish a digital footprint, whether it’s a personal blog, a business website, or an online store. In essence, website hosting involves storing your website’s files and data on a server, making them available to visitors who type in your domain name.</p><p>Server basics: A server is a powerful computer that’s always connected to the internet. Hosting companies maintain these servers in data centers, equipped with high-speed internet connections, backup power supplies, and security measures to ensure continuous website availability.</p><p>Uploading Website Files: When you create a website, you generate various files such as HTML, CSS, JavaScript, images, and videos. These files collectively form your website’s content. These files need to be uploaded to a server for others to access.</p><p>Domain Name System (DNS): Every website has an associated domain name (e.g., www.example.com). When a user enters your domain name in their web browser, the browser sends a request to a Domain Name System (DNS) server to translate the human-readable domain into an IP address, which is a unique numerical identifier for a server.</p><p>Hosting Servers and IP Address: The DNS server directs the request to the hosting company’s server associated with your domain name. Each server has an IP address. Think of this like the street address of a physical location on the internet.</p><p>Retrieving Website Content: Once the browser knows the IP address, it connects to the hosting server and requests the website’s files. The server then sends the requested files back to the browser, which assembles and displays the web page to the user.</p>"
         }

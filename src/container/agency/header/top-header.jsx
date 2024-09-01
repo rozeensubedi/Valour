@@ -26,7 +26,6 @@ const TopHeader = React.memo(({socialLinks}) => {
                 </div>
                 <div className="top-area-item top-area-right">
                     {socialLinks && socialLinks.map(({ link, text}, index) => {
-                        console.log(text);
                         return (
                             <a
                                 key={`keys${index}`}

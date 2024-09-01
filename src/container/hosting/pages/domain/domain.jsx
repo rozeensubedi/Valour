@@ -9,7 +9,6 @@ import PageImage from "../../../../common/assets/images/hosting/page-banner/doma
 function Domain({pageContext}) {
   return (
     <Layout
-      navItems={data.navItems}
       bannerSemiTitle="Domain"
       bannerTitle="Find Your Perfect Domain"
       bannerContent="Search for the perfect domain name for your website. Our domain search tool makes it easy to find the right name and get your website up and running quickly."
@@ -18,12 +17,11 @@ function Domain({pageContext}) {
       bannerImageAlt="Domain Page Banner"
       pageContext={pageContext}
     >
-      <SearchDomain domainList={data.domainList} />
+      <SearchDomain />
       <RegisterNewDomain
-        domainListOne={data.domainListOne}
-        domainListTwo={data.domainListTwo}
+        
       />
-      <Faq faq={data.faq} />
+      <Faq />
     </Layout>
   )
 }

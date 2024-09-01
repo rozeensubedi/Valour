@@ -27,7 +27,6 @@ function Footer() {
   }
 }
   `)
-  console.log(data);
 
   const { agencyNavbar} = data.allAgencyJson.edges[0].node
   const logoImage = getImage(agencyNavbar.image.childImageSharp);

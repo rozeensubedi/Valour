@@ -8,7 +8,6 @@ import PageImage from "../../../../common/assets/images/hosting/page-banner/faq-
 function FaqPage({pageContext}) {
   return (
     <Layout
-      navItems={data.navItems}
       bannerSemiTitle="FAQ'S"
       bannerTitle="Frequently asked questions"
       bannerContent="ou can also do this by logging into a server directly, but
@@ -19,7 +18,7 @@ function FaqPage({pageContext}) {
       bannerImageAlt="Page Banner"
       pageContext={pageContext}
     >
-      <Faq faq={data.faq} />
+      <Faq/>
       <ContactUs />
     </Layout>
   )

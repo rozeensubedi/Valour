@@ -1,12 +1,13 @@
 import React from "react"
 import { PiQuotesBold } from "react-icons/pi"
 import { BiSolidLeftArrow } from "react-icons/bi"
+import { GatsbyImage } from "gatsby-plugin-image"
 function TestimonialItem({
     itemClass, imageWrapperClass, image, altImage, infoClass,infoContent, titleClass, title, semiTitleClass, semiTitle }) {
   return (
       <div className={itemClass}>
         <div className={imageWrapperClass}>
-          <img src={image} alt={altImage} loading="lazy"/>
+          <GatsbyImage image={image} alt={altImage}/>
         </div>
         <div className={infoClass}>
           <BiSolidLeftArrow />
