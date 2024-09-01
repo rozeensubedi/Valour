@@ -19,7 +19,7 @@ function BlogSection({ blogItems }) {
       </div>
       <div className="wrapper">
         <div className="column-row">
-          {blogItems.map(
+          {blogItems && blogItems.map(
             (
               {
                 image,

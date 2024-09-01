@@ -22,7 +22,7 @@ function PricingCard({ price, pricingType, features }) {
             {pricingType.toLowerCase()}
           </p>
           <ul className={"reset-list-style pricing-card-list"}>
-            {features.map((feature, idx) => {
+            {features && features.map((feature, idx) => {
               return <li key={`features${idx}`}>{feature}</li>
             })}
           </ul>

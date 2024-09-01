@@ -43,7 +43,7 @@ function Pricing({ pricing }) {
         </div>
 
         <div className="plan-pricing-row">
-          {pricing.map(
+          {pricing && pricing.map(
             (
               { type, price, description, features, link, isPopular },
               index

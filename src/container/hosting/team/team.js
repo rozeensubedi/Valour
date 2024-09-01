@@ -16,7 +16,7 @@ function TeamSection({ teamList }) {
       </div>
       <div className="wrapper">
         <div className="column-row column-row-collapse ">
-          {teamList.map(
+          {teamList && teamList.map(
             (
               { image, altImage, name, designation, socialLinks, description },
               index

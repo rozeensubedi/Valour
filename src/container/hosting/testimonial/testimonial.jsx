@@ -45,7 +45,7 @@ function Testimonial({ testimonialItems }) {
           onSwiper={swiper => {}}
           onSlideChange={() => {}}
         >
-          {testimonialItems.map(
+          {testimonialItems && testimonialItems.map(
             ({ image, infoContent, title, semiTitle }, index) => {
               newImages.push(image)
               return (

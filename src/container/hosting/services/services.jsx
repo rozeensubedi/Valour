@@ -16,7 +16,7 @@ function Services({ourServices}) {
             </div>
             <div className="wrapper">
                 <div className="column-row">
-                    {ourServices.map(({title, image, content}, index) => {
+                    {ourServices && ourServices.map(({title, image, content}, index) => {
                         return (
                             <ServiceCard
                                 key={`ourServices${index}`}

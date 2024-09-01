@@ -33,7 +33,7 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
               title={"Hosting"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingLinks.map(({ title, link }, index) => {
+                  {hostingLinks && hostingLinks.map(({ title, link }, index) => {
                     return (
                       <li key={`hostingLinks${index}`}>
                         <Link to={link}>{title}</Link>
@@ -49,7 +49,7 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
               title={"Company"}
               childElement={
                 <ul className="footer-list-items">
-                  {navItems.map(({ link, text }, index) => {
+                  {navItems && navItems.map(({ link, text }, index) => {
                     return (
                       <li key={`footerListnavItems${index}`}>
                         <Link to={link}>{text}</Link>
@@ -94,7 +94,7 @@ function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
               <div className="column column-6">
                 <div className="site-payment-gateway">
                   <span>We Accept</span>
-                  {footerAcceptedPayments.map((item, index) => {
+                  {footerAcceptedPayments && footerAcceptedPayments.map((item, index) => {
                     return (
                       <Link key={`footerAcceptedPayments${index}`} to="/">
                         <img

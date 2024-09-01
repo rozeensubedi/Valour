@@ -45,7 +45,7 @@ function RoomWrapper({ rooms }) {
               },
             }}
           >
-            {rooms.map(({ title, people, beds, price, image }, index) => {
+            {rooms && rooms.map(({ title, people, beds, price, image }, index) => {
               return (
                 <SwiperSlide key={`${title}-${index}`}>
                   <RoomCard

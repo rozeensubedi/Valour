@@ -7,7 +7,7 @@ function Partner({ourPartners}) {
       <div className="site-section site-partner-section">
         <div className="wrapper">
           <div className="column-row">
-            {ourPartners.map((image, index) => {
+            {ourPartners && ourPartners.map((image, index) => {
               return (
                 <div key={`ourpartners-${index}`} className="column column-3 column-xs-6">
                   <div className="partner-content-image">

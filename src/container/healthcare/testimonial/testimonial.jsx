@@ -39,7 +39,7 @@ function Testimonials({testimonials}) {
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
             >
-              {testimonials.map(
+              {testimonials && testimonials.map(
                 (
                   { stars, content, image, name, imageQuote, designation, animationAttribute ="" },
                   index

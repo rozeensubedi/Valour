@@ -12,6 +12,7 @@ const GlobalStyle = createGlobalStyle`
         --site-link-color: #fff;
         --site-border-color: #232323;
         --site-border-radius: 1.5rem;
+        --site-heading-color: #fff; 
         
         --site-primary-color: #5041DD;
         --site-secondary-color: #DD7F7E;

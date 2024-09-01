@@ -8,7 +8,7 @@ function DomainSearchBar({domainNames}) {
     <input type="text" placeholder="Search domain name here" />
     <div className="domain-select">
       <select>
-        {domainNames.map(name => {
+        {domainNames && domainNames.map(name => {
           return <option key={`domainName${name}`}>{name}</option>
         })}
       </select>

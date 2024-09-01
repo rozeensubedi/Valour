@@ -39,7 +39,7 @@ function Banner({ bannerFeatureItems }) {
               </Link>
             </div>
             <div className="banner-featured">
-              {bannerFeatureItems.map(({ bannerSpan, bannerTitle }, index) => {
+              {bannerFeatureItems && bannerFeatureItems.map(({ bannerSpan, bannerTitle }, index) => {
                 return (
                   <BannerFeatureItem
                     key={`bannerFeatures${index}`}

@@ -35,7 +35,7 @@ function Header({ navItems }) {
               aria-label="Main Navigation"
             >
               <ul className="nav-list">
-                {navItems.map(
+                {navItems && navItems.map(
                   ({ text, link, subMenu = [], subMenuType = "" }, index) => {
                     return (
                       <NavItem
@@ -57,7 +57,7 @@ function Header({ navItems }) {
                           )}
                         {subMenu.length > 0 && subMenuType === "simple" && (
                           <ul className="simple-sub-menu">
-                            {subMenu.map(({ title, link }, iddx) => {
+                            {subMenu && subMenu.map(({ title, link }, iddx) => {
                               return (
                                 <li key={`simpleSubMenu-${iddx}`}>
                                   <Link to={link}>{title}</Link>
@@ -85,7 +85,7 @@ function Header({ navItems }) {
               />
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
-                  {data.navItems.map((item, index) => {
+                  {data && data.navItems.map((item, index) => {
                     return (
                       <div key={`swipeableNavItem${index}`} className="">
                         <li

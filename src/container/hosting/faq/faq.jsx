@@ -22,7 +22,7 @@ function Faq({faq}) {
                                     Have Questions? We've Got Answers.
                                 </h2>
                             </header>
-                            {faq.map(({title, content}, index) => {
+                            {faq && faq.map(({title, content}, index) => {
                                 return (
                                     <AccordianItem
                                         key={`faqItem${index}`}

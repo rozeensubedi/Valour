@@ -33,7 +33,7 @@ function About({ aboutFeatureItems }) {
             </header>
 
             <div className="about-feature-list">
-              {aboutFeatureItems.map(
+              {aboutFeatureItems && aboutFeatureItems.map(
                 ({ image, imageAlt, infoContent, infoTitle }, index) => {
                   return (
                     <AboutFeatureItem

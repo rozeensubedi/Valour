@@ -14,13 +14,14 @@ function TestimonialContent({testimonialsList, testimonialSettings}) {
                     <h2 className="site-title site-title-mebium mb-30">What Client's Say?</h2>
                 </header>
                 <Slider {...testimonialSettings}>
-                    {testimonialsList.map(item => {
+                    {testimonialsList && testimonialsList.map(item => {
                         return (
                             <TestimonialItem
                                 key={`testimonials${item.id}`}
                                 id={item.id}
                                 content={item.content}
                                 image={item.img}
+                                alt={item.alt}
                                 name={item.name}
                                 designation={item.designation}
                             />
