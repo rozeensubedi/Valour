@@ -2,8 +2,13 @@ import React from "react"
 import {IoMdCall} from "react-icons/io"
 import {SiMinutemailer} from "react-icons/si"
 import ContactSpan from "./contact-span/contact-span"
+import { socialIcons } from "../../../common/data/agency-data/social-icons"
+
 
 const TopHeader = React.memo(({socialLinks}) => {
+
+
+
     return (
         <div className="header-area header-top-area">
             <div className="wrapper">
@@ -20,7 +25,7 @@ const TopHeader = React.memo(({socialLinks}) => {
                     />
                 </div>
                 <div className="top-area-item top-area-right">
-                    {socialLinks && socialLinks.map(({icon, link, text}, index) => {
+                    {socialLinks && socialLinks.map(({ link, text}, index) => {
                         return (
                             <a
                                 key={`keys${index}`}
@@ -30,7 +35,7 @@ const TopHeader = React.memo(({socialLinks}) => {
                                 arial-label={index + "-icon"}
                                 rel="noopener noreferrer"
                             >
-                                {icon}
+                                {socialIcons[text.toLowerCase()]}
                             </a>
                         )
                     })}

@@ -10,6 +10,7 @@ const PopularTourItemStyle = styled.div`
     box-shadow: 0 0 6px rgba(10, 10, 10, 0.08);
     overflow: hidden;
     position: relative;
+
   }
   .popular-tour-image {
     overflow: hidden;
@@ -42,12 +43,14 @@ const PopularTourItemStyle = styled.div`
     position: relative;
     color: #8c8c8c;
     overflow: hidden;
+
   }
   .popular-tour-content .site-title-medium a,
   .popular-tour-info {
     display: flex;
     gap: 1rem;
     align-items: center;
+    max-height: 100%;
   }
   .popular-tour-content .site-title-medium svg {
     width: 6rem;
@@ -81,5 +84,13 @@ const PopularTourItemStyle = styled.div`
   .review-text {
     font-size: 1.4rem;
   }
+    @media (max-width: 1200px) {
+
+    .site-title{
+    width: 100%;
+    // height: 100px;
+    }
+    }
+    
 `
 export default PopularTourItemStyle

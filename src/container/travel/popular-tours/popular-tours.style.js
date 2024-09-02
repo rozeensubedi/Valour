@@ -27,5 +27,9 @@ const PopularToursStyle = styled.section`
     font-weight: 700;
     color: var(--site-primary-color);
   }
+    @media (max-width: 1200px) {
+    
+     
+    }
 `
 export default PopularToursStyle

@@ -27,7 +27,8 @@ export const CtaStyle = styled.section`
 
     .cta-image img {
         width: 18rem;
-        object-fit: contain;
+        object-fit: contain !important;
+        max-width: 100%;
     }
 
     .cta-section-content {

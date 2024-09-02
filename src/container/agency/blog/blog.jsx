@@ -10,12 +10,9 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 
-import { FaArrowRight } from "react-icons/fa6";
-
+import { FaArrowRight } from "react-icons/fa6"
 
 function Blog() {
-
-
   return (
     <BlogStyle id="blog">
       <div className="site-section">
@@ -30,7 +27,10 @@ function Blog() {
               modules={[Navigation, Pagination]}
               spaceBetween={30}
               loop={true}
-              navigation={{ nextEl: '.custom-button-next', prevEl: '.custom-button-prev' }}
+              navigation={{
+                nextEl: ".custom-button-next",
+                prevEl: ".custom-button-prev",
+              }}
               scrollbar={{ draggable: true }}
               aria-live="polite"
               breakpoints={{
@@ -50,7 +50,7 @@ function Blog() {
             >
               <SwiperSlide>
                 <div className="blog-item">
-                  <img src={PatternImage} />
+                  <img src={PatternImage} alt={`blog pattern swiper`} width={"100%"} height={"100%"}/>
                   <div className="overlay-blog-item"></div>
                   <div className="blog-item-content">
                     <span>March 12, 2020</span>
@@ -68,7 +68,7 @@ function Blog() {
               </SwiperSlide>
               <SwiperSlide>
                 <div className="blog-item">
-                  <img src={PatternImage} />
+                  <img src={PatternImage} alt={`blog pattern swiper`} width={"100%"} height={"100%"}/>
                   <div className="overlay-blog-item"></div>
                   <div className="blog-item-content">
                     <span>March 12, 2020</span>
@@ -86,7 +86,7 @@ function Blog() {
               </SwiperSlide>
               <SwiperSlide>
                 <div className="blog-item">
-                  <img src={PatternImage} />
+                  <img src={PatternImage} alt={`blog pattern swiper`} width={"100%"} height={"100%"}/>
                   <div className="overlay-blog-item"></div>
                   <div className="blog-item-content">
                     <span>March 12, 2020</span>
@@ -104,7 +104,8 @@ function Blog() {
               </SwiperSlide>
               <SwiperSlide>
                 <div className="blog-item">
-                  <img src={PatternImage} />
+                  <img src={PatternImage} alt={`blog pattern swiper`} width={"100%"} height={"100%"}/>
+
                   <div className="overlay-blog-item"></div>
                   <div className="blog-item-content">
                     <span>March 12, 2020</span>
@@ -122,7 +123,8 @@ function Blog() {
               </SwiperSlide>
               <SwiperSlide>
                 <div className="blog-item">
-                  <img src={PatternImage} />
+                  <img src={PatternImage} alt={`blog pattern swiper`} width={"100%"} height={"100%"}/>
+
                   <div className="overlay-blog-item"></div>
                   <div className="blog-item-content">
                     <span>March 12, 2020</span>
@@ -138,11 +140,13 @@ function Blog() {
                   </div>
                 </div>
               </SwiperSlide>
-             
+
               <div className="arrow-btn">
-                <button className="button-transparent custom-button-prev"><FaArrowLeft  size={20}/>
+                <button className="button-transparent custom-button-prev" aria-label="Previous Slide">
+                  <FaArrowLeft size={20} />
                 </button>
-                <button className="button-transparent custom-button-next"><FaArrowRight size={20}/>
+                <button className="button-transparent custom-button-next"  aria-label="Next Slide">
+                  <FaArrowRight size={20} />
                 </button>
               </div>
             </Swiper>

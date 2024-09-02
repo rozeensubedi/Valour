@@ -14,6 +14,7 @@ function NewsArticles({ blogs }) {
               <h3 className="site-title site-title-big">
                 Stay Updated with Our Latest News and Blog Posts
               </h3>
+              </header>
             </div>
             <div className="column column-7 column-sm-12 mb-sm-50">
               <div className="section-subtitle">

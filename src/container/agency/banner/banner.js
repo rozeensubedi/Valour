@@ -6,8 +6,34 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 import BannerItem from "./banner-item/banner-item"
+import { graphql, useStaticQuery } from "gatsby"
 
-const Banner = memo(({ headerBanner }) => {
+const Banner = memo(() => {
+
+  const data = useStaticQuery(graphql`
+    query agencyBanner {
+ allAgencyJson {
+    edges {
+      node {
+        agencyHeaderBanner {
+          content
+          semiTitle
+          title
+          image {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {agencyHeaderBanner} = data.allAgencyJson.edges[0].node;
+
+
   return (
     <BannerStyle>
       <div id="home" className="site-section site-banner-section">
@@ -24,7 +50,7 @@ const Banner = memo(({ headerBanner }) => {
               onSlideChange={() => {}}
               aria-live="polite"
             >
-              {headerBanner.map(({ semiTitle, title, content, image }, idx) => {
+              {agencyHeaderBanner && agencyHeaderBanner.map(({ semiTitle, title, content, image }, idx) => {
                 return (
                   <SwiperSlide key={`swiperslide${idx}`}>
                     <BannerItem

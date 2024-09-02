@@ -8,7 +8,7 @@ function Categories({category}) {
       <div className="site-section site-categories-section">
         <div className="wrapper">
           <div className="column-row">
-            {category.map(
+            {category && category.map(
               ({ title, content, icon, animationAttribute = "" }, index) => {
                 return (
                   <CategoryItem

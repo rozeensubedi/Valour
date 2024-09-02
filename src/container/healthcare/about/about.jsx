@@ -35,7 +35,7 @@ function About({aboutSectionFeatures}) {
                 </p>
                 <div className="about-section-feature">
                   <ul>
-                    {aboutSectionFeatures.map(({ icon, item }, index) => {
+                    {aboutSectionFeatures && aboutSectionFeatures.map(({ icon, item }, index) => {
                       return (
                         <li key={`aboutSectionFeatures${index}`}>
                           {icon}

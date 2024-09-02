@@ -6,6 +6,8 @@ import { RxCross1 } from "react-icons/rx"
 import VideoModal from "./video-modal/video-modal"
 import TestimonialContent from "./testimonial-content/testimonial-content"
 function BlockSelection({ testimonials }) {
+
+
   const [showVideo, setShowVideo] = useState(false)
   var settings = {
     dots: true,

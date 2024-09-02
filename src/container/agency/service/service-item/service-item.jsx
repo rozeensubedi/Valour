@@ -1,7 +1,7 @@
 import React from "react"
 import ServiceItemStyle from "./service-item.style"
 import {Link} from "gatsby"
-function ServiceItem({title, content, icon, index}) {
+function ServiceItem({title, content, icon}) {
     return (
         <ServiceItemStyle className="service-section-detail">
             <h3 className="site-title site-title-medium">{title}</h3>

@@ -11,7 +11,7 @@ function CaseStudy() {
                         <div className="column-row">
                             <div className="column column-7 column-sm-12">
                                 <div className="case-study-showcase">
-                                    <img src={BgPattern1}/>
+                                    <img src={BgPattern1} alt="Background Image"/>
                                 </div>
                             </div>
                             <div className="column column-5 column-sm-12">

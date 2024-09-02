@@ -10,7 +10,7 @@ function Counter({counterContent}) {
         <div className="wrapper">
           <div className="counter-wrapper">
             <div className="column-row">
-              {counterContent.map(({ number, suffix, text }, index) => {
+              {counterContent && counterContent.map(({ number, suffix, text }, index) => {
                 return (
                   <>
                     <CounterItem

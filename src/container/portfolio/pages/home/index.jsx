@@ -11,6 +11,7 @@ import Blog from "../../blog/blog"
 import MySkills from "../../my-skills/my-skills"
 import Experience from "../../experience/experience"
 import Banner from "../../banner/banner"
+import Footer from "../../footer/footer"
 import Header from "../../header/header"
 import Counter from "../../counter/counter"
 function Index() {
@@ -21,14 +22,15 @@ function Index() {
       <Banner />
       <Counter/>
       <Service />
-      <AboutMe />
-      <MySkills />
+      <AboutMe/>
+      <MySkills/>
       <Experience/>
-      <Testimonials />
+      <Testimonials/>
       <RecentWork />
-      <ContactUs />
-      <Blog />
-      <Newsletter />
+      <ContactUs/>
+      <Blog/>
+      <Newsletter/>
+      <Footer/>
     </>
   )
 }
