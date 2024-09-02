@@ -1,16 +1,21 @@
 import React from "react"
 import BannerItemStyle from "./banner-item.style"
 import { Link } from "gatsby"
+import { GatsbyImage, getImage } from 'gatsby-plugin-image';
 
 function BannerItem({ idx, image, semiTitle, title, content }) {
+
+  const imageData = getImage(image);
+
+
   return (
     <BannerItemStyle>
       <div className="banner-section-content">
         <div className="banner-content-image">
-          {idx < 1 ? (
-            <img src={image} alt={`slide ${idx}`} />
+        {idx < 1 ? (
+            <GatsbyImage image={imageData} alt={`slide ${idx}`} />
           ) : (
-            <img src={image} alt={`slide ${idx}`} loading="lazy" />
+            <GatsbyImage image={imageData} alt={`slide ${idx}`} loading="lazy" />
           )}
         </div>
         <div className="banner-content-detail">
@@ -21,7 +26,7 @@ function BannerItem({ idx, image, semiTitle, title, content }) {
               dangerouslySetInnerHTML={{ __html: title }}
             ></h2>
             <p dangerouslySetInnerHTML={{ __html: content }}></p>
-            <Link to="/" className="button button-big button-gradient button-rounded-big">
+            <Link to="/" className="button button-big button-gradient button-rounded-big" alt>
               Discover more
             </Link>
           </div>

@@ -7,7 +7,6 @@ import PageImage from "../../../../common/assets/images/hosting/page-banner/cont
 function ContactPage({ pageContext }) {
   return (
     <Layout
-      navItems={data.navItems}
       bannerSemiTitle="Get in Touch"
       bannerTitle="Contact Us"
       bannerContent="  Have questions or need assistance? Reach out to us for personalized support and solutions. We're here to help with any inquiries about our services and ensure your experience is seamless."

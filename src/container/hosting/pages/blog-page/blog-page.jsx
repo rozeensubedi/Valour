@@ -2,56 +2,78 @@ import React from "react"
 import BlogPageStyle from "./blog-page.style"
 import Header from "../../header/header"
 import HostingStyle from "../../hosting.style"
-import { data } from "../../../../common/data/hosting/index"
-import blogImg from "../../../../common/assets/images/hosting/blog/blog-img-two.webp"
 import Footer from "../../footer/footer"
 import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
-
+import { graphql, useStaticQuery } from "gatsby"
 
 function BlogPage() {
+  const data = useStaticQuery(graphql`
+    query HostingBlogQuery {
+      allHostingJson {
+        edges {
+          node {
+            hostingBlogItemInfo {
+              content
+              title
+            }
+            hostingBlogItems {
+              buttonText
+              cat
+              commentsCount
+              link
+              publishedAt
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
 
-  const {blogItemInfo, blogItems} = data;
+  const { hostingBlogItemInfo, hostingBlogItems } =
+    data.allHostingJson.edges[0].node
 
   return (
     <>
       <HostingStyle />
       <BlogPageStyle>
+        <Header />
+        <div className="blog-page-banner">
+          <div className="wrapper">
+            <div className="column-row">
+              <div className="column column-12">
+                <h2 className="site-title site-title-big mb-10">
+                  How Does Website Hosting Work?
+                </h2>
+                <div className="blog-bammer-header">
+                  <ul>
+                    <li>
+                      <a href="">Home</a>
+                      <MdKeyboardDoubleArrowRight />
+                    </li>
 
-      <Header navItems={data.navItems} />
-      <div className="blog-page-banner">
-            <div className="wrapper">
-              <div className="column-row">
-                <div className="column column-12">
-                  <h2 className="site-title site-title-big mb-10">
-                    How Does Website Hosting Work?
-                  </h2>
-                  <div className="blog-bammer-header">
-                    <ul>
-                      <li>
-                        <a href="">Home</a>
-                        <MdKeyboardDoubleArrowRight />
-                      </li>
-                    
-                      <li>
-                        <a href="">How Does Website Hosting Work?</a>
-                      </li>
-                    </ul>
-                  </div>
+                    <li>
+                      <a href="">How Does Website Hosting Work?</a>
+                    </li>
+                  </ul>
                 </div>
               </div>
             </div>
           </div>
+        </div>
         <BlogDetailContent
-        title={blogItemInfo.title}
-        blogs={blogItems}
+          title={hostingBlogItemInfo.title}
+          blogs={hostingBlogItems}
         >
-{blogItemInfo.content}
+          {hostingBlogItemInfo.content}
         </BlogDetailContent>
-       <Footer
-       navItems={data.navItems}
-       footerAcceptedPayments={data.footerAcceptedPayments}
-       />
+        <Footer />
       </BlogPageStyle>
     </>
   )

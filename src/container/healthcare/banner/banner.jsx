@@ -33,7 +33,7 @@ function Banner({ bannerContent }) {
             onSlideChange={() => {}}
             aria-live="polite"
           >
-            {bannerContent.map(
+            {bannerContent && bannerContent.map(
               ({ title, content, buttonText, link, image }, index) => {
                 return (
                   <SwiperSlide key={`${index}-banner`}>

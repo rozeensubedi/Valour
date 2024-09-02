@@ -19,7 +19,7 @@ function Service({services}) {
             </div>
           </div>
           <div className="column-row">
-            {services.map(
+            {services && services.map(
               (
                 { image, shapeImage, name, title, content, buttonText, link, animationAttribute },
                 index

@@ -3,6 +3,8 @@ import { IoShareSocialSharp } from "react-icons/io5"
 
 function ExpandableImage({ image, isExpanded, content, links, name }) {
 
+  const imageSource = image.childImageSharp.gatsbyImageData.images.fallback.src;
+
   const changeExpandSetting = div => {
     const preSelected = document.querySelector(".expanded-image")
     if (preSelected) {
@@ -23,13 +25,15 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
     }
   }
   return (
-     <div
+    <div
       onMouseEnter={e => {
         e.preventDefault()
         changeExpandSetting(e.currentTarget)
       }}
       className={`expandable-image ${isExpanded && "expanded-image"}`}
-      style={{ backgroundImage: `url(${image})` }}
+      style={{
+        backgroundImage: `url(${imageSource})`,
+      }}
     >
       <div
         className={`team-content-detail  expandable-image-content ${
@@ -39,18 +43,19 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
         <p>{content}</p>
         <div className="team-social-links">
           <div className="team-social-share">
-            {links.map(({ link, icon, title }, idx) => {
-              return (
-                <a
-                  key={`links${idx}`}
-                  href={link}
-                  className={`team-social-share-icon team-share-icon-${title}`}
-                  aria-label={title-'icon'}
-                >
-                  <span>{icon}</span>
-                </a>
-              )
-            })}
+            {links &&
+              links.map(({ link, icon, title }, idx) => {
+                return (
+                  <a
+                    key={`links${idx}`}
+                    href={link}
+                    className={`team-social-share-icon team-share-icon-${title}`}
+                    aria-label={title - "icon"}
+                  >
+                    <span>{icon}</span>
+                  </a>
+                )
+              })}
             <div className="share-icons reset-list-style">
               <IoShareSocialSharp size={30} />
             </div>

@@ -1,7 +1,11 @@
 import React from "react"
 import TestimonialStyle from "./testimonial.style"
-import TestimonialOne from "../../../common/assets/images/portfolio/testimonial-1.jpg"
+import TestimonialImgOne from "../../../common/assets/images/portfolio/testimonial/testimonial-image-one.webp"
+import TestimonialImgTwo from "../../../common/assets/images/portfolio/testimonial/testimonial-image-two.webp"
+import TestimonialImgThree from "../../../common/assets/images/portfolio/testimonial/testimonial-image-three.webp"
+import TestimonialImgFour from "../../../common/assets/images/portfolio/testimonial/testimonial-image-four.webp"
 import { FaArrowLeft, FaStar, FaArrowRight } from "react-icons/fa"
+import { BiSolidQuoteRight } from "react-icons/bi"
 import { Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
@@ -11,18 +15,23 @@ import "swiper/css/pagination"
 function Testimonials() {
   return (
     <TestimonialStyle>
-      <div className="site-section">
+      <div className="site-section site-testimonial-section">
         <div className="wrapper">
-          <div className="semi-title">What Clients Say</div>
-          <h3 className="site-title site-title-big mb-30">Testimonial</h3>
-          <div className="testimonials-wrapper">
+          <div className="column-row">
+            <div className="column column-6 column-sm-12">
+              <header className="section-header">
+                <span className="sub-title">Testimonial</span>
+                <h2 className="site-title site-title-big">Client feedback</h2>
+              </header>
+            </div>
+          </div>
+          <div className="testimonial-section-wrapper">
             <Swiper
               // install Swiper modules
               modules={[Navigation, Pagination]}
-              spaceBetween={20}
+              spaceBetween={30}
               loop={true}
               slidesPerView={1}
-              speed={1800}
               navigation={{
                 nextEl: ".custom-button-next",
                 prevEl: ".custom-button-prev",
@@ -33,51 +42,57 @@ function Testimonials() {
               aria-live="polite"
             >
               <SwiperSlide>
-                <div className="testimonial-item">
+                <div className="testimonial-section-content">
                   <div className="column-row">
-                    <div className="column-4">
-                      <div className="testimonial-profile">
-                        <img
-                          className="testimonial-image mb-30"
-                          src={TestimonialOne}
-                          loading="lazy"
-                        />
-                        <span className="company-name">Company Name</span>
-                        <h4 className="site-title site-title-medium testimonial-name">
-                          Jone Duone Joe
-                        </h4>
-                        <p className="designation">Operating Officer</p>
+                    <div className="column column-5 column-sm-12 mb-sm-30">
+                      <div className="testimonial-left-content">
+                        <div className="testimonial-content-image">
+                          <img
+                            src={TestimonialImgOne}
+                            alt="Testimonial image"
+                          />
+                        </div>
                       </div>
                     </div>
-                    <div className="column column-8">
-                      <div className="testimonial-content-info">
-                        <div className="testimonial-content">
-                          <div className="testimonial-content-header">
-                            <div className="column-row">
-                              <div className="column column-10">
-                                <h5 className="site-title site-title-medium">
-                                  Web App Development
-                                </h5>
-                                <p className="time">
-                                  Upwork - Mar 4, 2016 - Aug 30, 2021
-                                </p>
-                              </div>
-                              <div className="column column-2 rating">
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                              </div>
-                            </div>
+                    <div className="column column-7 column-sm-12 mb-sm-30">
+                      <div className="testimonial-right-content">
+                        <div className="testimonial-top-content">
+                          <ul className="rating-stars">
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                          </ul>
+                          <span>
+                            <BiSolidQuoteRight size={90} color="#e6e6e6" />
+                          </span>
+                        </div>
+                        <p>
+                          "Thanks to your web agency team for their professional
+                          work. The website they created for my business
+                          exceeded my expectations, and my clients have given
+                          positive feedback about its design and
+                          user-friendliness."
+                        </p>
+                        <div className="testimonial-bottom-content">
+                          <div className="client-name-detail">
+                            <h3 className="site-title site-title-small">
+                              Brooklyn Simmons
+                            </h3>
+                            <span>UI/UX DESIGNER</span>
                           </div>
-                          <div className="testimonial-content-review">
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Ratione natus blanditiis laboriosam rerum esse
-                            dolores, eum nesciunt! Nobis at accusantium aut iure
-                            corporis alias incidunt quos sapiente totam.
-                            Dolorum, quibusdam?
-                          </div>
+                          <span className="slider-number">01</span>
                         </div>
                       </div>
                     </div>
@@ -85,51 +100,60 @@ function Testimonials() {
                 </div>
               </SwiperSlide>
               <SwiperSlide>
-                <div className="testimonial-item">
+                <div className="testimonial-section-content">
                   <div className="column-row">
-                    <div className="column-4">
-                      <div className="testimonial-profile">
-                        <img
-                          className="testimonial-image mb-30"
-                          src={TestimonialOne}
-                          loading="lazy"
-                        />
-                        <span className="company-name">Company Name</span>
-                        <h4 className="site-title site-title-medium testimonial-name">
-                          Jone Duone Joe
-                        </h4>
-                        <p className="designation">Operating Officer</p>
+                    <div className="column column-5 column-sm-12 mb-sm-30">
+                      <div className="testimonial-left-content">
+                        <div className="testimonial-content-image">
+                          <img
+                            src={TestimonialImgTwo}
+                            alt="Testimonial image"
+                          />
+                        </div>
                       </div>
                     </div>
-                    <div className="column column-8">
-                      <div className="testimonial-content-info">
-                        <div className="testimonial-content">
-                          <div className="testimonial-content-header">
-                            <div className="column-row">
-                              <div className="column column-10">
-                                <h5 className="site-title site-title-medium">
-                                  Web App Development
-                                </h5>
-                                <p className="time">
-                                  Upwork - Mar 4, 2016 - Aug 30, 2021
-                                </p>
-                              </div>
-                              <div className="column column-2 rating">
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                              </div>
-                            </div>
+                    <div className="column column-7 column-sm-12 mb-sm-30">
+                      <div className="testimonial-right-content">
+                        <div className="testimonial-top-content">
+                          <ul className="rating-stars">
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                          </ul>
+                          <span>
+                            <BiSolidQuoteRight
+                              size={90}
+                              color="var(--site-primary-color)"
+                            />
+                          </span>
+                        </div>
+                        <p>
+                          "Thanks to your web agency team for their professional
+                          work. The website they created for my business
+                          exceeded my expectations, and my clients have given
+                          positive feedback about its design and
+                          user-friendliness."
+                        </p>
+                        <div className="testimonial-bottom-content">
+                          <div className="client-name-detail">
+                            <h3 className="site-title site-title-small">
+                              Brooklyn Simmons
+                            </h3>
+                            <span>UI/UX DESIGNER</span>
                           </div>
-                          <div className="testimonial-content-review">
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Ratione natus blanditiis laboriosam rerum esse
-                            dolores, eum nesciunt! Nobis at accusantium aut iure
-                            corporis alias incidunt quos sapiente totam.
-                            Dolorum, quibusdam?
-                          </div>
+                          <span className="slider-number">02</span>
                         </div>
                       </div>
                     </div>
@@ -137,65 +161,121 @@ function Testimonials() {
                 </div>
               </SwiperSlide>
               <SwiperSlide>
-                <div className="testimonial-item">
+                <div className="testimonial-section-content">
                   <div className="column-row">
-                    <div className="column-4">
-                      <div className="testimonial-profile">
-                        <img
-                          className="testimonial-image mb-30"
-                          src={TestimonialOne}
-                          loading="lazy"
-                        />
-                        <span className="company-name">Company Name</span>
-                        <h4 className="site-title site-title-medium testimonial-name">
-                          Jone Duone Joe
-                        </h4>
-                        <p className="designation">Operating Officer</p>
+                    <div className="column column-5 column-sm-12 mb-sm-30">
+                      <div className="testimonial-left-content">
+                        <div className="testimonial-content-image">
+                          <img
+                            src={TestimonialImgThree}
+                            alt="Testimonial image"
+                          />
+                        </div>
                       </div>
                     </div>
-                    <div className="column column-8">
-                      <div className="testimonial-content-info">
-                        <div className="testimonial-content">
-                          <div className="testimonial-content-header">
-                            <div className="column-row">
-                              <div className="column column-10">
-                                <h5 className="site-title site-title-medium">
-                                  Web App Development
-                                </h5>
-                                <p className="time">
-                                  Upwork - Mar 4, 2016 - Aug 30, 2021
-                                </p>
-                              </div>
-                              <div className="column column-2 rating">
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                                <FaStar color="#FFAB1A" size={13} />
-                              </div>
-                            </div>
+                    <div className="column column-7 column-sm-12 mb-sm-30">
+                      <div className="testimonial-right-content">
+                        <div className="testimonial-top-content">
+                          <ul className="rating-stars">
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                          </ul>
+                          <span>
+                            <BiSolidQuoteRight size={90} color="#e6e6e6" />
+                          </span>
+                        </div>
+                        <p>
+                          "Thanks to your web agency team for their professional
+                          work. The website they created for my business
+                          exceeded my expectations, and my clients have given
+                          positive feedback about its design and
+                          user-friendliness."
+                        </p>
+                        <div className="testimonial-bottom-content">
+                          <div className="client-name-detail">
+                            <h3 className="site-title site-title-small">
+                              Brooklyn Simmons
+                            </h3>
+                            <span>UI/UX DESIGNER</span>
                           </div>
-                          <div className="testimonial-content-review">
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Ratione natus blanditiis laboriosam rerum esse
-                            dolores, eum nesciunt! Nobis at accusantium aut iure
-                            corporis alias incidunt quos sapiente totam.
-                            Dolorum, quibusdam?
-                          </div>
+                          <span className="slider-number">03</span>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </SwiperSlide>
-              <div className="arrow-btn">
-                <button className="button-transparent custom-button-prev custom-button">
-                  <FaArrowLeft size={20} />
-                </button>
-                <button className="button-transparent custom-button-next custom-button">
-                  <FaArrowRight size={20} />
-                </button>
-              </div>
+              <SwiperSlide>
+                <div className="testimonial-section-content">
+                  <div className="column-row">
+                    <div className="column column-5 column-sm-12 mb-sm-30">
+                      <div className="testimonial-left-content">
+                        <div className="testimonial-content-image">
+                          <img
+                            src={TestimonialImgFour}
+                            alt="Testimonial image"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div className="column column-7 column-sm-12 mb-sm-30">
+                      <div className="testimonial-right-content">
+                        <div className="testimonial-top-content">
+                          <ul className="rating-stars">
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                            <li>
+                              <FaStar size={20} color="#FFAE00" />
+                            </li>
+                          </ul>
+                          <span>
+                            <BiSolidQuoteRight size={90} color="#e6e6e6" />
+                          </span>
+                        </div>
+                        <p>
+                          "Thanks to your web agency team for their professional
+                          work. The website they created for my business
+                          exceeded my expectations, and my clients have given
+                          positive feedback about its design and
+                          user-friendliness."
+                        </p>
+                        <div className="testimonial-bottom-content">
+                          <div className="client-name-detail">
+                            <h3 className="site-title site-title-small">
+                              Brooklyn Simmons
+                            </h3>
+                            <span>UI/UX DESIGNER</span>
+                          </div>
+                          <span className="slider-number">04</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </SwiperSlide>
             </Swiper>
           </div>
         </div>

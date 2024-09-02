@@ -24,7 +24,6 @@ function BlogList({ pageContext }) {
                 <div className="blog-list-content">
                   {blogs &&
                     blogs.map(({ author, content,date,image,link,tags, title}, index) => {
-                      console.log(tags);
                       return (
                         <article key={`${title}-${index}`} className="mb-50">
                           <div className="blog-list-image mb-20">

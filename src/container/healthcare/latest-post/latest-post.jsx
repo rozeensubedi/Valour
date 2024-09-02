@@ -19,7 +19,7 @@ function LatestBlog({blogs}) {
             </div>
           </div>
           <div className="column-row">
-            {blogs.map(
+            {blogs && blogs.map(
               (
                 {
                   title,

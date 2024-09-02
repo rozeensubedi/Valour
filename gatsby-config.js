@@ -32,6 +32,12 @@ module.exports = {
         path: `./src/common/data/agency-data/`,
       },
     },
+    {
+      resolve: `gatsby-source-filesystem`,
+      options: {
+        path: `./src/common/data/hosting-data/`,
+      },
+    },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
     {

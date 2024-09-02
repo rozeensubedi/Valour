@@ -1,0 +1,115 @@
+import styled from "styled-components"
+
+const ExperienceStyle = styled.section`
+  .experience-content-list {
+    border-left: 0.7rem solid #dfdfdf;
+    padding-left: 4rem;
+  }
+  .resume-category ul {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    background: #dfdfdf;
+    border-radius: 2rem;
+    font-size: 1.8rem;
+    font-weight: 500;
+  }
+  .resume-category li {
+    padding: 4rem 5rem;
+    border-radius: 2rem;
+    width: 25%;
+    text-align: center;
+  }
+  .resume-category li:hover {
+    background: linear-gradient(
+      145deg,
+      var(--site-primary-color),
+      var(--site-secondary-color)
+    );
+  }
+  .resume-category li:hover a {
+    color: var(--site-alt-text-color);
+  }
+  .experience-list-detail {
+    background: linear-gradient(145deg, #dfdfdf, #fafafa);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 4rem;
+    border-radius: 2rem;
+    position: relative;
+    margin-top: 5rem;
+    transition: 0.4s;
+  }
+  .experience-list-detail:hover {
+    background: linear-gradient(
+      145deg,
+      var(--site-primary-color),
+      var(--site-secondary-color)
+    );
+    color: var(--site-alt-text-color);
+  }
+  .experience-list-detail:hover .site-title {
+    color: var(--site-alt-text-color);
+  }
+  .experience-list-detail:hover:after {
+    background-color: var(--site-primary-color);
+  }
+  .experience-list-detail: before {
+    content: "";
+    position: absolute;
+    width: 4rem;
+    height: 0.7rem;
+    background-color: #dfdfdf;
+    top: 6rem;
+    left: -4rem;
+  }
+  .experience-list-detail: after {
+    content: "";
+    position: absolute;
+    width: 2.3rem;
+    height: 2.3rem;
+    border-radius: 50%;
+    border: 0.7rem solid #dfdfdf;
+    background-color: var(--site-bg-color);
+    top: 5.1rem;
+    left: -5.5rem;
+    transition: 0.2s;
+  }
+  .experience-title-date {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+  }
+  .experience-title h4 {
+    font-weight: 700;
+    font-size: 2.5rem;
+  }
+  .experience-title span {
+    display: block;
+    margin-top: 1rem;
+  }
+  .experience-list-detail p {
+    padding-top: 2rem;
+    font-size: 1.8rem;
+    border-top: 0.1rem solid rgba(128, 128, 128, 0.5);
+    margin: 0rem;
+  }
+  .experience-date {
+    background-color: var(--site-bg-color);
+    padding: 0.5rem 1rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+      0 1px 2px -1px rgba(0, 0, 0, 0.1);
+    color: var(--site-primary-color);
+  }
+  @media only screen and (min-width: 992px) {
+    .site-experience-section .column-6:first-child {
+      padding-right: 4rem;
+    }
+    .site-experience-section .column-6:last-child {
+      padding-left: 4rem;
+    }
+  }
+`
+
+export default ExperienceStyle

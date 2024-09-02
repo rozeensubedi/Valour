@@ -23,7 +23,7 @@ function Cta({ paymentOptions }) {
               <div className="payment-option-info">
                 <span className="sub-title">Payment Options</span>
                 <ul aria-label="Available payment options">
-                  {paymentOptions.map((paymentOption, index) => {
+                  {paymentOptions && paymentOptions.map((paymentOption, index) => {
                     return (
                       <li key={`paymentoption-${index}`}>
                         {paymentOption}

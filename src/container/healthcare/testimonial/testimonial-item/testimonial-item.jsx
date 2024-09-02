@@ -29,7 +29,7 @@ function TestimonialItem(
     <TestimonialItemStyle data-aos={animationAttribute}>
       <div className="testimonial-content-detail" >
         <div className="review-stars mb-20">
-          {starArray.map((starItem, idx) => {
+          {starArray && starArray.map((starItem, idx) => {
             return <Fragment key={`testimonial-starArray-${idx}`}>{starItem}</Fragment>
           })}
         </div>

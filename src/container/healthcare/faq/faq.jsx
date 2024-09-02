@@ -17,7 +17,7 @@ function Faq({faqs}) {
               Frequently Asked Questions <br /> Have Any Queries?
               </h2>
               <div className="faq-wrapper">
-                {faqs.map(
+                {faqs && faqs.map(
                   ({ title, content, openingIcon, closingIcon }, index) => {
                     let prefix = index > 9 ? index : "0" + index
                     return (

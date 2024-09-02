@@ -1,8 +1,28 @@
 import React from "react"
 import { PricingStyleWrapper } from "./pricing.style"
 import PricingCard from "./pricing-card/pricing-card"
+import { graphql, useStaticQuery } from "gatsby"
 
-function Pricing({pricingList}) {
+function Pricing() {
+  const data = useStaticQuery(graphql`
+    query agencyPricing {
+      allAgencyJson {
+        edges {
+          node {
+            agencyPricing {
+              features
+              id
+              price
+              pricingType
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { agencyPricing } = data.allAgencyJson.edges[0].node
+
   return (
     <PricingStyleWrapper>
       <div className="site-section site-pricing-section">
@@ -14,17 +34,18 @@ function Pricing({pricingList}) {
             </h2>
           </header>
           <div className="column-row">
-            {pricingList.map(item => {
-              return (
-                <PricingCard
-                  key={`pricingList${item.id}`}
-                  id={item.id}
-                  price={item.price}
-                  pricingType={item.pricingType}
-                  features={item.features}
-                />
-              )
-            })}
+            {agencyPricing &&
+              agencyPricing.map(item => {
+                return (
+                  <PricingCard
+                    key={`pricingList${item.id}`}
+                    id={item.id}
+                    price={item.price}
+                    pricingType={item.pricingType}
+                    features={item.features}
+                  />
+                )
+              })}
           </div>
         </div>
       </div>

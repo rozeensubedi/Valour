@@ -45,7 +45,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
               <div className="links-wrapper">
                 <h3 className="site-title site-title-medium">Quick Links</h3>
                 <ul>
-                  {navbar.map(({ title, link }, index) => {
+                  {navbar && navbar.map(({ title, link }, index) => {
                     return (
                       <li key={`navItem-${index}`}>
                         {" "}
@@ -81,7 +81,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="recent-posts">
                 <h3 className="site-title site-title-medium">Recent Posts</h3>
-                {blogs
+                {blogs && blogs
                   .slice(0, 2)
                   .map(
                     (
@@ -109,7 +109,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
-                  {socialLinks.map(({ link, icon }, index) => {
+                  {socialLinks && socialLinks.map(({ link, icon }, index) => {
                     return (
                       <li key={`socialLinkFooter-${index}`}>
                         <a href={link}>{icon}</a>

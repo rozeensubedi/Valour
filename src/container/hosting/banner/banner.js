@@ -2,9 +2,26 @@ import React from "react"
 import { BannerStyle } from "./banner.style"
 import bannerImage from "../../../common/assets/images/hosting/banner/banner-image.svg"
 import BannerFeatureItem from "./banner-feature-item/banner-feature-item"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
-function Banner({ bannerFeatureItems }) {
+function Banner() {
+  const data = useStaticQuery(graphql`
+    query hostingBannerFeature {
+      allHostingJson {
+        edges {
+          node {
+            hostingBannerFeatureItems {
+              bannerSpan
+              bannerTitle
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { hostingBannerFeature } = data.allHostingJson.edges[0].node
+
   return (
     <BannerStyle className="site-section site-banner-section">
       <div className="wrapper">
@@ -39,17 +56,18 @@ function Banner({ bannerFeatureItems }) {
               </Link>
             </div>
             <div className="banner-featured">
-              {bannerFeatureItems.map(({ bannerSpan, bannerTitle }, index) => {
-                return (
-                  <BannerFeatureItem
-                    key={`bannerFeatures${index}`}
-                    itemClass="banner-featured-one"
-                    bannerSpan={bannerSpan}
-                    bannerTitleClass="site-title site-title-normal"
-                    bannerTitle={bannerTitle}
-                  />
-                )
-              })}
+              {hostingBannerFeature &&
+                hostingBannerFeature.map(({ bannerSpan, bannerTitle }, index) => {
+                  return (
+                    <BannerFeatureItem
+                      key={`bannerFeatures${index}`}
+                      itemClass="banner-featured-one"
+                      bannerSpan={bannerSpan}
+                      bannerTitleClass="site-title site-title-normal"
+                      bannerTitle={bannerTitle}
+                    />
+                  )
+                })}
             </div>
           </div>
           <div className="column column-6 column-sm-12">

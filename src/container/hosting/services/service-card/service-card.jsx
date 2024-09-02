@@ -1,6 +1,7 @@
 import React from "react"
 import { IoIosArrowRoundForward } from "react-icons/io"
 import ServiceCardStyle from "./service-card.style"
+import { GatsbyImage } from "gatsby-plugin-image"
 
 function ServiceCard({
   title,
@@ -19,7 +20,7 @@ function ServiceCard({
         <div className="service-content-details">
           {img && (
             <div className="service-content-image">
-              <img src={img} alt="Service" loading="lazy"/>
+              <GatsbyImage image={img} alt="service-content"/>
             </div>
           )}
 

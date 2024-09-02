@@ -3,8 +3,34 @@ import aboutImgOne from "../../../common/assets/images/hosting/about/about-image
 import aboutImgTwo from "../../../common/assets/images/hosting/about/about-image-two.webp"
 import AboutStyle from "./about.style"
 import AboutFeatureItem from "./about-feature-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
 function About({ aboutFeatureItems }) {
+  const data = useStaticQuery(graphql`
+    query hostingAboutFeatures {
+      allHostingJson {
+        edges {
+          node {
+            hostingAboutFeatureItems {
+              imageAlt
+              infoContent
+              infoTitle
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { hostingAboutFeatureItems } = data.allHostingJson.edges[0].node
+
+
   return (
     <AboutStyle className="site-section site-about-section">
       <div className="wrapper">
@@ -33,23 +59,27 @@ function About({ aboutFeatureItems }) {
             </header>
 
             <div className="about-feature-list">
-              {aboutFeatureItems.map(
-                ({ image, imageAlt, infoContent, infoTitle }, index) => {
-                  return (
-                    <AboutFeatureItem
-                      key={`aboutFeatureItems${index}`}
-                      itemClass="about-feature-details"
-                      iconWrapperClass="featured-icons"
-                      iconImage={image}
-                      imageAlt={imageAlt}
-                      infoWrapperClass="featured-info"
-                      infoTitleClass="site-title site-title-small"
-                      infoTitle={infoTitle}
-                      infoContent={infoContent}
-                    />
-                  )
-                }
-              )}
+              {hostingAboutFeatureItems &&
+                hostingAboutFeatureItems.map(
+                  ({ image, imageAlt, infoContent, infoTitle }, index) => {
+
+                    const imageNew = getImage(image.childImageSharp);
+
+                    return (
+                      <AboutFeatureItem
+                        key={`aboutFeatureItems${index}`}
+                        itemClass="about-feature-details"
+                        iconWrapperClass="featured-icons"
+                        iconImage={imageNew}
+                        imageAlt={imageAlt}
+                        infoWrapperClass="featured-info"
+                        infoTitleClass="site-title site-title-small"
+                        infoTitle={infoTitle}
+                        infoContent={infoContent}
+                      />
+                    )
+                  }
+                )}
             </div>
           </div>
         </div>

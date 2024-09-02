@@ -5,7 +5,7 @@ import Header from "../../header/header"
 import { data } from "../../../../common/data/Agency"
 import Banner from "../../banner/banner"
 import "../../../../common/assets/css/index.css"
-import {Seo} from "../../../../common/components/seo";
+import { Seo } from "../../../../common/components/seo"
 import Blog from "../../blog/blog"
 import LetsWorkTogether from "../../lets-work-together/lets-work-together"
 
@@ -24,27 +24,23 @@ function Index() {
   return (
     <>
       <GlobalStyle />
-      <Seo/>
-      <Highlights/>
-      <Header navbarItems={data.navbar} socialLinks={data.socialLinks}/>
-      <Banner headerBanner={data.headerBanner} />
+      <Seo />
+      <Highlights />
+      <Header />
+      <Banner />
       <Suspense fallback={<></>}>
         <About />
-        <Featured featureList={data.bestFeatured} />
-        <Clients clients={data.ourClient} />
-        <Testimonial testimonials={data.testimonial} />
-        <Service services={data.ourServices} />
-        <Pricing pricingList={data.pricing} />
-        <Faq faqs={data.faqs} />
-        <Team expandableImages={data.expandableImages} />
-        <CaseStudy/>
-        <Blog/>
-        <LetsWorkTogether/>
-        <Footer
-          socialLinks={data.socialLinks}
-          quickLinks={data.navbar[1].navItems}
-          importantLinks={data.importantLinks}
-        />
+        <Featured />
+        <Clients />
+        <Testimonial />
+        <Service />
+        <Pricing />
+        <Faq />
+        <Team />
+        <CaseStudy />
+        <Blog />
+        <LetsWorkTogether />
+        <Footer />
       </Suspense>
     </>
   )

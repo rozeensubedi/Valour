@@ -49,7 +49,7 @@ function Team({ourDoctors}) {
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
             >
-              {ourDoctors.map(
+              {ourDoctors && ourDoctors.map(
                 (
                   { name, designation, socialLinks, image, animationAttribute },
                   index
@@ -69,7 +69,7 @@ function Team({ourDoctors}) {
                             {name}
                           </h3>
                           <ul className="team-social-link">
-                            {socialLinks.map(({ link, icon }, index) => {
+                            {socialLinks && socialLinks.map(({ link, icon }, index) => {
                               return (
                                 <li key={`socialLink-team-${index}`}>
                                   <a href={link} aria-label="social-icon">
