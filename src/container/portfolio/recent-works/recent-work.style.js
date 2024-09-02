@@ -1,41 +1,56 @@
 import styled from "styled-components"
 
 const RecentWorkStyle = styled.section`
-  text-align: center;
-  .tab-container {
-    border-radius: 3rem;
-    padding: 0.5rem;
-    background: transparent;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 37%;
-    margin: auto;
-  }
-  .tab-container button {
-    background: transparent;
-    color: #000;
-    border: none;
-  }
-  .recent-work-item-content svg {
-    transform: rotate(0deg);
-    transition: transform 0.5s ease-in-out;
-  }
-    .recent-work-item{
+  .recent-work-image {
     position: relative;
-    }
-
-  .recent-work-item-content:hover.recent-work-item-content svg {
-    transform: rotate(360deg);
+    overflow: hidden;
   }
-  .recent-work-item-paragraph {
-    font-size: var(--site-font-size-small);
-    font-weight: 400;
+  .recent-work-image img {
+    width: 100%;
+    height: 50rem;
+    object-fit: cover;
+    border-radius: 2rem;
   }
-  .recent-work-item-content {
-    padding: 1.5rem;
+  .recent-work-detail {
+    display: flex;
+    align-items: center;
+    padding: 2rem 3rem;
+    background: linear-gradient(
+      145deg,
+      var(--site-primary-color),
+      var(--site-secondary-color)
+    );
+    justify-content: space-between;
     border-radius: 1.5rem;
-    background: var(--site-primary-color);
+    color: var(--site-alt-text-color);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+  }
+  .site-recent-work .recent-work-detail {
+    position: absolute;
+    bottom: -12rem;
+    left: 50%;
+    width: 90%;
+    transform: translate(-50%);
+  }
+  .recent-work-detail .site-title {
+    color: var(--site-alt-text-color);
+  }
+  .recent-work-detail p {
+    margin: 0;
+  }
+  .recent-work-image:hover .recent-work-detail {
+    bottom: 2rem;
+    opacity: 1;
+    visibility: visible;
+  }
+  .recent-work-icon {
+    transform: rotate(0deg);
+    transition: 0.5s;
+  }
+  .recent-work-image:hover .recent-work-icon {
+    transform: rotate(360deg);
   }
 `
 

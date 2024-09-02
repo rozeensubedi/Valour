@@ -9,22 +9,26 @@ import ContactUs from "../../contact-us/contact-us"
 import Newsletter from "../../newsletter/newsletter"
 import Blog from "../../blog/blog"
 import MySkills from "../../my-skills/my-skills"
-import WorkAndEducation from "../../work-and-education/work-and-education"
+import Experience from "../../experience/experience"
 import Banner from "../../banner/banner"
+import Header from "../../header/header"
+import Counter from "../../counter/counter"
 function Index() {
   return (
     <>
-    <PortfolioStyle/>
-      <Banner/>
+      <PortfolioStyle />
+      <Header />
+      <Banner />
+      <Counter/>
       <Service />
-      <AboutMe/>
-      <MySkills/>
-      <WorkAndEducation/>
-      <RecentWork/>
-      <Testimonials/>
-      <Blog/>
-      <ContactUs/>
-      <Newsletter/>
+      <AboutMe />
+      <MySkills />
+      <Experience/>
+      <Testimonials />
+      <RecentWork />
+      <ContactUs />
+      <Blog />
+      <Newsletter />
     </>
   )
 }

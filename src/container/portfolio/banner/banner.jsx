@@ -1,5 +1,10 @@
 import React from "react"
 import BannerStyle from "./banner.style"
+import BannerImg from "../../../common/assets/images/portfolio/banner/banner-image-one.webp"
+import { PiDownloadSimple } from "react-icons/pi"
+import { FaFacebookF, FaLinkedinIn, FaDribbble, FaGithub } from "react-icons/fa6"
+
+import { Link } from "gatsby"
 
 function Banner() {
   return (
@@ -18,8 +23,43 @@ function Banner() {
                   integrity focussed solutions that connect billions of people
                 </div>
               </header>
+
+              <div className="banner-icons">
+                <ul>
+                  <li>
+                    <Link to="/" className="button button-rounded-big">
+                      Download CV
+                      <PiDownloadSimple size={18} />
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/" className="social-icons">
+                      <FaFacebookF />
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/" className="social-icons">
+                      <FaLinkedinIn />
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/" className="social-icons">
+                      <FaDribbble />
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/" className="social-icons">
+                      <FaGithub />
+                    </Link>
+                  </li>
+                </ul>
+              </div>
             </div>
-            <div className="column column-6 column-sm-12"></div>
+            <div className="column column-6 column-sm-12">
+              <div className="banner-content-image">
+                <img src={BannerImg} alt="Banner Image" />
+              </div>
+            </div>
           </div>
         </div>
       </div>

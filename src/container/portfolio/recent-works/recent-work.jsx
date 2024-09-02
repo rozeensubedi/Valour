@@ -1,40 +1,84 @@
 import React from "react"
 import RecentWorkStyle from "./recent-work.style"
 import { MdArrowOutward } from "react-icons/md"
-import WorkImageOne from "../../../common/assets/images/portfolio/recent-works/work-1.jpg"
+import WorkImgOne from "../../../common/assets/images/portfolio/recent-works/works-image-one.webp"
+import { Link } from "gatsby"
 
 function RecentWork() {
   return (
     <RecentWorkStyle>
-      <div className="site-section">
+      <div className="site-section site-recent-work">
         <div className="wrapper">
-          <h3>My Recent Works</h3>
-          <div className="tab-container">
-            <button>All</button>
-            <button>Apps</button>
-            <button>Branding</button>
-            <button>UX/UI</button>
-          </div>
-          <div className="recent-works-wrapper">
-            <div className="column-row">
-              <div className="column column-6">
-                <div className="recent-work-item">
-                  <img src={WorkImageOne} />
-                  <div className="recent-work-item-content">
-                    <div className="column-row">
-                      <div className="column column-8">
-                        <h4 className="site-title site-title-medium">
-                          Sebastian
-                        </h4>
-                        <p className="recent-work-item-paragraph">
-                          Project was about precision and information.
-                        </p>
-                      </div>
-                      <div className="column column-4">
-                        <MdArrowOutward size={30} />
-                      </div>
-                    </div>
+          <header className="section-header section-header-center">
+            <span className="sub-title">Portfolio</span>
+            <h2 className="site-title site-title-big">My recent work</h2>
+          </header>
+          <div className="column-row">
+            <div className="column column-6 column-sm-12 mb-30 bg-overlay">
+              <div className="recent-work-image">
+                <img src={WorkImgOne} alt="Recent works image" />
+                <div className="recent-work-detail">
+                  <div className="recent-work-title">
+                    <h3 className="site-title site-title-medium">New Age</h3>
+                    <p>Project was about precision and information.</p>
                   </div>
+                  <Link to="/" className="recent-work-icon">
+                    <MdArrowOutward
+                      size={45}
+                      color="var(--site-alt-text-color)"
+                    />
+                  </Link>
+                </div>
+              </div>
+            </div>
+            <div className="column column-6 column-sm-12 mb-30">
+              <div className="recent-work-image">
+                <img src={WorkImgOne} alt="Recent works image" />
+                <div className="recent-work-detail">
+                  <div className="recent-work-title">
+                    <h3 className="site-title site-title-medium">New Age</h3>
+                    <p>Project was about precision and information.</p>
+                  </div>
+                  <Link to="/" className="recent-work-icon">
+                    <MdArrowOutward
+                      size={45}
+                      color="var(--site-alt-text-color)"
+                    />
+                  </Link>
+                </div>
+              </div>
+            </div>
+            <div className="column column-6 column-sm-12 mb-30">
+              <div className="recent-work-image">
+                <img src={WorkImgOne} alt="Recent works image" />
+                <div className="recent-work-detail">
+                  <div className="recent-work-title">
+                    <h3 className="site-title site-title-medium">New Age</h3>
+                    <p>Project was about precision and information.</p>
+                  </div>
+                  <Link to="/" className="recent-work-icon">
+                    <MdArrowOutward
+                      size={45}
+                      color="var(--site-alt-text-color)"
+                    />
+                  </Link>
+                </div>
+              </div>
+            </div>
+            <div className="column column-6 column-sm-12 mb-30 bg-overlay">
+              <div className="recent-work-image">
+                <img src={WorkImgOne} alt="Recent works image" />
+                <div className="recent-work-detail">
+                  <div className="recent-work-title">
+                    <h3 className="site-title site-title-medium">New Age</h3>
+                    <p>Project was about precision and information.</p>
+                  </div>
+                  <Link to="/" className="recent-work-icon">
+                    <MdArrowOutward
+                      size={45}
+                      color="var(--site-alt-text-color)"
+                    />
+                  </Link>
                 </div>
               </div>
             </div>
