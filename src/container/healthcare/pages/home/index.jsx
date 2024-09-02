@@ -29,26 +29,23 @@ function Index({ pageContext }) {
     <>
       <HealthcareStyle />
       <Seo />
-      <Header navbar={data.navbar} />
+      <Header />
       <Suspense fallback={<></>}>
-        <Banner bannerContent={data.bannerContent} />
-        <Categories category={data.category} />
-        <About aboutSectionFeatures={data.aboutSectionFeatures} />
-        <Service services={data.services} />
-        <Faq faqs={data.faqs} />
-        <Testimonials testimonials={data.testimonials} />
+        <Banner />
+        <Categories/>
+        <About />
+        <Service/>
+        <Faq/>
+        <Testimonials/>
         <ContactUs />
-        <Counter counterContent={data.counterContent} />
-        <Team ourDoctors={data.ourDoctors} />
-        <Partner ourPartners={data.ourPartners} />
+        <Counter/>
+        <Team/>
+        <Partner/>
         <Cta />
         <LatestBlog blogs={data.blogs} />
       </Suspense>
       <Footer
-        navbar={data.navbar}
-        blogs={data.blogs}
-        socialLinks={data.socialLinks}
-        popularServices={data.popularServices}
+       
       />
     </>
   )

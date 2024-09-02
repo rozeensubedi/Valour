@@ -3,9 +3,27 @@ import AboutImgOne from "../../../common/assets/images/healthcare/about/about-on
 import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.webp"
 import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.webp"
 import AboutStyle from "./about.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function About({aboutSectionFeatures}) {
+function About() {
+
+  const data = useStaticQuery(graphql`
+    query healthcareAboutSection {
+  allHealthcareJson {
+    edges {
+      node {
+        healthcareAboutSectionFeatures {
+          item
+          icon
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {healthcareAboutSectionFeatures} = data.allHealthcareJson.edges[0].node;
 
   return (
     <AboutStyle>
@@ -35,10 +53,10 @@ function About({aboutSectionFeatures}) {
                 </p>
                 <div className="about-section-feature">
                   <ul>
-                    {aboutSectionFeatures && aboutSectionFeatures.map(({ icon, item }, index) => {
+                    {healthcareAboutSectionFeatures && healthcareAboutSectionFeatures.map(({ icon, item }, index) => {
                       return (
-                        <li key={`aboutSectionFeatures${index}`}>
-                          {icon}
+                        <li key={`healthcareAboutSectionFeatures${index}`}>
+                          {socialIcons[icon]}
                           {item}
                         </li>
                       )

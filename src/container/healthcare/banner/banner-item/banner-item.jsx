@@ -1,30 +1,29 @@
-import React from 'react'
-import BannerItemStyle from './banner-item.style'
+import React from "react"
+import BannerItemStyle from "./banner-item.style"
+import { GatsbyImage } from "gatsby-plugin-image"
 
-function BannerItem({title, link, buttonText ,image, content}) {
+function BannerItem({ title, link, buttonText, image, content }) {
   return (
-  <BannerItemStyle>
+    <BannerItemStyle>
       <div className="slider-content">
-      <div className="column-row">
-        <div className="column column-6 column-sm-12 mb-sm-40">
-          <div className="banner-left-content">
-            <h2 className="site-title site-title-big">{title}</h2>
-            <p>{content}</p>
-            <button>
-              <a href={link}>{buttonText}</a>
-            </button>
+        <div className="column-row">
+          <div className="column column-6 column-sm-12 mb-sm-40">
+            <div className="banner-left-content">
+              <h2 className="site-title site-title-big">{title}</h2>
+              <p>{content}</p>
+              <button>
+                <a href={link}>{buttonText}</a>
+              </button>
+            </div>
           </div>
-        </div>
-        <div className="column column-6 column-sm-12">
-          <div className="banner-right-content">
-          
-              <img src={image} alt={`Banner for ${title}`} />
-            
+          <div className="column column-6 column-sm-12">
+            <div className="banner-right-content">
+              <GatsbyImage image={image} alt={`Banner for ${title}`} />
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </BannerItemStyle>
+    </BannerItemStyle>
   )
 }
 

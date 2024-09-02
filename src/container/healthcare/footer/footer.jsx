@@ -6,9 +6,55 @@ import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healtcare-logo-light.webp"
 import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
+import { socialIcons } from "../../../common/data/social-icons.js"
 
 function Footer({ navbar, blogs, socialLinks, popularServices }) {
+  const data = useStaticQuery(graphql`
+    query healthcareFooter {
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareNavbar {
+              link
+              title
+            }
+            healthcareBlogs {
+              animationAttribute
+              author
+              content
+              date
+              link
+              tags
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+            healthcarePopularServices {
+              link
+              title
+            }
+            healthcareBasicInfo {
+              icon
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {
+    healthcareNavbar,
+    healthcareBlogs,
+    healthcarePopularServices,
+    healthcareBasicInfo,
+  } = data.allHealthcareJson.edges[0].node
+
   return (
     <FooterStyleWrapper>
       <div className="site-footer-section">
@@ -26,18 +72,16 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   administrate cost effective for tactical data.
                 </p>
                 <ul>
-                  <li>
-                    <IoLocationOutline color={"#04CE78"} />
-                    36D Street Brooklyn, New York
-                  </li>
-                  <li>
-                    <CiMail color={"#04CE78"} />
-                    no-reply@wpmotif.com
-                  </li>
-                  <li>
-                    <FiPhone color={"#04CE78"} />
-                    +(4+1 (700) 230-003502)
-                  </li>
+                  {healthcareBasicInfo &&
+                    healthcareBasicInfo.map(({icon, text}, index) => {
+                      return (
+                        <li>
+                          {socialIcons[icon]}
+                          {text}
+                        </li>
+                      )
+                    })}
+               
                 </ul>
               </div>
             </div>
@@ -45,17 +89,18 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
               <div className="links-wrapper">
                 <h3 className="site-title site-title-medium">Quick Links</h3>
                 <ul>
-                  {navbar && navbar.map(({ title, link }, index) => {
-                    return (
-                      <li key={`navItem-${index}`}>
-                        {" "}
-                        <Link to={link}>
-                          <IoIosArrowForward />
-                          {title}
-                        </Link>
-                      </li>
-                    )
-                  })}
+                  {healthcareNavbar &&
+                    healthcareNavbar.map(({ title, link }, index) => {
+                      return (
+                        <li key={`navItem-${index}`}>
+                          {" "}
+                          <Link to={link}>
+                            <IoIosArrowForward />
+                            {title}
+                          </Link>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>
@@ -65,8 +110,8 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   Popular Service
                 </h3>
                 <ul>
-                  {popularServices &&
-                    popularServices.map(({ link, title }, index) => {
+                  {healthcarePopularServices &&
+                    healthcarePopularServices.map(({ link, title }, index) => {
                       return (
                         <li key={`${title}-${index}`}>
                           <Link to={link}>
@@ -81,23 +126,27 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="recent-posts">
                 <h3 className="site-title site-title-medium">Recent Posts</h3>
-                {blogs && blogs
-                  .slice(0, 2)
-                  .map(
-                    (
-                      { title, link, date, author, tags, image, content },
-                      index
-                    ) => (
-                      <FooterBlogItem
-                        key={`footerblog-${index}`}
-                        index={index}
-                        link={link}
-                        image={image}
-                        title={title}
-                        date={date}
-                      />
-                    )
-                  )}
+                {healthcareBlogs &&
+                  healthcareBlogs
+                    .slice(0, 2)
+                    .map(
+                      (
+                        { title, link, date, author, tags, image, content },
+                        index
+                      ) => {
+                        const newImage = getImage(image.childImageSharp)
+                        return (
+                          <FooterBlogItem
+                            key={`footerblog-${index}`}
+                            index={index}
+                            link={link}
+                            image={newImage}
+                            title={title}
+                            date={date}
+                          />
+                        )
+                      }
+                    )}
               </div>
             </div>
           </div>
@@ -109,13 +158,14 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
-                  {socialLinks && socialLinks.map(({ link, icon }, index) => {
-                    return (
-                      <li key={`socialLinkFooter-${index}`}>
-                        <a href={link}>{icon}</a>
-                      </li>
-                    )
-                  })}
+                  {socialLinks &&
+                    socialLinks.map(({ link, icon }, index) => {
+                      return (
+                        <li key={`socialLinkFooter-${index}`}>
+                          <a href={link}>{icon}</a>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>

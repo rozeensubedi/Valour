@@ -1,17 +1,42 @@
 import React from "react"
-import { FaFacebook, FaInstagram, FaPinterestP } from "react-icons/fa"
-import { FaXTwitter, FaLocationDot } from "react-icons/fa6"
+import { FaLocationDot } from "react-icons/fa6"
 import { HiOutlineMail } from "react-icons/hi"
-import { BsFillTelephoneFill } from "react-icons/bs"
 import { CiSearch } from "react-icons/ci"
 import { IoIosClose, IoIosArrowDown } from "react-icons/io"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import HeaderStyle from "./header.style"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import "./navbar.css"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healthcare-logo.webp"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function Header({ navbar }) {
+function Header() {
+  const data = useStaticQuery(graphql`
+    query healthcareHeader {
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareNavbar {
+              link
+              title
+            }
+            healthcareSocialLinks {
+              link
+              name
+            }
+            healthcareBasicInfo {
+              icon
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { healthcareNavbar, healthcareSocialLinks, healthcareBasicInfo } =
+    data.allHealthcareJson.edges[0].node
+
   const openSearchBar = () => {
     let backdrop = document.querySelector(`.search-backdrop`)
     backdrop.classList.toggle("active")
@@ -25,74 +50,38 @@ function Header({ navbar }) {
             <div className="top-header-content">
               <div className="top-left-content">
                 <ul>
-                  <li>
-                    <span className="icons-items">
-                      <BsFillTelephoneFill />
-                    </span>
-                    <span className="title-items" aria-hidden="true">
-                      +1 (700) 230-0035
-                    </span>
-                  </li>
-                  <li>
-                    <span className="icons-items" aria-hidden="true">
-                      <HiOutlineMail />
-                    </span>
-                    <span className="title-items" aria-hidden="true">
-                    no-reply@wpmotif.com
-                    </span>
-                  </li>
-                  <li>
-                    <span className="icons-items">
-                      <FaLocationDot />
-                    </span>
-                    <span className="title-items">
-                      36D Street Brooklyn, New York
-                    </span>
-                  </li>
+                  {healthcareBasicInfo &&
+                    healthcareBasicInfo.map(({ icon, text }, index) => {
+                      return (
+                        <li key={`${text}-${index}`}>
+                          <span className="icons-items">
+                            {socialIcons[icon]}
+                          </span>
+                          <span className="title-items" aria-hidden="true">
+                            {text}
+                          </span>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
               <div className="top-right-content">
                 <ul>
-                  <li>
-                    <a
-                      href="https://www.facebook.com"
-                      aria-label="Visit our Facebook Page"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FaFacebook />
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.twitter.com"
-                      aria-label="Visit our Twitter Page"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FaXTwitter />
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.instagram.com"
-                      aria-label="Visit our Instagram Page"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FaInstagram />
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.pinterest.com"
-                      aria-label="Visit our Pinterest Page"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FaPinterestP />
-                    </a>
-                  </li>
+                  {healthcareSocialLinks &&
+                    healthcareSocialLinks.map(({ link, name }, index) => {
+                      return (
+                        <li key={`${name}-${index}`}>
+                          <a
+                            href={link}
+                            aria-label={`Visit our ${name} Page`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            {socialIcons[name]}
+                          </a>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>
@@ -110,13 +99,14 @@ function Header({ navbar }) {
               </div>
               <div className="header-section header-center-content">
                 <ul>
-                  {navbar && navbar.map((item, index) => {
-                    return (
-                      <li key={item + index + "header"}>
-                        <Link to={item.link}>{item.title}</Link>
-                      </li>
-                    )
-                  })}
+                  {healthcareNavbar &&
+                    healthcareNavbar.map(({ link, title }, index) => {
+                      return (
+                        <li key={title + index + "header-healthcare"}>
+                          <Link to={link}>{title}</Link>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
               <div className="header-section header-right-content">
@@ -134,32 +124,35 @@ function Header({ navbar }) {
                   {/*  */}
                   <SwipeableTemporaryDrawer>
                     <ul className="drawer-list">
-                      {navbar && navbar.map(({ title, link, dropdownList }, index) => {
-                        return (
-                          <li key={`navbarContent${index}`}>
-                            <a className="nav-item" href={link}>
-                              {title}
-                              {dropdownList && <IoIosArrowDown size={16} />}
-                            </a>
-                            {/*  */}
-                            {dropdownList && (
-                              <div className="responsive-sub-menu">
-                                <ul>
-                                  {dropdownList.map((dropdownItem, index) => {
-                                    return (
-                                      <li key={`swipeableDropdownList${index}`}>
-                                        <a href={dropdownItem.link}>
-                                          {dropdownItem.title}
-                                        </a>
-                                      </li>
-                                    )
-                                  })}
-                                </ul>
-                              </div>
-                            )}
-                          </li>
-                        )
-                      })}
+                      {healthcareNavbar &&
+                        healthcareNavbar.map(({ title, link, dropdownList }, index) => {
+                          return (
+                            <li key={`healthcareNavbarContent${index}`}>
+                              <a className="nav-item" href={link}>
+                                {title}
+                                {dropdownList && <IoIosArrowDown size={16} />}
+                              </a>
+                              {/*  */}
+                              {dropdownList && (
+                                <div className="responsive-sub-menu">
+                                  <ul>
+                                    {dropdownList.map((dropdownItem, index) => {
+                                      return (
+                                        <li
+                                          key={`swipeableDropdownList${index}`}
+                                        >
+                                          <a href={dropdownItem.link}>
+                                            {dropdownItem.title}
+                                          </a>
+                                        </li>
+                                      )
+                                    })}
+                                  </ul>
+                                </div>
+                              )}
+                            </li>
+                          )
+                        })}
                     </ul>
                   </SwipeableTemporaryDrawer>
                   {/*  */}

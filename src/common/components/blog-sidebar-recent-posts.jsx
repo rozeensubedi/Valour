@@ -1,3 +1,4 @@
+import { Link } from "gatsby"
 import React from "react"
 
 function RecentPosts(
@@ -11,11 +12,11 @@ function RecentPosts(
           return (
             <li key={`blogs-detail-blog-${index}`}>
               <h4>
-                <a href={blogItem.link}
+                <Link to={blogItem.link}
                   aria-label="Visit our Blog Page"
                   target="_blank"
                   rel="noopener noreferrer"
-                >{blogItem.title}</a>
+                >{blogItem.title}</Link>
               </h4>
             </li>
           )
