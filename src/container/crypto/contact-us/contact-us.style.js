@@ -59,7 +59,7 @@ const ContactUsStyle = styled.section`
   }
   .contact-us-form input:focus,
   .contact-us-form textarea:focus {
-    background: rgba(255, 255, 255, 0.06);
+    background: #fff;
     color: #000;
   }
   .contact-us-form input:focus::placeholder,
@@ -92,8 +92,11 @@ const ContactUsStyle = styled.section`
     height: 100%;
     padding: 1.8rem 0 !important;
     margin: 0 !important;
-    border: none !important;
+    border: none ;
   }
+    .subscribe-to-us input[type="email"]:focus{
+    border:none;
+    }
   .subscribe-input-wrapper input[type="submit"] {
     background: transparent;
     height: 100%;

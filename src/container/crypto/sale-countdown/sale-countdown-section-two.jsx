@@ -36,6 +36,7 @@ function SaleCountdownSectionTwo({ tokenSaleList }) {
           required
           aria-label="Email address"
         />
+
         <input
           type="submit"
           value="Register Now"

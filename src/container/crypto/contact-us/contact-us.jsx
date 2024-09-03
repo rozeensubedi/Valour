@@ -51,7 +51,7 @@ function ContactUs({ getInTouch }) {
                         <textarea
                           name="Message"
                           id="message"
-                          placeholder="Messsage"
+                          placeholder="Message"
                         ></textarea>
                       </label>
                     </div>
