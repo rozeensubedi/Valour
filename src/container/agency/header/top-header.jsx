@@ -2,7 +2,7 @@ import React from "react"
 import {IoMdCall} from "react-icons/io"
 import {SiMinutemailer} from "react-icons/si"
 import ContactSpan from "./contact-span/contact-span"
-import { socialIcons } from "../../../common/data/agency-data/social-icons"
+import { socialIcons } from "../../../common/data/social-icons"
 
 
 const TopHeader = React.memo(({socialLinks}) => {

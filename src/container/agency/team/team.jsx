@@ -6,7 +6,7 @@ import { graphql, useStaticQuery } from "gatsby"
 
 function Team() {
   const data = useStaticQuery(graphql`
-    query MyQuery {
+    query agencyTeam {
       allAgencyJson {
         edges {
           node {

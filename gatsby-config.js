@@ -50,6 +50,12 @@ module.exports = {
         path: `./src/common/data/hotel-data/`,
       },
     },
+    {
+      resolve: `gatsby-source-filesystem`,
+      options: {
+        path: `./src/common/data/travel-data/`,
+      },
+    },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
     {
