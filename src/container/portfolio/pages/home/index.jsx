@@ -6,26 +6,32 @@ import AboutMe from "../../about-me/about-me"
 import RecentWork from "../../recent-works/recent-work"
 import Testimonials from "../../testimonial/testimonial"
 import ContactUs from "../../contact-us/contact-us"
-import Newsletter from "../../newsletter/newsletter"
 import Blog from "../../blog/blog"
 import MySkills from "../../my-skills/my-skills"
-import WorkAndEducation from "../../work-and-education/work-and-education"
+import Experience from "../../experience/experience"
 import Banner from "../../banner/banner"
 import Footer from "../../footer/footer"
+import Header from "../../header/header"
+import Counter from "../../counter/counter"
+import Pricing from "../../pricing/pricing"
+import Highlights from "../../highlights/highlights"
 function Index() {
   return (
     <>
-    <PortfolioStyle/>
-      <Banner/>
+      <PortfolioStyle />
+      <Highlights/>
+      <Header />
+      <Banner />
+      <Counter/>
       <Service />
       <AboutMe/>
       <MySkills/>
-      <WorkAndEducation/>
-      <RecentWork/>
+      <Experience/>
       <Testimonials/>
-      <Blog/>
+      <RecentWork />
       <ContactUs/>
-      <Newsletter/>
+      <Blog/>
+      <Pricing/>
       <Footer/>
     </>
   )

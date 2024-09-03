@@ -1,44 +1,100 @@
 import styled from "styled-components"
+import ServiceImg from "../../../common/assets/images/portfolio/service/service-image.webp"
 
 const ServiceStyle = styled.section`
-  background: var(--site-bg-color);
-
-  .service-item {
-    background: linear-gradient(145deg, #b7c2c9, #ffffff);
-    padding: 2rem 3rem;
-    border-radius: 1.5rem;
-    box-shadow: 5px 5px 15px #d1d9e6, -5px -5px 15px #ffffff;
-    transition: all 0.5s ease-in-out;
+  .service-section-content {
+    display: grid;
+    gap: 3rem;
+    grid-template-columns: repeat(3, 1fr);
   }
-  .service-item:hover {
+  .service-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--site-bg-color);
+    padding: 1rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+      0 1px 2px -1px rgba(0, 0, 0, 0.1);
+    width: 4.8rem;
+    height: 4.8rem;
+    color: var(--site-primary-color);
+    margin-bottom: 4rem;
+    border-radius: 100%;
+    transition: all 0.3s;
+  }
+  .service-content-items {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 3rem 2rem;
+    background: linear-gradient(145deg, #dfdfdf, #fafafa);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 2rem;
+    transition: all 0.3s;
+  }
+  .service-content-items h3 {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+  }
+  .service-content-image img {
+    width: 100%;
+    height: 44rem;
+    object-fit: cover;
+    border-radius: 2rem;
+  }
+  .service-detail-info {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    min-height: 44rem;
+    background-color: #000;
+    border-radius: 2rem;
+    background-image: url(${ServiceImg});
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+  }
+  .service-detail-info:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    background-color: var(--site-secondary-bg-color);
+    opacity: 0.4;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+    z-index: -1;
+  }
+  .service-detail-info .site-title {
+    color: var(--site-alt-text-color);
+  }
+  .service-detail-info span {
+    color: var(--site-primary-color);
+    text-transform: uppercase;
+    font-size: var(--site-font-size-small);
+  }
+  .service-detail-icon {
+    text-align: end;
+    display: block;
+  }
+  .service-content-items:hover {
     background: linear-gradient(
       145deg,
       var(--site-primary-color),
       var(--site-secondary-color)
     );
   }
-  .service-item:hover .service-item > .service-item-image > svg,
-  .service-item:hover h4,
-  .service-item:hover p {
-    color: var(--site-bg-color) !important;
-  }
-  .service-item:hover.service-item .icon-wrapper {
-    height: 3rem;
-  }
-
-  .service-item h4 {
-    font-weight: 700 !important;
-  }
-  .service-item-content {
-    font-size: var(--site-font-size-small);
-    line-height: 3.5rem;
-  }
-  .icon-wrapper {
-    height: 0rem;
-    display: block;
-    width: 5rem;
-    overflow: hidden;
-    transition: all 0.5s ease-in-out;
+  .service-content-items:hover .site-title {
+    color: var(--site-alt-text-color);
   }
 `
 

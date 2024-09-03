@@ -20,9 +20,11 @@ const GetStartedStyling = styled.section`
     height: 16rem;
     object-fit: cover;
   }
+
   .started-content-detail {
     padding: 2rem 1.8rem;
   }
+
   .started-content-detail h3 {
     font-weight: 600;
   }

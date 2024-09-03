@@ -1,57 +1,32 @@
 import styled from "styled-components"
 
 const FooterStyle = styled.footer`
-  background: var(--site-primary-color);
+  margin-top: 9rem;
+  background: var(--site-secondary-color);
   text-align: center;
-  color: white;
-
-  a,  a:hover {
-   color: white;
-   text-decoration: none;
-
+  .footer-branding .brand-logo img {
+    max-height: 6rem;
+    max-width: 32rem;
+    height: inherit;
+    width: inherit;
+    margin-bottom: 5rem;
   }
-
-
-  .footer-header {
+  .footer-menu {
     display: flex;
-    flex-direction: column;
+    gap: 3rem;
     align-items: center;
     justify-content: center;
   }
-
-
-  .footer-menu {
-    display: flex;
-    gap: 20px;
-    font-weight: 700;
-  }
-
   .footer-menu a {
-    position: relative;
+    color: var(--site-alt-text-color);
+    font-size: 1.8rem;
+    font-weight: 500;
   }
-
-  .footer-menu a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: 2px; 
-    background-color: white; 
-    transform: scaleX(0);  
-    transform-origin: left; 
-    transition: transform 0.3s ease-in-out;
+  .footer-bottom p,
+  .footer-bottom p a {
+    margin: 0;
+    color: var(--site-alt-text-color);
   }
-
-  .footer-menu a:hover::after {
-    transform: scaleX(1); 
-    transform-origin: left;  
-  }
-
-  .footer-menu a::after {
-    transform-origin: right; 
-  }
- 
 `
 
 export default FooterStyle

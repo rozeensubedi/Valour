@@ -1,20 +1,18 @@
 import React from "react"
 import ContactUsStyle from "./contact-us.style"
-import { FaLocationDot } from "react-icons/fa6";
+import { FaLocationDot } from "react-icons/fa6"
+import ContactImg from "../../../common/assets/images/portfolio/contact/contact-image.webp"
 
 function ContactUs() {
   return (
     <ContactUsStyle>
-      <div className="site-section">
+      <div className="site-section site-contact-section">
         <div className="wrapper">
-          <div className="semi-title">Contact</div>
-          <h3 className="site-title site-title-big">Get In Touch</h3>
-          <p>
-            Please complete the form below to get in touch with me, or call
-            between 9:00 a.m. and 8:00 p.m. ET, Monday through Friday.
-          </p>
+          <header className="section-header section-header-center">
+            <h2 className="site-title site-title-large">Contact me</h2>
+          </header>
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="form-group">
                 <label htmlFor="fullname">
                   <input
@@ -25,29 +23,35 @@ function ContactUs() {
                   />
                 </label>
               </div>
-              <div className="form-group">
-                <label htmlFor="email">
-                  <input
-                    type="email"
-                    name="email"
-                    id="email"
-                    placeholder="Enter Your Email"
-                  />
-                </label>
-              </div>
-              <div className="form-group">
-                <label htmlFor="subject">
-                  <input
-                    type="text"
-                    name="subject"
-                    id="subject"
-                    placeholder="Subject"
-                  />
-                </label>
+              <div className="column-row">
+                <div className="form-group column column-6">
+                  <label htmlFor="email">
+                    <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      placeholder="Enter Your Email"
+                    />
+                  </label>
+                </div>
+                <div className="form-group column column-6">
+                  <label htmlFor="subject">
+                    <input
+                      type="text"
+                      name="subject"
+                      id="subject"
+                      placeholder="Subject"
+                    />
+                  </label>
+                </div>
               </div>
               <div className="form-group mb-10">
                 <label htmlFor="message">
-                  <textarea name="message" id="message"></textarea>
+                  <textarea
+                    name="message"
+                    id="message"
+                    placeholder="Tell Us About Project"
+                  ></textarea>
                 </label>
               </div>
               <input
@@ -56,50 +60,9 @@ function ContactUs() {
                 value="Send Message"
               />
             </div>
-            <div className="column column-6">
-              <div className="contact-info">
-                <div className="info-group">
-                  <div className="placeholder">
-                  <FaLocationDot size={18}/>
-
-                    <span>Location: </span></div>
-                  <span className="value">Ave 11, New York, USA</span>
-                </div>
-                <div className="info-group">
-                  <div className="placeholder">
-                  <FaLocationDot size={18}/>
-
-                    <span>Location: </span></div>
-                  <span className="value">Ave 11, New York, USA</span>
-                </div>
-                <div className="info-group">
-                  <div className="placeholder">
-                  <FaLocationDot size={18}/>
-
-                    <span>Location: </span></div>
-                  <span className="value">Ave 11, New York, USA</span>
-                </div>
-                <div className="info-group">
-                  <div className="placeholder">
-                  <FaLocationDot size={18}/>
-
-                    <span>Location: </span></div>
-                  <span className="value">Ave 11, New York, USA</span>
-                </div>
-                <div className="info-group">
-                  <div className="placeholder">
-                  <FaLocationDot size={18}/>
-
-                    <span>Location: </span></div>
-                  <span className="value">Ave 11, New York, USA</span>
-                </div>
-                <div className="info-group">
-                  <div className="placeholder">
-                  <FaLocationDot size={18}/>
-
-                    <span>Location: </span></div>
-                  <span className="value">Ave 11, New York, USA</span>
-                </div>
+            <div className="column column-6 column-sm-12">
+              <div className="contact-section-image">
+                <img src={ContactImg} alt="Contact image" />
               </div>
             </div>
           </div>

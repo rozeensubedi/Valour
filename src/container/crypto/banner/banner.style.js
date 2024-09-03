@@ -11,6 +11,7 @@ const BannerStyle = styled.section`
     padding-top: 13rem !important;
     margin-bottom: 7rem;
   }
+
   .section-header h2 span{
     display: inline-block;
     color: var(--site-primary-color);
@@ -60,6 +61,7 @@ const BannerStyle = styled.section`
     color: var(--site-alt-text-color);
   }
   @media only screen and (min-width: 992px) {
+    
     .site-banner-section .column-6:first-child {
       padding-right: 10rem;
       align-self: center;
@@ -69,6 +71,12 @@ const BannerStyle = styled.section`
       align-self: center;
     }
   }
+  @media only screen and (max-width: 767px) {
+   .section-header {
+    text-align: center;
+   }
+  }
+
 `
 
 export default BannerStyle
