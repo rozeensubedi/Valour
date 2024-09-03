@@ -24,9 +24,9 @@ function Service() {
             </div>
           </div>
           <div className="column-row">
-            <div className="column column-8">
+            <div className="column column-8 column-sm-12 mb-sm-30">
               <div className="service-section-content">
-                <div className="service-content-items bg-overlay">
+                <div className="service-content-items">
                   <span className="service-icons">
                     <CiMobile3 size={35} />
                   </span>
@@ -94,7 +94,7 @@ function Service() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 bg-overlay">
+            <div className="column column-4 column-sm-12">
               <div className="service-detail-info">
                 <span className="service-detail-icon">
                   <MdArrowOutward size={70} color="var(--site-primary-color)" />
