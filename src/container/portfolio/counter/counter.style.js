@@ -17,6 +17,12 @@ const CounterStyle = styled.section`
   .counter-section-content .counter-title {
     font-size: 1.8rem;
   }
+  @media only screen and (max-width: 1200px) {
+    .site-counter-section .column-row,
+    .counter-section-content {
+      justify-content: center;
+    }
+  }
 `
 
 export default CounterStyle

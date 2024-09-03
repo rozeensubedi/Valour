@@ -16,6 +16,8 @@ const PricingStyle = styled.section`
   .site-pricing-section .button {
     display: inline-flex;
     gap: 1.5rem;
+    padding-left: 1.5rem
+    padding-right: 1.5rem
     align-items: center;
     margin-bottom: 5rem;
   }

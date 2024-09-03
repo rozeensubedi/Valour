@@ -1,35 +1,30 @@
 import styled from "styled-components"
 
 const ExperienceStyle = styled.section`
-  .experience-content-list {
-    border-left: 0.7rem solid #dfdfdf;
-    padding-left: 4rem;
-  }
   .resume-category ul {
     display: flex;
-    gap: 2rem;
+    gap: 3rem;
+    row-gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    background: #dfdfdf;
-    border-radius: 2rem;
-    font-size: 1.8rem;
+    justify-content: center;
     font-weight: 500;
   }
   .resume-category li {
-    padding: 4rem 5rem;
+    padding: 1.5rem 2rem;
     border-radius: 2rem;
-    width: 25%;
     text-align: center;
+    background-color: var(--site-primary-color);
   }
   .resume-category li:hover {
-    background: linear-gradient(
-      145deg,
-      var(--site-primary-color),
-      var(--site-secondary-color)
-    );
+    background-color: var(--site-secondary-color);
   }
-  .resume-category li:hover a {
+  .resume-category li a {
     color: var(--site-alt-text-color);
+  }
+  .experience-content-list {
+    border-left: 0.7rem solid #dfdfdf;
+    padding-left: 4rem;
   }
   .experience-list-detail {
     background: linear-gradient(145deg, #dfdfdf, #fafafa);
@@ -38,7 +33,7 @@ const ExperienceStyle = styled.section`
     border-radius: 2rem;
     position: relative;
     margin-top: 5rem;
-    transition: 0.4s;
+    transition: 0.6s;
   }
   .experience-list-detail:hover {
     background: linear-gradient(
@@ -77,9 +72,11 @@ const ExperienceStyle = styled.section`
   }
   .experience-title-date {
     display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 4rem;
+    margin-bottom: 3rem;
   }
   .experience-title h4 {
     font-weight: 700;
@@ -94,6 +91,10 @@ const ExperienceStyle = styled.section`
     font-size: 1.8rem;
     border-top: 0.1rem solid rgba(128, 128, 128, 0.5);
     margin: 0rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .experience-date {
     background-color: var(--site-bg-color);

@@ -12,7 +12,7 @@ function Banner() {
       <div className="site-section site-banner-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-sm-12 mb-sm-50">
               <header className="section-header">
                 <div className="banner-sub-title">I am Thomas</div>
                 <h2 className="site-title site-title-large">
@@ -23,7 +23,6 @@ function Banner() {
                   integrity focussed solutions that connect billions of people
                 </div>
               </header>
-
               <div className="banner-icons">
                 <ul>
                   <li>

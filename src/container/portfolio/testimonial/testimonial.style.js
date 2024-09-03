@@ -54,11 +54,15 @@ const TestimonialStyle = styled.section`
   }
   .testimonial-top-content {
     display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
     align-items: center;
     justify-content: space-between;
   }
   .testimonial-bottom-content {
     display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
     align-items: center;
     justify-content: space-between;
     margin-top: 2rem;
@@ -98,6 +102,30 @@ const TestimonialStyle = styled.section`
   }
   .testimonial-section-content .column {
     align-self: center;
+  }
+  @media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .testimonial-section-content {
+      padding: 8rem 2rem;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .testimonial-left-content {
+      margin-left: auto;
+    }
+    .testimonial-section-content {
+      padding: 5rem 3rem;
+    }
+  }
+  @media only screen and (max-width: 500px) {
+    .testimonial-left-content:before {
+      display: none;
+    }
+    .testimonial-content-image,
+    .testimonial-left-content {
+      width: 100%;
+      height: 100%;
+      min-width: 100%;
+    }
   }
   @keyframes rotate {
     from {

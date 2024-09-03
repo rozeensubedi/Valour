@@ -82,6 +82,7 @@ const BannerStyle = styled.section`
   .banner-icons ul {
     display: flex;
     gap: 2.5rem;
+    flex-wrap: wrap;
     align-items: center;
   }
 `

@@ -12,7 +12,7 @@ function ContactUs() {
             <h2 className="site-title site-title-large">Contact me</h2>
           </header>
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-30">
+            <div className="column column-6 column-sm-12 mb-50">
               <div className="form-group">
                 <label htmlFor="fullname">
                   <input
@@ -24,7 +24,7 @@ function ContactUs() {
                 </label>
               </div>
               <div className="column-row">
-                <div className="form-group column column-6">
+                <div className="form-group column column-6 column-xs-12">
                   <label htmlFor="email">
                     <input
                       type="email"
@@ -34,7 +34,7 @@ function ContactUs() {
                     />
                   </label>
                 </div>
-                <div className="form-group column column-6">
+                <div className="form-group column column-6 column-xs-12">
                   <label htmlFor="subject">
                     <input
                       type="text"
