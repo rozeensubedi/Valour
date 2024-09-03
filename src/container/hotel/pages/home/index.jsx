@@ -3,7 +3,6 @@ import "../../../../common/assets/css/index.css";
 import HotelStyle from "../../hotel.style"
 import Header from "../../header/header"
 import Banner from '../../banner/banner'
-import { data } from '../../../../common/data/hotel/hotel';
 import {Seo} from "../../../../common/components/seo";
 
 const LazyAbout = React.lazy(() => import('../../about/about'));
