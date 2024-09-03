@@ -13,13 +13,15 @@ const FooterStyle = styled.footer`
   }
   .footer-menu {
     display: flex;
-    gap: 3rem;
+    flex-wrap: wrap;
+    gap: 1rem;
     align-items: center;
     justify-content: center;
   }
   .footer-menu a {
     color: var(--site-alt-text-color);
     font-size: 1.8rem;
+    padding: 0 2rem;
     font-weight: 500;
   }
   .footer-bottom p,

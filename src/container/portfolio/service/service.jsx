@@ -9,13 +9,13 @@ function Service() {
       <div className="site-section site-service-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-30">
+            <div className="column column-6 column-sm-12">
               <header className="section-header">
                 <span className="sub-title">Services</span>
                 <h2 className="site-title site-title-big">My specialties</h2>
               </header>
             </div>
-            <div className="column column-6 column-sm-12 mb-sm-30">
+            <div className="column column-6 column-sm-12 mb-sm-50">
               <div className="section-subtitle">
                 Synergistically seize front-end methods of empowerment without
                 extensive core competencies. Progressively repurpose alternative

@@ -7,7 +7,7 @@ function Counter() {
       <div className="site-section site-counter-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-3 column-sm-6 mb sm-30">
+            <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
               <div className="counter-section-content">
                 <div className="counter-number">14</div>
                 <div className="counter-title">
@@ -15,7 +15,7 @@ function Counter() {
                 </div>
               </div>
             </div>
-            <div className="column column-3 column-sm-6 mb sm-30">
+            <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
               <div className="counter-section-content">
                 <div className="counter-number">50+</div>
                 <div className="counter-title">
@@ -23,7 +23,7 @@ function Counter() {
                 </div>
               </div>
             </div>
-            <div className="column column-3 column-sm-6 mb sm-30">
+            <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
               <div className="counter-section-content">
                 <div className="counter-number">1.5K</div>
                 <div className="counter-title">
@@ -31,7 +31,7 @@ function Counter() {
                 </div>
               </div>
             </div>
-            <div className="column column-3 column-sm-6 mb sm-30">
+            <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
               <div className="counter-section-content">
                 <div className="counter-number">14</div>
                 <div className="counter-title">
