@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+ import React, { useState } from "react"
 import FaqStyle from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
 
@@ -30,7 +30,7 @@ function Faq({ faqOne, faqTwo }) {
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item mb-20 ${(index =
+                          className={`faq-accordian-item mb-20 ${(index ===
                             faqOne.length - 1 ? "" : "mb-10")}`}
                         >
                           <AccordianItem
@@ -68,7 +68,7 @@ function Faq({ faqOne, faqTwo }) {
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item mb-20 ${(index =
+                          className={`faq-accordian-item mb-20 ${(index ===
                             faqTwo.length - 1 ? "" : "mb-10")}`}
                         >
                           <AccordianItem
@@ -102,4 +102,4 @@ function Faq({ faqOne, faqTwo }) {
   )
 }
 
-export default Faq
+export default Faq 
