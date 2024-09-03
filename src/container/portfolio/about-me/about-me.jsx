@@ -10,7 +10,7 @@ function AboutMe() {
       <div className="site-section site-about-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="about-content-image">
                 <img src={IntroImage} alt="About image" />
                 <div className="experince-year-detail">
@@ -21,7 +21,7 @@ function AboutMe() {
                 </div>
               </div>
             </div>
-            <div className="column column-6">
+            <div className="column column-6 column-sm-12">
               <header className="section-header">
                 <span className="sub-title">Hello I'm</span>
                 <h2 className="site-title site-title-big">

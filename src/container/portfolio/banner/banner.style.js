@@ -5,32 +5,6 @@ const BannerStyle = styled.section`
     padding: 10rem 0;
     position: relative;
   }
-  .site-banner-section:before {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 322px;
-    height: 308px;
-    border-radius: 50%;
-    background: var(--site-primary-color);
-    background: -o-linear-gradient(
-      190deg,
-      var(--site-primary-color) 0%,
-      rgba(115, 67, 210, 0) 100%
-    );
-    background: linear-gradient(
-      260deg,
-      var(--site-primary-color) 0%,
-      rgba(115, 67, 210, 0) 100%
-    );
-    -webkit-filter: blur(150px);
-    filter: blur(150px);
-    margin-right: -5%;
-    margin-top: -5%;
-    z-index: -1;
-  }
-
   .site-banner-section .banner-sub-title {
     color: var(--site-secondary-color);
     font-size: var(--site-font-size-medium);

@@ -1,9 +1,6 @@
 import styled from "styled-components"
 
 const ContactUsStyle = styled.section`
-  background-color: #ecf0f3;
-  padding: 5rem 0;
-  margin: 9rem 0;
   .section-header .site-title {
     color: transparent;
     -webkit-text-stroke: 0.1rem var(--site-primary-color);
@@ -12,10 +9,20 @@ const ContactUsStyle = styled.section`
     font-size: 10rem;
     margin: 0;
   }
+  .contact-section-image{
+    height: 60rem;
+    width: 100%; 
+  }
+  .contact-section-image img{
+    height: 100%;
+    width: 100%; 
+    object-fit: cover;
+  }
+  
   .site-contact-section .wrapper {
-    border: 3px solid rgba(255, 255, 255, 0.6);
+    border: 3px solid #f6f3fc;
     border-radius: 2rem;
-    background: linear-gradient(90deg, #ffffff 20%, #ecf0f3 100%);
+    background: linear-gradient(90deg, #eaeef1 10%, #ecf0f3 100%);
     padding: 8rem 8rem 0;
     position: relative;
     z-index: 1;
@@ -41,13 +48,13 @@ const ContactUsStyle = styled.section`
   }
   .form-group input,
   .form-group textarea {
-    background: linear-gradient(-90deg, #ffffff 20%, #ecf0f3 100%);
-    border: 0.1rem solid #e7e7e7;
+    background-color: var(--site-bg-color);
+    border: 0.1rem solid #e2e2e2;
     box-shadow: none;
     padding: 2rem;
     font-size: 1.4rem;
     outline: none;
-    margin-bottom: 2rem;
+    margin-bottom: 3rem;
   }
 `
 

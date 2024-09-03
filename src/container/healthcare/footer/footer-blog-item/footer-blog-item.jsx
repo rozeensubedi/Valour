@@ -1,6 +1,7 @@
 import React from 'react'
 import { SlCalender } from "react-icons/sl"
 import FooterBlogItemStyle from './footer-blog-item.style'
+import { GatsbyImage } from 'gatsby-plugin-image'
 
 function FooterBlogItem({link, image, title,date}) {
   return (
@@ -11,7 +12,7 @@ function FooterBlogItem({link, image, title,date}) {
   >
     <a href={link}>
       {" "}
-      <img src={image} alt="footer blog item" />
+      <GatsbyImage image={image} alt="footer blog item" />
     </a>
     <div className="post-title-wrapper">
       <h4>

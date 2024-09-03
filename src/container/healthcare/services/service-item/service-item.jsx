@@ -1,6 +1,7 @@
 import React from "react"
 import ServiceItemStyle from "./service-item.style"
 import { Link } from "gatsby"
+import { GatsbyImage } from "gatsby-plugin-image"
 
 function ServiceItem({animationAttribute, shapeImage, image, name, title, content, buttonText}) {
   return (
@@ -11,10 +12,10 @@ function ServiceItem({animationAttribute, shapeImage, image, name, title, conten
     >
       <div className="service-section-content">
         <div className="service-shape-box">
-          <img src={shapeImage} alt="Shape" />
+          <GatsbyImage image={shapeImage} alt="Shape" />
         </div>
         <div className="service-content-image">
-          <img src={image} alt="Service Section" />
+          <GatsbyImage image={image} alt="Service Section" />
         </div>
         <div className="service-content-detail">
           <span>{name}</span>

@@ -11,7 +11,7 @@ function Experience() {
             <span className="sub-title">7+ Years of Experience</span>
             <h2 className="site-title site-title-big">My Resume</h2>
           </header>
-          <div className="resume-category bg-overlay mb-50">
+          <div className="resume-category mb-50">
             <ul>
               <li>
                 <Link to="/">Education</Link>
@@ -131,7 +131,7 @@ function Experience() {
                     </p>
                   </div>
                   <div className="experience-list-detail">
-                    <div className="experience-title-date bg-overlay">
+                    <div className="experience-title-date">
                       <div className="experience-title">
                         <h4 className="site-title site-title-small">
                           BSc in Computer Science

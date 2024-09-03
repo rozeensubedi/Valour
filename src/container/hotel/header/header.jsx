@@ -2,9 +2,27 @@ import React from "react"
 import HeaderStyle from "./header.style"
 import LogoImg from "../../../common/assets/images/hotel/header/logo.webp"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
-function Header({ phoneNumber, navbarItems }) {
+function Header() {
+  const data = useStaticQuery(graphql`
+    query hotelHeader {
+      allHotelJson {
+        edges {
+          node {
+            hotelNumber
+            hotelNavbarItems {
+              link
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { hotelNumber, hotelNavbarItems } = data.allHotelJson.edges[0].node
+
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
@@ -14,13 +32,13 @@ function Header({ phoneNumber, navbarItems }) {
               <div className="header-offcanvas-nav">
                 <SwipeableTemporaryDrawer offsetDirection="left">
                   <ul className="drawer-list">
-                    {navbarItems &&
-                      navbarItems.map(({ title, link }, index) => {
+                    {hotelNavbarItems &&
+                      hotelNavbarItems.map(({ title, link }, index) => {
                         return (
-                          <li key={`${title}-index`}>
-                            <a href={link} aria-label="Home">
+                          <li key={`${title}-${index}`}>
+                            <Link to={link} aria-label="Home">
                               {title}
-                            </a>
+                            </Link>
                           </li>
                         )
                       })}
@@ -28,13 +46,13 @@ function Header({ phoneNumber, navbarItems }) {
                 </SwipeableTemporaryDrawer>
               </div>
               <ul className="menu-items hide-on-small">
-                {navbarItems &&
-                  navbarItems.map(({ title, link }, index) => {
+                {hotelNavbarItems &&
+                  hotelNavbarItems.map(({ title, link }, index) => {
                     return (
-                      <li key={`${title}-index`}>
-                        <a href={link} aria-label="Home">
+                      <li key={`${title}-${index}`}>
+                        <Link to={link} aria-label="Home">
                           {title}
-                        </a>
+                        </Link>
                       </li>
                     )
                   })}
@@ -53,7 +71,7 @@ function Header({ phoneNumber, navbarItems }) {
             </div>
             <div className="header-section header-section-right">
               <ul>
-                <li className="hide-on-small">Tel:{phoneNumber}</li>
+                <li className="hide-on-small">Tel:{hotelNumber}</li>
                 <li>
                   <Link to="/" className="button">
                     Book now

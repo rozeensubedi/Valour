@@ -14,23 +14,6 @@ function RecentWork() {
             <h2 className="site-title site-title-big">My recent work</h2>
           </header>
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-30 bg-overlay">
-              <div className="recent-work-image">
-                <img src={WorkImgOne} alt="Recent works image" />
-                <div className="recent-work-detail">
-                  <div className="recent-work-title">
-                    <h3 className="site-title site-title-medium">New Age</h3>
-                    <p>Project was about precision and information.</p>
-                  </div>
-                  <Link to="/" className="recent-work-icon">
-                    <MdArrowOutward
-                      size={45}
-                      color="var(--site-alt-text-color)"
-                    />
-                  </Link>
-                </div>
-              </div>
-            </div>
             <div className="column column-6 column-sm-12 mb-30">
               <div className="recent-work-image">
                 <img src={WorkImgOne} alt="Recent works image" />
@@ -65,7 +48,24 @@ function RecentWork() {
                 </div>
               </div>
             </div>
-            <div className="column column-6 column-sm-12 mb-30 bg-overlay">
+            <div className="column column-6 column-sm-12 mb-30">
+              <div className="recent-work-image">
+                <img src={WorkImgOne} alt="Recent works image" />
+                <div className="recent-work-detail">
+                  <div className="recent-work-title">
+                    <h3 className="site-title site-title-medium">New Age</h3>
+                    <p>Project was about precision and information.</p>
+                  </div>
+                  <Link to="/" className="recent-work-icon">
+                    <MdArrowOutward
+                      size={45}
+                      color="var(--site-alt-text-color)"
+                    />
+                  </Link>
+                </div>
+              </div>
+            </div>
+            <div className="column column-6 column-sm-12">
               <div className="recent-work-image">
                 <img src={WorkImgOne} alt="Recent works image" />
                 <div className="recent-work-detail">

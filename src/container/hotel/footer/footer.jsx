@@ -1,9 +1,32 @@
 import React from "react"
 import FooterStyle from "./footer.style"
 import Logo from "../../../common/assets/images/hotel/header/logo-footer.webp"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
-function Footer({ quickLinks, extraLinks, address, number }) {
+function Footer() {
+  const data = useStaticQuery(graphql`
+    query hotelFooter {
+      allHotelJson {
+        edges {
+          node {
+            hotelQuickLinks {
+              link
+              title
+            }
+            hotelExtraLinks {
+              link
+              title
+            }
+            hotelAddress
+            hotelNumber
+          }
+        }
+      }
+    }
+  `);
+
+  const {hotelQuickLinks, hotelExtraLinks, hotelAddress, hotelNumber} = data.allHotelJson.edges[0].node;
+
   return (
     <FooterStyle>
       <div className="footer-section">
@@ -19,8 +42,8 @@ function Footer({ quickLinks, extraLinks, address, number }) {
                 <p>
                   {/* Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
                   voluptas sit aspernaturaut odit aut fugit, sed quia. */}
-                  Discover the perfect blend of style and relaxation 
-                  at Valour. Your unforgettable getaway starts here.
+                  Discover the perfect blend of style and relaxation at Valour.
+                  Your unforgettable getaway starts here.
                 </p>
                 {/* <p>Social Links</p> */}
               </div>
@@ -29,8 +52,8 @@ function Footer({ quickLinks, extraLinks, address, number }) {
                   Quick Links
                 </h2>
                 <ul>
-                  {quickLinks.length > 0 &&
-                    quickLinks.map(({ title, link }, index) => {
+                  {hotelQuickLinks.length > 0 &&
+                    hotelQuickLinks.map(({ title, link }, index) => {
                       return (
                         <li key={`${title}-${index}`}>
                           <a
@@ -48,8 +71,8 @@ function Footer({ quickLinks, extraLinks, address, number }) {
               <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
                 <h2 className="site-title site-title-medium mb-10">Extras</h2>
                 <ul>
-                  {extraLinks.length > 0 &&
-                    extraLinks.map(({ title, link }, index) => {
+                  {hotelExtraLinks.length > 0 &&
+                    hotelExtraLinks.map(({ title, link }, index) => {
                       return (
                         <li key={`${title}-${index}`}>
                           <a
@@ -66,8 +89,8 @@ function Footer({ quickLinks, extraLinks, address, number }) {
               </div>
               <div className="column column-3 column-sm-6 column-xs-12">
                 <h2 className="site-title site-title-medium mb-10">Address</h2>
-                <span className="mb-20">{address}</span>
-                <span> {number}</span>
+                <span className="mb-20">{hotelAddress}</span>
+                <span> {hotelNumber}</span>
               </div>
             </div>
           </div>

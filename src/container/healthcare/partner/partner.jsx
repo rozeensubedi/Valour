@@ -1,23 +1,46 @@
 import React from "react"
 import PartnerStyle from "./partner.style"
+import { graphql, useStaticQuery } from "gatsby"
+import { GatsbyImage, getImage } from "gatsby-plugin-image"
 
-function Partner({ourPartners}) {
+function Partner() {
+  const data = useStaticQuery(graphql`
+    query healthcarePartner {
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareOurPartners {
+              childImageSharp {
+                gatsbyImageData
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { healthcareOurPartners } = data.allHealthcareJson.edges[0].node
+
   return (
     <PartnerStyle>
       <div className="site-section site-partner-section">
         <div className="wrapper">
           <div className="column-row">
-            {ourPartners && ourPartners.map((image, index) => {
-              return (
-                <div key={`ourpartners-${index}`} className="column column-3 column-xs-6">
-                  <div className="partner-content-image">
-                    <img src={image} alt="Partner"/>
+            {healthcareOurPartners &&
+              healthcareOurPartners.map((image, index) => {
+                const newImage = getImage(image.childImageSharp)
+                return (
+                  <div
+                    key={`healthcareOurPartners-${index}`}
+                    className="column column-3 column-xs-6"
+                  >
+                    <div className="partner-content-image">
+                      <GatsbyImage image={newImage} alt="Partner" />
+                    </div>
                   </div>
-                </div>
-              )
-            })}
-
-          
+                )
+              })}
           </div>
         </div>
       </div>

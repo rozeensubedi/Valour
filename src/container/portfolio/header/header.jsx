@@ -20,7 +20,7 @@ function Header() {
                 </Link>
               </div>
             </div>
-            <div className="header-section header-section-middle">
+            <div className="header-section header-section-middle hide-on-small">
               <ul>
                 <li>
                   <Link to="/">Services</Link>
@@ -43,7 +43,7 @@ function Header() {
               </ul>
             </div>
             <div className="header-section header-section-right">
-              <Link to="/" className="button button-rounded-medium">
+              <Link to="/" className="button button-rounded-medium hide-on-small">
                 Hire me!
               </Link>
             </div>

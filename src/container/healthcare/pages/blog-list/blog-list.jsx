@@ -1,19 +1,47 @@
 import React from "react"
-import { data } from "../../../../common/data/healthcare"
 import HealthcareLayout from "../../healthcare-layout"
 import RecentPosts from "../../../../common/components/blog-sidebar-recent-posts"
 import BlogSidebarRecentComments from "../../../../common/components/blog-sidebar-recent-comments"
 import { FaRegCalendarAlt, FaRegUserCircle } from "react-icons/fa"
 import BlogListStyle from "./blog-list.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { GatsbyImage, getImage } from "gatsby-plugin-image"
 
 function BlogList({ pageContext }) {
-  const { blogs } = data
+  const data = useStaticQuery(graphql`
+   query heathcareBlogList {
+  allHealthcareJson {
+    edges {
+      node {
+        healthcareBlogs {
+          animationAttribute
+          author
+          content
+          date
+          link
+          tags
+          title
+          image {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+}
+    `)
+
+  const { healthcareBlogs } = data.allHealthcareJson.edges[0].node
+
 
   return (
     <HealthcareLayout
       bannerTitle={"Health Insights & Wellness Tips"}
-      bannerContent={"Discover expert advice, the latest health trends, and practical wellness tips to support your journey towards a healthier life. Our blog features articles on medical breakthroughs, nutrition, fitness, mental health, and more to help you make informed decisions about your well-being."}
+      bannerContent={
+        "Discover expert advice, the latest health trends, and practical wellness tips to support your journey towards a healthier life. Our blog features articles on medical breakthroughs, nutrition, fitness, mental health, and more to help you make informed decisions about your well-being."
+      }
       pageContext={pageContext}
     >
       <BlogListStyle>
@@ -22,48 +50,60 @@ function BlogList({ pageContext }) {
             <div className="column-row">
               <div className="column column-8 column-sm-12">
                 <div className="blog-list-content">
-                  {blogs &&
-                    blogs.map(({ author, content,date,image,link,tags, title}, index) => {
-                      return (
-                        <article key={`${title}-${index}`} className="mb-50">
-                          <div className="blog-list-image mb-20">
-                            <img src={image} alt="Blog list image" />
-                            <div className="blog-list-category">
-                                 {tags && tags.map((tagItem, index)=>{
-                                  return <Link to={link}><span className="tag-wrapper" key={`${tagItem}-${index}`}>{tagItem}</span></Link>
-                                 })}
+                  {healthcareBlogs &&
+                    healthcareBlogs.map(
+                      (
+                        { author, content, date, image, link, tags, title },
+                        index
+                      ) => {
+                        const newImage = getImage(image.childImageSharp);
+                        return (
+                          <article key={`${title}-${index}`} className="mb-50">
+                            <div className="blog-list-image mb-20">
+                              <GatsbyImage image={newImage} alt={`Blog item - ${index}`} />
+                              <div className="blog-list-category">
+                                {tags &&
+                                  tags.map((tagItem, index) => {
+                                    return (
+                                      <Link to={link}>
+                                        <span
+                                          className="tag-wrapper"
+                                          key={`${tagItem}-${index}`}
+                                        >
+                                          {tagItem}
+                                        </span>
+                                      </Link>
+                                    )
+                                  })}
+                              </div>
                             </div>
-                          </div>
-                          <div className="blog-list-detail">
-                            <div className="blog-list-meta mb-10">
-                              <Link to={link}>
-                              
-                              <span>
-                                <FaRegCalendarAlt color="var(--site-primary-color)" />
-                                {author}
-                              </span></Link>
-                              <Link to={link}>
-                              
-                              <span>
-                                <FaRegUserCircle color="var(--site-primary-color)" />
-                               {date}
-                              </span></Link>
-                            </div>
-                            <h3 className="site-title site-title-medium">
-                              <Link to={link}>
-                                {title}
+                            <div className="blog-list-detail">
+                              <div className="blog-list-meta mb-10">
+                                <Link to={link}>
+                                  <span>
+                                    <FaRegCalendarAlt color="var(--site-primary-color)" />
+                                    {author}
+                                  </span>
+                                </Link>
+                                <Link to={link}>
+                                  <span>
+                                    <FaRegUserCircle color="var(--site-primary-color)" />
+                                    {date}
+                                  </span>
+                                </Link>
+                              </div>
+                              <h3 className="site-title site-title-medium">
+                                <Link to={link}>{title}</Link>
+                              </h3>
+                              <p>{content}</p>
+                              <Link className="button" to={link}>
+                                Read More
                               </Link>
-                            </h3>
-                            <p>
-                            {content}
-                            </p>
-                            <Link className="button" to={link}>
-                              Read More
-                            </Link>
-                          </div>
-                        </article>
-                      )
-                    })}
+                            </div>
+                          </article>
+                        )
+                      }
+                    )}
                 </div>
               </div>
               <div className="column column-4 column-sm-12">
@@ -77,7 +117,7 @@ function BlogList({ pageContext }) {
                       <button>Search</button>
                     </form>
                   </div>
-                  <RecentPosts blogs={blogs} />
+                  <RecentPosts blogs={healthcareBlogs} />
                   <BlogSidebarRecentComments />
                 </div>
               </div>
