@@ -1,6 +1,5 @@
 import React from "react"
 import Layout from "../../layout"
-import { data } from "../../../../common/data/hosting"
 import ContactUs from "../../contact-us/contact-us"
 import PageImage from "../../../../common/assets/images/hosting/page-banner/contact-page-image.webp"
 

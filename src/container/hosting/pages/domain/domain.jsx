@@ -3,7 +3,6 @@ import Layout from "../../layout"
 import SearchDomain from "../../search-domain/search-domain"
 import RegisterNewDomain from "../../register-new-domain/register-new-domain"
 import Faq from "../../faq/faq"
-import { data } from "../../../../common/data/hosting"
 import PageImage from "../../../../common/assets/images/hosting/page-banner/domain-image.webp"
 
 function Domain({pageContext}) {

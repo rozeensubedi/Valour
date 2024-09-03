@@ -1,7 +1,6 @@
 import React from "react"
 import Layout from "../../layout"
 import Faq from "../../faq/faq"
-import { data } from "../../../../common/data/hosting"
 import ContactUs from "../../contact-us/contact-us"
 import PageImage from "../../../../common/assets/images/hosting/page-banner/faq-page-image.webp"
 
