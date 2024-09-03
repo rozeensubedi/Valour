@@ -8,7 +8,8 @@ function CategoryItem({ icon, title, content, animationAttribute }) {
         <div className="categories-image"  aria-label={`Icon representing ${title}`} role="img">{icon}</div>
         <div className="categories-detail">
           <h3 className="site-title site-title-medium">{title}</h3>
-          <div className="categories-detail-info">{content}</div>
+          <div className="categories-detail-info" dangerouslySetInnerHTML={{ __html: content }}></div>
+          
         </div>
       </div>
     </CategoryItemStyle>

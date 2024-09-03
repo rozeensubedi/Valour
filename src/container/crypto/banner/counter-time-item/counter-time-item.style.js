@@ -3,7 +3,7 @@ import styled from "styled-components"
 const CounterItemTimeStyle = styled.div`
   display: inline-block;
   position: relative;
-  width: 25%;
+  width: 100%;
   .counter-number {
     display: flex;
     gap: 0.8rem;

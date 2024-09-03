@@ -4,9 +4,38 @@ import { Pagination, Autoplay } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 
 import TeamStyle from "./team.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function Team({ourDoctors}) {
+function Team() {
+  const data = useStaticQuery(graphql`
+    query healthcareDoctors {
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareOurDoctors {
+              animationAttribute
+              designation
+              name
+              socialLinks {
+                icon
+                link
+              }
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { healthcareOurDoctors } = data.allHealthcareJson.edges[0].node
+
   return (
     <TeamStyle>
       <div className="site-section site-team-section">
@@ -49,42 +78,56 @@ function Team({ourDoctors}) {
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
             >
-              {ourDoctors && ourDoctors.map(
-                (
-                  { name, designation, socialLinks, image, animationAttribute },
-                  index
-                ) => {
-                  return (
-                    <SwiperSlide key={`ourdoctors-swiper-slide=${index}`}>
-                      <div
-                        className="team-section-content"
-                        data-aos={animationAttribute}
+              {healthcareOurDoctors &&
+                healthcareOurDoctors.map(
+                  (
+                    {
+                      name,
+                      designation,
+                      socialLinks,
+                      image,
+                      animationAttribute,
+                    },
+                    index
+                  ) => {
+                    const newImage = getImage(image.childImageSharp)
+
+                    return (
+                      <SwiperSlide
+                        key={`healthcareOurDoctors-swiper-slide=${index}`}
                       >
-                        <div className="team-content-image">
-                          <img src={image} alt="Team" />
+                        <div
+                          className="team-section-content"
+                          data-aos={animationAttribute}
+                        >
+                          <div className="team-content-image">
+                            <GatsbyImage image={newImage} alt="Team" />
+                          </div>
+                          <div className="team-content-detail text-center">
+                            <span className="team-sub-title">
+                              {designation}
+                            </span>
+                            <h3 className="site-title site-title-medium">
+                              {name}
+                            </h3>
+                            <ul className="team-social-link">
+                              {socialLinks &&
+                                socialLinks.map(({ link, icon }, index) => {
+                                  return (
+                                    <li key={`socialLink-team-${index}`}>
+                                      <a href={link} aria-label="social-icon">
+                                        {socialIcons[icon]}
+                                      </a>
+                                    </li>
+                                  )
+                                })}
+                            </ul>
+                          </div>
                         </div>
-                        <div className="team-content-detail text-center">
-                          <span className="team-sub-title">{designation}</span>
-                          <h3 className="site-title site-title-medium">
-                            {name}
-                          </h3>
-                          <ul className="team-social-link">
-                            {socialLinks && socialLinks.map(({ link, icon }, index) => {
-                              return (
-                                <li key={`socialLink-team-${index}`}>
-                                  <a href={link} aria-label="social-icon">
-                                    {icon}
-                                  </a>
-                                </li>
-                              )
-                            })}
-                          </ul>
-                        </div>
-                      </div>
-                    </SwiperSlide>
-                  )
-                }
-              )}
+                      </SwiperSlide>
+                    )
+                  }
+                )}
             </Swiper>
           </div>
         </div>

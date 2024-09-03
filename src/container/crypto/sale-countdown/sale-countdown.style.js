@@ -123,6 +123,7 @@ const SaleCountdownStyle = styled.section`
     position: relative;
   }
   .input-button-wrapper input[type="email"] {
+    color: var(--site-alt-text-color);
     height: 5.6rem;
     background: #fff;
     border-radius: 0.5rem;

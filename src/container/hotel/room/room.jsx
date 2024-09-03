@@ -7,19 +7,51 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 import RoomCard from "./room-card/room-card.jsx"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function RoomWrapper({ rooms }) {
+function RoomWrapper() {
+  const data = useStaticQuery(
+    graphql`
+      query hotelRooms {
+        allHotelJson {
+          edges {
+            node {
+              hotelRooms {
+                beds
+                people
+                price
+                title
+                image {
+                  childImageSharp {
+                    gatsbyImageData
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    `
+  )
+
+  const {hotelRooms} = data.allHotelJson.edges[0].node;
+
   return (
     <RoomStyle id="rooms">
       <div className="site-section site-room-section">
         <div className="wrapper">
           <header className="section-header">
             <h2 className="site-title site-title-big">
-            Experience Luxury at Hoteller Suites
+              Experience Luxury at Hoteller Suites
             </h2>
             <div className="section-subtitle">
-            Step into a world of elegance and comfort with our exquisitely designed rooms and suites. Whether visiting for business or pleasure, our accommodations provide the perfect balance of contemporary luxury and timeless charm. From intimate standard rooms to expansive suites with stunning views, we have the ideal space for every guest.
-
+              Step into a world of elegance and comfort with our exquisitely
+              designed rooms and suites. Whether visiting for business or
+              pleasure, our accommodations provide the perfect balance of
+              contemporary luxury and timeless charm. From intimate standard
+              rooms to expansive suites with stunning views, we have the ideal
+              space for every guest.
             </div>
           </header>
         </div>
@@ -45,19 +77,21 @@ function RoomWrapper({ rooms }) {
               },
             }}
           >
-            {rooms && rooms.map(({ title, people, beds, price, image }, index) => {
-              return (
-                <SwiperSlide key={`${title}-${index}`}>
-                  <RoomCard
-                    title={title}
-                    people={people}
-                    beds={beds}
-                    price={price}
-                    image={image}
-                  />
-                </SwiperSlide>
-              )
-            })}
+            {hotelRooms &&
+              hotelRooms.map(({ title, people, beds, price, image }, index) => {
+                const newImage = getImage(image);
+                return (
+                  <SwiperSlide key={`${title}-${index}`}>
+                    <RoomCard
+                      title={title}
+                      people={people}
+                      beds={beds}
+                      price={price}
+                      image={newImage}
+                    />
+                  </SwiperSlide>
+                )
+              })}
           </Swiper>
         </div>
       </div>

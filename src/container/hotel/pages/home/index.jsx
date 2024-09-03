@@ -3,7 +3,6 @@ import "../../../../common/assets/css/index.css";
 import HotelStyle from "../../hotel.style"
 import Header from "../../header/header"
 import Banner from '../../banner/banner'
-import { data } from '../../../../common/data/hotel/hotel';
 import {Seo} from "../../../../common/components/seo";
 
 const LazyAbout = React.lazy(() => import('../../about/about'));
@@ -22,21 +21,20 @@ function Home() {
       <>
         <HotelStyle />
         <Seo/>
-        <Header phoneNumber={data.number} navbarItems={data.navbarItems}/>
+        <Header/>
         <Banner/>
         <Suspense fallback={<></>}>
         <LazyAbout/>
         <LazyRoomWrapper
-        rooms={data.rooms}
         />
-        <LazyCta paymentOptions={data.paymentOptions}/>
+        <LazyCta />
         <LazyVideo/>
-        <LazyServices services={data.services} activities={data.activites}/>
+        <LazyServices/>
         <LazyEvents/>
-        <LazyTestimonials testimonials={data.testimonials}/>
-        <LazyFollowOnInstagram instagramImages={data.instagramImages}/>
+        <LazyTestimonials />
+        <LazyFollowOnInstagram />
         <LazyNewsLetter/>
-        <LazyFooter quickLinks={data.quickLinks} extraLinks={data.quickLinks} address={data.address} number={data.number}/>
+        <LazyFooter />
         </Suspense>
       </>
   )

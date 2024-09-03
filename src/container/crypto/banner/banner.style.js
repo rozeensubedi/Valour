@@ -12,10 +12,10 @@ const BannerStyle = styled.section`
     margin-bottom: 7rem;
   }
 
-  .section-header h2 span{
+  .section-header h2 span {
     display: inline-block;
     color: var(--site-primary-color);
-  } 
+  }
   .counter-time {
     display: flex;
     align-items: center;
@@ -61,7 +61,6 @@ const BannerStyle = styled.section`
     color: var(--site-alt-text-color);
   }
   @media only screen and (min-width: 992px) {
-    
     .site-banner-section .column-6:first-child {
       padding-right: 10rem;
       align-self: center;
@@ -72,11 +71,16 @@ const BannerStyle = styled.section`
     }
   }
   @media only screen and (max-width: 767px) {
-   .section-header {
-    text-align: center;
-   }
+    .section-header {
+      text-align: center;
+    }
+    .counter-time {
+      flex-direction: column;
+    }
+    .counter-title {
+      margin-bottom: 2rem;
+    }
   }
-
 `
 
 export default BannerStyle

@@ -1,8 +1,41 @@
 import React from "react"
 import ServiceStyle from "./services.style"
 import ServiceItem from "./service-item/service-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image";
 
-function Service({services}) {
+function Service() {
+
+  const data = useStaticQuery(graphql`
+    query healthcareServiceQuery {
+  allHealthcareJson {
+    edges {
+      node {
+        healthcareServices {
+          animationAttribute
+          buttonText
+          content
+          link
+          name
+          title
+          shapeImage {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+          image {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {healthcareServices} = data.allHealthcareJson.edges[0].node;
 
   return (
     <ServiceStyle>
@@ -19,18 +52,20 @@ function Service({services}) {
             </div>
           </div>
           <div className="column-row">
-            {services && services.map(
+            {healthcareServices && healthcareServices.map(
               (
                 { image, shapeImage, name, title, content, buttonText, link, animationAttribute },
                 index
               ) => {
+                const newImage = getImage(image.childImageSharp);
+                const newShapeImage = getImage(shapeImage.childImageSharp)
                 return (
                   <ServiceItem
                   key={`services-${index}`}
                   index={index}
                   animationAttribute={animationAttribute}
-                  shapeImage={shapeImage}
-                  image={image}
+                  shapeImage={newShapeImage}
+                  image={newImage}
                   name={name}
                   title={title}
                   content={content}

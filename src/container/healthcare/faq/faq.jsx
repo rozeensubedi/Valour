@@ -2,8 +2,29 @@ import React, { useState } from "react"
 import FaqImage from "../../../common/assets/images/healthcare/faq/faq-image.webp"
 import FaqStyleWrapper from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function Faq({faqs}) {
+function Faq() {
+  const data = useStaticQuery(graphql`
+    query healthcareFaq {
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareFaqs {
+              closingIcon
+              content
+              openingIcon
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {healthcareFaqs} = data.allHealthcareJson.edges[0].node;
+
   const [expanded, setExpanded] = useState("panel0")
 
   return (
@@ -14,32 +35,33 @@ function Faq({faqs}) {
             <div className="column column-6 column-sm-12" data-aos="flip-up">
               <span className="sub-title">FAQS</span>
               <h2 className="site-title site-title-big mb-50">
-              Frequently Asked Questions <br /> Have Any Queries?
+                Frequently Asked Questions <br /> Have Any Queries?
               </h2>
               <div className="faq-wrapper">
-                {faqs && faqs.map(
-                  ({ title, content, openingIcon, closingIcon }, index) => {
-                    let prefix = index > 9 ? index : "0" + index
-                    return (
-                      <AccordianItem
-                        key={`accordianfaq-${index}`}
-                        expanded={expanded}
-                        openingIcon={openingIcon}
-                        closingIcon={closingIcon}
-                        handleChange={() => {
-                          setExpanded(`panel${index}`)
-                        }}
-                        panel={`panel${index}`}
-                        title={`${prefix} ${title}`}
-                        content={content}
-                      />
-                    )
-                  }
-                )}
+                {healthcareFaqs &&
+                  healthcareFaqs.map(
+                    ({ title, content, openingIcon, closingIcon }, index) => {
+                      let prefix = index > 9 ? index : "0" + index
+                      return (
+                        <AccordianItem
+                          key={`accordianfaq-${index}`}
+                          expanded={expanded}
+                          openingIcon={socialIcons[openingIcon]}
+                          closingIcon={socialIcons[closingIcon]}
+                          handleChange={() => {
+                            setExpanded(`panel${index}`)
+                          }}
+                          panel={`panel${index}`}
+                          title={`${prefix} ${title}`}
+                          content={content}
+                        />
+                      )
+                    }
+                  )}
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <img src={FaqImage} loading="lazy" alt="Faq Placeholder"/>
+              <img src={FaqImage} loading="lazy" alt="Faq Placeholder" />
             </div>
           </div>
         </div>

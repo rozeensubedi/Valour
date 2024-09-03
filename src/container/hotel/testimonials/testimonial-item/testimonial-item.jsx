@@ -1,3 +1,4 @@
+import { GatsbyImage } from "gatsby-plugin-image"
 import React from "react"
 
 function TestimonialItem({image, date, name, content}) {
@@ -7,8 +8,8 @@ function TestimonialItem({image, date, name, content}) {
         <div className="column column-5 column-md-6 column-sm-12">
           <div className="testimonial-left-details">
             <div className="testimonial-image">
-            <img
-                src={image}
+            <GatsbyImage
+                image={image}
                 alt={`${name}'s testimonial`}
                 loading="lazy"
               />

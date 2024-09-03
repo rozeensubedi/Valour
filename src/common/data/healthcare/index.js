@@ -42,13 +42,7 @@ export const data = {
     { link: "https://www.instagram.com", icon: <FaInstagram /> },
     { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
   ],
-  navbar: [
-    { title: "Home", link: "/" },
-    { title: "About", link: "/about" },
-    { title: "Service", link: "/service" },
-    { title: "Blog", link: "/blog-list" },
-    { title: "Contact", link: "/contact" },
-  ],
+ 
   navbar: [
     { title: "Home", link: "/" },
     { title: "About", link: "/about" },
