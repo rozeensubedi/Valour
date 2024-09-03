@@ -44,6 +44,12 @@ module.exports = {
         path: `./src/common/data/healthcare-data/`,
       },
     },
+    {
+      resolve: `gatsby-source-filesystem`,
+      options: {
+        path: `./src/common/data/hotel-data/`,
+      },
+    },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
     {

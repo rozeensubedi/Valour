@@ -1,6 +1,5 @@
 import React from "react"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
-import { data } from "../../../../common/data/healthcare"
 import HealthcareLayout from "../../healthcare-layout"
 import { graphql, useStaticQuery } from "gatsby"
 

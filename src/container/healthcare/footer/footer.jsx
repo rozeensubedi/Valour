@@ -1,8 +1,5 @@
 import React from "react"
 import FooterStyleWrapper from "./footer.style.js"
-import { IoLocationOutline } from "react-icons/io5"
-import { CiMail } from "react-icons/ci"
-import { FiPhone } from "react-icons/fi"
 import { IoIosArrowForward } from "react-icons/io"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healtcare-logo-light.webp"
 import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"

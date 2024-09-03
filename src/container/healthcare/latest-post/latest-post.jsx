@@ -4,7 +4,7 @@ import LatestPostItem from "./latest-post-item/latest-post-item"
 import { graphql, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
 
-function LatestBlog({ blogs }) {
+function LatestBlog() {
   const data = useStaticQuery(graphql`
     query healthcareBlog {
       allHealthcareJson {

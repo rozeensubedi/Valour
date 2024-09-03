@@ -5,10 +5,36 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/pagination"
 import TestimonialItem from "./testimonial-item/testimonial-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Testimonials({ testimonials }) {
+function Testimonials() {
+  const data = useStaticQuery(graphql`
+    query hotelTestimonial {
+      allHotelJson {
+        edges {
+          node {
+            hotelTestimonials {
+              content
+              date
+              name
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `);
+
+  const {hotelTestimonials} = data.allHotelJson.edges[0].node;
+
+
   return (
-    <TestimonialStyle id='testimonials'>
+    <TestimonialStyle id="testimonials">
       <div className="site-section site-testimonial-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
@@ -27,12 +53,13 @@ function Testimonials({ testimonials }) {
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
             >
-              {testimonials.length > 0 &&
-                testimonials.map(({ name, image, date, content }, index) => {
+              {hotelTestimonials.length > 0 &&
+                hotelTestimonials.map(({ name, image, date, content }, index) => {
+                  const newImage = getImage(image.childImageSharp);
                   return (
                     <SwiperSlide key={`${name}-${index}`}>
                       <TestimonialItem
-                        image={image}
+                        image={newImage}
                         date={date}
                         name={name}
                         content={content}

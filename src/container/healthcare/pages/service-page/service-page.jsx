@@ -5,7 +5,6 @@ import Faq from '../../faq/faq'
 import Team from '../../team/team'
 import Partner from '../../partner/partner'
 import LatestBlog from '../../latest-post/latest-post'
-import { data } from '../../../../common/data/healthcare'
 
 function ServicePage({pageContext}) {
   return (

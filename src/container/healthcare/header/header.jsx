@@ -1,6 +1,4 @@
 import React from "react"
-import { FaLocationDot } from "react-icons/fa6"
-import { HiOutlineMail } from "react-icons/hi"
 import { CiSearch } from "react-icons/ci"
 import { IoIosClose, IoIosArrowDown } from "react-icons/io"
 import { graphql, Link, useStaticQuery } from "gatsby"

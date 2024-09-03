@@ -6,10 +6,43 @@ import "swiper/css"
 import "swiper/css/pagination"
 import ServiceItem from "./service-item/service-item"
 import ServiceContentItem from "./service-content-item/service-content-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Services({ services, activities }) {
+function Services() {
+  const data = useStaticQuery(graphql`
+    query hotelService {
+      allHotelJson {
+        edges {
+          node {
+            hotelActivites {
+              text
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+            hotelServices {
+              content
+              link
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { hotelActivites, hotelServices } = data.allHotelJson.edges[0].node
+
   return (
-    <ServicesStyle id='services'>
+    <ServicesStyle id="services">
       <div className="site-section site-service-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
@@ -25,12 +58,14 @@ function Services({ services, activities }) {
           </header>
           <div className="service-items-list">
             <ul>
-              {activities &&
-                activities.map(({ image, text }, index) => {
+              {hotelActivites &&
+                hotelActivites.map(({ image, text }, index) => {
+                  const newImage = getImage(image.childImageSharp)
+
                   return (
                     <ServiceItem
                       key={`activity-${index}`}
-                      serviceImage={image}
+                      serviceImage={newImage}
                       text={text}
                     />
                   )
@@ -61,20 +96,26 @@ function Services({ services, activities }) {
                   },
                 }}
               >
-                {services &&
-                  services.map(({ image, title, content, link }, index) => {
-                    return (
-                      <SwiperSlide key={`${title}-${index}`}>
-                        <ServiceContentItem
-                          key={`${title}-${index}`}
-                          image={image}
-                          title={title}
-                          content={content}
-                          link={link}
-                        />
-                      </SwiperSlide>
-                    )
-                  })}
+                {hotelServices &&
+                  hotelServices.map(
+                    ({ image, title, content, link }, index) => {
+                      const newImage = getImage(image.childImageSharp)
+                      console.log(image);
+                      console.log(title);
+                      console.log(content);
+                      console.log(link);
+                      return (
+                        <SwiperSlide key={`${title}-${index}`}>
+                          <ServiceContentItem
+                            image={newImage}
+                            title={title}
+                            content={content}
+                            link={link}
+                          />
+                        </SwiperSlide>
+                      )
+                    }
+                  )}
               </Swiper>
             </div>
           </div>

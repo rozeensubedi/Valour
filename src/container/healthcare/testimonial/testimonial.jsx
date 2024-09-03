@@ -83,7 +83,6 @@ function Testimonials({ testimonials }) {
                     index
                   ) => {
                     const newImage = getImage(image.childImageSharp)
-                    console.log(imageQuote);
 
                     return (
                       <SwiperSlide key={`testimonial-slider-${index}`}>

@@ -2,17 +2,36 @@ import React, { useEffect, useState } from "react"
 import FollowOnInstagramStyle from "./follow-on-instagram.style"
 import InstagramImage from "../../../common/assets/images/hotel/instagram/instagram-logo.webp"
 import IgItemShowcase from "./ig-item-showcase"
+import { graphql, useStaticQuery } from "gatsby"
 
-function FollowOnInstagram({ instagramImages }) {
+function FollowOnInstagram() {
   const [instaImages, setInstaImages] = useState({})
 
+  const data = useStaticQuery(graphql`
+    query hotelFOI {
+  allHotelJson {
+    edges {
+      node {
+        hotelInstagramImages {
+          childImageSharp {
+            gatsbyImageData
+          }
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {hotelInstagramImages} = data.allHotelJson.edges[0].node;
+
   useEffect(() => {
-    if (instagramImages) {
-      const sideAImages = instagramImages.slice(0, 4);
-      const sideBImages = instagramImages.slice(4, 8);
+    if (hotelInstagramImages) {
+      const sideAImages = hotelInstagramImages.slice(0, 4);
+      const sideBImages = hotelInstagramImages.slice(4, 8);
       setInstaImages({ sideA: sideAImages, sideB: sideBImages });
     }
-  }, [instagramImages])
+  }, [hotelInstagramImages])
 
   return (
     <FollowOnInstagramStyle>
