@@ -11,6 +11,7 @@ const ServiceContentItemStyle = styled.div`
     border: 0.1rem solid var(--site-primary-color);
     transform: translate(-10px, -10px);
     transition: all 0.3s;
+    z-index: 20;
   }
   .service-content-image {
     position: relative;

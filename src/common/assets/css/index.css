@@ -241,6 +241,11 @@ html {
     }
 }
 
+.gatsby-image-wrapper{
+display: block;
+
+}
+
 body {
     -webkit-box-sizing: border-box;
     -moz-box-sizing: border-box;
@@ -1487,7 +1492,8 @@ input[type="submit"]:hover {
     }
 
     .drawer-list li > a {
-        padding: 0.5rem 0 !important;
+        padding: 1rem 0 !important;
+        color: #000;
     }
 }
 

@@ -9,6 +9,9 @@ export const FooterStylingWrapper = styled.div`
         padding-top: 12rem;
         z-index: 1;
     }
+        .gatsby-image-wrapper{
+        display: inline-block;
+        }
     .site-footer-area {
         position: relative;
         z-index: 1;
