@@ -1,5 +1,6 @@
 import React from "react"
 import { IoShareSocialSharp } from "react-icons/io5"
+import { socialIcons } from "../../../../common/data/social-icons";
 
 function ExpandableImage({ image, isExpanded, content, links, name }) {
 
@@ -44,15 +45,16 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
         <div className="team-social-links">
           <div className="team-social-share">
             {links &&
-              links.map(({ link, icon, title }, idx) => {
+              links.map(({ link, text }, idx) => {
+                console.log(text);
                 return (
                   <a
                     key={`links${idx}`}
                     href={link}
-                    className={`team-social-share-icon team-share-icon-${title}`}
-                    aria-label={title - "icon"}
+                    className={`team-social-share-icon team-share-icon-${text}`}
+                    aria-label={text - "icon"}
                   >
-                    <span>{icon}</span>
+                    <span>{socialIcons[text.toLowerCase()]}</span>
                   </a>
                 )
               })}
