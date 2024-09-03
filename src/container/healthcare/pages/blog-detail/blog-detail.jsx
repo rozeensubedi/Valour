@@ -36,7 +36,6 @@ function BlogDetail({ pageContext }) {
 
   const {healthcareBlogItemInfo, healthcareBlogs} = data.allHealthcareJson.edges[0].node;
 
-  const { blogItemInfo, blogs } = data
 
   return (
     <HealthcareLayout
