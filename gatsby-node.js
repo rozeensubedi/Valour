@@ -14,7 +14,7 @@ const path = require("path")
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
 
-    let route = agencyRoutes
+    let route = agencyRoutes  
 
   route.forEach(({ path, component }) => {
     createPage({
