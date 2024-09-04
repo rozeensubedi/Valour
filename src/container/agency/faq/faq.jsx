@@ -44,7 +44,7 @@ function Faq() {
                     {agencyFaqs &&
                       agencyFaqs.map((item, idx) => {
                         return (
-                          <li key={`${item.title}-${idx}`}
+                          <li className="mb-30" key={`${item.title}-${idx}`}
 >
                             <AccordianItem
                               title={item.title}

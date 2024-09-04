@@ -57,7 +57,6 @@ function Team() {
                 your vision to life.
               </div>
 
-              <span className="icon-shape"></span>
             </div>
           </div>
 

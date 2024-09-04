@@ -4,7 +4,7 @@ import LetsWorkTogetherStyle from "./lets-work-together.style"
 function LetsWorkTogether() {
   return (
     <LetsWorkTogetherStyle id="lets-go-together">
-      <div className="site-section">
+      <div className="site-section site-work-section">
         <div className="wrapper">
           <div className="lets-go-together-container">
             <div className="content">
