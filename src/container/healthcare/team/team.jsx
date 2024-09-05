@@ -101,7 +101,11 @@ function Team() {
                           data-aos={animationAttribute}
                         >
                           <div className="team-content-image">
-                            <GatsbyImage image={newImage} alt="Team" />
+                            {/* <GatsbyImage image={newImage} alt="Team" /> */}
+                            <img
+                              src={newImage.images.fallback.src}
+                              alt={`Team ${index}`}
+                            />
                           </div>
                           <div className="team-content-detail text-center">
                             <span className="team-sub-title">

@@ -4,7 +4,7 @@ import CategoryItem from "./category-item/category-item"
 import { graphql, useStaticQuery } from "gatsby"
 import { socialIcons } from "../../../common/data/social-icons"
 
-function Categories({ category }) {
+function Categories() {
   const data = useStaticQuery(graphql`
     query heathcareCategory {
       allHealthcareJson {
