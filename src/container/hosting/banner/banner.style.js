@@ -56,6 +56,12 @@ export const BannerStyle = styled.section`
   @media only screen and (max-width: 1400px) {
     .banner-image {
       width: 70rem;
+      margin: 0 auto;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .banner-image {
+      width: 100%;
     }
   }
 `
