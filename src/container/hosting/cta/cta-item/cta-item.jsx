@@ -1,5 +1,4 @@
 import { Link } from "gatsby"
-import { GatsbyImage } from "gatsby-plugin-image"
 import React from "react"
 import { IoIosArrowRoundForward } from "react-icons/io"
 
@@ -18,10 +17,11 @@ function CtaItem({
   return (
     <div className={itemClass}>
       <div className={imageWrapperClass}>
-        <GatsbyImage
+        {/* <GatsbyImage
         image={image}
         alt={imageAlt}
-        />
+        /> */}
+        <img src={image.images.fallback.src} alt={imageAlt} loading="lazy"/>
       </div>
       <div className={ctaDetailClass}>
         <h3 className={titleClass}>{title}</h3>

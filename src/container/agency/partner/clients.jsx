@@ -1,7 +1,7 @@
 import React from "react"
 import { ClientWrapper } from "./client.style"
 import { graphql, useStaticQuery } from "gatsby"
-import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import {  getImage } from "gatsby-plugin-image"
 
 function Clients() {
   const data = useStaticQuery(graphql`
@@ -47,8 +47,8 @@ function Clients() {
                     )
                     return (
                       <div key={`clients${idx}`} className="partner-logo">
-                        <GatsbyImage
-                          image={imageData}
+                        <img
+                          src={imageData.images.fallback.src}
                           alt={client.alt}
                           loading="lazy"
                         />

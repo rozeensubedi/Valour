@@ -1,4 +1,3 @@
-import { GatsbyImage } from "gatsby-plugin-image"
 import React from "react"
 
 function TeamCard({
@@ -18,7 +17,8 @@ function TeamCard({
     <div className={itemClass}>
       <div className={contentWrapperClass}>
         <div className={imageWrapperClass}>
-          <GatsbyImage image={image} alt={altImage}/>
+          {/* <GatsbyImage image={image} alt={altImage}/> */}
+          <img src={image.images.fallback.src} alt={altImage}/>
         </div>
         <div className={detailWrapperClass}>
           <div className={infoWrapperClass}>

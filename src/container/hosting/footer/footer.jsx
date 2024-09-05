@@ -4,7 +4,7 @@ import FooterStyleWrapper from "./footer.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
 import FooterForm from "./footer-form/footer-form"
-import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import {  getImage } from "gatsby-plugin-image"
 import { socialIcons } from "../../../common/data/social-icons"
 
 function Footer() {
@@ -143,11 +143,12 @@ function Footer() {
                           key={`hostingFooterAcceptedPayments${index}`}
                           to="/"
                         >
-                          <GatsbyImage
+                          {/* <GatsbyImage
                             image={newImage}
                             alt={`Accepted Payment ${index + 1}`}
                             loading="lazy"
-                          />
+                          /> */}
+                          <img src={newImage.images.fallback.src} alt={`Accepted Payment ${index+1}`} loading="lazy" />
                         </Link>
                       )
                     })}

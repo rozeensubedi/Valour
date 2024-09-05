@@ -7,30 +7,29 @@ import { GatsbyImage, getImage } from "gatsby-plugin-image"
 
 function Footer() {
   const data = useStaticQuery(graphql`
-  query agencyFooter {
-  allAgencyJson {
-    edges {
-      node {
-        agencyNavbar {
-          image {
-            childImageSharp {
-              gatsbyImageData
+    query agencyFooter {
+      allAgencyJson {
+        edges {
+          node {
+            agencyNavbar {
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+              navItems {
+                link
+                title
+              }
             }
-          }
-          navItems {
-            link
-            title
           }
         }
       }
     }
-  }
-}
   `)
 
-  const { agencyNavbar} = data.allAgencyJson.edges[0].node
-  const logoImage = getImage(agencyNavbar.image.childImageSharp);
-
+  const { agencyNavbar } = data.allAgencyJson.edges[0].node
+  const logoImage = getImage(agencyNavbar.image.childImageSharp)
 
   return (
     <FooterStylingWrapper>
@@ -46,8 +45,8 @@ function Footer() {
         <div className="site-footer-area footer-bottom-area">
           <div className="wrapper">
             <div className="footer-logo">
-                
-            <GatsbyImage image={logoImage} alt="Agency" />
+              {/* <GatsbyImage image={logoImage} alt="Agency" /> */}
+              <img src={logoImage.images.fallback.src} alt="Agency" />
             </div>
             <div className="footer-bottom">
               <ul className="reset-list-style site-footer-nav">
