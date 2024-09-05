@@ -2,14 +2,40 @@ import React, { useState } from "react"
 import ContactUsStyle from "./contact-us.style"
 import AccordianItem from "../../../common/components/faq-item"
 import { FaLongArrowAltRight } from "react-icons/fa"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function ContactUs({ accordianList }) {
+function ContactUs() {
+  const data = useStaticQuery(graphql`
+    query travelContactUs {
+      allTravelJson {
+        edges {
+          node {
+            travelAccordions {
+              content
+              contentList
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {travelAccordians} = data.allTravelJson.edges[0].node;
+
+
   const [panel, setPanel] = useState("panel1")
 
-  const handleFormSubmit = (event) => {
-    event.preventDefault();
+  const handleFormSubmit = event => {
+    event.preventDefault()
     // Add form submission logic here
-  };
+  }
 
   return (
     <ContactUsStyle>
@@ -18,9 +44,10 @@ function ContactUs({ accordianList }) {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-sm-12">
               <div className="contact-content contact-left-content">
-                {accordianList &&
-                  accordianList.map(
+                {travelAccordians &&
+                  travelAccordians.map(
                     ({ title, image, content, contentList }, index) => {
+                      const newImage = getImage(image.childImageSharp);
                       return (
                         <AccordianItem
                           key={`${title}-${index}`}
@@ -29,10 +56,11 @@ function ContactUs({ accordianList }) {
                             <div className="column-row">
                               <div className="column column-4">
                                 <img
-                                  src={image}
+                                  src={newImage.images.fallback.src}
                                   alt={title}
                                   height={"100%"}
                                   width={"100%"}
+                                  loading="lazy"
                                 />
                               </div>
                               <div className="column column-8">

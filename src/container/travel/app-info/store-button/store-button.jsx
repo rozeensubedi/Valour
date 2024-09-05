@@ -5,7 +5,7 @@ function StoreButton({ link, icon, storeName }) {
   return (
     <Link
       className="button"
-      href={link}
+      to={link}
       aria-label={`Get ${storeName}`}
       role="button"
     >

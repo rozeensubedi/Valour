@@ -5,8 +5,34 @@ import "swiper/css"
 import "swiper/css/effect-fade"
 import { EffectFade, Autoplay } from "swiper/modules"
 import TestimonialItem from "./testimonial-item/testimonial-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Testimonial({ testimonials }) {
+function Testimonial() {
+
+  const data = useStaticQuery(graphql`
+    query travelTestimonials {
+  allTravelJson {
+    edges {
+      node {
+        travelTestimonials {
+          content
+          designation
+          name
+          image {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {travelTestimonials} = data.allTravelJson.edges[0].node;
+
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
@@ -32,15 +58,18 @@ function Testimonial({ testimonials }) {
               }}
               modules={[EffectFade, Autoplay]}
             >
-              {testimonials &&
-                testimonials.map(
+              {travelTestimonials &&
+                travelTestimonials.map(
                   ({ image, content, name, designation }, index) => {
-                    let sideImage = testimonials[0].image
+                    const newSideImg = getImage(travelTestimonials[0].image.childImageSharp);
+
+                    let sideImage = newSideImg.images.fallback.src;
+                    const newImage = getImage(image.childImageSharp);
                     if (index > 0) {
                       return (
                         <SwiperSlide key={`${name}-${index}`}>
                           <TestimonialItem
-                            image={image}
+                            image={newImage}
                             content={content}
                             name={name}
                             designation={designation}

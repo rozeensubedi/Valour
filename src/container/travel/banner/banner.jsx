@@ -6,8 +6,32 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/pagination"
 import BannerStyle from "./banner.style"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Banner({ bannerItems }) {
+function Banner() {
+  const data = useStaticQuery(graphql`
+    query travelBanner {
+      allTravelJson {
+        edges {
+          node {
+            travelBannerItems {
+              activities
+              country
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { travelBannerItems } = data.allTravelJson.edges[0].node
+
   return (
     <BannerStyle aria-label="banner">
       <div className="site-section section-spacing-medium site-banner-section">
@@ -17,11 +41,12 @@ function Banner({ bannerItems }) {
               <header>
                 <span className="banner-sub-title">Book With Us!</span>
                 <h2 className="site-title site-title-large">
-                Discover Your Next <span>Adventure</span>
+                  Discover Your Next <span>Adventure</span>
                 </h2>
                 <div className="section-subtitle">
-                Uncover incredible destinations with unbeatable offers. Whether you're looking to dine, shop, or explore, find the most exciting places around the globe.
-
+                  Uncover incredible destinations with unbeatable offers.
+                  Whether you're looking to dine, shop, or explore, find the
+                  most exciting places around the globe.
                 </div>
               </header>
               <p></p>
@@ -44,29 +69,32 @@ function Banner({ bannerItems }) {
                   onSwiper={swiper => {}}
                   onSlideChange={() => {}}
                 >
-                  {bannerItems &&
-                    bannerItems.map(({ image, activities, country }, index) => {
-                      return (
-                        <SwiperSlide key={`${country}-${index}`}>
-                          <div className="banner-section-content">
-                            <div className="banner-content-image">
-                              <img
-                                src={image}
-                                alt={country}
-                                height={"100%"}
-                                width={"100%"}
-                              />
+                  {travelBannerItems &&
+                    travelBannerItems.map(
+                      ({ image, activities, country }, index) => {
+                        const newImage = getImage(image.childImageSharp)
+                        return (
+                          <SwiperSlide key={`${country}-${index}`}>
+                            <div className="banner-section-content">
+                              <div className="banner-content-image">
+                                <img
+                                  src={newImage.images.fallback.src}
+                                  alt={country}
+                                  height={"100%"}
+                                  width={"100%"}
+                                />
+                              </div>
+                              <div className="banner-content-detail">
+                                <h3 className="site-title site-title-big">
+                                  {country}
+                                </h3>
+                                <span>{activities} Activities to do</span>
+                              </div>
                             </div>
-                            <div className="banner-content-detail">
-                              <h3 className="site-title site-title-big">
-                                {country}
-                              </h3>
-                              <span>{activities} Activities to do</span>
-                            </div>
-                          </div>
-                        </SwiperSlide>
-                      )
-                    })}
+                          </SwiperSlide>
+                        )
+                      }
+                    )}
                 </Swiper>
               </div>
             </div>
