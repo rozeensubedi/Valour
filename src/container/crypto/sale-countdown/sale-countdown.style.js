@@ -148,11 +148,20 @@ const SaleCountdownStyle = styled.section`
     .countdown-left-content {
       padding: 6rem 3rem;
     }
+
   }
   @media only screen and (max-width: 700px) {
+      text-align: center;
     .countdown-left-content {
       padding: 4rem 3rem;
     }
+    .countdown-timer {
+      flex-direction: column;
+    }
+
+     .token-feature-list {
+      grid-template-columns: 1fr;
+     }
   }
   @media only screen and (min-width: 1201px) {
     .token-countdown-section .wrapper > .column-row > .column-6:last-child {
