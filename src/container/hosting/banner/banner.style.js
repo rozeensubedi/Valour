@@ -11,6 +11,7 @@ export const BannerStyle = styled.section`
   background-repeat: no-repeat;
   background-color: rgb(200 174 255 / 12%);
   overflow: hidden;
+  margin-bottom: 9rem;
 
   .column-6 {
     align-self: center;

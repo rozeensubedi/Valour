@@ -14,6 +14,9 @@ const SearchDomainStylingWrapper = styled.section`
     padding: 15rem 20rem;
     text-align: center;
   }
+  .search-section-content .site-title {
+    color: var(--site-alt-text-color);
+  }
 
   .search-bar a {
     border-radius: 3rem;
@@ -57,7 +60,7 @@ const SearchDomainStylingWrapper = styled.section`
       padding: 5rem;
     }
   }
-     @media (max-width: 991px) {
+  @media (max-width: 991px) {
     .search-bar input {
       width: 70%;
     }
@@ -67,6 +70,11 @@ const SearchDomainStylingWrapper = styled.section`
     .search-bar a {
       width: 100%;
       border-radius: 0;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .domain-list-pricing{
+      display: none;
     }
   }
 `

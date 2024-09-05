@@ -6,7 +6,7 @@ import ReactCurvedText from "react-curved-text"
 function ContactFormArea() {
     return (
         <div className="column-row">
-            <div className="column column-6 column-md-12 column-sm-12 mb-50">
+            <div className="column column-6 column-md-12 column-sm-12 mb-md-50 mb-sm-50">
                 <header className="section-header">
                     <span className="sub-title">let's get in touch</span>
                     <h2 className="site-title site-title-big">

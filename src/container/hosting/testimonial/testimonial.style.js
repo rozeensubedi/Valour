@@ -2,6 +2,8 @@ import styled from "styled-components"
 import TestimonialShape from "../../../common/assets/images/hosting/testimonials/testimonial-shape.webp"
 export const TestimonialStyle = styled.section`
     background-color: #FBF8D5;
+    margin-top: 9rem;
+    margin-bottom: 9rem;
     .testimonial-section-content {
         display: grid;
         grid-template-columns: 1.12fr 2fr;
@@ -41,7 +43,7 @@ export const TestimonialStyle = styled.section`
         background-repeat: no-repeat;
     }
     .testimonial-info {
-        background: #fff;
+        background: var(--site-bg-color);
         border-radius: 1rem;
         padding: 5rem 8rem;
         margin-left: 5rem;

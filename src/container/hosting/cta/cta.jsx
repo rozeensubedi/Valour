@@ -33,23 +33,25 @@ function Cta() {
 
   return (
     <CtaStyle className="site-section site-cta-section">
-      <header className="section-header section-header-center">
-        <h2 className="site-title site-title-big">
-          Quality is our top priority. Get started today!
-        </h2>
-        <div className="section-subtitle">
-          Enjoy premium service without any compromises. Choose us for
-          unparalleled reliability, dedicated support, and exceptional
-          performance. Start building your online presence now!
-        </div>
-      </header>
+      <div className="wrapper">
+        <header className="section-header section-header-center">
+          <h2 className="site-title site-title-big">
+            Quality is our top priority. Get started today!
+          </h2>
+          <div className="section-subtitle">
+            Enjoy premium service without any compromises. Choose us for
+            unparalleled reliability, dedicated support, and exceptional
+            performance. Start building your online presence now!
+          </div>
+        </header>
+      </div>
       <div className="cta-section-content">
         <div className="wrapper-small">
           <div className="column-row">
             {hostingCtaItems &&
               hostingCtaItems.map(
                 ({ image, imageAlt, title, content, buttonText }, index) => {
-                  const newImage = getImage(image.childImageSharp);
+                  const newImage = getImage(image.childImageSharp)
                   return (
                     <div
                       className="column column-6 column-xs-12 mb-sm-20"

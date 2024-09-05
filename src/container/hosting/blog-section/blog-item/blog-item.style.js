@@ -3,7 +3,6 @@ import styled from "styled-components";
 const BlogItemStyle = styled.div`
     .blog-item-wrapper {
         background-color: var(--site-bg-color);
-        margin-top: 3rem;
         padding: 3rem;
         border-radius: 0.8rem;
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
