@@ -2,7 +2,6 @@ import React, { Fragment, useEffect, useState } from "react"
 
 import { IoIosStar, IoIosStarHalf, IoIosStarOutline } from "react-icons/io"
 import TestimonialItemStyle from "./testimonial-item.style"
-import { GatsbyImage } from "gatsby-plugin-image"
 
 function TestimonialItem(
   { stars, content, image, name, imageQuote, designation, animationAttribute },
@@ -38,7 +37,7 @@ function TestimonialItem(
         <div className="testimonial-info-wrapper">
           <div className="client-info">
             {/* <GatsbyImage image={image} alt="Testimonial Item" /> */}
-            <img src={image} alt="TestimonialImage" loading="lazy"/>
+            <img src={image.images.fallback.src} alt="TestimonialImage" loading="lazy"/>
             <div className="client-info-content">
               <h3 className="site-title site-title-medium">{name}</h3>
               <p>{designation}</p>

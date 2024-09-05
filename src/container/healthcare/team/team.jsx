@@ -5,7 +5,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 
 import TeamStyle from "./team.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
-import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import { getImage } from "gatsby-plugin-image"
 import { socialIcons } from "../../../common/data/social-icons"
 
 function Team() {

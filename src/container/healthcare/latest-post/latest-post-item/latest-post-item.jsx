@@ -3,7 +3,6 @@ import { Link } from "gatsby"
 import { FaRegCalendarAlt } from "react-icons/fa"
 import { FaRegUserCircle } from "react-icons/fa"
 import LatestPostItemStyle from './latest-post-item.style'
-import { GatsbyImage } from 'gatsby-plugin-image'
 
 function LatestPostItem({animationAttribute, image, tags, author, date, title, content, link}) {
   return (
@@ -13,7 +12,8 @@ function LatestPostItem({animationAttribute, image, tags, author, date, title, c
   >
     <div className="blog-section-content">
       <div className="blog-content-image">
-        <GatsbyImage image={image} alt="Blog Section" />
+        {/* <GatsbyImage image={image} alt="Blog Section" /> */}
+        <img src={image.images.fallback.src} alt="blog Section" />
         <div className="blog-content-category">
           <span>{tags}</span>
         </div>
