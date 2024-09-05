@@ -37,7 +37,8 @@ function TestimonialItem(
         <p className="review-text">{content}</p>
         <div className="testimonial-info-wrapper">
           <div className="client-info">
-            <GatsbyImage image={image} alt="Testimonial Item" />
+            {/* <GatsbyImage image={image} alt="Testimonial Item" /> */}
+            <img src={image} alt="TestimonialImage" loading="lazy"/>
             <div className="client-info-content">
               <h3 className="site-title site-title-medium">{name}</h3>
               <p>{designation}</p>

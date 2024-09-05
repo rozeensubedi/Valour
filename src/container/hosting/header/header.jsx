@@ -118,7 +118,7 @@ function Header( ) {
               <Button
                 classList="button button-outline button-big button-rounded-big hide-on-mobile"
                 text="Client Area"
-                link={"/"}
+                link={"/contact-us"}
               />
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
