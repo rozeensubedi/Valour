@@ -7,26 +7,6 @@ export const TeamStyle = styled.div`
         gap: 3rem;
     }
 
-    .icon-shape {
-        background-color: transparent;
-        background-image: linear-gradient(180deg, #d5d5d540 0%, #d5d5d540 100%);
-        background-size: 0%;
-    }
-
-    .icon-shape:before {
-        content: "";
-        top: 50%;
-        right: 66%;
-        width: 10em;
-        height: 10em;
-        position: absolute;
-        transform: translate(-50%, -50%);
-        background: inherit;
-        border-radius: 50%;
-        z-index: 0;
-        background-size: 100%;
-    }
-
     .expandable-image {
         border-radius: 1.5rem;
         height: 55rem;
@@ -48,7 +28,7 @@ export const TeamStyle = styled.div`
         position: absolute;
         bottom: 0;
         padding: 3rem 1.5rem;
-        background: var(--site-secondary-bg-color);
+        background: var(--site-bg-color);
         transform: rotate(180deg) translateY(-1px);
         writing-mode: vertical-rl;
         text-align: start;

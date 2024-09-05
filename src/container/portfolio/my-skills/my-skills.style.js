@@ -2,13 +2,13 @@ import styled from "styled-components"
 
 const MySkillsStyle = styled.section`
   .skill-section-swiper .swiper {
-    padding-bottom: 5rem;
+    padding-bottom: 6rem;
   }
   .skill-inner-contnet {
     border-radius: 2rem;
     padding: 3rem;
-    background-color: #f6f3fc;
-    border: 1px solid transparent;
+    background-color: #d4cce4;
+    border: 0.1rem solid transparent;
     margin-bottom: 1rem;
     transition: 0.6s;
   }

@@ -9,18 +9,17 @@ const ContactUsStyle = styled.section`
     font-size: 10rem;
     margin: 0;
   }
-  .contact-section-image{
+  .contact-section-image {
     height: 60rem;
-    width: 100%; 
+    width: 100%;
   }
-  .contact-section-image img{
+  .contact-section-image img {
     height: 100%;
-    width: 100%; 
+    width: 100%;
     object-fit: cover;
   }
-  
   .site-contact-section .wrapper {
-    border: 3px solid #f6f3fc;
+    border: 0.3rem solid #f6f3fc;
     border-radius: 2rem;
     background: linear-gradient(90deg, #eaeef1 10%, #ecf0f3 100%);
     padding: 8rem 8rem 0;
@@ -55,6 +54,19 @@ const ContactUsStyle = styled.section`
     font-size: 1.4rem;
     outline: none;
     margin-bottom: 3rem;
+  }
+  @media only screen and (max-width: 767px) {
+    .section-header .site-title {
+      font-size: 5rem;
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .site-contact-section .wrapper {
+      padding: 4rem 4rem 0;
+    }
+    .contact-section-image {
+      height: 100%;
+    }
   }
 `
 

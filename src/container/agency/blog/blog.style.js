@@ -1,57 +1,67 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const BlogStyle = styled.section`
-.blog-item , .blog-item img{
-border-radius: 1.2rem;
-}
-.blog-item{
-box-shadow: 0px 0px 0px 0px rgba(0,0,0,0.5);
-position: relative;
-}
-.blog-title{
-font-weight: 400;
-}
-.blog-item-content{
-position: absolute;
-bottom: 2.5rem;
-padding: 2rem;
-width: 100%;
-color: #fff;
-background: #FFFFff00;
-}
-.read-more{
-display: flex;
-align-items: center;
-gap: 0.5rem;
-}
-.swiper{
-padding-top: 8rem;
-}
-.arrow-btn{
-position: absolute;
-top: 5px;
-right: 5px;
-}
-.arrow-btn > button{
-    padding: 1rem !important;
-background: #000;
-margin: 0 0.5rem ;
-border-radius: 50%;
-}
-.overlay-blog-item{
-position: absolute;
-content: "";
-background: rgba(0,0,0,0.4);
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-}
-.blog-item-content > span{
-color: var(--site-text-color);
-}
-.read-more{
-color: #fff;
-}
-`;
+  .blog-section-content {
+    box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.5);
+    position: relative;
+    border-radius: 1.2rem;
+    overflow: hidden;
+  }
+  .blog-content-image {
+    position: relative;
+  }
+  .blog-content-image img {
+    width: 100%;
+    height: 65rem;
+    object-fit: cover;
+  }
+  .blog-content-image:before {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    content: "";
+    background: linear-gradient(
+      to bottom,
+      rgba(15, 15, 15, 0),
+      rgba(15, 15, 15, 0.95) 100%
+    );
+    z-index: 0;
+  }
+  .blog-content-detail {
+    position: absolute;
+    bottom: 0rem;
+    padding: 3rem;
+    width: 100%;
+  }
+  .blog-content-detail span {
+    display: block;
+    margin-bottom: 1rem;
+  }
+  .blog-content-detail h3 {
+    font-size: 2.5rem;
+  }
+  .blog-content-detail .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0;
+  }
+  .swiper {
+    padding-top: 8rem;
+  }
+  .arrow-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+  }
+  .arrow-btn button {
+    padding: 1rem;
+    background: rgba(35, 33, 33, 1);
+    margin: 0 0.5rem;
+    border-radius: 50%;
+  }
+`
 export default BlogStyle

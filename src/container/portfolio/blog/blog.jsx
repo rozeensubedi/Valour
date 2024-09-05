@@ -20,7 +20,7 @@ function Blog() {
             </div>
           </header>
           <div className="column-row">
-            <div className="column column-4 column-sm-12 mb-sm-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="blog-section-content">
                 <div className="blog-content-image">
                   <img src={BlogImgOne} alt="Blog image" />
@@ -43,7 +43,7 @@ function Blog() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12 mb-sm-30">
+            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
               <div className="blog-section-content">
                 <div className="blog-content-image">
                   <img src={BlogImgTwo} alt="Blog image" />
@@ -66,7 +66,7 @@ function Blog() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-12 mb-sm-30">
+            <div className="column column-4 column-sm-6 column-xs-12">
               <div className="blog-section-content">
                 <div className="blog-content-image">
                   <img src={BlogImgThree} alt="Blog image" />

@@ -9,7 +9,7 @@ function Pricing() {
       <div className="site-section site-pricing-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-8 column-sm-12 mb-sm-30">
+            <div className="column column-8 column-sm-12">
               <header className="section-header">
                 <span className="sub-title">Pricing</span>
                 <h2 className="site-title site-title-big">
@@ -17,7 +17,7 @@ function Pricing() {
                 </h2>
               </header>
             </div>
-            <div className="column column-4 column-sm-12 mb-sm-30">
+            <div className="column column-4 column-sm-12">
               <Link to="/" className="button button-big button-rounded-small">
                 Contact for Custom Project
                 <span>
@@ -61,7 +61,7 @@ function Pricing() {
                 </div>
               </div>
             </div>
-            <div className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
+            <div className="column column-4 column-sm-6 column-xs-12">
               <div className="pricing-section-content">
                 <div className="pricing-top-content">
                   <span className="pricing-subtitle">Platinum</span>

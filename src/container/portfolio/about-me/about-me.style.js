@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const AboutMeStyle = styled.section`
   .about-content-image {
-    background: #cab9ec;
+    background: #d4cce4;
     border-top-right-radius: 12rem;
     border-bottom-left-radius: 12rem;
     overflow: hidden;
@@ -43,8 +43,15 @@ const AboutMeStyle = styled.section`
   }
   .about-feature-list {
     display: flex;
-    gap: 6rem;
+    gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
+    justify-content: space-between;
+  }
+  .about-feature-list li{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
   }
   .about-feature-list .about-number {
     display: inline-block;
@@ -56,11 +63,6 @@ const AboutMeStyle = styled.section`
   .about-feature-list .about-title {
     display: inline-block;
     font-weight: 500;
-  }
-  .about-me-content {
-    font-size: var(--site-font-size-small);
-    line-height: 3rem;
-    color: #5a5a5a;
   }
   .site-about-section .column-6 {
     align-self: center;
@@ -75,11 +77,16 @@ const AboutMeStyle = styled.section`
     color: var(--site-text-color);
   }
   @media only screen and (min-width: 1201px) {
-    .site-about-section .column-6:first-child{
+    .site-about-section .column-6:first-child {
       padding-right: 4rem;
     }
-    .site-about-section .column-6:last-child{
+    .site-about-section .column-6:last-child {
       padding-left: 4rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .about-content-image img {
+      height: 100%;
     }
   }
 `

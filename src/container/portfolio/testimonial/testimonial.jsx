@@ -54,7 +54,7 @@ function Testimonials() {
                         </div>
                       </div>
                     </div>
-                    <div className="column column-7 column-sm-12 mb-sm-30">
+                    <div className="column column-7 column-sm-12">
                       <div className="testimonial-right-content">
                         <div className="testimonial-top-content">
                           <ul className="rating-stars">
@@ -75,7 +75,7 @@ function Testimonials() {
                             </li>
                           </ul>
                           <span>
-                            <BiSolidQuoteRight size={90} color="#e6e6e6" />
+                            <BiSolidQuoteRight size={90} color="#d4cce4" />
                           </span>
                         </div>
                         <p>
@@ -133,10 +133,7 @@ function Testimonials() {
                             </li>
                           </ul>
                           <span>
-                            <BiSolidQuoteRight
-                              size={90}
-                              color="var(--site-primary-color)"
-                            />
+                            <BiSolidQuoteRight size={90} color="#d4cce4" />
                           </span>
                         </div>
                         <p>
@@ -194,7 +191,7 @@ function Testimonials() {
                             </li>
                           </ul>
                           <span>
-                            <BiSolidQuoteRight size={90} color="#e6e6e6" />
+                            <BiSolidQuoteRight size={90} color="#d4cce4" />
                           </span>
                         </div>
                         <p>
@@ -252,7 +249,7 @@ function Testimonials() {
                             </li>
                           </ul>
                           <span>
-                            <BiSolidQuoteRight size={90} color="#e6e6e6" />
+                            <BiSolidQuoteRight size={90} color="#d4cce4" />
                           </span>
                         </div>
                         <p>

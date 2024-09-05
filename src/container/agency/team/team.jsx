@@ -6,7 +6,7 @@ import { graphql, useStaticQuery } from "gatsby"
 
 function Team() {
   const data = useStaticQuery(graphql`
-    query MyQuery {
+    query AgencyTeam {
       allAgencyJson {
         edges {
           node {
@@ -57,7 +57,6 @@ function Team() {
                 your vision to life.
               </div>
 
-              <span className="icon-shape"></span>
             </div>
           </div>
 

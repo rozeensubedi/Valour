@@ -54,6 +54,8 @@ const BlogStyle = styled.section`
   .blog-content-meta {
     display: flex;
     gap: 4rem;
+    row-gap: 1rem;
+    flex-wrap: wrap;
     align-items: center;
   }
   .blog-content-meta a {
@@ -66,7 +68,6 @@ const BlogStyle = styled.section`
   .blog-content-detail {
     position: absolute;
     bottom: 0;
-    width: 100%;
     padding: 3rem;
     z-index: 12;
   }

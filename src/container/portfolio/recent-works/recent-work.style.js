@@ -52,6 +52,14 @@ const RecentWorkStyle = styled.section`
   .recent-work-image:hover .recent-work-icon {
     transform: rotate(360deg);
   }
+  @media only screen and (max-width: 567px) {
+    .recent-work-detail{
+      padding: 1rem 2rem;
+    }
+    .recent-work-image img{
+      height: 40rem;
+    }
+  }
 `
 
 export default RecentWorkStyle

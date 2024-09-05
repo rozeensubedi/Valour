@@ -28,7 +28,7 @@ function Experience() {
             </ul>
           </div>
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-30">
+            <div className="column column-6 column-sm-12 mb-sm-50">
               <div className="experience-section-content">
                 <span className="sub-title">1998 - 2010</span>
                 <h3 className="site-title site-title-medium">
@@ -89,7 +89,7 @@ function Experience() {
                 </div>
               </div>
             </div>
-            <div className="column column-6 column-sm-12 mb-sm-30">
+            <div className="column column-6 column-sm-12">
               <div className="experience-section-content">
                 <span className="sub-title">1998 - 2010</span>
                 <h3 className="site-title site-title-medium">

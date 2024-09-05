@@ -50,6 +50,7 @@ const ServiceStyle = styled.section`
     justify-content: space-between;
     flex-direction: column;
     min-height: 44rem;
+    height: 100%;
     background-color: #000;
     border-radius: 2rem;
     background-image: url(${ServiceImg});
@@ -95,6 +96,16 @@ const ServiceStyle = styled.section`
   }
   .service-content-items:hover .site-title {
     color: var(--site-alt-text-color);
+  }
+  @media only screen and (max-width: 1100px) {
+    .service-section-content {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media only screen and (max-width: 567px) {
+    .service-section-content {
+      grid-template-columns: repeat(1, 1fr);
+    }
   }
 `
 

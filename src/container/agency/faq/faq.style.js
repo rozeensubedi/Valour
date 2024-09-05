@@ -2,31 +2,39 @@ import styled from "styled-components"
 import Pattern from "../../../common/assets/images/agency/pattern/pattern-1.webp"
 
 export const FaqStyle = styled.div`
-  .site-section.site-faq-section{
-   overflow: hidden;
+  .site-section.site-faq-section {
+    overflow: hidden;
   }
-  .accordian-list {
-    margin: 0;
-    padding: 0;
+  .site-faq-section .column-6 {
+    align-self: center;
   }
-  .site-faq-section .accordian-list {
-    position: relative;
-  }
+
   .site-faq-section .accordian-item {
     position: relative;
-    background-color: #f7f7f7;
-    margin-bottom: 2rem;
     overflow: hidden;
     border: none;
   }
+  .accordian-item:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.4rem;
+    height: 100%;
+    background: var(--site-primary-color);
+    z-index: 12;
+  }
   .site-faq-section .accordian-title {
-    background-color: #f7f7f7;
+    padding: 0;
   }
   .site-faq-section .accordian-title > div {
     position: relative;
-    background-color: #f7f7f7;
-    font-size: var(--site-font-size-small);
-    font-weight: 800;
+    background-color: rgb(35 33 33);
+    padding: 1.5rem 3rem;
+    color: var(--site-alt-text-color);
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin: 0;
     cursor: pointer;
     border: none;
     overflow: hidden;
@@ -35,30 +43,14 @@ export const FaqStyle = styled.div`
     justify-content: space-between;
     align-items: center;
   }
-  .site-faq-section .accordian-title:before,
-  .site-faq-section .MuiCollapse-root:before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 0.4rem;
-    height: 100%;
-    background: -webkit-gradient(
-      linear,
-      left top,
-      left bottom,
-      from(#111),
-      to(#ff6809)
-    ) !important;
-    background: linear-gradient(#111, #ff6809);
-  }
   .site-faq-section .accordian-content {
     position: relative;
     display: flex;
-    padding: 1rem 5.5rem 3rem 2.2rem;
+    padding: 3rem 6rem 3rem 3rem;
     font-size: var(--site-font-size-normal);
     line-height: 3rem;
     color: #808287;
+    background-color: var(--site-secondary-bg-color);
     margin-bottom: 0;
   }
   .site-faq-section .accordian-title-icon-wrapper {
@@ -67,18 +59,11 @@ export const FaqStyle = styled.div`
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: var(--site-bg-color);
-    color: #000;
+    background-color: var(--site-primary-color);
+    color: var(--site-text-color);
   }
   .site-faq-section .accordian-title-icon-expanded {
     transform: rotate(180deg);
-    background-color: var(--site-primary-color) !important;
-  }
-  .site-faq-section .Mui-expanded .title-content {
-    color: var(--site-primary-color);
-  }
-  .site-faq-section .Mui-expanded svg {
-    fill: var(--site-bg-color) !important;
   }
   .faq-right-content {
     position: relative;
@@ -93,26 +78,28 @@ export const FaqStyle = styled.div`
   .faq-right-content span {
     position: absolute;
     top: 50%;
-    left: -13.5rem;
+    left: -13rem;
     font-size: var(--site-font-size-normal);
     transform: rotate(-90deg);
     letter-spacing: 0.15em;
     text-align: center;
-    color: var(--site-text-color);
+    color: var(--site-alt-text-color);
     line-height: 2.5rem;
     padding: 1.5rem 5rem;
     background-color: var(--site-bg-color);
     text-transform: uppercase;
     z-index: 4;
   }
-
-  .faq-right-content .faq-section-image::before {
+  .faq-right-content .faq-section-image:before {
     position: absolute;
     left: -4.5rem;
     top: 2.5rem;
     bottom: 2.5rem;
     width: 5rem;
+    height: 92%;
     background-image: url(${Pattern});
+    background-repeat: no-repeat;
+    background-size: cover;
     content: "";
     z-index: -1;
   }
@@ -125,11 +112,19 @@ export const FaqStyle = styled.div`
       margin-right: 0;
     }
   }
+  @media only screen and (max-width: 767px) {
+    .faq-right-content .faq-section-image:before,
+    .faq-right-content span {
+      display: none;
+    }
+    .faq-right-content{
+      margin-left: 0;
+    }
+  }
   @media (max-width: 991px) {
     .site-faq-section {
       flex-wrap: wrap;
     }
-    .site-faq-section > div,
     .site-faq-section .faq-section-image {
       width: 100%;
     }

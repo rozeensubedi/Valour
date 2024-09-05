@@ -6,7 +6,7 @@ import AboutFeatureItem from "./about-feature-item"
 import { graphql, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
 
-function About({ aboutFeatureItems }) {
+function About() {
   const data = useStaticQuery(graphql`
     query hostingAboutFeatures {
       allHostingJson {
@@ -29,7 +29,6 @@ function About({ aboutFeatureItems }) {
   `)
 
   const { hostingAboutFeatureItems } = data.allHostingJson.edges[0].node
-
 
   return (
     <AboutStyle className="site-section site-about-section">
@@ -62,8 +61,7 @@ function About({ aboutFeatureItems }) {
               {hostingAboutFeatureItems &&
                 hostingAboutFeatureItems.map(
                   ({ image, imageAlt, infoContent, infoTitle }, index) => {
-
-                    const imageNew = getImage(image.childImageSharp);
+                    const imageNew = getImage(image.childImageSharp)
 
                     return (
                       <AboutFeatureItem
