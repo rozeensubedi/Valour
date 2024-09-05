@@ -2,7 +2,7 @@ import React from "react"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import { IoIosArrowDown } from "react-icons/io"
 import { Link } from "gatsby"
-import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import {  getImage } from "gatsby-plugin-image"
 
 
 
@@ -17,7 +17,7 @@ const Navbar = React.memo(({ navbarItems }) => {
   }
 
   const navbarImage = getImage(navbarItems.image.childImageSharp.gatsbyImageData);
-
+console.log(navbarImage.images.fallback.src);
 
   return (
     <nav
@@ -27,7 +27,7 @@ const Navbar = React.memo(({ navbarItems }) => {
       <div className="wrapper">
         <div className="header-branding">
           <Link to="/" className="brand-logo" aria-label="Valour Hosting Home">
-            <GatsbyImage image={navbarImage} alt="Agency" />
+            <img src={navbarImage.images.fallback.src} alt="Site Logo"/>
           </Link>
         </div>
         <div className="navbar-list-and-button">
