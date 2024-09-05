@@ -79,6 +79,7 @@ const HeaderStyleWrapper = styled.header`
   .nav-item:hover.nav-item > .sub-menu,
   .nav-item:hover.nav-item > .simple-sub-menu {
     display: block;
+    z-index: 12;
   }
 
   .sub-menu-wrapper {
