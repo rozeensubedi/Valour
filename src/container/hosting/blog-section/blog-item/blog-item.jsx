@@ -1,7 +1,6 @@
 import React from "react"
 import BlogItemStyle from "./blog-item.style"
 import { IoIosArrowRoundForward } from "react-icons/io";
-import { GatsbyImage } from "gatsby-plugin-image";
 
 function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonText}) {
   return (
@@ -9,10 +8,11 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
           <a href={link}>
-            <GatsbyImage
+            {/* <GatsbyImage
             image={image}
             alt={title}
-            />
+            /> */}
+            <img src={image.images.fallback.src} alt={title} />
           </a>
         </div>
         <h3 className="site-title site-title-small">
