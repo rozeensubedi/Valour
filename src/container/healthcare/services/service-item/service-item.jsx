@@ -3,6 +3,7 @@ import ServiceItemStyle from "./service-item.style"
 import { Link } from "gatsby"
 
 function ServiceItem({animationAttribute, shapeImage, image, name, title, content, buttonText}) {
+
   return (
     <ServiceItemStyle
       
@@ -16,7 +17,7 @@ function ServiceItem({animationAttribute, shapeImage, image, name, title, conten
         </div>
         <div className="service-content-image">
           {/* <GatsbyImage image={image} alt="Service Section" /> */}
-          <img src={shapeImage.images.fallback.src} alt={Shape} />
+          <img src={image.images.fallback.src} alt={"Shape"} />
         </div>
         <div className="service-content-detail">
           <span>{name}</span>

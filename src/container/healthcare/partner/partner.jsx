@@ -1,7 +1,7 @@
 import React from "react"
 import PartnerStyle from "./partner.style"
 import { graphql, useStaticQuery } from "gatsby"
-import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import {  getImage } from "gatsby-plugin-image"
 
 function Partner() {
   const data = useStaticQuery(graphql`
@@ -36,7 +36,8 @@ function Partner() {
                     className="column column-3 column-xs-6"
                   >
                     <div className="partner-content-image">
-                      <GatsbyImage image={newImage} alt="Partner" />
+                      {/* <GatsbyImage image={newImage} alt="Partner" /> */}
+                      <img src={newImage.images.fallback.src} alt="Partner" />
                     </div>
                   </div>
                 )

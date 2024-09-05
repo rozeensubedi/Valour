@@ -1,12 +1,5 @@
 import React from "react"
 import BlogStyle from "./blog.style"
-
-import BlogImageOne from "../../../common/assets/images/agency/blogs/blog-image-one.webp"
-import BlogImageTwo from "../../../common/assets/images/agency/blogs/blog-image-two.webp"
-import BlogImageThree from "../../../common/assets/images/agency/blogs/blog-image-three.webp"
-import BlogImageFour from "../../../common/assets/images/agency/blogs/blog-image-four.webp"
-import BlogImageFive from "../../../common/assets/images/agency/blogs/blog-image-five.webp"
-import BlogImageSix from "../../../common/assets/images/agency/blogs/blog-image-six.webp"
 import { FaArrowLeft, FaArrowRightLong } from "react-icons/fa6"
 
 import { Navigation, Pagination } from "swiper/modules"
@@ -16,9 +9,35 @@ import "swiper/css/navigation"
 import "swiper/css/pagination"
 
 import { FaArrowRight } from "react-icons/fa6"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
 function Blog() {
+  const data = useStaticQuery(graphql`
+    query agencyBlogs {
+      allAgencyJson {
+        edges {
+          node {
+            agencyBlogs {
+              buttonText
+              content
+              date
+              link
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { agencyBlogs } = data.allAgencyJson.edges[0].node
+
   return (
     <BlogStyle id="blog">
       <div className="site-section">
@@ -56,156 +75,48 @@ function Blog() {
                 },
               }}
             >
-              <SwiperSlide>
-                <div className="blog-section-content">
-                  <div className="blog-content-image">
-                    <img
-                      src={BlogImageOne}
-                      alt={`blog pattern swiper`}
-                      width={"100%"}
-                      height={"100%"}
-                    />
-                  </div>
-                  <div className="blog-content-detail">
-                    <span>March 12, 2020</span>
-                    <h3 className="site-title site-title-small">
-                      Again, customers liked to be affirmed in their decisions.
-                      This phase communicates that if the customer buys your
-                      products
-                    </h3>
-                    <Link to="/" className="button button-transparent">
-                       Read More
-                      <FaArrowRightLong />
-                    </Link>
-                    <a className="button button-transparent" href="#"></a>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="blog-section-content">
-                  <div className="blog-content-image">
-                    <img
-                      src={BlogImageTwo}
-                      alt={`blog pattern swiper`}
-                      width={"100%"}
-                      height={"100%"}
-                    />
-                  </div>
-                  <div className="blog-content-detail">
-                    <span>March 12, 2020</span>
-                    <h3 className="site-title site-title-small">
-                      Again, customers liked to be affirmed in their decisions.
-                      This phase communicates that if the customer buys your
-                      products
-                    </h3>
-                    <Link to="/" className="button button-transparent">
-                       Read More
-                      <FaArrowRightLong />
-                    </Link>
-                    <a className="button button-transparent" href="#"></a>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="blog-section-content">
-                  <div className="blog-content-image">
-                    <img
-                      src={BlogImageThree}
-                      alt={`blog pattern swiper`}
-                      width={"100%"}
-                      height={"100%"}
-                    />
-                  </div>
-                  <div className="blog-content-detail">
-                    <span>March 12, 2020</span>
-                    <h3 className="site-title site-title-small">
-                      Again, customers liked to be affirmed in their decisions.
-                      This phase communicates that if the customer buys your
-                      products
-                    </h3>
-                    <Link to="/" className="button button-transparent">
-                       Read More
-                      <FaArrowRightLong />
-                    </Link>
-                    <a className="button button-transparent" href="#"></a>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="blog-section-content">
-                  <div className="blog-content-image">
-                    <img
-                      src={BlogImageFour}
-                      alt={`blog pattern swiper`}
-                      width={"100%"}
-                      height={"100%"}
-                    />
-                  </div>
-                  <div className="blog-content-detail">
-                    <span>March 12, 2020</span>
-                    <h3 className="site-title site-title-small">
-                      Again, customers liked to be affirmed in their decisions.
-                      This phase communicates that if the customer buys your
-                      products
-                    </h3>
-                    <Link to="/" className="button button-transparent">
-                       Read More
-                      <FaArrowRightLong />
-                    </Link>
-                    <a className="button button-transparent" href="#"></a>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="blog-section-content">
-                  <div className="blog-content-image">
-                    <img
-                      src={BlogImageFive}
-                      alt={`blog pattern swiper`}
-                      width={"100%"}
-                      height={"100%"}
-                    />
-                  </div>
-                  <div className="blog-content-detail">
-                    <span>March 12, 2020</span>
-                    <h3 className="site-title site-title-small">
-                      Again, customers liked to be affirmed in their decisions.
-                      This phase communicates that if the customer buys your
-                      products
-                    </h3>
-                    <Link to="/" className="button button-transparent">
-                       Read More
-                      <FaArrowRightLong />
-                    </Link>
-                    <a className="button button-transparent" href="#"></a>
-                  </div>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="blog-section-content">
-                  <div className="blog-content-image">
-                    <img
-                      src={BlogImageSix}
-                      alt={`blog pattern swiper`}
-                      width={"100%"}
-                      height={"100%"}
-                    />
-                  </div>
-                  <div className="blog-content-detail">
-                    <span>March 12, 2020</span>
-                    <h3 className="site-title site-title-small">
-                      Again, customers liked to be affirmed in their decisions.
-                      This phase communicates that if the customer buys your
-                      products
-                    </h3>
-                    <Link to="/" className="button button-transparent">
-                       Read More
-                      <FaArrowRightLong />
-                    </Link>
-                    <a className="button button-transparent" href="#"></a>
-                  </div>
-                </div>
-              </SwiperSlide>
+              {agencyBlogs &&
+                agencyBlogs.map(
+                  (
+                    { date, image, title, contnet, link, buttonText },
+                    index
+                  ) => {
+                    const newImage = getImage(image.childImageSharp)
+
+                    return (
+                      <SwiperSlide>
+                        <div className="blog-section-content">
+                          <div className="blog-content-image">
+                            <img
+                              src={newImage.images.fallback.src}
+                              alt={`blog pattern swiper`}
+                              width={"100%"}
+                              height={"100%"}
+                            />
+                          </div>
+                          <div className="blog-content-detail">
+                            <span>{date}</span>
+                            <h3 className="site-title site-title-small">
+                              {title}
+                            </h3>
+                            <Link
+                              to={link}
+                              className="button button-transparent"
+                            >
+                              {buttonText}
+                              <FaArrowRightLong />
+                            </Link>
+                            <Link
+                              className="button button-transparent"
+                              href={link}
+                            ></Link>
+                          </div>
+                        </div>
+                      </SwiperSlide>
+                    )
+                  }
+                )}
+
               <div className="arrow-btn">
                 <button
                   className="button-transparent custom-button-prev"

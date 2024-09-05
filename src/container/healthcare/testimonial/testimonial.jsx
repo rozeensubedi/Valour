@@ -11,7 +11,7 @@ import TestimonialStyleWrapper from "./testimonial.style"
 import { graphql, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
 
-function Testimonials({ testimonials }) {
+function Testimonials() {
   const data = useStaticQuery(graphql`
     query healtcareTestimonial {
       allHealthcareJson {
