@@ -3,12 +3,16 @@ import React from "react"
 function ContactLeftContent() {
   return (
     <div className="contact-left-content">
-      <span className="sub-title">Book With Us Now</span>
-      <h2 className="site-title site-title-big">Get an Appointment</h2>
-      <p>Discomforts should not be rejected, therefore things of this kind.</p>
+      <header className="section-header">
+        <span className="sub-title">Book With Us Now</span>
+        <h2 className="site-title site-title-big">Get an Appointment</h2>
+        <div className="section-subtitle">
+          Discomforts should not be rejected, therefore things of this kind.
+        </div>
+      </header>
       <form>
         <div className="column-row">
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <div className="form-group">
               <label htmlFor="name"></label>
 
@@ -21,7 +25,7 @@ function ContactLeftContent() {
               />
             </div>
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <div className="form-group">
               <label htmlFor="email"></label>
 
@@ -34,7 +38,7 @@ function ContactLeftContent() {
               />
             </div>
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <div className="form-group">
               <label htmlFor="department"></label>
 
@@ -47,7 +51,7 @@ function ContactLeftContent() {
                 <option value="" disabled selected hidden>
                   Choose Your Department
                 </option>
-                
+
                 <option value="Department 1">Department 1</option>
                 <option value="Department 2">Department 2</option>
                 <option value="Department 3">Department 3</option>
@@ -55,7 +59,7 @@ function ContactLeftContent() {
               </select>
             </div>
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <div className="form-group">
               <label htmlFor="doctor"></label>
 
@@ -65,7 +69,9 @@ function ContactLeftContent() {
                 className="from-items"
                 placeholder="Choose Your Doctors"
               >
-                <option value="" disabled selected hidden>Choose Your Doctor</option>
+                <option value="" disabled selected hidden>
+                  Choose Your Doctor
+                </option>
                 <option value="Doctor 1">Doctor 1</option>
                 <option value="Doctor 2">Doctor 2</option>
                 <option value="Doctor 3">Doctor 3</option>
@@ -73,7 +79,7 @@ function ContactLeftContent() {
               </select>
             </div>
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <div className="form-group">
               <label htmlFor="date"></label>
 
@@ -86,7 +92,7 @@ function ContactLeftContent() {
               />
             </div>
           </div>
-          <div className="column column-6">
+          <div className="column column-6 column-xs-12">
             <div className="form-group">
               <label htmlFor="phone"></label>
 

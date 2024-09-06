@@ -1,26 +1,26 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const BannerItemStyle = styled.div`
   .slider-content {
     position: relative;
     width: 100%;
   }
- .banner-right-content img {
+  .banner-right-content img {
     width: 100%;
     height: 50rem;
     border-radius: 3rem;
     object-fit: cover;
   }
-      .banner-left-content h2 {
+  .banner-left-content h2 {
     transform: translateY(-172px);
   }
-  .banner-left-content p {
+  .banner-left-content .section-subtitle {
     transform: translateY(130px);
   }
   .banner-left-content a {
     transform: translateY(140px);
   }
-    @media only screen and (min-width: 992px) {
+  @media only screen and (min-width: 992px) {
     .banner-right-content {
       padding-left: 6rem;
     }
@@ -28,14 +28,14 @@ const BannerItemStyle = styled.div`
       padding-right: 6rem;
     }
   }
-     @media only screen and (max-width: 767px) {
+  @media only screen and (max-width: 767px) {
     .banner-right-content img {
       height: 40rem;
     }
-   
+
     .banner-left-content h2 {
       -webkit-line-clamp: 2;
     }
   }
-`;
-export default BannerItemStyle;
+`
+export default BannerItemStyle

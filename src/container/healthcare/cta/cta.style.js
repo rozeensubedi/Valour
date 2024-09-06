@@ -7,9 +7,12 @@ const CtaStyle = styled.div`
     padding-top: 5rem;
     padding-bottom: 5rem;
   }
+  .section-header .site-title{
+    color: var(--site-alt-text-color);
+  }
   .cta-section-content {
     position: relative;
-    padding: 10rem 8rem;
+    padding: 15rem 8rem 10rem;
     border-radius: 1rem;
     background-color: #3270ff;
     color: var(--site-alt-text-color);

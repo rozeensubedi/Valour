@@ -42,7 +42,7 @@ export const data = {
     { link: "https://www.instagram.com", icon: <FaInstagram /> },
     { link: "https://www.linkedin.com", icon: <FaLinkedinIn /> },
   ],
- 
+
   navbar: [
     { title: "Home", link: "/" },
     { title: "About", link: "/about" },
@@ -154,8 +154,6 @@ export const data = {
     { icon: <BiSolidCheckCircle />, item: "Advanced Cosmetic Dentistry" },
     { icon: <BiSolidCheckCircle />, item: "Dedicated Medical Team" },
     { icon: <BiSolidCheckCircle />, item: "State-of-the-Art Dental X-Rays" },
-    { icon: <BiSolidCheckCircle />, item: "Efficient and Accurate Results" },
-    { icon: <BiSolidCheckCircle />, item: "Complete Crown Restoration" },
   ],
   services: [
     {
@@ -316,7 +314,7 @@ export const data = {
       link: "/blog-item",
       date: "June 11, 2024",
       author: "Dr. Emily Carter",
-      tags:[ "Heart Surgery", "Transplantation"],
+      tags: ["Heart Surgery", "Transplantation"],
       image: BlogImgOne,
       animationAttribute: "fade-right",
       content: `Explore the latest advancements in transplantation techniques and heart surgery. This article delves into innovative methods improving patient outcomes and recovery times, highlighting cutting-edge practices in the field.`,

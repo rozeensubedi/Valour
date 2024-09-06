@@ -10,12 +10,12 @@ function ContactUs() {
         <div className="wrapper-fluid">
           <div className="column-row column-row-collapse">
             <div
-              className="column column-6 column-sm-12"
+              className="column column-6 column-md-7 column-sm-12"
               data-aos="fade-down-right"
             >
             <ContactLeftContent/>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-5 column-sm-12">
               <div className="contact-right-content">
                 <img
                   src={ContactImg}

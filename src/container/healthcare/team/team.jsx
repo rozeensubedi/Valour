@@ -40,9 +40,9 @@ function Team() {
     <TeamStyle>
       <div className="site-section site-team-section">
         <div className="wrapper">
-          <div className="column-row mb-40 ">
-            <div className="column column-8 column-xs-12 mb-xs-30">
-              <header>
+          <div className="column-row">
+            <div className="column column-8 column-xs-12">
+              <header className="section-header">
                 <span className="sub-title">Our Doctors</span>
                 <h2 className="site-title site-title-big">
                   Meet Our Expert Specialists
@@ -50,7 +50,7 @@ function Team() {
               </header>
             </div>
             <div className="column column-4 column-xs-12">
-              <Link className="button " to="/">
+              <Link className="button button-rounded-small" to="/">
                 See All Doctors
               </Link>
             </div>

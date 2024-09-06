@@ -33,10 +33,12 @@ function Faq() {
         <div className="wrapper">
           <div className="column-row">
             <div className="column column-6 column-sm-12" data-aos="flip-up">
-              <span className="sub-title">FAQS</span>
-              <h2 className="site-title site-title-big mb-50">
-                Frequently Asked Questions <br /> Have Any Queries?
-              </h2>
+              <header className="section-header">
+                <span className="sub-title">FAQS</span>
+                <h2 className="site-title site-title-big">
+                  Frequently Asked Questions <br /> Have Any Queries?
+                </h2>
+              </header>
               <div className="faq-wrapper">
                 {healthcareFaqs &&
                   healthcareFaqs.map(
@@ -52,7 +54,7 @@ function Faq() {
                             setExpanded(`panel${index}`)
                           }}
                           panel={`panel${index}`}
-                          title={`${prefix} ${title}`}
+                          title={`${prefix}. ${title}`}
                           content={content}
                         />
                       )
@@ -61,7 +63,9 @@ function Faq() {
               </div>
             </div>
             <div className="column column-6 column-sm-12">
-              <img src={FaqImage} loading="lazy" alt="Faq Placeholder" />
+              <div className="faq-content-image">
+                <img src={FaqImage} loading="lazy" alt="Faq Placeholder" />
+              </div>
             </div>
           </div>
         </div>

@@ -13,7 +13,7 @@ const ServiceItemStyle = styled.div`
     height: 22rem;
     object-fit: cover;
     border-radius: 2rem;
-    margin-bottom: 2.5rem;
+    margin-bottom: 3rem;
   }
   .service-content-detail span {
     background-color: var(--site-primary-color);
@@ -36,7 +36,7 @@ const ServiceItemStyle = styled.div`
   }
   .service-content-detail p {
     display: -webkit-box;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
