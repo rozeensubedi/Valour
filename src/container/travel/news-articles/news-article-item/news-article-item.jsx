@@ -11,7 +11,7 @@ function NewsArticleItem({ title, content, date, author, image, link }) {
     <NewsArticleItemStyle>
       <div className="blog-content-detail">
         <div className="blog-content-image">
-          <img src={image} alt={title} loading="lazy" height={"100%"} width={"100%"} />
+          <img src={image.images.fallback.src} alt={title} loading="lazy" height={"100%"} width={"100%"} />
           <Link
             to={link}
             className="curved-text-wrapper"
@@ -42,7 +42,7 @@ function NewsArticleItem({ title, content, date, author, image, link }) {
           </Link>
         </div>
         <div className="author-date-image mb-20">
-          <img className="blog-image" src={image} alt={title} loading="lazy"  height={"100%"} width={"100%"}/>
+          <img className="blog-image" src={image.images.fallback.src} alt={title} loading="lazy"  height={"100%"} width={"100%"}/>
           <div className="author-and-date">
             <Link to={`#`} aria-label={`Author: ${author}`}>
               <CgProfile />

@@ -21,7 +21,7 @@ const Newsletter = lazy(() => import("../../newsletter/newsletter"))
 const LatestBlog = lazy(() => import("../../latest-blog/latest-blog"))
 const Footer = lazy(() => import("../../footer/footer"))
 
-function Index() {
+function Index() { 
   return (
     <>
       <CharityGlobalStyle />

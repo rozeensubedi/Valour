@@ -1,8 +1,28 @@
 import React from "react"
 import PricingTableStyling from "./pricing-table.style"
 import PricingTableItem from "./pricing-table-item/pricing-table-item"
+import { graphql, useStaticQuery } from "gatsby"
 
-function PricingTable({ pricingTable }) {
+function PricingTable() {
+  const data = useStaticQuery(graphql`
+    query travelPricingTable {
+      allTravelJson {
+        edges {
+          node {
+            travelPricingTable {
+              align
+              features
+              pricing
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {travelPricingTable} = data.allTravelJson.edges[0].node;
+
   return (
     <PricingTableStyling>
       <div className="site-section section-spacing-medium site-pricing-section">
@@ -19,8 +39,8 @@ function PricingTable({ pricingTable }) {
             </div>
           </header>
           <div className=" column-row">
-            {pricingTable &&
-              pricingTable.map(({ title, align, pricing, features }, index) => {
+            {travelPricingTable &&
+              travelPricingTable.map(({ title, align, pricing, features }, index) => {
                 return (
                   <PricingTableItem
                     key={`${title}-${index}`}

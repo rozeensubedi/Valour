@@ -72,7 +72,7 @@ function Roadmap() {
                 <p>Final team meetings and commercial action plans.</p>
               </div>
             </div>
-          </div>//
+          </div>
         </div>
         <ShapeLeft />
       </div>

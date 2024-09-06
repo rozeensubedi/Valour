@@ -41,6 +41,20 @@ const IntroToUsStyle = styled.section`
       padding-bottom: 2rem;
     }
   }
+  @media only screen and (max-width: 767px) {
+    .section-header {
+      text-align: center;
+    }
+      .button {
+       margin: 2rem;
+      }
+       .column-row {
+        text-align: center;
+       }
+        .intro-feature-content{
+         text-align: start;
+        }
+  }
 `
 
 export default IntroToUsStyle

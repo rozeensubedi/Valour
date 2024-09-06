@@ -55,12 +55,12 @@ function About() {
               <header className="section-header">
                 <span className="sub-title">About us</span>
                 <h2 className="site-title site-title-big">
-                  We Believe This Lifes About Give For Poor People.
+                Changing Lives Through Compassion and Action.
                 </h2>
                 <div className="section-subtitle">
-                  Poor address a range of simply application and infrastructure
-                  this of passages of available, but the majority have suffered
-                  poor alteration in some form.
+                Our mission is to uplift communities by providing essential resources 
+                and support. Through dedicated action, we strive to bring lasting positive
+                change to those in need.
                 </div>
               </header>
               <div className="about-featured-detail">
@@ -69,7 +69,7 @@ function About() {
                     <span className="featured-icons">
                       <GiReceiveMoney size={30} />
                     </span>
-                    <span className="featured-title">Financial Assistance</span>
+                    <span className="featured-title">Financial Stability</span>
                   </li>
                   <li>
                     <span className="featured-icons">
@@ -85,7 +85,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    Every contribution makes a difference.
+                    Every donation changes a life.
                     </span>
                   </li>
                   <li>
@@ -96,7 +96,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    We value your support, no matter how big or small.
+                    We appreciate every contribution, large or small.
                     </span>
                   </li>
                 </ul>
@@ -112,7 +112,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    We empower companies to develop impactful corporate social responsibility programs.
+                    We assist businesses in creating effective social responsibility initiatives.
 
                     </span>
                   </li>
@@ -124,7 +124,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    Successfully funded 3,265 projects for those in need.
+                    Successfully funded numerous projects for those in need.
                     </span>
                   </li>
                 </ul>

@@ -5,7 +5,6 @@ import TravelStyle from "../../travel.style"
 import Banner from "../../banner/banner"
 import Header from "../../header/header"
 import BookingSearch from "../../booking-search/booking-search"
-import { data } from "../../../../common/data/travel/index"
 import { Seo } from "../../../../common/components/seo"
 
 const About = lazy(() => import("../../about/about"))
@@ -25,21 +24,21 @@ function Index() {
     <>
       <TravelStyle />
       <Seo />
-      <Header navLinks={data.navLinks} socialLinks={data.socialLinks} />
-      <Banner bannerItems={data.bannerItems} />
+      <Header />
+      <Banner />
       <BookingSearch />
       <Suspense fallback={<></>}>
-        <About aboutItems={data.aboutItems} />
-        <Destination topDestinations={data.topDestination} />
+        <About />
+        <Destination />
         <DiscountArea />
-        <PopularTours popularTours={data.popularTours} />
+        <PopularTours/>
         <AppInfo />
-        <Testimonial testimonials={data.testimonials} />
-        <PricingTable pricingTable={data.pricingTable} />
+        <Testimonial/>
+        <PricingTable />
         <SubscribeArea />
-        <NewsArticles blogs={data.blogs} />
-        <ContactUs accordianList={data.accordians} />
-        <Footer socialLinks={data.socialLinks} footerList={data.footerList} />
+        <NewsArticles />
+        <ContactUs />
+        <Footer  />
       </Suspense>
     </>
   )

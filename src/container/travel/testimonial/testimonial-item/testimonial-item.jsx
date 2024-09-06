@@ -40,7 +40,7 @@ function TestimonialItem({image, content, name, designation, sideImage
           </div>
           <div className="testimonial-author-info">
             <div className="testimonial-author-image">
-              <img src={image} alt="" />
+              <img src={image.images.fallback.src} alt={`testimonial ${name}`} loading='lazy'/>
             </div>
             <div className="testimonial-author-detail">
               <h3 className="site-title site-title-medium">

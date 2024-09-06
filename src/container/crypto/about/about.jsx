@@ -49,7 +49,7 @@ function About({ aboutItems, aboutImage }) {
                 </ul>
               </div>
               <Link to="/" className="button button-rounded-small">
-                let's start
+                Let's Start
               </Link>
             </div>
           </div>

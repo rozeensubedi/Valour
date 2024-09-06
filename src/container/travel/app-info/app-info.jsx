@@ -21,6 +21,8 @@ function AppInfo() {
                     alt="App feature 1"
                     height={"100%"}
                     width={"100%"}
+                    loading="lazy"
+
                   />
                 </div>
                 <div className="app-image app-image-two">
@@ -29,6 +31,8 @@ function AppInfo() {
                     alt="App feature 2"
                     height={"100%"}
                     width={"100%"}
+                    loading="lazy"
+
                   />
                 </div>
               </div>

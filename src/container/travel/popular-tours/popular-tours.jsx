@@ -1,14 +1,42 @@
 import React from "react"
 import PopularToursStyle from "./popular-tours.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import { FaArrowRightLong } from "react-icons/fa6"
 import PopularTourItem from "./popular-tour-item/popular-tour-item"
 import { Navigation } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
+import { getImage } from "gatsby-plugin-image"
 
-function PopularTours({ popularTours }) {
+function PopularTours() {
+  const data = useStaticQuery(graphql`
+    query travelPopularTours {
+      allTravelJson {
+        edges {
+          node {
+            travelPopularTours {
+              currentPrice
+              duration
+              link
+              previousPrice
+              reviewCount
+              ribbon
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {travelPopularTours} = data.allTravelJson.edges[0].node;
+
   return (
     <PopularToursStyle id="popular-tours" aria-label="Popular Tours">
       <div className="site-section section-spacing-medium site-popular-section">
@@ -38,8 +66,8 @@ function PopularTours({ popularTours }) {
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
             >
-              {popularTours &&
-                popularTours.map(
+              {travelPopularTours &&
+                travelPopularTours.map(
                   (
                     {
                       image,
@@ -53,11 +81,12 @@ function PopularTours({ popularTours }) {
                     },
                     index
                   ) => {
+                    const newImage = getImage(image.childImageSharp);
                     return (
                       <SwiperSlide key={`${title}-${index}`}>
                         <PopularTourItem
                           ribbon={ribbon}
-                          image={image}
+                          image={newImage}
                           title={title}
                           duration={duration}
                           reviewCount={reviewCount}

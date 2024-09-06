@@ -4,9 +4,32 @@ import AboutImgOne from "../../../common/assets/images/travel/about/about-image-
 import AboutImgTwo from "../../../common/assets/images/travel/about/about-image-two.webp"
 import AboutIcon from "../../../common/assets/images/travel/about/about-icon-three.webp"
 import AboutItem from "./about-item/about-item"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function About({ aboutItems }) {
+function About() {
+  const data = useStaticQuery(graphql`
+    query travelAbout {
+      allTravelJson {
+        edges {
+          node {
+            travelAboutItems {
+              content
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { travelAboutItems } = data.allTravelJson.edges[0].node
+
   return (
     <AboutStyle id="about" aria-label="About Our Company">
       <div className="site-section section-spacing-medium site-about-section">
@@ -17,25 +40,30 @@ function About({ aboutItems }) {
                 <div className="about-image about-image-one">
                   <img
                     src={AboutImgOne}
-                    alt="About image"
+                    alt="About one"
                     height={"100%"}
                     width={"100%"}
+                    loading="lazy"
                   />
                 </div>
                 <div className="about-image about-image-second">
                   <span className="shape-icon">
                     <img
                       src={AboutIcon}
-                      alt="About image"
+                      alt="About "
                       height={"100%"}
                       width={"100%"}
+                      loading="lazy"
+
                     />
                   </span>
                   <img
                     src={AboutImgTwo}
-                    alt="About image"
+                    alt="About two"
                     height={"100%"}
                     width={"100%"}
+                    loading="lazy"
+
                   />
                 </div>
               </div>
@@ -49,12 +77,13 @@ function About({ aboutItems }) {
                   </h2>
                 </header>
                 <div className="about-features-content mb-40">
-                  {aboutItems &&
-                    aboutItems.map(({ image, title, content }, index) => {
+                  {travelAboutItems &&
+                    travelAboutItems.map(({ image, title, content }, index) => {
+                      const newImage = getImage(image.childImageSharp)
                       return (
                         <AboutItem
                           key={`${title}- ${index}`}
-                          image={image}
+                          image={newImage}
                           title={title}
                           content={content}
                         />

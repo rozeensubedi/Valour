@@ -12,15 +12,14 @@ function DonateNow() {
               <header className="section-header">
                 <span className="sub-title">Donate Now</span>
                 <h2 className="site-title site-title-big mb-30">
-                Extend a Helping Hand to Those in Need
+                  Offer Compassionate Aid to Those Who Need It
                 </h2>
                 <div className="section-subtitle">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                  Curabitur in lacus non lorem vestibulum tincidunt. Praesent
-                  efficitur, justo non facilisis interdum, enim velit cursus
-                  leo, nec sodales enim augue eget eros. Fusce sed neque sed
-                  justo interdum convallis. Sed et nisl non odio suscipit
-                  fermentum.
+                  Offering compassionate aid means providing support with
+                  empathy and understanding, reaching out to those in difficult
+                  circumstances with care. By addressing both immediate needs
+                  and long-term challenges, we help individuals and communities
+                  rebuild their lives with dignity and hope.
                 </div>
               </header>
               <div className="donation-contact-info">
@@ -31,7 +30,7 @@ function DonateNow() {
                   <p>Have any question about donation?</p>
                   <span className="donation-number">
                     Call us now:
-                    <a href="tel:666-888-0000">666-888 0000</a>
+                    <a href="tel:666-888-0000"> 666-888 0000</a>
                   </span>
                 </div>
               </div>
@@ -45,8 +44,8 @@ function DonateNow() {
                 </div>
                 <div className="donate-form-content">
                   <p>
-                    Lorem ipsum dolor sit amet, conse ctetur adipisicing elit
-                    sed do eiusm od tempor ut labore.
+                    Your Generosity Transforms Lives – Every Donation Brings
+                    Hope and Creates Change!
                   </p>
                   <form>
                     <div className="form-group mb-30">
