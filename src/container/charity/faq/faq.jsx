@@ -20,12 +20,12 @@ function Faq({ faqs }) {
               <header className="section-header">
                 <span className="sub-title">our faq now</span>
                 <h2 className="site-title site-title-big">
-                  There's Donation of Center Can Do Question.
+                  Find Answers, Get Involved, Make an Impact
                 </h2>
                 <div className="section-subtitle">
-                  Poor address a range of simply application and infrastructure
-                  this of passages of available, but the majority have suffered
-                  poor alteration in some form.
+                  Find answers to your questions and learn how to get involved.
+                  Our FAQs provide clear information on our programs, donations,
+                  and volunteer opportunities.
                 </div>
               </header>
               <div className="faq-accordian-wrapper">

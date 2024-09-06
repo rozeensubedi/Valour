@@ -1,4 +1,4 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const AboutStyle = styled.section`
   .about-feature-list ul {
@@ -25,6 +25,12 @@ const AboutStyle = styled.section`
   @media only screen and (min-width: 1201px) {
     .site-about-section .column-6:last-child {
       padding-left: 4rem;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    text-align: center;
+    .about-feature-list ul {
+      grid-template-columns: 1fr;
     }
   }
 `

@@ -80,6 +80,21 @@ const BannerStyle = styled.section`
     .counter-title {
       margin-bottom: 2rem;
     }
+    .button {
+     text-align: center;
+    }
+  .token-title-detail {
+    justify-content: space-between;
+    text-align: left;
+  }
+  .token-title-detail span:first-child {
+    text-align: start;
+    flex: 1;
+  }
+  .token-title-detail span:last-child {
+    text-align: end;
+    flex: 1;
+  }
   }
 `
 

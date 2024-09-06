@@ -16,11 +16,6 @@ const DomainListStyle = styled.div`
     font-weight: 600;
   }
 
-  .domain-list {
-    margin: 0 0 2rem 0;
-    padding: 0;
-  }
-
   .domain-list li {
     border-bottom: 0.1rem solid rgb(237 237 237);
     padding: 3rem 0;

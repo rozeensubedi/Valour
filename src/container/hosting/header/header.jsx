@@ -56,7 +56,7 @@ function Header( ) {
               </div>
             </div>
             <nav
-              className="header-section header-section-middle"
+              className="header-section header-section-middle hide-on-small"
               aria-label="Main Navigation"
             >
               <ul className="nav-list">
@@ -112,11 +112,11 @@ function Header( ) {
             <div className="header-section header-section-right">
               <BasicModal
                 buttonClass={
-                  "button-outline button-big button-rounded-big hide-on-mobile"
+                  "button-outline button-rounded-big hide-on-mobile"
                 }
               />
               <Button
-                classList="button button-outline button-big button-rounded-big hide-on-mobile"
+                classList="button button-outline button-rounded-big hide-on-mobile"
                 text="Client Area"
                 link={"/contact-us"}
               />

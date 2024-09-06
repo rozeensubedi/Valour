@@ -126,13 +126,13 @@ function Footer() {
           </div>
           <div className="footer-bottom">
             <div className="column-row">
-              <div className="column column-6">
+              <div className="column column-6 column-xs-12">
                 <p>
                   Copyright {new Date().getFullYear()}, All Rights Reserved by
                   Valour
                 </p>
               </div>
-              <div className="column column-6">
+              <div className="column column-6 column-xs-12">
                 <div className="site-payment-gateway">
                   <span>We Accept</span>
                   {hostingFooterAcceptedPayments &&
@@ -148,7 +148,11 @@ function Footer() {
                             alt={`Accepted Payment ${index + 1}`}
                             loading="lazy"
                           /> */}
-                          <img src={newImage.images.fallback.src} alt={`Accepted Payment ${index+1}`} loading="lazy" />
+                          <img
+                            src={newImage.images.fallback.src}
+                            alt={`Accepted Payment ${index + 1}`}
+                            loading="lazy"
+                          />
                         </Link>
                       )
                     })}

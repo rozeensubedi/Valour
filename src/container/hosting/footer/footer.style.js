@@ -1,10 +1,8 @@
 import styled from "styled-components"
 
 const FooterStyleWrapper = styled.footer`
-padding-top:2rem;
-    .footer-branding
-    .brand-logo
-    img {
+  padding: 5rem 0;
+  .footer-branding .brand-logo img {
     max-height: 6rem;
     max-width: 32rem;
     height: inherit;
@@ -89,6 +87,14 @@ padding-top:2rem;
   }
   .footer-bottom .column-6:last-child {
     text-align: right;
+  }
+  @media only screen and (max-width: 767px) {
+    .site-payment-gateway{
+      justify-content: center;
+    }
+    .footer-bottom p{
+      text-align: center;
+    }
   }
 `
 

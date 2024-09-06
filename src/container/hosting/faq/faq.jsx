@@ -27,7 +27,7 @@ function Faq() {
     <FaqStyleWrapper className="site-section site-faq-section">
       <div className="wrapper">
         <div className="column-row">
-          <div className="column column-6 column-md-12 column-sm-12 mb-sm-50">
+          <div className="column column-6 column-md-12 column-sm-12 mb-md-50 mb-sm-50">
             <ContentImage image={FaqImage} />
           </div>
           <div className="column column-6 column-md-12 column-sm-12">

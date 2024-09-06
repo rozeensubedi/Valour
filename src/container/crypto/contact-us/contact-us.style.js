@@ -35,7 +35,7 @@ const ContactUsStyle = styled.section`
   .contact-info-text {
     font-weight: 500;
   }
-  .contact-info-item .column{
+  .contact-info-item .column {
     align-self: center;
   }
   .contact-us-form input[type="text"],
@@ -92,11 +92,11 @@ const ContactUsStyle = styled.section`
     height: 100%;
     padding: 1.8rem 0 !important;
     margin: 0 !important;
-    border: none ;
+    border: none;
   }
-    .subscribe-to-us input[type="email"]:focus{
-    border:none;
-    }
+  .subscribe-to-us input[type="email"]:focus {
+    border: none;
+  }
   .subscribe-input-wrapper input[type="submit"] {
     background: transparent;
     height: 100%;
@@ -120,6 +120,12 @@ const ContactUsStyle = styled.section`
     }
     .subscribe-to-us .wrapper {
       padding: 5rem 3.5rem;
+    }
+    .site-title {
+      text-align: center;
+    }
+    .contact-us-form form {
+      text-align: center;
     }
   }
 `

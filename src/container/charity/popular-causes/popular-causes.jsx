@@ -29,12 +29,12 @@ function PopularCauses({ popularCauses }) {
           <header className="section-header section-header-center">
             <span className="sub-title">Popular Causes</span>
             <h2 className="site-title site-title-big">
-            Support the Latest Causes with Your Donations
+              Contribute to Ongoing Efforts and Make a Difference
             </h2>
             <div className="section-subtitle">
-              Your generous donation is crucial in fostering positive change,
-              bringing hope to those in need, and making a lasting impact on
-              communities.
+              Your donation plays a vital role in driving impactful initiatives,
+              uplifting lives, and creating lasting improvements in communities
+              in need.
             </div>
           </header>
           <div className="causes-swiper-wrapper">
