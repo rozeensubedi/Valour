@@ -40,16 +40,12 @@ function Service() {
     <ServiceStyle>
       <div className="site-section site-service-section">
         <div className="wrapper">
-          <div className="column-row mb-40">
-            <div className="column column-12">
-              <header className="text-center mb-50">
-                <span className="sub-title">OUR SERVICES</span>
-                <h2 className="site-title site-title-big">
-                  Explore Our Most Popular Medical Services
-                </h2>
-              </header>
-            </div>
-          </div>
+          <header className="section-header section-header-center">
+            <span className="sub-title">OUR SERVICES</span>
+            <h2 className="site-title site-title-big">
+              Explore Our Most Popular Medical Services
+            </h2>
+          </header>
           <div className="column-row">
             {healthcareServices &&
               healthcareServices.map(

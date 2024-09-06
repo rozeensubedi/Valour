@@ -1,9 +1,12 @@
-import styled from "styled-components";
+import styled from "styled-components"
 
 const CategoryItemStyle = styled.div`
  .categories-detail {
-    padding: 4.5rem;
+    padding: 4rem 3rem;
     min-height: 35rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     background-color: var(--site-primary-color);
     color: var(--site-bg-color);
     border-radius: 1rem;
@@ -151,9 +154,9 @@ const CategoryItemStyle = styled.div`
     );
   }
   .categories-detail h3 {
-    margin-bottom: 3rem;
+    margin-bottom: 0;
     padding-bottom: 2rem;
-    border-bottom: 0.1rem solid #ffffff33;
+    border-bottom: 0.1rem solid rgb(255 255 255 / 20%);
   }
   .categories-section-content {
     position: relative;
@@ -188,27 +191,22 @@ const CategoryItemStyle = styled.div`
     justify-content: space-between;
     padding-bottom: 1rem;
   }
- 
   .categories-detail-info p {
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-    .categories-detail-info a {
-    border: 0.1rem solid #fff;
-    border-radius: 5rem;
-    font-size: 1.6rem;
+  .categories-detail-info a {
+    border-color: var( --site-bg-color);
     font-weight: 500;
     letter-spacing: 0.1rem;
-    padding: 2rem 3rem;
     text-transform: uppercase;
-    background-color: transparent;
   }
-      @media only screen and (max-width: 767px) {
+  @media only screen and (max-width: 767px) {
     .categories-detail {
       border-radius: 3rem;
-      padding:3rem;
+      padding:3rem 2rem;
       clip-path: none;
       overflow: hidden;
     }
@@ -217,6 +215,6 @@ const CategoryItemStyle = styled.div`
       right: 1.3rem;
     }
    
-`;
+`
 
 export default CategoryItemStyle

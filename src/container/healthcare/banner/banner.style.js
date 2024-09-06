@@ -1,7 +1,6 @@
 import styled from "styled-components"
 import BannerShape from "../../../common/assets/images/healthcare/banner/map-bg.webp"
 const BannerStyle = styled.div`
-
   .site-banner-section {
     position: relative;
     padding: 15rem 0 6rem;
@@ -15,14 +14,15 @@ const BannerStyle = styled.div`
   }
 
   .swiper-slide-visible .banner-left-content h2,
-  .swiper-slide-visible .banner-left-content p,
-  .swiper-slide-visible .banner-left-content button {
+  .swiper-slide-visible .banner-left-content .section-subtitle,
+  .swiper-slide-visible .banner-left-content a {
     transform: translateY(0);
     transition: 1000ms cubic-bezier(0.08, 0.28, 0.37, 0.99);
   }
   .swiper-slide .banner-left-content {
     opacity: 0;
     overflow: hidden;
+    min-height: 40rem;
   }
   .swiper-slide-visible .banner-left-content {
     opacity: 1;
@@ -55,11 +55,9 @@ const BannerStyle = styled.div`
     }
   }
   @media only screen and (max-width: 767px) {
-  
     .site-banner-section {
       padding: 8rem 0 5rem;
     }
-    
   }
 `
 export default BannerStyle

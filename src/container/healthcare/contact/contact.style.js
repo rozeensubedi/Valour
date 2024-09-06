@@ -6,15 +6,21 @@ const ContactUsStyle = styled.div`
     background-color: var(--site-primary-color);
     padding: 0;
   }
+  .site-contact-section .wrapper-fluid {
+    padding: 0;
+  }
   .contact-right-content,
   .contact-right-content img {
     height: 100%;
     object-fit: cover;
   }
   .contact-left-content {
-    width: 60rem;
+    max-width: 60rem;
     margin-left: auto;
     margin-right: 4rem;
+  }
+  .contact-left-content .site-title {
+    color: var(--site-alt-text-color);
   }
   .contact-left-content .sub-title,
   .contact-left-content .sub-title:before {
@@ -44,7 +50,10 @@ const ContactUsStyle = styled.div`
     text-indent: 0px !important;
     outline: none;
   }
-  .site-contact-section .column-6:first-child{
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+  }
+  .site-contact-section .column-6:first-child {
     align-self: center;
   }
   .from-items::placeholder {
@@ -52,7 +61,7 @@ const ContactUsStyle = styled.div`
   }
   @media only screen and (max-width: 1300px) {
     .contact-left-content {
-      width: 100%;
+      max-width: 100%;
       padding: 4rem;
       margin: 0;
     }

@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 const TestimonialItemStyle = styled.div`
- .testimonial-content-detail {
+  .testimonial-content-detail {
     position: relative;
     display: flex;
     justify-content: space-between;
@@ -12,19 +12,19 @@ const TestimonialItemStyle = styled.div`
     -webkit-box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.04);
     box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.04);
     border-radius: 2rem;
-    padding: 3rem;
+    padding: 4rem 5rem;
     min-height: 47rem;
   }
-    .review-stars > svg {
+  .review-stars > svg {
     margin-right: 0.5rem;
   }
   .review-text {
-    margin-bottom: -0.5em;
-    margin: 0 0 18px 0;
+    margin: 0;
+    margin-bottom: 1rem;
     color: #788094;
-    line-height: 1.75;
+    font-size: var(--site-font-size-small);
     display: -webkit-box;
-    -webkit-line-clamp: 6;
+    -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
@@ -35,7 +35,6 @@ const TestimonialItemStyle = styled.div`
   }
   .client-info-content p {
     display: block;
-    font-size: 1.4rem;
     margin-top: 0.5rem;
     margin-bottom: 0;
   }
@@ -44,7 +43,10 @@ const TestimonialItemStyle = styled.div`
     height: 10rem;
     object-fit: cover;
     border-radius: 50%;
+    padding: 0.4rem;
+    background-color: var(--site-bg-color);
     margin-bottom: 1.5rem;
+    border: 0.3rem solid var(--site-primary-color);
   }
-`;
+`
 export default TestimonialItemStyle;

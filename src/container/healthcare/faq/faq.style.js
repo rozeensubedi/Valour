@@ -6,6 +6,9 @@ const FaqStyleWrapper = styled.section`
     color: var(--site-alt-text-color);
     padding: 0;
   }
+  .section-header .site-title {
+    color: var(--site-alt-text-color);
+  }
   .accordian-item {
     border-radius: 2rem;
     margin-bottom: 2.4rem;
@@ -47,7 +50,7 @@ const FaqStyleWrapper = styled.section`
     margin-top: -0.7rem;
     color: #788094;
   }
-  .site-faq-section img {
+  .faq-content-image img {
     width: 100%;
     height: 80rem;
     object-fit: cover;
@@ -63,11 +66,17 @@ const FaqStyleWrapper = styled.section`
     color: var(--site-alt-text-color);
   }
   @media only screen and (max-width: 991px) {
-    .site-faq-section img{
-      height: 100%;
+    .faq-content-image img {
+      height: 70rem;
+      object-fit: contain;
     }
-    .site-section.site-faq-section{
-       padding-top: 8rem;
+    .site-section.site-faq-section {
+      padding-top: 9rem;
+    }
+  }
+  @media only screen and (max-width: 600px) {
+    .faq-content-image img {
+      height: 100%;
     }
   }
 `

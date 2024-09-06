@@ -105,7 +105,7 @@
             {
                 "animationAttribute": "fade-up",
                 "title": "Our Location",
-                "content": "<p>Search our locations to find the one nearest you Get the answers and assurance you deserve with accuracy you can trust.</p><a class='button' href='/'>Get DIRECTIONS</a>",
+                "content": "<p>Search our locations to find the one nearest you Get the answers and assurance you deserve with accuracy you can trust.</p><a class='button button-rounded-medium button-transparent button-outline' href='/'>Get DIRECTIONS</a>",
                 "icon": "FaLocationDot"
             },
             {
@@ -131,14 +131,6 @@
             {
                 "icon": "BiSolidCheckCircle",
                 "item": "State-of-the-Art Dental X-Rays"
-            },
-            {
-                "icon": "BiSolidCheckCircle",
-                "item": "Efficient and Accurate Results"
-            },
-            {
-                "icon": "BiSolidCheckCircle",
-                "item": "Complete Crown Restoration"
             }
         ],
         "healthcareServices": [

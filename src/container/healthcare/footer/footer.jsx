@@ -64,7 +64,7 @@ function Footer() {
           <div className="column-row mb-20">
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="footer-section-content">
-                <div className="footer-branding">
+                <div className="footer-branding mb-30">
                   <Link to="/" className="brand-logo">
                     <img src={LogoImg} alt="Heathcare Logo"></img>
                   </Link>
