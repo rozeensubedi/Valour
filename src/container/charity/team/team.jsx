@@ -11,9 +11,10 @@ function Team({ teamList }) {
             <span className="sub-title">Our Expert Team</span>
             <h2 className="site-title site-title-big">Meet The Team Member</h2>
             <div className="section-subtitle">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-              Suspendisse hendrerit turpis dui, eget ultricies. Morbi id tempus
-              nisi, a varius enim egetaugue neque.
+              Get to know the passionate individuals behind our mission. Our
+              dedicated team works tirelessly to bring positive change to
+              communities, driven by compassion and a shared commitment to
+              making a difference.
             </div>
           </header>
           <div className="column-row">

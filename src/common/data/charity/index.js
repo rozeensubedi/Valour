@@ -42,39 +42,39 @@ import BlogImgTwo from "../../assets/images/charity/blog/blog-image-two.webp"
 const data = {
   banner: [
     {
-      subTitle: "Non-Profit Charity Foundation",
-      title: "Empower Children Through Education",
+      subTitle: "Transforming Lives Together",
+      title: "Inspire Hope, Create Change",
       description:
-        "Join us in providing quality education to underprivileged children. Together, we can break the cycle of poverty and build a brighter future.",
+        "Be a part of a movement that empowers communities and transforms lives. Your support can spark lasting change and inspire hope where it's needed most.",
       image: BannerImgOne,
       link: "/",
     },
     {
-      subTitle: "Non-Profit Charity Foundation",
-      title: "Fight Global Hunger",
+      subTitle: "Community Health Initiatives",
+      title: "Promote Health & Wellness",
       description:
-        "Millions of people go to bed hungry every day. Your support can help provide nutritious meals to those in need and combat the hunger crisis.",
+        "Support our efforts to bring essential healthcare services to underserved communities. Your contribution can save lives and improve health outcomes.",
       image: BannerImgTwo,
       link: "/",
     },
     {
-      subTitle: "Non-Profit Charity Foundation",
-      title: "Support Education for All",
+      subTitle: "Environmental Conservation",
+      title: "Protect Our Planet",
       description:
-        "Every child deserves a chance to learn. Your donation can help us bring education to remote areas and ensure no child is left behind.",
+        "Get involved in our conservation projects aimed at preserving natural habitats and reducing carbon footprints. Together, we can create a sustainable future.",
       image: BannerImgThree,
       link: "/",
     },
     {
-      subTitle: "Non-Profit Charity Foundation",
-      title: "Raise Your Hands for Education",
+      subTitle: "Disaster Relief Fund",
+      title: "Help Rebuild Lives",
       description:
-        "Help us provide essential learning materials and resources to children in need. Together, we can create a world where every child thrives.",
+        "Provide immediate aid and long-term support to those affected by natural disasters. Your generosity can offer hope and recovery to those in need.",
       image: BannerImgFour,
       link: "/",
     },
   ],
-  
+
   navList: [
     { text: "Home", link: "/" },
     { text: "Causes", link: "#causes" },
@@ -127,14 +127,15 @@ const data = {
       link: "/",
     },
   ],
-  
+
   popularCauses: [
     {
       image: CausesImgOne,
       progress: 10,
       total: 1800,
       title: "Nutritious Meals for Rural Children",
-      description: "Help provide healthy and nutritious meals to children in rural areas who are facing food insecurity.",
+      description:
+        "Help provide healthy and nutritious meals to children in rural areas who are facing food insecurity.",
       nextStep: 500,
       link: "/",
     },
@@ -143,7 +144,8 @@ const data = {
       progress: 40,
       total: 2500,
       title: "Clean Water for Rural Communities",
-      description: "Support the installation of clean drinking water systems in villages lacking access to safe water.",
+      description:
+        "Support the installation of clean drinking water systems in villages lacking access to safe water.",
       nextStep: 800,
       link: "/",
     },
@@ -152,7 +154,8 @@ const data = {
       progress: 65,
       total: 3000,
       title: "Educational Support for Underprivileged Kids",
-      description: "Contribute to educational programs that empower underprivileged children with knowledge and skills.",
+      description:
+        "Contribute to educational programs that empower underprivileged children with knowledge and skills.",
       nextStep: 1200,
       link: "/",
     },
@@ -161,7 +164,8 @@ const data = {
       progress: 20,
       total: 1500,
       title: "Medical Assistance for Vulnerable Children",
-      description: "Provide critical medical care to children who are in desperate need of treatment and healthcare.",
+      description:
+        "Provide critical medical care to children who are in desperate need of treatment and healthcare.",
       nextStep: 600,
       link: "/",
     },
@@ -170,12 +174,13 @@ const data = {
       progress: 50,
       total: 2000,
       title: "Shelter for Homeless Families",
-      description: "Help build safe and secure shelters for families who have lost their homes due to natural disasters or poverty.",
+      description:
+        "Help build safe and secure shelters for families who have lost their homes due to natural disasters or poverty.",
       nextStep: 700,
       link: "/",
     },
   ],
-  
+
   counter: [
     {
       number: 1500,
@@ -198,11 +203,11 @@ const data = {
       icon: <FaHandsHelping size={50} color="var(--site-secondary-color)" />,
     },
   ],
-  
+
   teamList: [
     {
       name: "Ethel Daley",
-      designation: "Founder & CEO",
+      designation: "Leadership/Executive Team",
       image: TeamImgOne,
       socialLinks: [
         { link: "https://www.facebook.com", icon: <FaFacebook /> },
@@ -212,7 +217,7 @@ const data = {
     },
     {
       name: "James Smith",
-      designation: "Co-Founder & CTO",
+      designation: "Human Resources Team",
       image: TeamImgTwo,
       socialLinks: [
         { link: "https://www.facebook.com", icon: <FaFacebook /> },
@@ -223,7 +228,7 @@ const data = {
     },
     {
       name: "Sarah Johnson",
-      designation: "Project Manager",
+      designation: "Volunteer Coordination Team",
       image: TeamImgThree,
       socialLinks: [
         { link: "https://www.facebook.com", icon: <FaFacebook /> },
@@ -236,58 +241,62 @@ const data = {
   ],
   testimonials: [
     {
-      title: "Excellent communication and timely updates throughout our stay!",
-      description: "The team’s dedication to keeping me informed with regular updates, including pictures and videos, truly enhanced my experience. Their commitment to clear communication and support was remarkable.",
-      name: "Somalia D. Silva",
-      designation: "Business Manager",
+      title: "Truly compassionate and responsive support at every step",
+      description:
+        "The team’s strategic planning and coordination made all the difference. Their ability to manage complex tasks while keeping everyone informed ensured that our project was a resounding success.",
+      name: "David M. Thompson",
+      designation: "Project Coordinator",
       authorImage: AuthorImgOne,
     },
     {
-      title: "Exceptional service that surpassed all expectations!",
-      description: "The team’s professionalism and attentive service were outstanding. They demonstrated a high level of care and detail that went above and beyond, making the entire process smooth and satisfactory.",
-      name: "Johnathan M. Lee",
-      designation: "Project Coordinator",
+      title: "Outstanding care and attention to every detail",
+      description:
+        "Their deep connection with the community and attention to the unique needs of each individual truly impressed me. They worked tirelessly to create meaningful change, and their dedication was inspiring.",
+      name: "Emily R. Carter",
+      designation: "Community Advocate",
       authorImage: AuthorImgTwo,
     },
     {
-      title: "Impressed by their dedication and quality of care!",
-      description: "From start to finish, their service was impeccable. They kept me engaged and assured with their thorough approach and dedication, making sure every detail was attended to with care.",
-      name: "Emma L. Williams",
-      designation: "Marketing Director",
+      title: "Exceptional dedication and a genuine passion for helping",
+      description:
+        "The team's empathetic approach and understanding of social challenges were exceptional. They provided crucial support and resources that made a significant difference in the lives of those we served.",
+      name: "Michael S. Rivera",
+      designation: "Social Worker",
       authorImage: AuthorImgThree,
     },
     {
-      title: "Outstanding service that consistently exceeds expectations!",
-      description: "This team truly delivers on their promises. Their exceptional work ethic and commitment to client satisfaction make them stand out in a crowded field. Their dedication is truly unmatched.",
-      name: "Michael R. Scott",
-      designation: "CEO, Tech Innovators",
+      title: "Professional and heartfelt service from start to finish",
+      description:
+        "The team’s commitment to our mission was evident in every interaction. Their expertise and passion for making a difference helped us reach new heights and expand our impact.",
+      name: "Sarah L. Williams",
+      designation: "Nonprofit Director",
       authorImage: AuthorImgFour,
     },
   ],
-  
+
   faqs: [
     {
-      question: "Why is our cause so important?",
+      question: "How can I make a donation?",
       content:
-        "Our cause addresses critical issues affecting our community and beyond. Supporting our mission helps drive meaningful change, improve lives, and create a positive impact in the areas we serve.",
+        "You can make a donation through our website by clicking the Donate button. We accept various payment methods, including credit/debit cards and PayPal. For larger donations or to discuss specific giving options, please contact us directly.",
     },
     {
-      question: "How can I contribute to your charity?",
+      question: "How can I stay updated on your activities and impact?",
       content:
-        "You can contribute by making a donation, volunteering your time, or joining our events. Visit our 'Get Involved' page for more information on how you can participate and make a difference.",
+        "To stay informed, subscribe to our newsletter, follow us on social media, and regularly check our blog for updates and success stories. We also share regular impact reports and updates on our website.",
     },
     {
-      question: "How are my donations utilized?",
+      question: "How can I get updates?",
       content:
-        "Donations directly support our programs and services, with a focus on efficiency and transparency. We allocate funds to maximize impact and provide detailed reports on our 'Financials' page for full transparency.",
+        "Subscribe to our newsletter and follow us on social media. Check our blog for the latest news and impact stories.",
     },
     {
-      question: "What impact do your programs have?",
+      question: "How are event funds used?",
       content:
-        "Our programs achieve significant results in areas like education, health, and community support. We regularly share updates and success stories to demonstrate the positive changes your support helps us achieve.",
+        "Funds from events support specific programs and initiatives. Detailed allocations are included in our financial reports.",
     },
   ],
-  
+
   blogs: [
     {
       image: BlogImgOne,
@@ -306,7 +315,7 @@ const data = {
       link: "/",
     },
   ],
-  
+
   footerList: [
     {
       title: "Our Programs",

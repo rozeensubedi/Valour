@@ -27,7 +27,7 @@ function Testimonial({ testimonials }) {
               <header className="section-header">
                 <span className="sub-title">Testimonial</span>
                 <h2 className="site-title site-title-big">
-                  What Our People’s Say About Risehands
+                Changing Lives Together, Stories of Impact and Hope
                 </h2>
               </header>
               <div className="testimonial-section-swiper">
