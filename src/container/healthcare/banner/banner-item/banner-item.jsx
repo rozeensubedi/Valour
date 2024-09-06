@@ -1,6 +1,5 @@
 import React from "react"
 import BannerItemStyle from "./banner-item.style"
-import { GatsbyImage } from "gatsby-plugin-image"
 
 function BannerItem({ title, link, buttonText, image, content }) {
   return (
@@ -18,7 +17,8 @@ function BannerItem({ title, link, buttonText, image, content }) {
           </div>
           <div className="column column-6 column-sm-12">
             <div className="banner-right-content">
-              <GatsbyImage image={image} alt={`Banner for ${title}`} />
+              {/* <GatsbyImage image={image} alt={`Banner for ${title}`} /> */}
+              <img src={image.images.fallback.src} alt={`Banner for ${title}`} />
             </div>
           </div>
         </div>

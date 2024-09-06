@@ -23,7 +23,7 @@ function Faq() {
     }
   `)
 
-  const {healthcareFaqs} = data.allHealthcareJson.edges[0].node;
+  const { healthcareFaqs } = data.allHealthcareJson.edges[0].node
 
   const [expanded, setExpanded] = useState("panel0")
 

@@ -11,6 +11,7 @@ export const BannerStyle = styled.section`
   background-repeat: no-repeat;
   background-color: rgb(200 174 255 / 12%);
   overflow: hidden;
+  margin-bottom: 9rem;
 
   .column-6 {
     align-self: center;
@@ -56,6 +57,12 @@ export const BannerStyle = styled.section`
   @media only screen and (max-width: 1400px) {
     .banner-image {
       width: 70rem;
+      margin: 0 auto;
+    }
+  }
+  @media only screen and (max-width: 991px) {
+    .banner-image {
+      width: 100%;
     }
   }
 `

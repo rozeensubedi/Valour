@@ -4,7 +4,7 @@ import { IoIosArrowRoundForward } from "react-icons/io";
 
 function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonText}) {
   return (
-    <BlogItemStyle className="column column-4 column-sm-6 column-xs-12">
+    <BlogItemStyle className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
           <a href={link}>

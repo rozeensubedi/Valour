@@ -3,7 +3,7 @@ import {ContactUsStyleWrapper} from "./contact-us.style"
 import ContactFormArea from "./contact-form-area"
 function ContactUs() {
     return (
-        <ContactUsStyleWrapper className="site-section section-spacing-medium site-contact-section">
+        <ContactUsStyleWrapper className="site-section site-contact-section">
             <div className="wrapper">
                 <ContactFormArea/>
             </div>

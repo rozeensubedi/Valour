@@ -31,21 +31,19 @@ function Index({ pageContext }) {
       <Header />
       <Suspense fallback={<></>}>
         <Banner />
-        <Categories/>
+        <Categories />
         <About />
-        <Service/>
-        <Faq/>
-        <Testimonials/>
+        <Service />
+        <Faq />
+        <Testimonials />
         <ContactUs />
-        <Counter/>
-        <Team/>
-        <Partner/>
+        <Counter />
+        <Team />
+        <Partner />
         <Cta />
         <LatestBlog />
       </Suspense>
-      <Footer
-       
-      />
+      <Footer />
     </>
   )
 }

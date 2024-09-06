@@ -5,8 +5,8 @@ const FaqStyleWrapper = styled.section`
   background-image: url(${faqImgShape});
   background-position: top left;
   background-repeat: no-repeat;
-  background-size: auto;
-  padding: 6rem 0;
+  background-size: contain;
+  margin: 9rem 0;
 
   .column-row .column-6 {
     align-self: center;
@@ -15,7 +15,10 @@ const FaqStyleWrapper = styled.section`
   .accordian-item {
     border: none;
     padding: 0;
-    margin-bottom: 10px;
+    margin-bottom: 2rem;
+  }
+  .faq-content-wrapper .accordian-item:last-child {
+    margin-bottom: 0;
   }
 
   .accordian-title {
@@ -33,22 +36,27 @@ const FaqStyleWrapper = styled.section`
     padding: 1.5rem 4rem 1.5rem 3rem;
     font-weight: 700;
     text-align: left;
-    background-color: #f1f5ff;
+    background-color: rgb(216 227 255);
   }
 
   .accordian-content {
     font-size: var(--site-font-size-normal);
     font-weight: 400;
     padding: 2rem 4rem 3rem 3rem;
+    background-color: #f1f5ff;
   }
 
   .MuiAccordionSummary-root .Mui-expanded {
     color: var(--site-primary-color);
-    background-color: #f1f5ff;
+    background-color: rgb(216 227 255);
   }
 
   .site-faq-section .column-6:first-child {
     align-self: end;
+  }
+  @media only screen and (max-width: 1200px) {
+    background-image: none;
+    margin: 0;
   }
 `
 

@@ -3,16 +3,14 @@ import { TbBed } from "react-icons/tb"
 import { BsPerson } from "react-icons/bs"
 import { BiRectangle } from "react-icons/bi"
 import RoomCardStyle from "./room-card.style"
-import { GatsbyImage } from "gatsby-plugin-image"
 
-function RoomCard({title, people, beds,price, image}) {
-
-  
+function RoomCard({ title, people, beds, price, image }) {
   return (
     <RoomCardStyle>
       <div className="room-card-content">
         <div className="room-card-image mb-20">
-          <GatsbyImage image={image} alt={`Room: ${title}`} loading="lazy" />
+          {/* <GatsbyImage image={image} alt={`Room: ${title}`} loading="lazy" /> */}
+          <img src={image.images.fallback.src} alt={`Room: ${title}`} loading="lazy" />
           <div className="card-price">
             <span>from</span>
             <span className="site-title site-title-medium">{price}</span>

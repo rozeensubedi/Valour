@@ -108,6 +108,56 @@
         "alt": "Client Logo"
       }
     ],
+    "agencyBlogs": [
+      {
+        "date": "August 15, 2023",
+        "image": "../../assets/images/agency/blogs/blog-image-one.webp",
+        "title": "5 Key Branding Strategies to Elevate Your Business",
+        "content": "Learn the top strategies to build a strong brand identity and effectively communicate your value to customers in a competitive market.",
+        "link": "/",
+        "buttonText": "Read More"
+      },
+      {
+        "date": "July 22, 2023",
+        "image": "../../assets/images/agency/blogs/blog-image-two.webp",
+        "title": "How Digital Transformation Can Boost Healthcare",
+        "content": "Explore how healthcare providers are leveraging digital solutions to improve patient care and streamline operations.",
+        "link": "/",
+        "buttonText": "Read More"
+      },
+      {
+        "date": "June 10, 2023",
+        "image": "../../assets/images/agency/blogs/blog-image-three.webp",
+        "title": "The Power of UX: How to Design for User Engagement",
+        "content": "Discover best practices in UX design to keep users engaged and convert website visits into meaningful interactions.",
+        "link": "/",
+        "buttonText": "Read More"
+      },
+      {
+        "date": "May 30, 2023",
+        "image": "../../assets/images/agency/blogs/blog-image-four.webp",
+        "title": "Content Marketing Trends to Watch in 2024",
+        "content": "Stay ahead of the curve with the latest content marketing trends that will shape digital strategies in the coming year.",
+        "link": "/",
+        "buttonText": "Read More"
+      },
+      {
+        "date": "April 18, 2023",
+        "image": "../../assets/images/agency/blogs/blog-image-five.webp",
+        "title": "SEO Best Practices: How to Improve Your Search Ranking",
+        "content": "Master the essential SEO techniques to enhance your website’s visibility and attract more organic traffic.",
+        "link": "/",
+        "buttonText": "Read More"
+      },
+      {
+        "date": "March 12, 2020",
+        "image": "../../assets/images/agency/blogs/blog-image-six.webp",
+        "title": "Why Building Trust is Crucial in Customer Decision-Making",
+        "content": "Understand why customers value affirmation and trust during the buying process, and how to create confidence in your brand.",
+        "link": "/",
+        "buttonText": "Read More"
+      }
+    ],
     "agencyOurServices": [
       {
         "title": "Professional Website Design",
@@ -370,6 +420,41 @@
         "content": "Boost your website's ranking and attract more visitors with our comprehensive SEO and online marketing services. We tailor strategies to meet your goals and grow your brand.</br> Achieve measurable results with us.",
         "image": "../../assets/images/agency/slider/slider-image-three.webp",
         "alt": "Banner promoting SEO and online marketing services"
+      }
+    ],
+    "agencyCaseStudy": [
+      {
+        "tags": [
+          "Branding",
+          "Web Design"
+        ],
+        "title": "Innovative Health Solutions",
+        "content": "Service: Web Development, Branding. Client: HealthPlus. Industry: Healthcare. We helped HealthPlus rebrand and launch a new, responsive website, driving 30% more engagement and boosting patient signups through optimized user experiences.",
+        "buttonText": "View Case Study",
+        "link": "/",
+        "image": "../../assets/images/agency/case-study/cause-study-img.webp"
+      },
+      {
+        "tags": [
+          "Marketing",
+          "Strategy"
+        ],
+        "title": "Global Expansion for Tech Innovators",
+        "content": "Service: Market Expansion, Digital Strategy. Client: TechWave. Industry: Technology. We assisted TechWave in expanding into new markets across Europe, providing a tailored digital marketing strategy that increased their revenue by 25% within six months.",
+        "buttonText": "View Case Study",
+        "link": "/",
+        "image": "../../assets/images/agency/case-study/cause-study-img.webp"
+      },
+      {
+        "tags": [
+          "Digital Art",
+          "Illustrations"
+        ],
+        "title": "The Blade's Illusion",
+        "content": "Service: Branding, Marketing. Client: Umbrella Corp. Industry: Pharmaceuticals. We delivered a bold and creative branding campaign for Umbrella Corp., integrating digital art with a fresh visual identity that captured the market's attention.",
+        "buttonText": "View Case Study",
+        "link": "/",
+        "image": "../../assets/images/agency/case-study/cause-study-img.webp"
       }
     ]
   }
