@@ -8,8 +8,34 @@ import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
 import BannerSectionItem from "./banner-section-item/banner-section-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Banner({ banner }) {
+function Banner() {
+  const data = useStaticQuery(graphql`
+    query charityBanner {
+      allCharityJson {
+        edges {
+          node {
+            charityBanner {
+              link
+              subTitle
+              title
+              description
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {charityBanner} = data.allCharityJson.edges[0].node;
+
   return (
     <BannerStyle id="home">
       <div className="site-section site-banner-section">
@@ -26,16 +52,17 @@ function Banner({ banner }) {
             onSwiper={swiper => {}}
             onSlideChange={() => {}}
           >
-            {banner &&
-              banner.map(
+            {charityBanner &&
+              charityBanner.map(
                 ({ subTitle, title, description, image, link }, index) => {
+                  let newImage = getImage(image.childImageSharp);
                   return (
                     <SwiperSlide key={`${title}-${index}`}>
                       <BannerSectionItem
                         subTitle={subTitle}
                         title={title}
                         description={description}
-                        image={image}
+                        image={newImage}
                         link={link}
                         imageAlt={`Banner image for ${title}`}
                       />

@@ -31,13 +31,14 @@ function Categories() {
             {healthcareCategory &&
               healthcareCategory.map(
                 ({ title, content, icon, animationAttribute = "" }, index) => {
+                  let Icon = socialIcons[icon]
                   return (
                     <CategoryItem
                       animationAttribute={animationAttribute}
                       key={`category${index}`}
                       title={title}
                       content={content}
-                      icon={socialIcons[icon]}
+                      icon={<Icon/>}
                       altText={`Icon representing ${title}`}
                     />
                   )

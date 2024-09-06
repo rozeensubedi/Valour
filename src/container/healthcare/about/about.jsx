@@ -54,9 +54,10 @@ function About() {
                 <div className="about-section-feature">
                   <ul>
                     {healthcareAboutSectionFeatures && healthcareAboutSectionFeatures.map(({ icon, item }, index) => {
+                      const Icon = socialIcons[icon];
                       return (
                         <li key={`healthcareAboutSectionFeatures${index}`}>
-                          {socialIcons[icon]}
+                          {<Icon/>}
                           {item}
                         </li>
                       )

@@ -1,13 +1,12 @@
 import React from "react"
 import BannerStyle from "./banner.style"
 import CounterItemTime from "./counter-time-item/counter-time-item"
-import SiteButton from "./site-button/site-button"
 import { Link } from "gatsby"
 import Box from "@mui/material/Box"
 import Slider from "@mui/material/Slider"
 import { styled } from "@mui/material/styles"
 
-function Banner({ cryptoLogo, bannerImage }) {
+function Banner() {
   function valuetext(value) {
     return `${value}°C`
   }

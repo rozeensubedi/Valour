@@ -27,7 +27,7 @@ function TestimonialItem({title, description, authorImage, name, designation}) {
       <p>{description}</p>
       <div className="testimonial-author-content">
         <div className="testimonial-author-image">
-        <img src={authorImage} alt={`${name}'s portrait`} loading="lazy"/> {/* More descriptive alt text */}
+        <img src={authorImage.images.fallback.src} alt={`${name}'s portrait`} loading="lazy"/> {/* More descriptive alt text */}
         </div>
         <div className="testimonial-author-detail">
           <h4 className="site-title site-title-small">{name}</h4>

@@ -56,10 +56,11 @@ function Header() {
               <ul className="hide-on-small">
                 {travelSocialLinks &&
                   travelSocialLinks.map(({ link, text }, index) => {
+                    const Icon = socialIcons[text.toLowerCase()];
                     return (
                       <li key={`${text}-${index}`}>
                         <a href={link} aria-label="social-link">
-                          {socialIcons[text.toLowerCase()]}
+                          {<Icon/>}
                         </a>
                       </li>
                     )

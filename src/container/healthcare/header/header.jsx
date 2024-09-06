@@ -50,10 +50,11 @@ function Header() {
                 <ul>
                   {healthcareBasicInfo &&
                     healthcareBasicInfo.map(({ icon, text }, index) => {
+                      let Icon = socialIcons[icon];
                       return (
                         <li key={`${text}-${index}`}>
                           <span className="icons-items">
-                            {socialIcons[icon]}
+                            {<Icon/>}
                           </span>
                           <span className="title-items" aria-hidden="true">
                             {text}
@@ -67,6 +68,7 @@ function Header() {
                 <ul>
                   {healthcareSocialLinks &&
                     healthcareSocialLinks.map(({ link, name }, index) => {
+                      const Icon = socialIcons[name];
                       return (
                         <li key={`${name}-${index}`}>
                           <a
@@ -75,7 +77,7 @@ function Header() {
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            {socialIcons[name]}
+                            {Icon()}
                           </a>
                         </li>
                       )

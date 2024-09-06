@@ -19,7 +19,7 @@ const Partner = lazy(() => import("../../partner/partner"))
 const Cta = lazy(() => import("../../cta/cta"))
 const LatestBlog = lazy(() => import("../../latest-post/latest-post"))
 
-function Index({ pageContext }) {
+function Index() {
   useEffect(() => {
     AOS.init({ duration: 2000 }) // Adjust the duration as needed
   }, [])

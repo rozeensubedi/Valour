@@ -5,7 +5,6 @@ import CryptoGlobalStyle from "../../crypto.style"
 import Banner from "../../banner/banner"
 import Header from "../../header/header"
 import { Seo } from "../../../../common/components/seo"
-import data from "../../../../common/data/crypto"
 import Highlights from "../../highlights/highlights"
 
 // Lazy load components
@@ -28,22 +27,22 @@ function Home() {
       <CryptoGlobalStyle />
       <Seo />
       <Highlights/>
-      <Header navList={data.navList} logoImage={data.LogoImage} />
-      <Banner cryptoLogo={data.cryptoLogo} bannerImage={data.bannerImage} />
+      <Header  />
+      <Banner  />
       <Suspense fallback={<div>Loading...</div>}>
-        <About aboutItems={data.aboutItems} aboutImage={data.aboutImage} />
-        <MarketUpdate tableItems={data.tableItems} />
+        <About />
+        <MarketUpdate />
         <Roadmap />
-        <IntroToUs introList={data.introList} />
-        <OurPartners partners={data.ourPartners} />
-        <SaleCountdown tokenSaleList={data.tokenSaleList} />
-        <OurApp ourAppFeatures={data.ourAppFeatures} appsLogo={data.appsLogo} />
-        <GetStarted getStartedSteps={data.getStartedSteps} />
-        <Team teamList={data.teamList}/>
-        <Faq faqOne={data.faqsOne} faqTwo={data.faqsTwo}/>
-        <ContactUs getInTouch={data.getInTouch}/>
-        <Blogs blogItems={data.blogItems}/>
-        <Footer logoImage={data.LogoImage} footerList={data.footerList}/>
+        <IntroToUs />
+        <OurPartners />
+        <SaleCountdown />
+        <OurApp />
+        <GetStarted />
+        <Team />
+        <Faq />
+        <ContactUs />
+        <Blogs />
+        <Footer />
 
       </Suspense>
     </>

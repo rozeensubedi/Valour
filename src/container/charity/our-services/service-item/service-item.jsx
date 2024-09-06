@@ -6,7 +6,7 @@ function ServiceItem({ image, title, description, link }) {
   return (
     <div className="service-section-content">
       <div className="service-content-image">
-      <img src={image} alt={title} loading="lazy" />
+      <img src={image.images.fallback.src} alt={title} loading="lazy" />
       </div>
       <div className="service-content-detail">
         <h3 className="site-title site-title-medium">{title}</h3>

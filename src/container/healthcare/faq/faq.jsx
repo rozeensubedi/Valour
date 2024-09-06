@@ -42,12 +42,14 @@ function Faq() {
                   healthcareFaqs.map(
                     ({ title, content, openingIcon, closingIcon }, index) => {
                       let prefix = index > 9 ? index : "0" + index
+                      const OpeningIcon = socialIcons[openingIcon];
+                      const ClosingIcon = socialIcons[closingIcon];
                       return (
                         <AccordianItem
                           key={`accordianfaq-${index}`}
                           expanded={expanded}
-                          openingIcon={socialIcons[openingIcon]}
-                          closingIcon={socialIcons[closingIcon]}
+                          openingIcon={<OpeningIcon/>}
+                          closingIcon={<ClosingIcon/>}
                           handleChange={() => {
                             setExpanded(`panel${index}`)
                           }}

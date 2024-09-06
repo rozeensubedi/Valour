@@ -117,10 +117,12 @@ function Team() {
                             <ul className="team-social-link">
                               {socialLinks &&
                                 socialLinks.map(({ link, icon }, index) => {
+                                  const Icon = socialIcons[icon];
+
                                   return (
                                     <li key={`socialLink-team-${index}`}>
                                       <a href={link} aria-label="social-icon">
-                                        {socialIcons[icon]}
+                                     {<Icon/>}
                                       </a>
                                     </li>
                                   )

@@ -17,7 +17,6 @@ const Navbar = React.memo(({ navbarItems }) => {
   }
 
   const navbarImage = getImage(navbarItems.image.childImageSharp.gatsbyImageData);
-console.log(navbarImage.images.fallback.src);
 
   return (
     <nav

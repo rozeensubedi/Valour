@@ -1,421 +1,625 @@
 [
-    {
-        "cryptoNavList": [
-          { "title": "Home", "link": "#home" },
-          { "title": "Roadmap", "link": "#roadmap" },
-          { "title": "Team", "link": "#team" },
-          { "title": "FAQ", "link": "#faq" }
-        ],
-        "cryptoSiteButton": [
-          { "link": "/", "content": "BUY TOKENS -25% OFF" },
-          { "link": "/", "content": "WHITEPAPER" }
-        ],
-        "cryptoLogo": [
-          { "icon": "<BsCurrencyBitcoin size={25} />", "text": "Bitcoin" },
-          { "icon": "<SiEthereum size={25} />", "text": "Ethereum" },
-          { "icon": "<FaLitecoinSign size={25} />", "text": "Litecoin" },
-          { "icon": "<SiRipple size={20} />", "text": "Ripple" }
-        ],
-            "cryptoBannerImage": "../../assets/images/crypto/banner/banner-image.webp",
-            "cryptoLogoImage": "../../assets/images/crypto/header/logo.webp",
-
-
-            "cryptoAboutItems": [
-              "Strategic Blockchain Solutions",
-              "ICO Management",
-              "Financial Advisory",
-              "Contract Development",
-              "Crypto Guidance",
-              "Compliance Services"
-            ],
-            "cryptoTableItems": [
-                {
-                  "coinName": "Bitcoin",
-                  "coinSubName": "BTC",
-                  "coinLink": "/",
-                  "coinIcon": "<FaBitcoin size={20} color=\"#f7931a\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "+1.45%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-up.webp"
-                },
-                {
-                  "coinName": "Ethereum",
-                  "coinSubName": "ETH",
-                  "coinLink": "/",
-                  "coinIcon": "<FaEthereum size={20} color=\"#555abe\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "-5.12%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-down.webp"
-                },
-                {
-                  "coinName": "BNB",
-                  "coinSubName": "BNB/UDS",
-                  "coinLink": "/",
-                  "coinIcon": "<FaAirbnb size={20} color=\"#eed671\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "-3.75%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-down.webp"
-                },
-                {
-                  "coinName": "Tether",
-                  "coinSubName": "USDT/USD",
-                  "coinLink": "/",
-                  "coinIcon": "<SiTether size={20} color=\"#1ba27a\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "+1.45%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-up.webp"
-                },
-                {
-                  "coinName": "Solana",
-                  "coinSubName": "SOL",
-                  "coinLink": "/",
-                  "coinIcon": "<SiSolana size={20} color=\"#555abe\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "+1.45%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-up.webp"
-                },
-                {
-                  "coinName": "XRP",
-                  "coinSubName": "XRP",
-                  "coinLink": "/",
-                  "coinIcon": "<RiXrpLine size={20} color=\"#f7931a\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "-2.22%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-down.webp"
-                },
-                {
-                  "coinName": "Cardano",
-                  "coinSubName": "ADA",
-                  "coinLink": "/",
-                  "coinIcon": "<SiRipple size={20} color=\"#ffde50\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "+0.8%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-up.webp"
-                },
-                {
-                  "coinName": "Avalanche",
-                  "coinSubName": "AVAX",
-                  "coinLink": "/",
-                  "coinIcon": "<FaHillAvalanche size={20} color=\"#555abe\" />",
-                  "lastPrice": "$56,623.54",
-                  "percentage": "+1.41%",
-                  "marketCap": "$880,423,640,582",
-                  "graph": "../../assets/images/crypto/market-update/graph-up.webp"
-                }
-              ],
-              "cryptoIntroList": [
-                {
-                  "title": "Real-Time Crypto Prices",
-                  "content": "Track live cryptocurrency prices and explore various trading options including Spot Trade, Futures Trade, P2P, Staking, Mining, and Margin trading."
-                },
-                {
-                  "title": "Secure Wallet Integration",
-                  "content": "Connect your cryptocurrency wallets effortlessly with advanced encryption for secure transactions and trading."
-                }
-              ],
-              "cryptoOurPartners": [
-                "../../assets/images/crypto/partners/partner-image-one.webp",
-                "../../assets/images/crypto/partners/partner-image-two.webp",
-                "../../assets/images/crypto/partners/partner-image-three.webp",
-                "../../assets/images/crypto/partners/partner-image-four.webp",
-                "../../assets/images/crypto/partners/partner-image-five.webp",
-                "../../assets/images/crypto/partners/partner-image-one.webp",
-                "../../assets/images/crypto/partners/partner-image-two.webp"
-              ],
-              "cryptoTokenSaleList": [
-                "Exclusive Investment Access",
-                "Detailed Token Distribution",
-                "Project Roadmap & Key Dates",
-                "Whitelist Enrollment",
-                "Early Bird Incentives",
-                "Staking Benefits & Rewards"
-              ],
-              "cryptoOurAppFeatures": [
-                {
-                  "title": "Live Crypto Prices",
-                  "content": "Get instant updates on cryptocurrency prices to monitor the value of your assets in real time and make smart trading decisions."
-                },
-                {
-                  "title": "Secure Wallet Management",
-                  "content": "Link and manage your crypto wallets securely within the app, with top-notch encryption to keep your digital assets safe."
-                },
-                {
-                  "title": "Powerful Trading Tools",
-                  "content": "Access advanced tools like interactive charts, automated trading setups, and live market alerts to enhance your trading strategy."
-                },
-                {
-                  "title": "Detailed Transaction Records",
-                  "content": "View comprehensive records of all your transactions and trades. Easily track your financial activities and generate reports for better oversight."
-                }
-              ],
-              "cryptoAppsLogo": [
-                { "image": "../../assets/images/crypto/our-app/google-play.svg", "text": "Google Play" },
-                { "image": "../../assets/images/crypto/our-app/android.svg", "text": "Android" },
-                { "image": "../../assets/images/crypto/our-app/app-store.svg", "text": "App Store" },
-                { "image": "../../assets/images/crypto/our-app/windows.svg", "text": "Windows" }
-              ],
-              "cryptoGetStartedSteps": [
-                {
-                  "image": "../../assets/images/crypto/get-started/started-image-one.webp",
-                  "title": "Verify Your Identity",
-                  "content": "Complete KYC to access all features and comply with regulations."
-                },
-                {
-                  "image": "../../assets/images/crypto/get-started/started-image-two.webp",
-                  "title": "Secure Your Account",
-                  "content": "Enable 2FA and use a strong password to protect your account."
-                },
-                {
-                  "image": "../../assets/images/crypto/get-started/started-image-three.webp",
-                  "title": "Deposit Funds",
-                  "content": "Add funds to your wallet to start trading and investing."
-                }
-              ],
-              "cryptoTeamList": [
-                {
-                  "name": "Li Qin Kuo",
-                  "designation": "Blockchain Architect",
-                  "image": "../../assets/images/crypto/team/team-image-one.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                },
-                {
-                  "name": "Kent S. Galloway",
-                  "designation": "Lead Contract Developer",
-                  "image": "../../assets/images/crypto/team/team-image-two.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                },
-                {
-                  "name": "Sophia Martinez",
-                  "designation": "Chief Technology Officer",
-                  "image": "../../assets/images/crypto/team/team-image-three.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                },
-                {
-                  "name": "Yuvhen Oleksiy",
-                  "designation": "Marketing Strategist",
-                  "image": "../../assets/images/crypto/team/team-image-four.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                },
-                {
-                  "name": "Gerardo Arambula",
-                  "designation": "Marketer",
-                  "image": "../../assets/images/crypto/team/team-image-five.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                },
-                {
-                    "name": "Candida Young",
-                    "designation": "Entrepreneur",
-                    "image": "../../assets/images/crypto/team/team-image-six.webp",
-                    "socialLinkOne": [
-                      { "text": "Facebook", "link": "https://www.facebook.com" },
-                      { "text": "Twitter", "link": "https://www.twitter.com" }
-                    ],
-                    "socialLinkTwo": [
-                      { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                      { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                    ]
-                  },
-                {
-                  "name": "Matthew Hudgins",
-                  "designation": "Blockchain Entrepreneur",
-                  "image": "../../assets/images/crypto/team/team-image-seven.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                },
-                {
-                  "name": "Sherry Buttram",
-                  "designation": "Fin-Tech Investor",
-                  "image": "../../assets/images/crypto/team/team-image-eight.webp",
-                  "socialLinkOne": [
-                    { "text": "Facebook", "link": "https://www.facebook.com" },
-                    { "text": "Twitter", "link": "https://www.twitter.com" }
-                  ],
-                  "socialLinkTwo": [
-                    { "text": "Linkedin", "link": "https://www.linkedin.com" },
-                    { "text": "Pinterest", "link": "https://www.pinterest.com" }
-                  ]
-                }
-              ],
-              "cryptoFaqsOne": [
-                {
-                  "titleText": "What is Valour Token?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "Valour Token is a digital currency used on our platform for various transactions. It offers benefits such as reduced fees and faster processing times."
-                },
-                {
-                  "titleText": "How do I create a Valour Token wallet?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "To create a wallet, log in to your account and navigate to the 'Wallet' section. Click on 'Create Wallet' and follow the on-screen instructions."
-                },
-                {
-                  "titleText": "How can I sell Valour Tokens?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "To sell Valour Tokens, go to the trading section of your account. Select Valour Token, enter the amount you wish to sell, and confirm the transaction."
-                },
-                {
-                  "titleText": "Can I stake Valour Tokens?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "Yes, you can stake Valour Tokens to earn rewards. Navigate to the staking section of your account, choose the amount you want to stake, and follow the instructions."
-                },
-                {
-                  "titleText": "What are the trading fees for Valour Token?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "Trading fees for Valour Tokens vary based on the trading pair and transaction type. Please check the fee schedule in the trading section for detailed information."
-                }
-              ],
-              "cryptoFaqsTwo": [
-                {
-                  "titleText": "How do I transfer Valour Tokens to another wallet?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "To transfer Valour Tokens, go to the wallet section of your account, select Valour Token, enter the recipient's wallet address, and confirm the transfer."
-                },
-                {
-                  "titleText": "What is the minimum amount to buy Valour Token?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "The minimum amount to buy Valour Token is 10 VAL. Purchase Valour Tokens through the trading section of your account."
-                },
-                {
-                  "titleText": "Is there a mobile app for managing Valour Tokens?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "Yes, our mobile app is available for iOS and Android. Download it from the App Store or Google Play to manage your Valour Tokens on the go."
-                },
-                {
-                  "titleText": "How do I contact support for Valour Token issues?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "For issues with Valour Tokens, contact our support team via the support section in your account or email support@example.com."
-                },
-                {
-                  "titleText": "What are the benefits of holding Valour Tokens?",
-                  "openingIcon": "<FiMinus size={20} />",
-                  "closingIcon": "<FaPlus size={20} />",
-                  "content": "Holding Valour Tokens offers benefits like reduced transaction fees, access to exclusive features, and eligibility for special promotions."
-                }
-              ],
-              "cryptoGetInTouch": [
-                {
-                  "text": "123 Main Street, Suite 100<br/>Anytown, CA 12345, USA",
-                  "icon": "<FaRegAddressCard size={40} color='var(--site-primary-color)' />"
-                },
-                {
-                  "text": "Monday - Friday: 9:00 AM - 6:00 PM<br/>Saturday - Sunday: Closed",
-                  "icon": "<FaRegCalendarDays size={40} color='var(--site-primary-color)' />"
-                },
-                {
-                  "text": "Phone: +1 234 567 890<br/>Email: no-reply@wpmotif.com<br/>We respond within 24 hours",
-                  "icon": "<FaPhoneAlt size={40} color='var(--site-primary-color)' />"
-                }
-              ],
-              "cryptoBlogItems": [
-                {
-                  "location": "London, UK",
-                  "title": "Decentralization Unleashed: The Impact of Blockchain on Global Industries",
-                  "date": "30/08/2024",
-                  "time": "11:00 AM",
-                  "link": "/",
-                  "image": "../../assets/images/crypto/events/event-image-one.webp"
-                },
-                {
-                  "location": "Singapore",
-                  "title": "Understanding Crypto Regulations: What You Need to Know for 2024",
-                  "date": "05/09/2024",
-                  "time": "2:00 PM",
-                  "link": "/",
-                  "image": "../../assets/images/crypto/events/event-image-two.webp"
-                },
-                {
-                  "location": "Tokyo, Japan",
-                  "title": "NFTs Beyond Art: Exploring Emerging Use Cases and Innovations",
-                  "date": "12/09/2024",
-                  "time": "10:00 AM",
-                  "link": "/",
-                  "image": "../../assets/images/crypto/events/event-image-three.webp"
-                }
-              ],
-              "cryptoFooterList": [
-                {
-                  "title": "Company",
-                  "content": [
-                    { "link": "/", "text": "About Us" },
-                    { "link": "/", "text": "Careers" },
-                    { "link": "/", "text": "Press" },
-                    { "link": "/", "text": "Blog" }
-                  ]
-                },
-                {
-                  "title": "Resources",
-                  "content": [
-                    { "link": "/", "text": "Help Center" },
-                    { "link": "/", "text": "Community" },
-                    { "link": "/", "text": "Guides" },
-                    { "link": "/", "text": "Terms & Conditions" }
-                  ]
-                },
-                {
-                  "title": "Contact",
-                  "content": [
-                    { "link": "/", "text": "Support" },
-                    { "link": "/", "text": "Partnerships" },
-                    { "link": "/", "text": "Feedback" },
-                    { "link": "/", "text": "Our Location" }
-                  ]
-                }
-              ]
+  {
+    "cryptoNavList": [
+      {
+        "title": "Home",
+        "link": "#home"
+      },
+      {
+        "title": "Roadmap",
+        "link": "#roadmap"
+      },
+      {
+        "title": "Team",
+        "link": "#team"
+      },
+      {
+        "title": "FAQ",
+        "link": "#faq"
       }
+    ],
+    "cryptoSiteButton": [
+      {
+        "link": "/",
+        "content": "BUY TOKENS -25% OFF"
+      },
+      {
+        "link": "/",
+        "content": "WHITEPAPER"
+      }
+    ],
+    "cryptoLogo": [
+      {
+        "icon": "<BsCurrencyBitcoin size={25} />",
+        "text": "Bitcoin"
+      },
+      {
+        "icon": "<SiEthereum size={25} />",
+        "text": "Ethereum"
+      },
+      {
+        "icon": "<FaLitecoinSign size={25} />",
+        "text": "Litecoin"
+      },
+      {
+        "icon": "<SiRipple size={20} />",
+        "text": "Ripple"
+      }
+    ],
+    "cryptoBannerImage": "../../assets/images/crypto/banner/banner-image.webp",
+    "cryptoLogoImage": "../../assets/images/crypto/header/logo.webp",
+    "cryptoAboutItems": [
+      "Strategic Blockchain Solutions",
+      "ICO Management",
+      "Financial Advisory",
+      "Contract Development",
+      "Crypto Guidance",
+      "Compliance Services"
+    ],
+    "cryptoTableItems": [
+      {
+        "coinName": "Bitcoin",
+        "coinSubName": "BTC",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "FaBitcoin",
+          "size": 20,
+          "color": "#f7931a"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "+1.45%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-up.webp"
+      },
+      {
+        "coinName": "Ethereum",
+        "coinSubName": "ETH",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "FaEthereum",
+          "size": 20,
+          "color": "#555abe"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "-5.12%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-down.webp"
+      },
+      {
+        "coinName": "BNB",
+        "coinSubName": "BNB/UDS",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "FaAirbnb",
+          "size": 20,
+          "color": "#eed671"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "-3.75%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-down.webp"
+      },
+      {
+        "coinName": "Tether",
+        "coinSubName": "USDT/USD",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "SiTether",
+          "size": 20,
+          "color": "#1ba27a"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "+1.45%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-up.webp"
+      },
+      {
+        "coinName": "Solana",
+        "coinSubName": "SOL",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "SiSolana",
+          "size": 20,
+          "color": "#555abe"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "+1.45%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-up.webp"
+      },
+      {
+        "coinName": "XRP",
+        "coinSubName": "XRP",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "RiXrpLine",
+          "size": 20,
+          "color": "#f7931a"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "-2.22%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-down.webp"
+      },
+      {
+        "coinName": "Cardano",
+        "coinSubName": "ADA",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "SiRipple",
+          "size": 20,
+          "color": "#ffde50"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "+0.8%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-up.webp"
+      },
+      {
+        "coinName": "Avalanche",
+        "coinSubName": "AVAX",
+        "coinLink": "/",
+        "coinIcon": {
+          "icon": "FaHillAvalanche",
+          "size": 20,
+          "color": "#555abe"
+        },
+        "lastPrice": "$56,623.54",
+        "percentage": "+1.41%",
+        "marketCap": "$880,423,640,582",
+        "graph": "../../assets/images/crypto/market-update/graph-up.webp"
+      }
+    ],
+    "cryptoIntroList": [
+      {
+        "title": "Real-Time Crypto Prices",
+        "content": "Track live cryptocurrency prices and explore various trading options including Spot Trade, Futures Trade, P2P, Staking, Mining, and Margin trading."
+      },
+      {
+        "title": "Secure Wallet Integration",
+        "content": "Connect your cryptocurrency wallets effortlessly with advanced encryption for secure transactions and trading."
+      }
+    ],
+    "cryptoOurPartners": [
+      "../../assets/images/crypto/partners/partner-image-one.webp",
+      "../../assets/images/crypto/partners/partner-image-two.webp",
+      "../../assets/images/crypto/partners/partner-image-three.webp",
+      "../../assets/images/crypto/partners/partner-image-four.webp",
+      "../../assets/images/crypto/partners/partner-image-five.webp",
+      "../../assets/images/crypto/partners/partner-image-one.webp",
+      "../../assets/images/crypto/partners/partner-image-two.webp"
+    ],
+    "cryptoTokenSaleList": [
+      "Exclusive Investment Access",
+      "Detailed Token Distribution",
+      "Project Roadmap & Key Dates",
+      "Whitelist Enrollment",
+      "Early Bird Incentives",
+      "Staking Benefits & Rewards"
+    ],
+    "cryptoOurAppFeatures": [
+      {
+        "title": "Live Crypto Prices",
+        "content": "Get instant updates on cryptocurrency prices to monitor the value of your assets in real time and make smart trading decisions."
+      },
+      {
+        "title": "Secure Wallet Management",
+        "content": "Link and manage your crypto wallets securely within the app, with top-notch encryption to keep your digital assets safe."
+      },
+      {
+        "title": "Powerful Trading Tools",
+        "content": "Access advanced tools like interactive charts, automated trading setups, and live market alerts to enhance your trading strategy."
+      },
+      {
+        "title": "Detailed Transaction Records",
+        "content": "View comprehensive records of all your transactions and trades. Easily track your financial activities and generate reports for better oversight."
+      }
+    ],
+    "cryptoAppsLogo": [
+      {
+        "image": "../../assets/images/crypto/our-app/google-play.svg",
+        "text": "Google Play"
+      },
+      {
+        "image": "../../assets/images/crypto/our-app/android.svg",
+        "text": "Android"
+      },
+      {
+        "image": "../../assets/images/crypto/our-app/app-store.svg",
+        "text": "App Store"
+      },
+      {
+        "image": "../../assets/images/crypto/our-app/windows.svg",
+        "text": "Windows"
+      }
+    ],
+    "cryptoGetStartedSteps": [
+      {
+        "image": "../../assets/images/crypto/get-started/started-image-one.webp",
+        "title": "Verify Your Identity",
+        "content": "Complete KYC to access all features and comply with regulations."
+      },
+      {
+        "image": "../../assets/images/crypto/get-started/started-image-two.webp",
+        "title": "Secure Your Account",
+        "content": "Enable 2FA and use a strong password to protect your account."
+      },
+      {
+        "image": "../../assets/images/crypto/get-started/started-image-three.webp",
+        "title": "Deposit Funds",
+        "content": "Add funds to your wallet to start trading and investing."
+      }
+    ],
+    "cryptoTeamList": [
+      {
+        "name": "Li Qin Kuo",
+        "designation": "Blockchain Architect",
+        "image": "../../assets/images/crypto/team/team-image-one.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Kent S. Galloway",
+        "designation": "Lead Contract Developer",
+        "image": "../../assets/images/crypto/team/team-image-two.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Sophia Martinez",
+        "designation": "Chief Technology Officer",
+        "image": "../../assets/images/crypto/team/team-image-three.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Yuvhen Oleksiy",
+        "designation": "Marketing Strategist",
+        "image": "../../assets/images/crypto/team/team-image-four.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Gerardo Arambula",
+        "designation": "Marketer",
+        "image": "../../assets/images/crypto/team/team-image-five.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Candida Young",
+        "designation": "Entrepreneur",
+        "image": "../../assets/images/crypto/team/team-image-six.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Matthew Hudgins",
+        "designation": "Blockchain Entrepreneur",
+        "image": "../../assets/images/crypto/team/team-image-seven.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      },
+      {
+        "name": "Sherry Buttram",
+        "designation": "Fin-Tech Investor",
+        "image": "../../assets/images/crypto/team/team-image-eight.webp",
+        "socialLinkOne": [
+          {
+            "text": "Facebook",
+            "link": "https://www.facebook.com"
+          },
+          {
+            "text": "Twitter",
+            "link": "https://www.twitter.com"
+          }
+        ],
+        "socialLinkTwo": [
+          {
+            "text": "Linkedin",
+            "link": "https://www.linkedin.com"
+          },
+          {
+            "text": "Pinterest",
+            "link": "https://www.pinterest.com"
+          }
+        ]
+      }
+    ],
+    "cryptoFaqsOne": [
+      {
+        "titleText": "What is Valour Token?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "Valour Token is a digital currency used on our platform for various transactions. It offers benefits such as reduced fees and faster processing times."
+      },
+      {
+        "titleText": "How do I create a Valour Token wallet?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "To create a wallet, log in to your account and navigate to the 'Wallet' section. Click on 'Create Wallet' and follow the on-screen instructions."
+      },
+      {
+        "titleText": "How can I sell Valour Tokens?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "To sell Valour Tokens, go to the trading section of your account. Select Valour Token, enter the amount you wish to sell, and confirm the transaction."
+      },
+      {
+        "titleText": "Can I stake Valour Tokens?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "Yes, you can stake Valour Tokens to earn rewards. Navigate to the staking section of your account, choose the amount you want to stake, and follow the instructions."
+      },
+      {
+        "titleText": "What are the trading fees for Valour Token?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "Trading fees for Valour Tokens vary based on the trading pair and transaction type. Please check the fee schedule in the trading section for detailed information."
+      }
+    ],
+    "cryptoFaqsTwo": [
+      {
+        "titleText": "How do I transfer Valour Tokens to another wallet?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "To transfer Valour Tokens, go to the wallet section of your account, select Valour Token, enter the recipient's wallet address, and confirm the transfer."
+      },
+      {
+        "titleText": "What is the minimum amount to buy Valour Token?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "The minimum amount to buy Valour Token is 10 VAL. Purchase Valour Tokens through the trading section of your account."
+      },
+      {
+        "titleText": "Is there a mobile app for managing Valour Tokens?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "Yes, our mobile app is available for iOS and Android. Download it from the App Store or Google Play to manage your Valour Tokens on the go."
+      },
+      {
+        "titleText": "How do I contact support for Valour Token issues?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "For issues with Valour Tokens, contact our support team via the support section in your account or email support@example.com."
+      },
+      {
+        "titleText": "What are the benefits of holding Valour Tokens?",
+        "openingIcon": "FiMinus",
+        "closingIcon": "FaPlus",
+        "content": "Holding Valour Tokens offers benefits like reduced transaction fees, access to exclusive features, and eligibility for special promotions."
+      }
+    ],
+    "cryptoGetInTouch": [
+      {
+        "text": "123 Main Street, Suite 100<br/>Anytown, CA 12345, USA",
+        "icon": "FaRegAddressCard"
+      },
+      {
+        "text": "Monday - Friday: 9:00 AM - 6:00 PM<br/>Saturday - Sunday: Closed",
+        "icon": "FaRegCalendarDays"
+      },
+      {
+        "text": "Phone: +1 234 567 890<br/>Email: no-reply@wpmotif.com<br/>We respond within 24 hours",
+        "icon": "FaPhoneAlt"
+      }
+    ],
+    "cryptoBlogItems": [
+      {
+        "location": "London, UK",
+        "title": "Decentralization Unleashed: The Impact of Blockchain on Global Industries",
+        "date": "30/08/2024",
+        "time": "11:00 AM",
+        "link": "/",
+        "image": "../../assets/images/crypto/events/event-image-one.webp"
+      },
+      {
+        "location": "Singapore",
+        "title": "Understanding Crypto Regulations: What You Need to Know for 2024",
+        "date": "05/09/2024",
+        "time": "2:00 PM",
+        "link": "/",
+        "image": "../../assets/images/crypto/events/event-image-two.webp"
+      },
+      {
+        "location": "Tokyo, Japan",
+        "title": "NFTs Beyond Art: Exploring Emerging Use Cases and Innovations",
+        "date": "12/09/2024",
+        "time": "10:00 AM",
+        "link": "/",
+        "image": "../../assets/images/crypto/events/event-image-three.webp"
+      }
+    ],
+    "cryptoFooterList": [
+      {
+        "title": "Company",
+        "content": [
+          {
+            "link": "/",
+            "text": "About Us"
+          },
+          {
+            "link": "/",
+            "text": "Careers"
+          },
+          {
+            "link": "/",
+            "text": "Press"
+          },
+          {
+            "link": "/",
+            "text": "Blog"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "content": [
+          {
+            "link": "/",
+            "text": "Help Center"
+          },
+          {
+            "link": "/",
+            "text": "Community"
+          },
+          {
+            "link": "/",
+            "text": "Guides"
+          },
+          {
+            "link": "/",
+            "text": "Terms & Conditions"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "content": [
+          {
+            "link": "/",
+            "text": "Support"
+          },
+          {
+            "link": "/",
+            "text": "Partnerships"
+          },
+          {
+            "link": "/",
+            "text": "Feedback"
+          },
+          {
+            "link": "/",
+            "text": "Our Location"
+          }
+        ]
+      }
+    ]
+  }
 ]

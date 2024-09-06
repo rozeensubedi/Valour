@@ -1,6 +1,8 @@
 import styled from "styled-components"
 
 const FooterStyle = styled.footer`
+  --site-heading-color: #fff !important; 
+
   .site-section.site-footer-section {
     background-color: var(--site-tertiary-bg-color);
     color: var(--site-alt-text-color);
@@ -8,7 +10,7 @@ const FooterStyle = styled.footer`
   }
    
   .site-section.site-footer-section a , .site-section.site-footer-section p{
-    color: #000;
+    color: #fff;
   }
 .site-section.site-footer-section p{
     margin: 0;

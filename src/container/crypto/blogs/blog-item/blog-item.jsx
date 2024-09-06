@@ -7,7 +7,7 @@ import { GoArrowUpRight } from "react-icons/go"
 function BlogItem({image, location, title, date, time, buttonText, link}) {
   return (
     <div className="event-section-content">
-      <img src={image} alt="Event Info" loading="lazy"/>
+      <img src={image.images.fallback.src} alt="Event Info" loading="lazy"/>
       <div className="event-content-detail">
         <div className="event-location mb-20">
           <FaMapLocationDot size={20} color="#c1c7de" />

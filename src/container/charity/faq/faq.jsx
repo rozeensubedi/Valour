@@ -8,8 +8,27 @@ import {
   MdOutlineKeyboardArrowUp,
   MdOutlineKeyboardArrowDown,
 } from "react-icons/md"
+import { graphql, useStaticQuery } from "gatsby"
 
 function Faq({ faqs }) {
+
+  const data = useStaticQuery(graphql`
+    query charityFaq {
+  allCharityJson {
+    edges {
+      node {
+        charityFaqs {
+          content
+          question
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {charityFaqs} = data.allCharityJson.edges[0].node;
+
   const [panel, setPanel] = useState("panel0")
   return (
     <FaqStyle id="faq">
@@ -29,8 +48,8 @@ function Faq({ faqs }) {
                 </div>
               </header>
               <div className="faq-accordian-wrapper">
-                {faqs &&
-                  faqs.map(({ question, content }, index) => {
+                {charityFaqs &&
+                  charityFaqs.map(({ question, content }, index) => {
                     return (
                       <AccordianItem
                         key={`panel-${index}`}

@@ -1,6 +1,8 @@
 import styled from "styled-components"
 
 const HeaderStyle = styled.header`
+position: relative;
+z-index: 10;
   .site-header.site-header-section{
     padding: 2rem 8rem;
   }

@@ -6,8 +6,34 @@ import "swiper/css"
 import "swiper/css/pagination"
 import TestimonialImg from "../../../common/assets/images/charity/testimonial/testimonial-image.webp"
 import TestimonialItem from "./testimonial-item/testimonial-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Testimonial({ testimonials }) {
+function Testimonial() {
+  const data = useStaticQuery(graphql`
+    query charityTestimonial {
+      allCharityJson {
+        edges {
+          node {
+            charityTestimonials {
+              description
+              designation
+              name
+              title
+              authorImage {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {charityTestimonials} = data.allCharityJson.edges[0].node;
+
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
@@ -27,7 +53,7 @@ function Testimonial({ testimonials }) {
               <header className="section-header">
                 <span className="sub-title">Testimonial</span>
                 <h2 className="site-title site-title-big">
-                Changing Lives Together, Stories of Impact and Hope
+                  Changing Lives Together, Stories of Impact and Hope
                 </h2>
               </header>
               <div className="testimonial-section-swiper">
@@ -42,18 +68,19 @@ function Testimonial({ testimonials }) {
                   onSlideChange={() => console.log("slide change")}
                   aria-label="Testimonials carousel"
                 >
-                  {testimonials &&
-                    testimonials.map(
+                  {charityTestimonials &&
+                    charityTestimonials.map(
                       (
                         { title, description, authorImage, name, designation },
                         index
                       ) => {
+                        const newImage= getImage(authorImage.childImageSharp);
                         return (
                           <SwiperSlide key={`${title}-${index}`}>
                             <TestimonialItem
                               title={title}
                               description={description}
-                              authorImage={authorImage}
+                              authorImage={newImage}
                               name={name}
                               designation={designation}
                             />
