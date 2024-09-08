@@ -3,9 +3,26 @@ import IntroToUsStyle from "./intro-to-us.style"
 import { FaCheck } from "react-icons/fa6"
 import IntroImage from "../../../common/assets/images/crypto/intro/intro-image.webp"
 import IntroItem from "./intro-item/intro-item"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
-function IntroToUs({ introList }) {
+function IntroToUs() {
+
+  const data = useStaticQuery(graphql`
+    query cryptoIntroToUs {
+  allCryptoJson {
+    edges {
+      node {
+        cryptoIntroList {
+          content
+          title
+        }
+      }
+    }
+  }
+}
+    `);
+    const {cryptoIntroList} = data.allCryptoJson.edges[0].node;
+
   return (
     <IntroToUsStyle>
       <div className="site-section site-intro-section">
@@ -22,10 +39,11 @@ function IntroToUs({ introList }) {
                 </div>
               </header>
               <div className="intro-feature-content">
-                {introList &&
-                  introList.map(({ title, content }, index) => {
+                {cryptoIntroList &&
+                  cryptoIntroList.map(({ title, content }, index) => {
                     return (
                       <IntroItem
+                      key={`${title}-${index}`}
                         icon={<FaCheck color="#fff" />}
                         title={title}
                         description={content}

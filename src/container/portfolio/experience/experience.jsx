@@ -1,8 +1,34 @@
 import React from "react"
 import ExperienceStyle from "./experience.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
 function Experience() {
+  const data = useStaticQuery(graphql`
+    query portfolioExperience {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioExperience {
+              company
+              description
+              duration
+              jobTitle
+            }
+            portfolioEducation {
+              degree
+              description
+              gpa
+              university
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioExperience, portfolioEducation } =
+    data.allPortfolioJson.edges[0].node
+
   return (
     <ExperienceStyle>
       <div className="site-section site-experience-section">
@@ -35,118 +61,55 @@ function Experience() {
                   Education Quality
                 </h3>
                 <div className="experience-content-list">
-                  <div className="experience-list-detail">
-                    <div className="experience-title-date">
-                      <div className="experience-title">
-                        <h4 className="site-title site-title-small">
-                          BSc in Computer Science
-                        </h4>
-                        <span>University of DVI (2006 - 2010)</span>
-                      </div>
-                      <div className="experience-date">3.90/4</div>
-                    </div>
-                    <p>
-                      BSc in Computer Science University of DVI (2006 - 2010)
-                      3.90/4 The training provided by universities in order to
-                      prepare people to work in various sectors of the economy
-                      or areas of culture.
-                    </p>
-                  </div>
-                  <div className="experience-list-detail">
-                    <div className="experience-title-date">
-                      <div className="experience-title">
-                        <h4 className="site-title site-title-small">
-                          BSc in Computer Science
-                        </h4>
-                        <span>University of DVI (2006 - 2010)</span>
-                      </div>
-                      <div className="experience-date">3.90/4</div>
-                    </div>
-                    <p>
-                      BSc in Computer Science University of DVI (2006 - 2010)
-                      3.90/4 The training provided by universities in order to
-                      prepare people to work in various sectors of the economy
-                      or areas of culture.
-                    </p>
-                  </div>
-                  <div className="experience-list-detail">
-                    <div className="experience-title-date">
-                      <div className="experience-title">
-                        <h4 className="site-title site-title-small">
-                          BSc in Computer Science
-                        </h4>
-                        <span>University of DVI (2006 - 2010)</span>
-                      </div>
-                      <div className="experience-date">3.90/4</div>
-                    </div>
-                    <p>
-                      BSc in Computer Science University of DVI (2006 - 2010)
-                      3.90/4 The training provided by universities in order to
-                      prepare people to work in various sectors of the economy
-                      or areas of culture.
-                    </p>
-                  </div>
+                  {portfolioEducation &&
+                    portfolioEducation.map(
+                      ({ degree, description, gpa, university }, index) => {
+                        return (
+                          <div className="experience-list-detail">
+                            <div className="experience-title-date">
+                              <div className="experience-title">
+                                <h4 className="site-title site-title-small">
+                                  {degree}
+                                </h4>
+                                <span>{university}</span>
+                              </div>
+                              <div className="experience-date">{gpa}</div>
+                            </div>
+                            <p>{description}</p>
+                          </div>
+                        )
+                      }
+                    )}
                 </div>
               </div>
             </div>
             <div className="column column-6 column-sm-12">
               <div className="experience-section-content">
-                <span className="sub-title">1998 - 2010</span>
-                <h3 className="site-title site-title-medium">
-                  Education Quality
-                </h3>
+                <span className="sub-title">2010-present</span>
+                <h3 className="site-title site-title-medium">Experience</h3>
                 <div className="experience-content-list">
-                  <div className="experience-list-detail">
-                    <div className="experience-title-date">
-                      <div className="experience-title">
-                        <h4 className="site-title site-title-small">
-                          BSc in Computer Science
-                        </h4>
-                        <span>University of DVI (2006 - 2010)</span>
-                      </div>
-                      <div className="experience-date">3.90/4</div>
-                    </div>
-                    <p>
-                      BSc in Computer Science University of DVI (2006 - 2010)
-                      3.90/4 The training provided by universities in order to
-                      prepare people to work in various sectors of the economy
-                      or areas of culture.
-                    </p>
-                  </div>
-                  <div className="experience-list-detail">
-                    <div className="experience-title-date">
-                      <div className="experience-title">
-                        <h4 className="site-title site-title-small">
-                          BSc in Computer Science
-                        </h4>
-                        <span>University of DVI (2006 - 2010)</span>
-                      </div>
-                      <div className="experience-date">3.90/4</div>
-                    </div>
-                    <p>
-                      BSc in Computer Science University of DVI (2006 - 2010)
-                      3.90/4 The training provided by universities in order to
-                      prepare people to work in various sectors of the economy
-                      or areas of culture.
-                    </p>
-                  </div>
-                  <div className="experience-list-detail">
-                    <div className="experience-title-date">
-                      <div className="experience-title">
-                        <h4 className="site-title site-title-small">
-                          BSc in Computer Science
-                        </h4>
-                        <span>University of DVI (2006 - 2010)</span>
-                      </div>
-                      <div className="experience-date">3.90/4</div>
-                    </div>
-                    <p>
-                      BSc in Computer Science University of DVI (2006 - 2010)
-                      3.90/4 The training provided by universities in order to
-                      prepare people to work in various sectors of the economy
-                      or areas of culture.
-                    </p>
-                  </div>
+                  {portfolioExperience &&
+                    portfolioExperience.map(
+                      ({ company, description, duration, jobTitle }, index) => {
+                        return (
+                          <div
+                            key={`${company}-${index}`}
+                            className="experience-list-detail"
+                          >
+                            <div className="experience-title-date">
+                              <div className="experience-title">
+                                <h4 className="site-title site-title-small">
+                                  {jobTitle}
+                                </h4>
+                                <span>{duration}</span>
+                              </div>
+                              {/* <div className="experience-date">3.90/4</div> */}
+                            </div>
+                            <p>{description}</p>
+                          </div>
+                        )
+                      }
+                    )}
                 </div>
               </div>
             </div>

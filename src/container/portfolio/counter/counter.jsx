@@ -1,7 +1,24 @@
-import React from 'react'
-import CounterStyle from './counter.style'
+import React from "react"
+import CounterStyle from "./counter.style"
+import { graphql, useStaticQuery } from "gatsby"
 
 function Counter() {
+  const data = useStaticQuery(graphql`
+    query portfolioCounter {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioCounter {
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {portfolioCounter} = data.allPortfolioJson.edges[0].node;
+
   return (
     <CounterStyle>
       <div className="site-section site-counter-section">

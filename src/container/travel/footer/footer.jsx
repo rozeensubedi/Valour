@@ -31,7 +31,8 @@ function Footer() {
     }
   `)
 
-  const {travelFooterList, travelSocialLinks} = data.allTravelJson.edges[0].node;
+  const { travelFooterList, travelSocialLinks } =
+    data.allTravelJson.edges[0].node
 
   const [panel, setPanel] = useState("panel1")
   return (
@@ -116,6 +117,7 @@ function Footer() {
                 <div className="social-links-wrapper">
                   {travelSocialLinks &&
                     travelSocialLinks.map(({ link, text }, index) => {
+                      const Icon = socialIcons[text.toLowerCase()]
                       return (
                         <a
                           key={`${link}-${index}`}
@@ -124,7 +126,7 @@ function Footer() {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          {socialIcons[text.toLowerCase()]}
+                          <Icon />
                         </a>
                       )
                     })}

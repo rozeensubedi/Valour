@@ -1,4 +1,4 @@
-import React from "react"
+import React, { Fragment } from "react"
 import CaseStudyStyle from "./case-study.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
@@ -37,7 +37,6 @@ function CaseStudy() {
             agencyCaseStudy.map(
               ({ buttonText, content, link, tags, title, image }, index) => {
                 const newImage = getImage(image.childImageSharp)
-                console.log(newImage)
 
                 return (
                   <div
@@ -58,12 +57,12 @@ function CaseStudy() {
                           <div className="meta-tag">
                             {tags.map((tagItem, index) => {
                               return (
-                                <>
+                                <Fragment key={`${tagItem}-${index}`}>
                                   <a key={`${tagItem}-${index}`} href="#">
                                     {tagItem}
                                   </a>
                                   {`${index < tagItem.length - 1 ? "," : ""}`}
-                                </>
+                                </Fragment>
                               )
                             })}
                           </div>

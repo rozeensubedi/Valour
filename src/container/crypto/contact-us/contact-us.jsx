@@ -1,8 +1,27 @@
 import React from "react"
 import ContactUsStyle from "./contact-us.style"
 import GetInTouchItem from "./get-in-touch-item/get-in-touch-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function ContactUs({ getInTouch }) {
+function ContactUs() {
+  const data = useStaticQuery(graphql`
+    query cryptoContactUs {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoGetInTouch {
+              icon
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {cryptoGetInTouch } = data.allCryptoJson.edges[0].node;
+
   return (
     <ContactUsStyle>
       <div className="site-section site-contact-section">
@@ -14,9 +33,10 @@ function ContactUs({ getInTouch }) {
                   Get In Touch
                 </h2>
                 <div className="contact-info-wrapper">
-                  {getInTouch &&
-                    getInTouch.map(({ text, icon }, index) => {
-                      return <GetInTouchItem text={text} icon={icon} />
+                  {cryptoGetInTouch &&
+                    cryptoGetInTouch.map(({ text, icon }, index) => {
+                      const Icon = socialIcons[icon]
+                      return <GetInTouchItem key={`${text}-${index}`} text={text} icon={Icon && <Icon size={40} color="var(--site-primary-color)"/>} />
                     })}
                 </div>
               </div>

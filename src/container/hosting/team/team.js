@@ -51,7 +51,6 @@ function TeamSection() {
                   altImage,
                   name,
                   designation,
-                  socialLinks,
                   description,
                 },
                 index
@@ -75,7 +74,6 @@ function TeamSection() {
                     sharePlaceholderIcon={
                       <IoShareSocialSharp size={20} color="#fff" />
                     }
-                    socialLinks={socialLinks}
                   />
                 )
               }

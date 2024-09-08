@@ -3,7 +3,7 @@ import { FooterStylingWrapper } from "./footer.style"
 import ContactUsForm from "./contact-us/contact-us-form"
 import ContactUsInfo from "./contact-us/contact-us-info"
 import { graphql, useStaticQuery } from "gatsby"
-import { GatsbyImage, getImage } from "gatsby-plugin-image"
+import {  getImage } from "gatsby-plugin-image"
 
 function Footer() {
   const data = useStaticQuery(graphql`

@@ -1,22 +1,51 @@
 import React from "react"
 import CounterStyle from "./counter.style"
+import { graphql, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function Counter({ counter }) {
+function Counter() {
+  const data = useStaticQuery(graphql`
+    query charityCounter {
+      allCharityJson {
+        edges {
+          node {
+            charityCounter {
+              icon {
+                color
+                size
+                text
+              }
+              number
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { charityCounter } = data.allCharityJson.edges[0].node
+
   return (
     <CounterStyle>
       <div className="site-section site-counter-section">
         <div className="wrapper">
           <div className="column-row">
-            {counter &&
-              counter.map(({ number, text, icon }, index) => {
+            {charityCounter &&
+              charityCounter.map(({ number, text, icon }, index) => {
+                let Icon = socialIcons[icon.text]
                 return (
                   <article
-                    key={`${text}-${index}`}
+                    key={`${icon.text}-${index}`}
                     className="column column-3 column-sm-6 column-xs-12 mb-sm-40"
                   >
                     {" "}
                     <div className="counter-items-list">
-                      {icon}
+                      {/* {icon} */}
+                      {Icon ? (
+                        <Icon color={icon.color} size={icon.size} />
+                      ) : null}
+
                       <h3 className="site-title site-title-large">{number}</h3>
                       <p>{text}</p>
                     </div>

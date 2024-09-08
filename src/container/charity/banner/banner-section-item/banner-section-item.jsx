@@ -12,7 +12,7 @@ function BannerSectionItem({
   return (
     <div className="banner-section-content">
       <div className="banner-content-image">
-        <img src={image} alt={`Banner for ${title}`} />
+        <img src={image.images.fallback.src} alt={`Banner for ${title}`} />
       </div>
       <div className="banner-content-detail">
         <div className="wrapper">

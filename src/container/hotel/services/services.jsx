@@ -100,10 +100,7 @@ function Services() {
                   hotelServices.map(
                     ({ image, title, content, link }, index) => {
                       const newImage = getImage(image.childImageSharp)
-                      console.log(image);
-                      console.log(title);
-                      console.log(content);
-                      console.log(link);
+                   
                       return (
                         <SwiperSlide key={`${title}-${index}`}>
                           <ServiceContentItem

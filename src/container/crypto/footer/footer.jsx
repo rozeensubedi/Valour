@@ -2,9 +2,36 @@ import React from "react"
 import FooterStyle from "./footer.style"
 import FooterList from "../../../common/components/footer-list"
 import ListItem from "../../../common/components/list-item"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Footer({ logoImage, footerList }) {
+function Footer() {
+  const data = useStaticQuery(graphql`
+    query cryptoFooter {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoLogoImage {
+              childImageSharp {
+                gatsbyImageData
+              }
+            }
+            cryptoFooterList {
+              content {
+                link
+                text
+              }
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {cryptoLogoImage, cryptoFooterList} = data.allCryptoJson.edges[0].node;
+  const cryptoLogo = getImage(cryptoLogoImage.childImageSharp);
+
   return (
     <FooterStyle>
       <div className="site-section site-footer-section">
@@ -13,17 +40,18 @@ function Footer({ logoImage, footerList }) {
             <div className="column column-6 column-sm-6 column-xs-12 mb-sm-30">
               <div className="footer-branding mb-30">
                 <Link to="/" className="brand-logo">
-                  <img src={logoImage} alt="Crypto"></img>
+                  <img src={cryptoLogo.images.fallback.src} alt="Crypto"></img>
                 </Link>
               </div>
               <p>
-              Explore NFTs by category, stay updated on the latest drops, and follow your favorite collections to experience the world of digital assets like never before!
-
+                Explore NFTs by category, stay updated on the latest drops, and
+                follow your favorite collections to experience the world of
+                digital assets like never before!
               </p>
               <div className="social-icons"></div>
             </div>
-            {footerList &&
-              footerList.map(({ title, content }, index) => {
+            {cryptoFooterList &&
+              cryptoFooterList.map(({ title, content }, index) => {
                 return (
                   <div
                     key={`${title}-${index}`}

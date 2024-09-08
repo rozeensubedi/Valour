@@ -1,9 +1,33 @@
 import React from "react"
 import HeaderStyle from "./header.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import BasicModal from "../../../common/components/login-register-form/login-register-form"
+import { getImage } from "gatsby-plugin-image"
 
 function Header({ navList, logoImage }) {
+  const data = useStaticQuery(graphql`
+    query CryptoHeader {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoLogoImage {
+              childImageSharp {
+                gatsbyImageData
+              }
+            }
+            cryptoNavList {
+              link
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {cryptoLogoImage, cryptoNavList} = data.allCryptoJson.edges[0].node;
+  const cryptoLogo = getImage(cryptoLogoImage.childImageSharp);
+
   return (
     <HeaderStyle id="home">
       <div className="site-header site-header-section">
@@ -16,14 +40,14 @@ function Header({ navList, logoImage }) {
                   className="brand-logo"
                   aria-label="Valour Crypto Home"
                 >
-                  <img src={logoImage} alt="Crypto Logo" loading="lazy" />
+                  <img src={cryptoLogo.images.fallback.src} alt="Crypto" loading="lazy" />
                 </Link>
               </div>
             </div>
             <div className="header-section header-section-middle hide-on-small">
               <ul>
-                {navList &&
-                  navList.map(({ link, title }, index) => {
+                {cryptoNavList &&
+                  cryptoNavList.map(({ link, title }, index) => {
                     return (
                       <li key={index}>
                         <a href={link}>{title}</a>
@@ -33,7 +57,9 @@ function Header({ navList, logoImage }) {
               </ul>
             </div>
             <div className="header-section header-section-right">
-              <BasicModal buttonClass={"button-small button-rounded-small hide-on-small"}/>
+              <BasicModal
+                buttonClass={"button-small button-rounded-small hide-on-small"}
+              />
             </div>
           </div>
         </div>

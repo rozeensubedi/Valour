@@ -1,7 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 import Banner from "../../banner/banner"
 import Header from "../../header/header"
-import data from "../../../../common/data/charity"
 import "../../../../common/assets/css/index.css"
 import CharityGlobalStyle from "../../charity.style"
 import { Seo } from '../../../../common/components/seo';
@@ -26,21 +25,21 @@ function Index() {
     <>
       <CharityGlobalStyle />
       <Seo/>
-      <Banner banner={data.banner} />
-      <Header navList={data.navList} />
-      <Suspense fallback={<div>Loading...</div>}>
+      <Banner />
+      <Header />
+      <Suspense fallback={<></>}>
         <About />
-        <OurService services={data.services} />
-        <PopularCauses popularCauses={data.popularCauses} />
-        <Counter counter={data.counter} />
+        <OurService />
+        <PopularCauses />
+        <Counter />
         <DonateNow />
-        <Team teamList={data.teamList} />
-        <Testimonial testimonials={data.testimonials} />
+        <Team />
+        <Testimonial  />
         <CostCalculator />
-        <Faq faqs={data.faqs} />
+        <Faq />
         <Newsletter />
-        <LatestBlog blogs={data.blogs} />
-        <Footer footerList={data.footerList} />
+        <LatestBlog />
+        <Footer />
       </Suspense>
     </>
   )

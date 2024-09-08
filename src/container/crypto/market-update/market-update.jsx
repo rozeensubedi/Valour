@@ -1,16 +1,40 @@
 import React from "react"
 import MarketUpdateStyle from "./market-update.style"
-import {
-  FaBitcoin,
-  FaEthereum,
-  FaAirbnb,
-  FaHillAvalanche,
-} from "react-icons/fa6"
-import { SiTether, SiSolana, SiRipple } from "react-icons/si"
-import { RiXrpLine } from "react-icons/ri"
 import TableItem from "./table-item/table-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function MarketUpdate({ tableItems }) {
+function MarketUpdate() {
+  const data = useStaticQuery(graphql`
+   query cryptoMarketUpdate {
+  allCryptoJson {
+    edges {
+      node {
+        cryptoTableItems {
+          coinIcon {
+            color
+            icon
+            size
+          }
+          coinLink
+          coinName
+          coinSubName
+          lastPrice
+          marketCap
+          percentage
+          graph {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+}
+  `)
+  const {cryptoTableItems} = data.allCryptoJson.edges[0].node;
+
   return (
     <MarketUpdateStyle>
       <div className="site-section site-market-section">
@@ -68,8 +92,8 @@ function MarketUpdate({ tableItems }) {
                       </tr>
                     </thead>
                     <tbody>
-                      {tableItems &&
-                        tableItems.map(
+                      {cryptoTableItems &&
+                        cryptoTableItems.map(
                           (
                             {
                               coinName,
@@ -83,6 +107,7 @@ function MarketUpdate({ tableItems }) {
                             },
                             index
                           ) => {
+                            const newImage = getImage(graph.childImageSharp)
                             return (
                               <TableItem
                                 number={index + 1}
@@ -93,7 +118,7 @@ function MarketUpdate({ tableItems }) {
                                 lastPrice={lastPrice}
                                 percentage={percentage}
                                 marketCap={marketCap}
-                                graph={graph}
+                                graph={newImage}
                               />
                             )
                           }

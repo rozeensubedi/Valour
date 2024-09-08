@@ -2,11 +2,28 @@ import React from "react"
 import BannerStyle from "./banner.style"
 import BannerImg from "../../../common/assets/images/portfolio/banner/banner-image-one.webp"
 import { PiDownloadSimple } from "react-icons/pi"
-import { FaFacebookF, FaLinkedinIn, FaDribbble, FaGithub } from "react-icons/fa6"
 
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
 function Banner() {
+  const data = useStaticQuery(graphql`
+    query portfolioBanner {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioSocialLinks {
+              link
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioSocialLinks } = data.allPortfolioJson.edges[0].node
+
   return (
     <BannerStyle>
       <div className="site-section site-banner-section">
@@ -31,26 +48,18 @@ function Banner() {
                       <PiDownloadSimple size={18} />
                     </Link>
                   </li>
-                  <li>
-                    <Link to="/" className="social-icons">
-                      <FaFacebookF />
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/" className="social-icons">
-                      <FaLinkedinIn />
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/" className="social-icons">
-                      <FaDribbble />
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/" className="social-icons">
-                      <FaGithub />
-                    </Link>
-                  </li>
+                  {portfolioSocialLinks &&
+                    portfolioSocialLinks.map(({ link, title }, index) => {
+                      console.log(title);
+                      const Icon = socialIcons[title];
+                      return (
+                        <li key={`${title}-${index}`}>
+                          <Link to={link} className="social-icons">
+                           {Icon && <Icon/>}
+                          </Link>
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             </div>

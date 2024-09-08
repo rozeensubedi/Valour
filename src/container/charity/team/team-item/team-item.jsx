@@ -23,7 +23,7 @@ function TeamItem({ name, designation, image, socialLinks }) {
         </div>
       </div>
       <div className="team-content-image">
-        <img src={image} alt={`Profile of ${name}`} />
+        <img src={image.images.fallback.src} alt={`Profile of ${name}`} />
       </div>
     </>
   )

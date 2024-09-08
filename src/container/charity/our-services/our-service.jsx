@@ -2,8 +2,33 @@ import React from "react"
 import OurServiceStyle from "./our-service.style"
 
 import ServiceItem from "./service-item/service-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function OurService({ services }) {
+function OurService() {
+  const data = useStaticQuery(graphql`
+    query charityService {
+      allCharityJson {
+        edges {
+          node {
+            charityServices {
+              description
+              link
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {charityServices} = data.allCharityJson.edges[0].node;
+
   return (
     <OurServiceStyle>
       <div
@@ -30,15 +55,16 @@ function OurService({ services }) {
             </div>
           </div>
           <div className="column-row">
-            {services &&
-              services.map(({ image, title, description, link }, index) => {
+            {charityServices &&
+              charityServices.map(({ image, title, description, link }, index) => {
+                const newImage = getImage(image.childImageSharp)
                 return (
                   <div
                     key={`${title}- ${index}`}
                     className="column column-4 column-sm-6 column-xs-12 mb-30"
                   >
                     <ServiceItem
-                      image={image}
+                      image={newImage}
                       title={title}
                       description={description}
                       link={link}

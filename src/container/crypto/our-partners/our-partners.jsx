@@ -5,8 +5,28 @@ import { Autoplay } from "swiper/modules"
 
 // Import Swiper styles
 import "swiper/css"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
 function OurPartners({ partners }) {
+  const data = useStaticQuery(graphql`
+    query cryptoOurPartners {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoOurPartners {
+              childImageSharp {
+                gatsbyImageData
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { cryptoOurPartners } = data.allCryptoJson.edges[0].node
+
   return (
     <OurPartnersStyle>
       <div className="site-section site-partner-section">
@@ -35,12 +55,17 @@ function OurPartners({ partners }) {
                 },
               }}
             >
-              {partners &&
-                partners.map(( partnerImg, index ) => {
+              {cryptoOurPartners &&
+                cryptoOurPartners.map((partnerImg, index) => {
+                  const newImage = getImage(partnerImg.childImageSharp)
                   return (
                     <SwiperSlide key={`our-partner-${index}`}>
                       <div className="partner-content-image">
-                        <img src={partnerImg} alt="Partner" loading="lazy" />
+                        <img
+                          src={newImage.images.fallback.src}
+                          alt="Partner"
+                          loading="lazy"
+                        />
                       </div>
                     </SwiperSlide>
                   )

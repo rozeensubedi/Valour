@@ -8,7 +8,8 @@ import { Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/pagination"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
 function valuetext(value) {
   return `${value}°C`
@@ -21,7 +22,34 @@ const CustomSlider = styled(Slider)({
   },
 })
 
-function PopularCauses({ popularCauses }) {
+function PopularCauses() {
+
+  const data = useStaticQuery(graphql`
+    query charityPopularCause {
+  allCharityJson {
+    edges {
+      node {
+        charityPopularCauses {
+          description
+          link
+          nextStep
+          progress
+          title
+          total
+          image {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {charityPopularCauses} = data.allCharityJson.edges[0].node; 
+
   return (
     <PopularCausesStyle id="causes">
       <div className="site-section site-cause-section">
@@ -54,12 +82,13 @@ function PopularCauses({ popularCauses }) {
                 },
               }}
             >
-              {popularCauses &&
-                popularCauses.map(
+              {charityPopularCauses &&
+                charityPopularCauses.map(
                   (
                     { image, progress, total, title, nextStep, link },
                     index
                   ) => {
+                    const newImage = getImage(image.childImageSharp);
                     const progressPercentage = (
                       (progress / total) *
                       100
@@ -68,7 +97,7 @@ function PopularCauses({ popularCauses }) {
                       <SwiperSlide key={`${title}-${index}`}>
                         <div className="cause-content-detail">
                           <div className="cause-content-image">
-                            <img src={image} alt={title} loading="lazy" />
+                            <img src={newImage.images.fallback.src} alt={title} loading="lazy" />
                           </div>
                           <div className="cause-progress-bar">
                             <span className="progress-bar-number">

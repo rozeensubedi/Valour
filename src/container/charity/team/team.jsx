@@ -1,8 +1,31 @@
 import React from "react"
 import TeamStyle from "./team.style"
 import TeamItem from "./team-item/team-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
 function Team({ teamList }) {
+  const data = useStaticQuery(graphql`
+    query CharityTeam {
+      allCharityJson {
+        edges {
+          node {
+            charityTeamList {
+              designation
+              name
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+  const {charityTeamList} = data.allCharityJson.edges[0].node;
+
   return (
     <TeamStyle id="team">
       <div className="site-section section-spacing-small site-team-section">
@@ -18,9 +41,10 @@ function Team({ teamList }) {
             </div>
           </header>
           <div className="column-row">
-            {teamList &&
-              teamList.map(
+            {charityTeamList &&
+              charityTeamList.map(
                 ({ name, designation, image, socialLinks }, index) => {
+                  const newImage = getImage(image.childImageSharp);
                   return (
                     <div
                       key={name + index} // Ensure unique key if `name` alone might not be unique
@@ -30,7 +54,7 @@ function Team({ teamList }) {
                       <TeamItem
                         name={name}
                         designation={designation}
-                        image={image}
+                        image={newImage}
                         socialLinks={socialLinks}
                       />
                     </div>
