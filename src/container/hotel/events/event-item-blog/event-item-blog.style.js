@@ -13,6 +13,12 @@ const EventItemBlogStyle = styled.div`
   .event-blog-details {
     padding: 4rem;
   }
+  .event-blog-content p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
   .event-item-date {
     display: block;
     font-size: 1.1rem;

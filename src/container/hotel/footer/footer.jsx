@@ -34,21 +34,18 @@ function Footer() {
           <div className="wrapper">
             <div className="column-row">
               <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
-                <div className="footer-branding mb-15">
+                <div className="footer-branding mb-20">
                   <Link to="/" className="brand-logo">
                     <img src={Logo} alt="Hotel"></img>
                   </Link>
                 </div>
                 <p>
-                  {/* Dicta sunt explicabo. Nemo enim ipsam volup tatem quia
-                  voluptas sit aspernaturaut odit aut fugit, sed quia. */}
                   Discover the perfect blend of style and relaxation at Valour.
                   Your unforgettable getaway starts here.
                 </p>
-                {/* <p>Social Links</p> */}
               </div>
               <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
-                <h2 className="site-title site-title-medium mb-10">
+                <h2 className="site-title site-title-medium mb-20">
                   Quick Links
                 </h2>
                 <ul>
@@ -69,7 +66,7 @@ function Footer() {
                 </ul>
               </div>
               <div className="column column-3 column-sm-6 column-xs-12 mb-sm-30">
-                <h2 className="site-title site-title-medium mb-10">Extras</h2>
+                <h2 className="site-title site-title-medium mb-20">Extras</h2>
                 <ul>
                   {hotelExtraLinks.length > 0 &&
                     hotelExtraLinks.map(({ title, link }, index) => {
@@ -88,7 +85,7 @@ function Footer() {
                 </ul>
               </div>
               <div className="column column-3 column-sm-6 column-xs-12">
-                <h2 className="site-title site-title-medium mb-10">Address</h2>
+                <h2 className="site-title site-title-medium mb-20">Address</h2>
                 <span className="mb-20">{hotelAddress}</span>
                 <span> {hotelNumber}</span>
               </div>

@@ -55,17 +55,13 @@ const DonateNowStyle = styled.section`
     border-radius: 3rem;
     outline: none;
     padding: 1.5rem 2rem;
-    font-size: var(--site-font-size-small);
+    font-size: var(--site-font-size-normal);
   }
   .form-donation-amount {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
-    margin: 0 -1rem;
-  }
-  .form-donation-amount li {
-    width: 33.333333%;
-    padding: 0 1rem;
+    justify-content: space-around;
+
   }
   .form-donation-amount li a {
     color: var(--site-alt-text-color);
@@ -78,12 +74,17 @@ const DonateNowStyle = styled.section`
     min-width: 100%;
     min-height: 100%;
   }
-  .form-donation-amount a:hover {
-    background-color: var(--site-bg-color);
-    color: var(--site-text-color);
+  .form-donation-amount button {
+    background-color: transparent;
+    border-width: 0.3rem;
+    padding: 1.5rem 2rem;
+  }
+  .form-donation-amount button:hover {
+    background-color: var(--site-primary-color);
+    border-color: var(--site-primary-color);
   }
   .form-group .button {
-    width: 60%;
+    width: 70%;
   }
   @media only screen and (min-width: 1201px) {
     .site-donate-section .column-6:first-child {

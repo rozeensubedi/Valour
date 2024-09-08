@@ -2,7 +2,7 @@ import styled from "styled-components";
 
 const BannerStyle = styled.section`
   .site-section.site-banner-section {
-    padding: 0 !important;
+    padding: 0;
   }
   .banner-swiper-wrapper {
     height: 82rem;
@@ -50,6 +50,7 @@ const BannerStyle = styled.section`
   .banner-button-list{
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
   }

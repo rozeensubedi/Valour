@@ -31,7 +31,7 @@ function About() {
                 />{" "}
                 <div className="about-video-detail">
                   <a href="#" aria-label="Play video about our mission">
-                    <FaPlay size={25} />
+                    <FaPlay size={20} />
                   </a>
                   Watch Our Story!
                   </div>

@@ -192,7 +192,7 @@ const AboutStyle = styled.section`
     .about-image-two img {
       border: none;
       margin-bottom: 2rem;
-      width: 70%;
+      width: 100%;
     }
     .site-about-section .column-6:first-child {
       margin-bottom: 2rem;

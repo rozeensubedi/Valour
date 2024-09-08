@@ -53,13 +53,13 @@ const FooterStyle = styled.footer`
     gap: 3rem;
     align-items: center;
   }
-  .footer-bottom .footer-bottom-left a {
-    padding-right: 2rem;
+  .footer-bottom .footer-bottom-left a:not(:hover) {
     color: var(--site-alt-text-color);
   }
   @media only screen and (max-width: 991px) {
     .footer-bottom {
       flex-direction: column;
+      gap: 2rem;
     }
   }
 `

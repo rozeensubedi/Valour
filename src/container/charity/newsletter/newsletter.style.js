@@ -17,7 +17,7 @@ const NewsletterStyle = styled.section`
   }
   .newsletter-content-image img {
     width: 100%;
-    height: 40rem;
+    height: 50rem;
     object-fit: cover;
   }
   .newsletter-content-image:before {
@@ -64,9 +64,7 @@ const NewsletterStyle = styled.section`
       padding: 6rem;
     }
     .newsletter-content-image img {
-      width: 100%;
-      height: 30rem;
-      object-fit: cover;
+      height: 35rem;
     }
   }
 `
