@@ -17,6 +17,7 @@ import {
   FaEthereum,
   FaAirbnb,
   FaPhoneAlt,
+  FaGithub,
 } from "react-icons/fa"
 import {
   FaCcMastercard,
@@ -34,9 +35,14 @@ import {
 import { HiOutlineMail } from "react-icons/hi"
 import { IoIosArrowDown } from "react-icons/io"
 import { GiHealthNormal, GiOpenBook, GiPeaceDove } from "react-icons/gi"
-import { SiTether, SiSolana , SiRipple } from "react-icons/si";
-import { RiXrpLine } from "react-icons/ri";
-
+import { SiTether, SiSolana, SiRipple } from "react-icons/si"
+import { RiXrpLine } from "react-icons/ri"
+import { CiMobile3 } from "react-icons/ci"
+import { DiPhotoshop } from "react-icons/di"
+import { CgWebsite } from "react-icons/cg"
+import { TbBrandWebflow } from "react-icons/tb"
+import { MdOutlinePermIdentity } from "react-icons/md"
+import { AiOutlineInteraction } from "react-icons/ai";
 
 export const socialIcons = {
   facebook: props => <FaFacebook {...props} />,
@@ -46,6 +52,7 @@ export const socialIcons = {
   pinterest: props => <FaPinterestP {...props} />,
   whatsapp: props => <FaWhatsapp {...props} />,
   dribbble: props => <FaDribbble {...props} />,
+  github: props => <FaGithub {...props} />,
   BsFillTelephoneFill: props => <BsFillTelephoneFill {...props} />,
   HiOutlineMail: props => <HiOutlineMail {...props} />,
   FaRegCalendarAlt: props => <FaRegCalendarAlt {...props} />,
@@ -62,16 +69,22 @@ export const socialIcons = {
   HealthNormal: props => <GiHealthNormal {...props} />,
   HandsHelping: props => <FaHandsHelping {...props} />,
   FaBitcoin: props => <FaBitcoin {...props} />,
-  FaEthereum: props => <FaEthereum {...props}/>,
-  FaAirbnb: props => <FaAirbnb {...props}/>,
-  SiTether: props => <SiTether {...props}/>,
-  SiSolana: props => <SiSolana {...props}/>,
-  RiXrpLine: props => <RiXrpLine {...props}/>,
-  SiRipple: props => <SiRipple {...props}/>,
-  FaHillAvalanche: props => <FaHillAvalanche {...props}/>,
-  FaPlus: props => <FaPlus {...props}/>,
-  FaMinus: props => <FaMinus {...props}/>,
-  FaRegAddressCard: props => <FaRegAddressCard {...props}/>,
-  FaRegCalendarDays: props => <FaRegCalendarDays {...props}/>,
-  FaPhoneAlt: props => <FaPhoneAlt {...props}/>
+  FaEthereum: props => <FaEthereum {...props} />,
+  FaAirbnb: props => <FaAirbnb {...props} />,
+  SiTether: props => <SiTether {...props} />,
+  SiSolana: props => <SiSolana {...props} />,
+  RiXrpLine: props => <RiXrpLine {...props} />,
+  SiRipple: props => <SiRipple {...props} />,
+  FaHillAvalanche: props => <FaHillAvalanche {...props} />,
+  FaPlus: props => <FaPlus {...props} />,
+  FaMinus: props => <FaMinus {...props} />,
+  FaRegAddressCard: props => <FaRegAddressCard {...props} />,
+  FaRegCalendarDays: props => <FaRegCalendarDays {...props} />,
+  FaPhoneAlt: props => <FaPhoneAlt {...props} />,
+  CiMobile3: props => <CiMobile3 {...props} />,
+  DiPhotoshop: props => <DiPhotoshop {...props} />,
+  CgWebsite: props => <CgWebsite {...props} />,
+  TbBrandWebflow: props => <TbBrandWebflow {...props} />,
+  MdOutlinePermIdentity: props => <MdOutlinePermIdentity {...props} />,
+  AiOutlineInteraction: props => <AiOutlineInteraction {...props} />
 }

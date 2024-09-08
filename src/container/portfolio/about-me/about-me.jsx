@@ -2,9 +2,26 @@ import React from "react"
 import AboutMeStyle from "./about-me.style"
 import { MdArrowOutward } from "react-icons/md"
 import IntroImage from "../../../common/assets/images/portfolio/about/about-image.webp"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
 function AboutMe() {
+  const data = useStaticQuery(graphql`
+    query portfolioAboutMe {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioAboutMe {
+              number
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioAboutMe } = data.allPortfolioJson.edges[0].node
+
   return (
     <AboutMeStyle>
       <div className="site-section site-about-section">
@@ -35,18 +52,15 @@ function AboutMe() {
                 </div>
               </header>
               <ul className="about-feature-list mb-40">
-                <li>
-                  <span className="about-number">08</span>
-                  <span className="about-title">Award winner</span>
-                </li>
-                <li>
-                  <span className="about-number">1.2k</span>
-                  <span className="about-title">Worldwide client</span>
-                </li>
-                <li>
-                  <span className="about-number">3.5k</span>
-                  <span className="about-title">Job done successfully</span>
-                </li>
+                {portfolioAboutMe &&
+                  portfolioAboutMe.map(({ number, text }, index) => {
+                    return (
+                      <li key={`${text}-${index}`}>
+                        <span className="about-number">{number}</span>
+                        <span className="about-title">{text}</span>
+                      </li>
+                    )
+                  })}
               </ul>
               <Link to="/" className="button button-big button-rounded-medium">
                 Download My Resume
