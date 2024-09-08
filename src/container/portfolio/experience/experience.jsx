@@ -1,18 +1,20 @@
-import React from "react"
+import React, { useState } from "react"
 import ExperienceStyle from "./experience.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
+import ResumeItem from "./resume-item/resume-item"
 
 function Experience() {
+  const [selectedCategory, setSelectedCategory] = useState("Education")
+
   const data = useStaticQuery(graphql`
     query portfolioExperience {
       allPortfolioJson {
         edges {
           node {
-            portfolioExperience {
-              company
+            portFolioInstructorExperience {
+              date
               description
-              duration
-              jobTitle
+              institution
             }
             portfolioEducation {
               degree
@@ -20,17 +22,42 @@ function Experience() {
               gpa
               university
             }
+            portfolioExperience {
+              company
+              description
+              duration
+              jobTitle
+            }
+            portfolioInterviewExperience {
+              company
+              date
+              description
+            }
+            designSkills {
+              percentage
+              text
+            }
+            developmentSkills {
+              percentage
+              text
+            }
           }
         }
       }
     }
   `)
 
-  const { portfolioExperience, portfolioEducation } =
-    data.allPortfolioJson.edges[0].node
+  const {
+    portFolioInstructorExperience,
+    portfolioEducation,
+    portfolioExperience,
+    portfolioInterviewExperience,
+    designSkills,
+    developmentSkills,
+  } = data.allPortfolioJson.edges[0].node
 
   return (
-    <ExperienceStyle>
+    <ExperienceStyle id="resume">
       <div className="site-section site-experience-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
@@ -39,28 +66,76 @@ function Experience() {
           </header>
           <div className="resume-category mb-50">
             <ul>
-              <li>
-                <Link to="/">Education</Link>
+              <li
+                className={`${
+                  selectedCategory === "Education"
+                    ? "selected-resume-category"
+                    : ""
+                }`}
+              >
+                <button
+                  onClick={() => {
+                    setSelectedCategory("Education")
+                  }}
+                  class="button-transparent button-medium"
+                >
+                  Education
+                </button>
               </li>
-              <li>
-                <Link to="/">Professional Skills</Link>
+              <li
+                className={`${
+                  selectedCategory === "Professional Skills"
+                    ? "selected-resume-category"
+                    : ""
+                }`}
+              >
+                <button
+                  onClick={() => {
+                    setSelectedCategory("Professional Skills")
+                  }}
+                  class="button-transparent button-medium"
+                >
+                  Professional Skills
+                </button>
               </li>
-              <li>
-                <Link to="/">Experience</Link>
+              <li
+                className={`${
+                  selectedCategory === "Experience"
+                    ? "selected-resume-category"
+                    : ""
+                }`}
+              >
+                <button
+                  onClick={() => {
+                    setSelectedCategory("Experience")
+                  }}
+                  class="button-transparent button-medium"
+                >
+                  Experience
+                </button>
               </li>
-              <li>
-                <Link to="/">Interview</Link>
+              <li
+                className={`${
+                  selectedCategory === "Interview"
+                    ? "selected-resume-category"
+                    : ""
+                }`}
+              >
+                <button
+                  onClick={() => {
+                    setSelectedCategory("Interview")
+                  }}
+                  class="button-transparent button-medium"
+                >
+                  Interview
+                </button>
               </li>
             </ul>
           </div>
-          <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-50">
-              <div className="experience-section-content">
-                <span className="sub-title">1998 - 2010</span>
-                <h3 className="site-title site-title-medium">
-                  Education Quality
-                </h3>
-                <div className="experience-content-list">
+          {selectedCategory == "Education" && (
+            <div className="column-row">
+              <div className="column column-6 column-sm-12 mb-sm-50">
+                <ResumeItem subTitle="1998 - 2019" title="Education Quality">
                   {portfolioEducation &&
                     portfolioEducation.map(
                       ({ degree, description, gpa, university }, index) => {
@@ -80,14 +155,10 @@ function Experience() {
                         )
                       }
                     )}
-                </div>
+                </ResumeItem>
               </div>
-            </div>
-            <div className="column column-6 column-sm-12">
-              <div className="experience-section-content">
-                <span className="sub-title">2010-present</span>
-                <h3 className="site-title site-title-medium">Experience</h3>
-                <div className="experience-content-list">
+              <div className="column column-6 column-sm-12">
+                <ResumeItem subTitle={"2010-PRESENT"} title="Experience">
                   {portfolioExperience &&
                     portfolioExperience.map(
                       ({ company, description, duration, jobTitle }, index) => {
@@ -110,10 +181,145 @@ function Experience() {
                         )
                       }
                     )}
-                </div>
+                </ResumeItem>
               </div>
             </div>
-          </div>
+          )}
+          {selectedCategory == "Experience" && (
+            <div className="column-row">
+              <div className="column column-6 column-sm-12">
+                <ResumeItem subTitle={"2010-PRESENT"} title="Job Experience">
+                  {portfolioExperience &&
+                    portfolioExperience.map(
+                      ({ company, description, duration, jobTitle }, index) => {
+                        return (
+                          <div
+                            key={`${company}-${index}`}
+                            className="experience-list-detail"
+                          >
+                            <div className="experience-title-date">
+                              <div className="experience-title">
+                                <h4 className="site-title site-title-small">
+                                  {jobTitle}
+                                </h4>
+                                <span>{duration}</span>
+                              </div>
+                              {/* <div className="experience-date">3.90/4</div> */}
+                            </div>
+                            <p>{description}</p>
+                          </div>
+                        )
+                      }
+                    )}
+                </ResumeItem>
+              </div>
+              <div className="column column-6 column-sm-12">
+                <ResumeItem
+                  subTitle={"2018-PRESENT"}
+                  title="Instructor Experience"
+                >
+                  {portFolioInstructorExperience &&
+                    portFolioInstructorExperience.map(
+                      ({ institution, description, date }, index) => {
+                        return (
+                          <div
+                            key={`${institution}-${index}`}
+                            className="experience-list-detail"
+                          >
+                            <div className="experience-title-date">
+                              <div className="experience-title">
+                                <h4 className="site-title site-title-small">
+                                  {institution}
+                                </h4>
+                                <span>{date}</span>
+                              </div>
+                              {/* <div className="experience-date">3.90/4</div> */}
+                            </div>
+                            <p>{description}</p>
+                          </div>
+                        )
+                      }
+                    )}
+                </ResumeItem>
+              </div>
+            </div>
+          )}
+          {selectedCategory == "Interview" && (
+            <div className="column-row">
+              <div className="column column-6 column-sm-12">
+                <ResumeItem subTitle={"2010-PRESENT"} title="Job Experience">
+                  {portfolioExperience &&
+                    portfolioExperience.map(
+                      ({ company, description, duration, jobTitle }, index) => {
+                        return (
+                          <div
+                            key={`${company}-${index}`}
+                            className="experience-list-detail"
+                          >
+                            <div className="experience-title-date">
+                              <div className="experience-title">
+                                <h4 className="site-title site-title-small">
+                                  {jobTitle}
+                                </h4>
+                                <span>{duration}</span>
+                              </div>
+                              {/* <div className="experience-date">3.90/4</div> */}
+                            </div>
+                            <p>{description}</p>
+                          </div>
+                        )
+                      }
+                    )}
+                </ResumeItem>
+              </div>
+              <div className="column column-6 column-sm-12">
+                <ResumeItem
+                  subTitle={"2024-PRESENT"}
+                  title="Interview Experience"
+                >
+                  {portfolioInterviewExperience &&
+                    portfolioInterviewExperience.map(
+                      ({ company, date, description }, index) => {
+                        return (
+                          <div
+                            key={`${company}-${index}`}
+                            className="experience-list-detail"
+                          >
+                            <div className="experience-title-date">
+                              <div className="experience-title">
+                                <h4 className="site-title site-title-small">
+                                  {company}
+                                </h4>
+                                <span>{date}</span>
+                              </div>
+                              {/* <div className="experience-date">3.90/4</div> */}
+                            </div>
+                            <p>{description}</p>
+                          </div>
+                        )
+                      }
+                    )}
+                </ResumeItem>
+              </div>
+            </div>
+          )}
+          {selectedCategory == "Professional Skills" && (
+            <div className="column-row">
+              <div className="column column-6 column-sm-12">
+                {designSkills &&
+                  designSkills.map(({percentage, text}, index) => {
+                    return (
+                      <div key={`${text}-${index}`} className="skill-item mb-10">
+                        <span>{text}</span>
+                        <div className="skill-percentage">
+                          <span className="skill-percentage-value">{percentage}</span>
+                        </div>
+                      </div>
+                    )
+                  })}
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </ExperienceStyle>

@@ -18,6 +18,7 @@ import {
   FaAirbnb,
   FaPhoneAlt,
   FaGithub,
+  FaStar 
 } from "react-icons/fa"
 import {
   FaCcMastercard,
@@ -86,5 +87,6 @@ export const socialIcons = {
   CgWebsite: props => <CgWebsite {...props} />,
   TbBrandWebflow: props => <TbBrandWebflow {...props} />,
   MdOutlinePermIdentity: props => <MdOutlinePermIdentity {...props} />,
-  AiOutlineInteraction: props => <AiOutlineInteraction {...props} />
+  AiOutlineInteraction: props => <AiOutlineInteraction {...props} />,
+  FaStar: props => <FaStar {...props}/>
 }

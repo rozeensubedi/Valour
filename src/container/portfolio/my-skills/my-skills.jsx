@@ -33,7 +33,7 @@ function MySkills() {
   const { portfolioMySkills } = data.allPortfolioJson.edges[0].node
 
   return (
-    <MySkillsStyle>
+    <MySkillsStyle id="skills">
       <div className="site-section site-skill-section">
         <div className="wrapper">
           <header className="section-header section-header-center">

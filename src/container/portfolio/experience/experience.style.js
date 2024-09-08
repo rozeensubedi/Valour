@@ -11,14 +11,24 @@ const ExperienceStyle = styled.section`
     font-weight: 500;
   }
   .resume-category li {
-    padding: 1.5rem 2rem;
     border-radius: 2rem;
+
     text-align: center;
     background-color: var(--site-primary-color);
   }
-  .resume-category li:hover {
-    background-color: var(--site-secondary-color);
+  .resume-category li:hover,
+  .selected-resume-category,
+  .selected-resume-category > button {
+    background-color: var(--site-secondary-color) !important;
+    outline: none;
   }
+  .resume-category > button,
+  .selected-resume-category > button {
+    display: inline-block;
+    transition: none;
+    border-radius: 2rem;
+  }
+
   .resume-category li a {
     color: var(--site-alt-text-color);
   }
@@ -103,6 +113,33 @@ const ExperienceStyle = styled.section`
       0 1px 2px -1px rgba(0, 0, 0, 0.1);
     color: var(--site-primary-color);
   }
+    .skill-item{
+    position: relative;
+    }
+    .skill-percentage-value{
+    top: -23px;
+    right: 8px;
+    display: block;
+    position: absolute;
+    }
+  .skill-percentage {
+    border: 1px solid red;
+    width: 100%;
+    height: 1rem;
+    border-radius: 1rem;
+    position: relative;
+  }
+  .skill-percentage:after {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    width: 80%;
+    background: black;
+    height: 1rem;
+    border-radius: 1rem;
+  }
+
   @media only screen and (min-width: 992px) {
     .site-experience-section .column-6:first-child {
       padding-right: 4rem;
