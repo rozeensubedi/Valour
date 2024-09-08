@@ -17,13 +17,11 @@ const HotelStyle = createGlobalStyle`
   --site-font-size-medium: 3rem;
   --site-font-size-big: 6rem;
   --site-font-size-large: 9rem;
+   --site-heading-weight: 400 !important;
   --swiper-navigation-size: 1rem !important;
   --site-font-family-general: "Jost", sans-serif;
   --site-font-family-heading: "Marcellus", serif;
   --site-line-height-normal: 1.6;
-}
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 400;
 }
 `
 

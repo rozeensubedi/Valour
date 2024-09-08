@@ -13,6 +13,7 @@ const LatestBlogStyle = styled.section`
   }
   .blog-date-comment {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     margin-bottom: 1.5rem;

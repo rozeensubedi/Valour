@@ -15,6 +15,10 @@ const VideoStyle = styled.div`
     z-index: 15;
     color: var(--site-alt-text-color);
   }
+  .video-content-detail .site-title {
+    color: var(--site-alt-text-color);
+  }
+
   .video-content-detail:before {
     content: "";
     position: absolute;

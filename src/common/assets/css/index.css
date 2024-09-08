@@ -1392,6 +1392,10 @@ input[type="submit"]:hover {
   border-radius: 50%;
   background-color: var(--site-primary-color);
 }
+.swiper .swiper-button-prev:hover,
+.swiper .swiper-button-next:hover {
+  background-color: var(--site-secondary-color);
+}
 
 .swiper .swiper-button-prev:after,
 .swiper .swiper-button-next:after {
@@ -1443,7 +1447,10 @@ input[type="submit"]:hover {
 .drawer-list {
   padding-top: 8rem;
   padding-right: 1rem;
-  padding-left: 0.5rem;
+  padding-left: 2rem;
+}
+.drawer-list li{
+  padding: 0.5rem 0;
 }
 
 @media (max-width: 991px) {

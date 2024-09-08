@@ -35,7 +35,7 @@ function Events() {
                     image={EventImageOne}
                     date="March 14, 2022"
                     title="Benefits of Swimming"
-                    content={`Explore the numerous benefits of swimming, from improving cardiovascular health to enhancing mental well-being. Dive into our detailed insights and get inspired.`}
+                    content={`Explore the numerous benefits of swimming, from improving cardiovascular health to enhancing mental well-being.`}
 
                   />
                 </div>
