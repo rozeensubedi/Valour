@@ -12,7 +12,7 @@ function Experience() {
         let skillExperience = document.querySelectorAll(`.skill-percentage`)
         skillExperience.forEach((element, index) => {
           if (element.getAttribute("data-percentage")) {
-            let percentage = element.getAttribute("data-percentage")
+            const percentage = element.getAttribute("data-percentage")
             element.style.setProperty("--percentage-width", percentage + "%")
           }
         })
