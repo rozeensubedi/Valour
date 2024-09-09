@@ -3,6 +3,7 @@ import HeaderStyle from "./header.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import BasicModal from "../../../common/components/login-register-form/login-register-form"
 import { getImage } from "gatsby-plugin-image"
+import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 
 function Header({ navList, logoImage }) {
   const data = useStaticQuery(graphql`
@@ -40,7 +41,11 @@ function Header({ navList, logoImage }) {
                   className="brand-logo"
                   aria-label="Valour Crypto Home"
                 >
-                  <img src={cryptoLogo.images.fallback.src} alt="Crypto" loading="lazy" />
+                  <img
+                    src={cryptoLogo.images.fallback.src}
+                    alt="Crypto"
+                    loading="lazy"
+                  />
                 </Link>
               </div>
             </div>
@@ -60,6 +65,20 @@ function Header({ navList, logoImage }) {
               <BasicModal
                 buttonClass={"button-small button-rounded-small hide-on-small"}
               />
+              <SwipeableTemporaryDrawer>
+                <ul className="drawer-list">
+                  {cryptoNavList &&
+                    cryptoNavList.map(({ title, link }, index) => {
+                      return (
+                        <li>
+                          <a href={link} aria-label={title}>
+                            {title}
+                          </a>
+                        </li>
+                      )
+                    })}
+                </ul>
+              </SwipeableTemporaryDrawer>
             </div>
           </div>
         </div>

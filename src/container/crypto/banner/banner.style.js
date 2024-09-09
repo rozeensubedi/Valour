@@ -3,13 +3,12 @@ import BannerBgImg from "../../../common/assets/images/crypto/banner/banner-bg-i
 
 const BannerStyle = styled.section`
   .site-section.site-banner-section {
-    // background-image: url(${BannerBgImg});
-    // background-position: top center;
-    // background-repeat: no-repeat;
-    // background-size: 100% auto;
+    background-image: url(${BannerBgImg});
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
     position: relative;
-    padding-top: 13rem !important;
-    margin-bottom: 7rem;
+    padding: 13rem 0;
   }
 
   .section-header h2 span {
@@ -18,13 +17,16 @@ const BannerStyle = styled.section`
   }
   .counter-time {
     display: flex;
+    gap: 1.5rem;
     align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
   }
   .banner-content-detail {
     background-color: rgba(242, 242, 254, 0.1);
     border: 0.1rem solid rgba(255, 255, 255, 0.28);
     border-radius: 2rem;
-    padding: 4rem;
+    padding: 3rem;
     backdrop-filter: blur(7px);
   }
   .counter-number-items {
@@ -37,6 +39,7 @@ const BannerStyle = styled.section`
   .token-button {
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
   }
   .token-price-goal,
   .token-title-detail {
@@ -62,9 +65,11 @@ const BannerStyle = styled.section`
   }
   @media only screen and (min-width: 992px) {
     .site-banner-section .column-6:first-child {
-      padding-right: 10rem;
+      padding-right: 5rem;
       align-self: center;
     }
+  }
+  @media only screen and (min-width: 1201px) {
     .site-banner-section .column-6:last-child {
       padding-left: 5rem;
       align-self: center;
@@ -74,27 +79,24 @@ const BannerStyle = styled.section`
     .section-header {
       text-align: center;
     }
-    .counter-time {
-      flex-direction: column;
-    }
     .counter-title {
       margin-bottom: 2rem;
     }
     .button {
-     text-align: center;
+      text-align: center;
     }
-  .token-title-detail {
-    justify-content: space-between;
-    text-align: left;
-  }
-  .token-title-detail span:first-child {
-    text-align: start;
-    flex: 1;
-  }
-  .token-title-detail span:last-child {
-    text-align: end;
-    flex: 1;
-  }
+    .token-title-detail {
+      justify-content: space-between;
+      text-align: left;
+    }
+    .token-title-detail span:first-child {
+      text-align: start;
+      flex: 1;
+    }
+    .token-title-detail span:last-child {
+      text-align: end;
+      flex: 1;
+    }
   }
 `
 

@@ -28,7 +28,6 @@ const AboutStyle = styled.section`
     }
   }
   @media only screen and (max-width: 767px) {
-    text-align: center;
     .about-feature-list ul {
       grid-template-columns: 1fr;
     }

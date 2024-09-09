@@ -1,9 +1,11 @@
 import { createGlobalStyle } from "styled-components"
+import LoginImage from "../../common/assets/images/crypto/header/login-image.webp"
 
 const CryptoGlobalStyle = createGlobalStyle`
   :root {
   --site-bg-color: #110925;
   --site-secondary-bg-color: #000;
+  --site-tertiary-bg-color: #fff;
   --site-text-color: #fff;
   --site-heading-color: #fff !important;
   --site-alt-text-color: #212529;
@@ -27,6 +29,12 @@ p{
   margin: 1rem 0;
   color: #888E9E;
 }
+.form-wrapper .section-one{
+    background-image: url(${LoginImage});
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom center;
+  } 
 `
 
 export default CryptoGlobalStyle

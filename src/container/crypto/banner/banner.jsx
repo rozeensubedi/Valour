@@ -90,7 +90,7 @@ function Banner() {
                     <CustomSlider
                       disabled
                       aria-label="Funding Progress"
-                      value={(5/55)*100}
+                      value={(25/55)*100}
                       getAriaValueText={valuetext}
                       color="secondary"
                     />

@@ -62,15 +62,13 @@ const OurAppStyle = styled.section`
     }
     .content-area {
       width: 100%;
-      text-align: center;
     }
     .store-section {
-      border-radius: 1.5rem !important;
+      border-radius: 1.5rem;
       justify-content: center;
       margin: 3rem 0;
-      padding: 3rem;
+      padding: 3rem 1rem;
     }
-
   }
   @media only screen and (min-width: 992px) and (max-width: 1200px) {
     .store-section {

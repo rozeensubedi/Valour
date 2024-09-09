@@ -8,8 +8,8 @@ const FooterStyle = styled.footer`
   .footer-branding .brand-logo img {
     max-height: 9rem;
     max-width: 32rem;
-    height: inherit;
-    width: inherit;
+    height: 100%;
+    width: 100%;
   }
   .footer-bottom .column-4 {
     display: flex;

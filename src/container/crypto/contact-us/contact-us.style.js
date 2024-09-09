@@ -42,25 +42,20 @@ const ContactUsStyle = styled.section`
   .contact-us-form input[type="email"],
   .contact-us-form textarea {
     background: rgba(255, 255, 255, 0.06);
-    padding: 2.5rem !important;
-    border: 0.1rem solid rgba(255, 255, 255, 0.1) !important;
+    padding: 2.5rem;
+    border: 0.1rem solid rgba(255, 255, 255, 0.1);
     border-radius: 1rem;
     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.25);
     transition: all 0.5s ease-in-out;
-    outline: none !important;
+    outline: none;
   }
   input[type="text"],
   input[type="email"],
   ::placeholder,
   textarea,
   textarea::placeholder {
-    font-size: var(--site-font-size-normal) !important;
+    font-size: var(--site-font-size-normal);
     font-weight: 500;
-  }
-  .contact-us-form input:focus,
-  .contact-us-form textarea:focus {
-    background: #fff;
-    color: #000;
   }
   .contact-us-form input:focus::placeholder,
   .contact-us-form textarea:focus::placeholder {
@@ -75,24 +70,25 @@ const ContactUsStyle = styled.section`
   .subscribe-to-us .wrapper {
     background-color: rgba(74, 84, 119, 0.15);
     border-radius: 2rem;
-    padding: 8rem 5rem;
+    padding: 10rem 5rem;
   }
   .subscribe-to-us h3 {
     margin-bottom: 0;
   }
   .subscribe-input-wrapper .column-row {
-    background: #fff;
-    padding: 0.5rem 1.5rem;
-    border: 0.1rem solid #d3d7da !important;
+    background-color: var(--site-tertiary-bg-color);
+    padding: 0.5rem;
+    border: 0.1rem solid #d3d7da;
     border-radius: 1rem;
   }
   .subscribe-to-us input[type="email"] {
     background: transparent;
-    color: #000;
+    color: var(--site-alt-text-color);
     height: 100%;
-    padding: 1.8rem 0 !important;
-    margin: 0 !important;
+    padding: 1.8rem 0;
+    margin: 0;
     border: none;
+    outline: none;
   }
   .subscribe-to-us input[type="email"]:focus {
     border: none;
@@ -100,13 +96,13 @@ const ContactUsStyle = styled.section`
   .subscribe-input-wrapper input[type="submit"] {
     background: transparent;
     height: 100%;
-    padding: 0 !important;
-    margin: 0 !important;
-    border: none !important;
+    padding: 0;
+    margin: 0;
+    border: none;
   }
   .subscribe-input-wrapper .column-4 {
     background-color: var(--site-primary-color);
-    border: 0.1rem solid #d3d7da !important;
+    border: 0.1rem solid #d3d7da;
     border-radius: 0.5rem;
     text-align: center;
     padding: 1.8rem 0;
@@ -119,13 +115,7 @@ const ContactUsStyle = styled.section`
       width: 100%;
     }
     .subscribe-to-us .wrapper {
-      padding: 5rem 3.5rem;
-    }
-    .site-title {
-      text-align: center;
-    }
-    .contact-us-form form {
-      text-align: center;
+      padding: 5rem 3rem;
     }
   }
 `

@@ -28,22 +28,23 @@ function IntroToUs() {
       <div className="site-section site-intro-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-30">
+            <div className="column column-6 column-md-12 column-sm-12 mb-md-50 mb-sm-50">
               <header className="section-header">
                 <h2 className="site-title site-title-big">
                   What is Valour Crypto ?
                 </h2>
                 <div className="section-subtitle">
-                Discover diverse trading options with Valour Crypto. Engage in Spot Trades, Futures Trades, P2P transactions, Staking, Mining, and Margin trading to maximize your crypto experience.
-
+                  Discover diverse trading options with Valour Crypto. Engage in
+                  Spot Trades, Futures Trades, P2P transactions, Staking,
+                  Mining, and Margin trading to maximize your crypto experience.
                 </div>
               </header>
-              <div className="intro-feature-content">
+              <div className="intro-feature-content mb-40">
                 {cryptoIntroList &&
                   cryptoIntroList.map(({ title, content }, index) => {
                     return (
                       <IntroItem
-                      key={`${title}-${index}`}
+                        key={`${title}-${index}`}
                         icon={<FaCheck color="#fff" />}
                         title={title}
                         description={content}
@@ -55,7 +56,7 @@ function IntroToUs() {
                 Explore More
               </Link>
             </div>
-            <div className="column column-6 column-sm-12">
+            <div className="column column-6 column-md-12 column-sm-12">
               <div className="intro-image-content">
                 <img
                   src={IntroImage}

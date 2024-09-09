@@ -46,7 +46,7 @@ function Faq() {
             <p></p>
           </header>
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-10">
+            <div className="column column-6 column-sm-12">
               <div className="faq-left-content">
                 {cryptoFaqsOne &&
                   cryptoFaqsOne.map(
@@ -59,9 +59,7 @@ function Faq() {
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item mb-20 ${
-                            index === cryptoFaqsOne.length - 1 ? "" : "mb-10"
-                          }`}
+                          className={`faq-accordian-item mb-20`}
                         >
                           <AccordianItem
                             title={
@@ -101,9 +99,7 @@ function Faq() {
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item mb-20 ${
-                            index === cryptoFaqsTwo.length - 1 ? "" : "mb-10"
-                          }`}
+                          className={`faq-accordian-item mb-20 `}
                         >
                           <AccordianItem
                             title={

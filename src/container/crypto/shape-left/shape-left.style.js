@@ -4,7 +4,9 @@ const ShapeLeftStyle = styled.div`
   .shape-left-image {
     position: absolute;
     top: -30rem;
-    left: -28rem;
+    left: 0;
+    max-width: 50rem;
+    height: 50rem;
   }
   .animation {
     animation-name: effect;
@@ -16,8 +18,8 @@ const ShapeLeftStyle = styled.div`
   }
   @keyframes effect {
     from {
-      transform: scale(0.7);
-      -webkit-transform: scale(0.7);
+      transform: scale(0.8);
+      -webkit-transform: scale(0.8);
     }
     to {
       transform: scale(1);

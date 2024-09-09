@@ -105,7 +105,7 @@ function ContactUs() {
                         placeholder="Enter your email"
                       />
                     </div>
-                    <div className="column column-4 column-xs-12 mb-xs-30">
+                    <div className="column column-4 column-xs-12">
                       <input
                         type="submit"
                         name="submit"

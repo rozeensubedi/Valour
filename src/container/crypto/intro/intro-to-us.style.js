@@ -25,7 +25,7 @@ const IntroToUsStyle = styled.section`
   }
   .intro-image-content {
     text-align: center;
-    height: 55rem;
+    height: 100%;
   }
   .intro-image-content img {
     object-fit: cover;
@@ -33,27 +33,11 @@ const IntroToUsStyle = styled.section`
   .intro-feature-content p {
     padding-left: 4rem;
   }
-  @media only screen and (min-width: 992px) {
+  @media only screen and (min-width: 1201px) {
     .intro-image-content {
       text-align: right;
+      height: 55rem;
     }
-    .intro-feature-content {
-      padding-bottom: 2rem;
-    }
-  }
-  @media only screen and (max-width: 767px) {
-    .section-header {
-      text-align: center;
-    }
-      .button {
-       margin: 2rem;
-      }
-       .column-row {
-        text-align: center;
-       }
-        .intro-feature-content{
-         text-align: start;
-        }
   }
 `
 

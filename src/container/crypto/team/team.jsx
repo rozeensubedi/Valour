@@ -56,7 +56,7 @@ function Team() {
                   ) => {
                     const newImage = getImage(image.childImageSharp);
                     return (
-                      <div key={`${name}-${index}`} className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-50">
+                      <div key={`${name}-${index}`} className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-50">
                         <TeamItem
                           image={newImage}
                           name={name}

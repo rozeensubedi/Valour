@@ -4,7 +4,7 @@ import { Link } from "gatsby"
 import TimerComponent from "./timer-component/timer-component"
 function SaleCountdownSectionOne() {
   return (
-    <div className="column column-6 column-sm-12 mb-sm-30">
+    <div className="column column-6 column-sm-12 mb-sm-50">
       <div className="countdown-left-content">
         <h3 className="site-title site-title-medium mb-10">
         Time Left for Pre-Token Sale

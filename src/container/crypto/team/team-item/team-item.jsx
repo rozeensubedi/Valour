@@ -13,7 +13,7 @@ function TeamItem({ image, name, designation, socialLinkOne, socialLinkTwo }) {
         />
       </div>
       <div className="team-content-info">
-        <h3 className="site-title site-title-small mb-10">{name}</h3>
+        <h3 className="site-title site-title-medium mb-10">{name}</h3>
         <span>{designation}</span>
       </div>
       <div className="team-social-icons">
