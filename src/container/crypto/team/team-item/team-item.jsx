@@ -20,7 +20,6 @@ function TeamItem({ image, name, designation, socialLinkOne, socialLinkTwo }) {
         <div className="social-left">
           {socialLinkOne &&
             socialLinkOne.map((socialItem, index) => {
-              console.log(socialItem)
               const Icon = socialIcons[socialItem.text.toLowerCase()]
               return (
                 <span key={`${socialItem.link}- ${index}`}>

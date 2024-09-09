@@ -1,7 +1,6 @@
 import { Link } from "gatsby"
 import React from "react"
-import { FaPlus } from "react-icons/fa"
-import { FaFacebookF, FaInstagram, FaPinterestP, FaXTwitter  } from "react-icons/fa6"
+import { socialIcons } from "../../../../common/data/social-icons"
 
 function TeamItem({ name, designation, image, socialLinks }) {
   return (
@@ -12,13 +11,18 @@ function TeamItem({ name, designation, image, socialLinks }) {
           <p>{designation}</p>
         </div>
         <div className="team-social-icon">
-          <span className="social-icon">
-          </span>
+          <span className="social-icon"></span>
           <div className="social-icons-list">
-            <Link to="https://www.facebook.com"><FaFacebookF /></Link>
-            <Link to="https://www.facebook.com"><FaXTwitter /></Link>
-            <Link to="https://www.facebook.com"><FaInstagram /></Link>
-            <Link to="https://www.facebook.com"><FaPinterestP /></Link>
+            {socialLinks &&
+              socialLinks.map(({ link, text }, index) => {
+                const Icon = socialIcons[text.toLowerCase()]
+
+                return (
+                  <Link key={`${text}-${index}`} to={link}>
+                    {Icon && <Icon />}
+                  </Link>
+                )
+              })}
           </div>
         </div>
       </div>

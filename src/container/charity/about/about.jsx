@@ -8,8 +8,6 @@ import { FaRegCheckCircle, FaPlay } from "react-icons/fa"
 import AboutShapeOne from "../../../common/assets/images/charity/about/about-shape-one.webp"
 import AboutShapeTwo from "../../../common/assets/images/charity/about/about-shape-two.webp"
 import { Link } from "gatsby"
-import VideoModal from "../../agency/testimonial/video-modal/video-modal"
-import { IoPlayCircle } from "react-icons/io5"
 import { RxCross1 } from "react-icons/rx"
 
 function About() {

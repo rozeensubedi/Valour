@@ -27,7 +27,6 @@ function Counter() {
           <div className="column-row">
             {portfolioCounter &&
               portfolioCounter.map(({ text, counterNumber }, index) => {
-                console.log(text);
                 return (
                   <div
                     key={`${text}-${index}`}

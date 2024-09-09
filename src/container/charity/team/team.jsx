@@ -4,7 +4,7 @@ import TeamItem from "./team-item/team-item"
 import { graphql, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
 
-function Team({ teamList }) {
+function Team() {
   const data = useStaticQuery(graphql`
     query CharityTeam {
       allCharityJson {
@@ -13,6 +13,10 @@ function Team({ teamList }) {
             charityTeamList {
               designation
               name
+              socialLinks {
+                link
+                text
+              }
               image {
                 childImageSharp {
                   gatsbyImageData
@@ -24,7 +28,7 @@ function Team({ teamList }) {
       }
     }
   `)
-  const {charityTeamList} = data.allCharityJson.edges[0].node;
+  const { charityTeamList } = data.allCharityJson.edges[0].node
 
   return (
     <TeamStyle id="team">
@@ -44,13 +48,13 @@ function Team({ teamList }) {
             {charityTeamList &&
               charityTeamList.map(
                 ({ name, designation, image, socialLinks }, index) => {
-                  const newImage = getImage(image.childImageSharp);
+                  const newImage = getImage(image.childImageSharp)
+
                   return (
                     <div
                       key={name + index} // Ensure unique key if `name` alone might not be unique
                       className="column column-4 column-md-6 column-sm-6 column-xs-12 mb-md-30 mb-sm-30"
                     >
-                      {" "}
                       <TeamItem
                         name={name}
                         designation={designation}
