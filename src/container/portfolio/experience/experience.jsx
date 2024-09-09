@@ -1,10 +1,24 @@
-import React, { useState } from "react"
+import React, { useEffect, useState } from "react"
 import ExperienceStyle from "./experience.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import ResumeItem from "./resume-item/resume-item"
 
 function Experience() {
   const [selectedCategory, setSelectedCategory] = useState("Education")
+
+  useEffect(() => {
+    setTimeout(() => {
+      if (selectedCategory === "Professional Skills") {
+        let skillExperience = document.querySelectorAll(`.skill-percentage`)
+        skillExperience.forEach((element, index) => {
+          if (element.getAttribute("data-percentage")) {
+            let percentage = element.getAttribute("data-percentage")
+            element.style.setProperty("--percentage-width", percentage + "%")
+          }
+        })
+      }
+    }, 50)
+  }, [selectedCategory])
 
   const data = useStaticQuery(graphql`
     query portfolioExperience {
@@ -306,13 +320,48 @@ function Experience() {
           {selectedCategory == "Professional Skills" && (
             <div className="column-row">
               <div className="column column-6 column-sm-12">
+                <h4 className="site-title site-title-medium mb-30">
+                  Design Skills
+                </h4>
                 {designSkills &&
-                  designSkills.map(({percentage, text}, index) => {
+                  designSkills.map(({ percentage, text }, index) => {
                     return (
-                      <div key={`${text}-${index}`} className="skill-item mb-10">
+                      <div
+                        key={`${text}-${index}`}
+                        className="skill-item mb-10"
+                      >
                         <span>{text}</span>
-                        <div className="skill-percentage">
-                          <span className="skill-percentage-value">{percentage}</span>
+                        <div
+                          className="skill-percentage"
+                          data-percentage={parseInt(percentage)}
+                        >
+                          <span className="skill-percentage-value">
+                            {percentage}
+                          </span>
+                        </div>
+                      </div>
+                    )
+                  })}
+              </div>
+              <div className="column column-6 column-sm-12">
+                <h4 className="site-title site-title-medium mb-30">
+                  Development Skills
+                </h4>
+                {developmentSkills &&
+                  developmentSkills.map(({ percentage, text }, index) => {
+                    return (
+                      <div
+                        key={`${text}-${index}`}
+                        className="skill-item mb-10"
+                      >
+                        <span>{text}</span>
+                        <div
+                          className="skill-percentage"
+                          data-percentage={parseInt(percentage)}
+                        >
+                          <span className="skill-percentage-value">
+                            {percentage}
+                          </span>
                         </div>
                       </div>
                     )

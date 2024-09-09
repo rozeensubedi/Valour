@@ -113,17 +113,17 @@ const ExperienceStyle = styled.section`
       0 1px 2px -1px rgba(0, 0, 0, 0.1);
     color: var(--site-primary-color);
   }
-    .skill-item{
+  .skill-item {
     position: relative;
-    }
-    .skill-percentage-value{
+  }
+  .skill-percentage-value {
     top: -23px;
     right: 8px;
     display: block;
     position: absolute;
-    }
+  }
   .skill-percentage {
-    border: 1px solid red;
+    border: 1px solid #0e0e0e;
     width: 100%;
     height: 1rem;
     border-radius: 1rem;
@@ -134,10 +134,15 @@ const ExperienceStyle = styled.section`
     position: absolute;
     top: -1px;
     left: -1px;
-    width: 80%;
-    background: black;
+    width: var(--percentage-width, 0);
+    background: linear-gradient(
+      145deg,
+      #fff 0%,
+      var(--site-primary-color) 100%
+    );
     height: 1rem;
     border-radius: 1rem;
+    transition: width 0.5s ease-in-out;
   }
 
   @media only screen and (min-width: 992px) {
