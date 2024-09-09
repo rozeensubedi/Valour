@@ -22,6 +22,54 @@
                 "link": "#contact"
             }
         ],
+        "designSkills": [
+            {
+                "text": "Illustrator",
+                "percentage": "95%"
+            },
+            {
+                "text": "Figma",
+                "percentage": "90%"
+            },
+            {
+                "text": "Sketch",
+                "percentage": "85%"
+            },
+            {
+                "text": "InDesign",
+                "percentage": "80%"
+            }
+        ],
+        "developmentSkills": [
+            {
+                "text": "React",
+                "percentage": "90%"
+            },
+            {
+                "text": "JavaScript",
+                "percentage": "85%"
+            },
+            {
+                "text": "Node.js",
+                "percentage": "80%"
+            },
+            {
+                "text": "TypeScript",
+                "percentage": "75%"
+            },
+            {
+                "text": "GraphQL",
+                "percentage": "70%"
+            },
+            {
+                "text": "Next.js",
+                "percentage": "85%"
+            },
+            {
+                "text": "CSS/SASS",
+                "percentage": "88%"
+            }
+        ],
         "portfolioSocialLinks": [
             {
                 "title": "facebook",
@@ -42,20 +90,20 @@
         ],
         "portfolioCounter": [
             {
-                "counterNumber": 14,
-                "text": "Years of <br> </br> Experience"
+                "counterNumber": "14",
+                "text": "Years of <br/> Experience"
             },
             {
                 "counterNumber": "50+",
-                "text": "Project <br> </br> Completed"
+                "text": "Project <br/> Completed"
             },
             {
                 "counterNumber": "1.5K",
-                "text": "Happy <br> <br/> Clients"
+                "text": "Happy <br/> Clients"
             },
             {
-                "counterNumber": 14,
-                "text": "Years of <br> <br/> Experience"
+                "counterNumber": "14",
+                "text": "Years of <br/> Experience"
             }
         ],
         "portfolioSpecialties": [
@@ -185,6 +233,40 @@
                 "description": "Assisted senior developers in coding, testing, and debugging software. Gained hands-on experience in software development practices and contributed to small projects. Engaged in learning and applying new technologies."
             }
         ],
+        "portfolioInterviewExperience": [
+            {
+                "company": "Tech Innovators Inc.",
+                "date": "August 15, 2024",
+                "description": "Interviewed for a Frontend Developer role, involving a technical interview and system architecture discussion with the CTO. Received a job offer two weeks later."
+            },
+            {
+                "company": "NextGen Solutions",
+                "date": "September 2, 2024",
+                "description": "Applied for a Full Stack Developer position. The process included a take-home assignment and a technical presentation. Declined the offer after completing the interviews."
+            },
+            {
+                "company": "InnovateTech Corp",
+                "date": "October 5, 2024",
+                "description": "Interviewed for a Backend Developer role. The process focused on system design, REST API development, and scalability challenges. Awaiting feedback from the team."
+            }
+        ],
+        "portFolioInstructorExperience": [
+            {
+                "institution": "Code Academy",
+                "date": "March 2021 - Present",
+                "description": "Instructor for JavaScript and React courses, guiding students through hands-on projects and mentoring them on best coding practices. Developed course materials and provided personalized feedback."
+            },
+            {
+                "institution": "Tech Skills Bootcamp",
+                "date": "June 2019 - February 2021",
+                "description": "Led full-stack web development bootcamps, teaching HTML, CSS, JavaScript, and Node.js. Conducted workshops and coding challenges, helping students build portfolio projects."
+            },
+            {
+                "institution": "Online Learning Hub",
+                "date": "January 2018 - May 2019",
+                "description": "Taught remote workshops on web development fundamentals. Created interactive learning modules and assisted students in completing real-world projects using modern frameworks like Vue.js and Angular."
+            }
+        ],
         "portfolioTestimonials": [
             {
                 "image": "../../assets/images/portfolio/testimonial/testimonial-image-one.webp",
@@ -247,22 +329,22 @@
             {
                 "title": "Agency Website Redesign",
                 "description": "Redesigned a comprehensive website for a marketing agency, including a modern layout, client case studies, and service offerings. Enhanced user experience with improved navigation and responsive design.",
-                "image": "../../assets/images/portfolio/recent-works/agency-website.webp"
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
             },
             {
                 "title": "Hosting Service Platform",
                 "description": "Developed a user-friendly website for a web hosting company. Features include a service comparison tool, customer account management, and a knowledge base. Optimized for performance and scalability.",
-                "image": "../../assets/images/portfolio/recent-works/hosting-website.webp"
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
             },
             {
                 "title": "Healthcare Clinic Portal",
                 "description": "Created a secure and accessible website for a healthcare clinic, featuring online appointment scheduling, patient information management, and a health blog. Focused on accessibility and user-friendly design.",
-                "image": "../../assets/images/portfolio/recent-works/healthcare-website.webp"
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
             },
             {
                 "title": "Crypto Trading Platform",
                 "description": "Designed and developed a sophisticated website for a cryptocurrency trading platform, including real-time data integration, trading tools, and user account management. Emphasized security and ease of use.",
-                "image": "../../assets/images/portfolio/recent-works/crypto-website.webp"
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
             }
         ],
         "portfolioBlogs": [

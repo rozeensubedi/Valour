@@ -24,7 +24,7 @@ function Service() {
   const { portfolioSpecialties } = data.allPortfolioJson.edges[0].node
 
   return (
-    <ServiceStyle>
+    <ServiceStyle id="#services">
       <div className="site-section site-service-section">
         <div className="wrapper">
           <div className="column-row">

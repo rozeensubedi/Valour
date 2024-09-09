@@ -6,18 +6,18 @@ import { graphql, Link, useStaticQuery } from "gatsby"
 
 function AboutMe() {
   const data = useStaticQuery(graphql`
-    query portfolioAboutMe {
-      allPortfolioJson {
-        edges {
-          node {
-            portfolioAboutMe {
-              number
-              text
-            }
-          }
+   query portfolioAboutMe {
+  allPortfolioJson {
+    edges {
+      node {
+        portfolioAboutMe {
+          number
+          text
         }
       }
     }
+  }
+}
   `)
 
   const { portfolioAboutMe } = data.allPortfolioJson.edges[0].node

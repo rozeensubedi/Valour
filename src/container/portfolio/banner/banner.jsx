@@ -50,7 +50,6 @@ function Banner() {
                   </li>
                   {portfolioSocialLinks &&
                     portfolioSocialLinks.map(({ link, title }, index) => {
-                      console.log(title);
                       const Icon = socialIcons[title];
                       return (
                         <li key={`${title}-${index}`}>

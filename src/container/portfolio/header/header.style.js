@@ -17,6 +17,7 @@ const HeaderStyle = styled.section`
   .header-section-middle li {
     padding: 0 2rem;
   }
+   
   @media only screen and (min-width: 600px) {
     .site-header-section .header-branding .brand-logo img {
       max-height: 9rem;

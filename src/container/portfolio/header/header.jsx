@@ -2,6 +2,7 @@ import React from "react"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import HeaderStyle from "./header.style"
 import LogoImg from "../../../common/assets/images/portfolio/header/logo.webp"
+import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 
 function Header() {
   const data = useStaticQuery(graphql`
@@ -51,11 +52,25 @@ function Header() {
             </div>
             <div className="header-section header-section-right">
               <Link
-                to="/"
+                to="#contact"
                 className="button button-rounded-medium hide-on-small"
               >
                 Hire me!
               </Link>
+              <SwipeableTemporaryDrawer>
+                <ul className="drawer-list">
+                  {portfolioNavList &&
+                    portfolioNavList.map(({ title, link }, index) => {
+                      return (
+                        <li className="drawer-nav-item" key={`${title}-${index}`}>
+                          <a href={link} aria-label={title}>
+                            {title}
+                          </a>
+                        </li>
+                      )
+                    })}
+                </ul>
+              </SwipeableTemporaryDrawer>
             </div>
           </div>
         </div>

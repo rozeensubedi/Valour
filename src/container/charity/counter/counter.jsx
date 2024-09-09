@@ -2,6 +2,9 @@ import React from "react"
 import CounterStyle from "./counter.style"
 import { graphql, useStaticQuery } from "gatsby"
 import { socialIcons } from "../../../common/data/social-icons"
+import CountUp from "react-countup"
+import VisibilitySensor from 'react-visibility-sensor';
+
 
 function Counter() {
   const data = useStaticQuery(graphql`
@@ -46,7 +49,15 @@ function Counter() {
                         <Icon color={icon.color} size={icon.size} />
                       ) : null}
 
-                      <h3 className="site-title site-title-large">{number}</h3>
+                      <h3 className="site-title site-title-large">
+                        <CountUp end={number}>
+                          {({ countUpRef, start }) => (
+                            <VisibilitySensor onChange={start} delayedCall>
+                              <span ref={countUpRef} />
+                            </VisibilitySensor>
+                          )}
+                        </CountUp>
+                      </h3>
                       <p>{text}</p>
                     </div>
                   </article>

@@ -1,11 +1,10 @@
 import React from "react"
 import ContactUsStyle from "./contact-us.style"
-import { FaLocationDot } from "react-icons/fa6"
 import ContactImg from "../../../common/assets/images/portfolio/contact/contact-image.webp"
 
 function ContactUs() {
   return (
-    <ContactUsStyle>
+    <ContactUsStyle id="contact">
       <div className="site-section site-contact-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
