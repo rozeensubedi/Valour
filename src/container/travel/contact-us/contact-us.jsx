@@ -55,7 +55,7 @@ function ContactUs() {
                           title={title}
                           content={
                             <div className="column-row">
-                              <div className="column column-4">
+                              <div className="column column-4 column-xs-12 mb-xs-20">
                                 <img
                                   src={newImage.images.fallback.src}
                                   alt={title}
@@ -64,7 +64,7 @@ function ContactUs() {
                                   loading="lazy"
                                 />
                               </div>
-                              <div className="column column-8">
+                              <div className="column column-8 column-xs-12">
                                 <h3 className="site-title site-title-small mb-10">
                                   {content}{" "}
                                 </h3>
@@ -99,7 +99,7 @@ function ContactUs() {
                 <h3 className="site-title site-title-big">Keep In Touch</h3>
                 <form action="" onSubmit={handleFormSubmit}>
                   <div className="column-row">
-                    <div className="column column-6 column-xs-12">
+                    <div className="column column-6 column-xs-12 mb-20">
                       <input
                         type="text"
                         id="firstName"
@@ -119,7 +119,7 @@ function ContactUs() {
                         placeholder="How Can I Help you?"
                       />
                     </div>
-                    <div className="column column-6 column-xs-12">
+                    <div className="column column-6 column-xs-12 mb-xs-20">
                       <input
                         type="text"
                         id="query"
