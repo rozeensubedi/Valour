@@ -8,26 +8,27 @@ import { getImage } from "gatsby-plugin-image"
 function ContactUs() {
   const data = useStaticQuery(graphql`
     query travelContactUs {
-      allTravelJson {
-        edges {
-          node {
-            travelAccordions {
-              content
-              contentList
-              title
-              image {
-                childImageSharp {
-                  gatsbyImageData
-                }
-              }
+     allTravelJson {
+    edges {
+      node {
+        travelAccordions {
+          content
+          contentList
+          title
+          image {
+            childImageSharp {
+              gatsbyImageData
             }
           }
         }
       }
     }
+  }
+    }
   `)
 
-  const {travelAccordians} = data.allTravelJson.edges[0].node;
+  const {travelAccordions} = data.allTravelJson.edges[0].node;
+  console.log(travelAccordions);
 
 
   const [panel, setPanel] = useState("panel1")
@@ -44,8 +45,8 @@ function ContactUs() {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-sm-12">
               <div className="contact-content contact-left-content">
-                {travelAccordians &&
-                  travelAccordians.map(
+                {travelAccordions &&
+                  travelAccordions.map(
                     ({ title, image, content, contentList }, index) => {
                       const newImage = getImage(image.childImageSharp);
                       return (

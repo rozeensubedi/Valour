@@ -1,8 +1,45 @@
-import React from "react"
+import React, { useEffect, useState } from "react"
 
 import { Link } from "gatsby"
 import TimerComponent from "./timer-component/timer-component"
 function SaleCountdownSectionOne() {
+
+  const [timeLeft, setTimeLeft] = useState({
+    days: 0,
+    hours: 0,
+    minutes: 0,
+    seconds: 0,
+  });
+
+  // Target date (1 month from now, October 9, 2024)
+  const getTargetDate = () => {
+    const today = new Date();
+    const targetDate = new Date(today.setMonth(today.getMonth() + 1));
+    targetDate.setHours(0, 0, 0, 0); // Set to start of the day
+    return targetDate;
+  };
+  const [targetDate, setTargetDate] = useState(getTargetDate());
+
+
+  useEffect(() => {
+    const intervalId = setInterval(() => {
+      const now = new Date();
+      const timeDiff = targetDate - now;
+
+      if (timeDiff >= 0) {
+        const days = Math.floor(timeDiff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((timeDiff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((timeDiff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((timeDiff % (1000 * 60)) / 1000);
+
+        setTimeLeft({ days, hours, minutes, seconds });
+      } else {
+        clearInterval(intervalId); // Stop the timer when the target date is reached
+      }
+    }, 1000);
+
+    return () => clearInterval(intervalId); // Cleanup the interval on component unmount
+  }, []);
   return (
     <div className="column column-6 column-sm-12 mb-sm-50">
       <div className="countdown-left-content">
@@ -10,13 +47,13 @@ function SaleCountdownSectionOne() {
         Time Left for Pre-Token Sale
         </h3>
         <div className="countdown-timer mb-10">
-          <TimerComponent number="15" timeType="d" />
+          <TimerComponent number={timeLeft.days} timeType="d" />
           <span className="divider">:</span>
-          <TimerComponent number="12" timeType="h" />
+          <TimerComponent number={timeLeft.hours} timeType="h" />
           <span className="divider">:</span>
-          <TimerComponent number="18" timeType="m" />
+          <TimerComponent number={timeLeft.minutes} timeType="m" />
           <span className="divider">:</span>
-          <TimerComponent number="0" timeType="s" />
+          <TimerComponent number={timeLeft.seconds} timeType="s" />
         </div>
         <p className="mb-30">
         Don't miss out! Purchase tokens now and maximize your crypto gains.
