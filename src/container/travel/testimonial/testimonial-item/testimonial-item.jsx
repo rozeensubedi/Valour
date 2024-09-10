@@ -15,7 +15,7 @@ function TestimonialItem({image, content, name, designation, sideImage
       </div>
       <div className="column column-7 column-sm-12">
         <div className="testimonial-right-content">
-          <span><FaQuoteLeft size={60} color="var(--site-primary-color)"/></span>
+          <span><FaQuoteLeft size={60} color="var(--site-secondary-color)"/></span>
           <p>
            {content}
           </p>

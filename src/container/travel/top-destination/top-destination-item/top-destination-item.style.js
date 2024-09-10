@@ -33,25 +33,25 @@ const TopDestinationItemStyle = styled.div`
     background-image: -moz-linear-gradient(
       to bottom,
       transparent 0,
-      rgba(0, 0, 0, 0.4) 70%,
+      rgba(0, 0, 0, 0.4) 25%,
       rgba(0, 0, 0, 0.9) 100%
     );
     background-image: -ms-linear-gradient(
       to bottom,
       transparent 0,
-      rgba(0, 0, 0, 0.4) 70%,
+      rgba(0, 0, 0, 0.4) 25%,
       rgba(0, 0, 0, 0.9) 100%
     );
     background-image: -o-linear-gradient(
       to bottom,
       transparent 0,
-      rgba(0, 0, 0, 0.4) 70%,
+      rgba(0, 0, 0, 0.4) 25%,
       rgba(0, 0, 0, 0.9) 100%
     );
     background-image: -webkit-linear-gradient(
       to bottom,
       transparent 0,
-      rgba(0, 0, 0, 0.4) 70%,
+      rgba(0, 0, 0, 0.4) 25%,
       rgba(0, 0, 0, 0.9) 100%
     );
     background-image: -webkit-gradient(
@@ -63,7 +63,7 @@ const TopDestinationItemStyle = styled.div`
     background-image: linear-gradient(
       to bottom,
       transparent 0,
-      rgba(0, 0, 0, 0.4) 70%,
+      rgba(0, 0, 0, 0.4) 25%,
       rgba(0, 0, 0, 0.9) 100%
     );
     z-index: -1;

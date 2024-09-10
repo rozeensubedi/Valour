@@ -14,7 +14,7 @@ const path = require("path")
 exports.createPages = async ({ actions }) => {
   const { createPage } = actions
 
-  let route = cryptoRoutes
+  let route = travelRoutes
 
   route.forEach(({ path, component }) => {
     createPage({

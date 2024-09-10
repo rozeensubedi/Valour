@@ -17,7 +17,7 @@ const BookingSearchStyle = styled.div`
     border-right: 0.2rem solid #f5f5f5;
   }
   .booking-search-items button {
-    padding: 4rem 6rem;
+    padding: 4.5rem 6rem;
     border-radius: 0;
     line-height: 1.2;
   }
@@ -26,15 +26,15 @@ const BookingSearchStyle = styled.div`
       display: none;
     }
   }
-  @media only screen and (max-width: 900px) {
+  @media only screen and (max-width: 991px) {
     .booking-search-items .site-title-medium {
-      font-size: 2rem;
+      font-size: 2.5rem;
     }
     .booking-search-items:not(:last-child) {
       padding: 1rem;
     }
     .booking-search-items button {
-      padding: 3rem;
+      padding:3.3rem 3rem;
     }
   }
   @media only screen and (max-width: 767px) {
