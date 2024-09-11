@@ -51,12 +51,12 @@ function BlogPage({ location }) {
                 <div className="blog-bammer-header">
                   <ul>
                     <li>
-                      <a href="">Home</a>
+                      <a href="/">Home</a>
                       <MdKeyboardDoubleArrowRight />
                     </li>
 
                     <li>
-                      <a href="">How Does Website Hosting Work?</a>
+                      <a href="/">How Does Website Hosting Work?</a>
                     </li>
                   </ul>
                 </div>

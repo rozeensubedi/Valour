@@ -86,44 +86,44 @@ const data = {
   services: [
     {
       image: ServiceImgOne,
-      title: "Fundraising for the Needy",
+      title: "Caring for Our Senior Citizens",
       description:
-        "Support communities in need by providing essential resources and education to improve living conditions.",
+        "Enhance the lives of elderly individuals by offering essential care, companionship, and resources for a dignified and comfortable life.",
       link: "/",
     },
     {
       image: ServiceImgTwo,
-      title: "Medical Treatment Assistance",
+      title: "Advancing Healthcare for All",
       description:
-        "Provide financial assistance for medical treatments to those who cannot afford critical healthcare services.",
+        "Provide critical medical services and support to improve health outcomes and ensure access to necessary treatments and preventive care.",
       link: "/",
     },
     {
       image: ServiceImgThree,
-      title: "Helping Hands for Children",
+      title: "Supporting the Homeless Community",
       description:
-        "Offer a helping hand to children by funding educational programs and providing access to quality learning.",
+        "Offer shelter, resources, and support to individuals without homes, helping them regain stability and access essential services.",
       link: "/",
     },
     {
       image: ServiceImgFour,
-      title: "Inspiring Change Through Fundraising",
+      title: "Empowering Through Quality Education",
       description:
-        "Inspire change by raising funds for initiatives that empower individuals and strengthen communities.",
+        "Provide educational opportunities and resources to foster learning and growth, enabling individuals to achieve their full potential.",
       link: "/",
     },
     {
       image: ServiceImgFive,
-      title: "Raising Funds for Child Education",
+      title: "Combating Poverty with Essential Support",
       description:
-        "Raise funds to ensure that every child has access to education, fostering growth and opportunity.",
+        "Address the root causes of poverty by providing financial assistance, resources, and opportunities to uplift and empower those in need.",
       link: "/",
     },
     {
       image: ServiceImgSix,
-      title: "Education for Every Child",
+      title: "Enhancing Children’s Quality of Life",
       description:
-        "Empower the next generation by supporting educational programs that provide children with the tools they need to succeed.",
+        "Improve the well-being of children by offering access to education and supportive resources to ensure a bright and healthy future.",
       link: "/",
     },
   ],
@@ -133,9 +133,9 @@ const data = {
       image: CausesImgOne,
       progress: 10,
       total: 1800,
-      title: "Nutritious Meals for Rural Children",
+      title: "Empowering Minds with Quality Education",
       description:
-        "Help provide healthy and nutritious meals to children in rural areas who are facing food insecurity.",
+        "Offer transformative educational opportunities to empower individuals with knowledge and skills for a brighter future",
       nextStep: 500,
       link: "/",
     },
@@ -143,9 +143,9 @@ const data = {
       image: CausesImgTwo,
       progress: 40,
       total: 2500,
-      title: "Clean Water for Rural Communities",
+      title: "Nourishing Lives with Every Meal",
       description:
-        "Support the installation of clean drinking water systems in villages lacking access to safe water.",
+        "Distribute essential meals to individuals and families, ensuring everyone has access to nutritious and sustaining food.",
       nextStep: 800,
       link: "/",
     },
@@ -153,9 +153,9 @@ const data = {
       image: CausesImgThree,
       progress: 65,
       total: 3000,
-      title: "Educational Support for Underprivileged Kids",
+      title: "Providing Safe Homes and Hope",
       description:
-        "Contribute to educational programs that empower underprivileged children with knowledge and skills.",
+        "Provide secure and supportive housing to those in need, creating a safe environment for rebuilding lives.",
       nextStep: 1200,
       link: "/",
     },
@@ -163,9 +163,9 @@ const data = {
       image: CausesImgFour,
       progress: 20,
       total: 1500,
-      title: "Medical Assistance for Vulnerable Children",
+      title: "Delivering Vital Care and Healing",
       description:
-        "Provide critical medical care to children who are in desperate need of treatment and healthcare.",
+        "Deliver essential medical services to those requiring urgent care, ensuring access to life-saving treatments and health support.",
       nextStep: 600,
       link: "/",
     },
@@ -173,9 +173,9 @@ const data = {
       image: CausesImgFive,
       progress: 50,
       total: 2000,
-      title: "Shelter for Homeless Families",
+      title: "Supporting Families with Safe Solutions",
       description:
-        "Help build safe and secure shelters for families who have lost their homes due to natural disasters or poverty.",
+        "Support homeless families with comprehensive solutions, including housing, resources, and guidance to regain stability and security.",
       nextStep: 700,
       link: "/",
     },
@@ -301,15 +301,15 @@ const data = {
     {
       image: BlogImgOne,
       date: "January 22, 2024",
-      title: "New Initiatives to Enhance Animal Well-being",
+      title: "New Efforts to Support Those in Need",
       description:
-        "Explore our latest efforts to improve the lives of animals through innovative projects and dedicated outreach.",
+        "Learn about our latest initiatives aimed at providing assistance and improving conditions for individuals facing hardship and poverty.",
       link: "/",
     },
     {
       image: BlogImgTwo,
       date: "February 15, 2024",
-      title: "The Impact of Your Donations: Success Stories",
+      title: "Fresh Campaigns to Boost Donations and Support",
       description:
         "See how your contributions are making a real difference in the lives of those we support. Discover success stories and the positive changes made possible by your generosity.",
       link: "/",

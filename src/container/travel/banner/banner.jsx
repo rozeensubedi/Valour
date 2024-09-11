@@ -37,8 +37,8 @@ function Banner() {
       <div className="site-section section-spacing-medium site-banner-section">
         <div className="wrapper">
           <div className="column-row">
-            <div className="column column-4 column-xs-12 mb-xs-30">
-              <header>
+            <div className="column column-4 column-sm-12 mb-sm-20">
+              <header className="section-header">
                 <span className="banner-sub-title">Book With Us!</span>
                 <h2 className="site-title site-title-large">
                   Discover Your Next <span>Adventure</span>
@@ -51,7 +51,7 @@ function Banner() {
               </header>
               <p></p>
             </div>
-            <div className="column column-8 column-xs-12">
+            <div className="column column-8 column-sm-12">
               <div className="banner-section-swiper">
                 <Swiper
                   // install Swiper modules

@@ -8,24 +8,24 @@ import { socialIcons } from "../../../common/data/social-icons.js"
 function Header() {
   const data = useStaticQuery(graphql`
     query travelHeader {
-    allTravelJson {
-    edges {
-      node {
-        travelNavLinks {
-          link
-          title
-        }
-        travelSocialLinks {
-          link
-          text
+      allTravelJson {
+        edges {
+          node {
+            travelNavLinks {
+              link
+              title
+            }
+            travelSocialLinks {
+              link
+              text
+            }
+          }
         }
       }
     }
-  }
-    }
   `)
 
-  const {travelNavLinks, travelSocialLinks} = data.allTravelJson.edges[0].node;
+  const { travelNavLinks, travelSocialLinks } = data.allTravelJson.edges[0].node
 
   return (
     <HeaderStyle>
@@ -33,12 +33,15 @@ function Header() {
         <div className="wrapper-fluid">
           <div className="site-header-wrapper">
             <div className="header-section header-section-left">
-              <Link
-                to="/"
-                className="brand-logo"
-                aria-label="Valour Travel Home"
-              ></Link>
-              <img src={LogoImg} alt="Site Logo" />
+              <div className="header-branding">
+                <Link
+                  to="/"
+                  className="brand-logo"
+                  aria-label="Valour Hosting Home"
+                >
+                  <img src={LogoImg} alt="Heathcare Logo" loading="lazy" />
+                </Link>
+              </div>
             </div>
             <div className="header-section header-section-middle hide-on-small">
               <ul>
@@ -56,11 +59,11 @@ function Header() {
               <ul className="hide-on-small">
                 {travelSocialLinks &&
                   travelSocialLinks.map(({ link, text }, index) => {
-                    const Icon = socialIcons[text.toLowerCase()];
+                    const Icon = socialIcons[text.toLowerCase()]
                     return (
                       <li key={`${text}-${index}`}>
                         <a href={link} aria-label="social-link">
-                          {<Icon/>}
+                          {<Icon />}
                         </a>
                       </li>
                     )
@@ -73,7 +76,7 @@ function Header() {
                     travelNavLinks.map(({ title, link }, index) => {
                       return (
                         <li key={`title-${index}`} className="sub-nav-item">
-                        <Link to={link}>{title}</Link>
+                          <Link to={link}>{title}</Link>
                         </li>
                       )
                     })}

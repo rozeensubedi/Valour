@@ -10,14 +10,16 @@ const SubscribeAreaStyle = styled.section`
   .site-subscribe-section .wrapper-fluid {
     padding: 0;
   }
-    .subscribe-left-content .site-title{
+  .subscribe-left-content .site-title {
     color: var(--site-alt-text-color);
-    }
+  }
   .subscribe-left-content {
     background-image: url(${SubscribeImg});
     background-size: cover;
     background-position: top center;
     position: relative;
+    width: 100%;
+    height: 100%;
     z-index: 1;
   }
   .subscribe-left-content:before {
@@ -33,11 +35,10 @@ const SubscribeAreaStyle = styled.section`
   .subscribe-content {
     padding-top: 14rem;
     padding-bottom: 14rem;
-    min-height: 48rem;
   }
   .subscribe-content.subscribe-left-content {
     color: var(--site-alt-text-color);
-    padding-left: 30rem;
+    padding-left: 25rem;
   }
   .subscribe-content.subscribe-right-content {
     padding-right: 30rem;
@@ -52,7 +53,7 @@ const SubscribeAreaStyle = styled.section`
     background: transparent;
     border-radius: 0;
     font-size: 1.6rem;
-    padding: 1.2rem 2rem ;
+    padding: 1.2rem 2rem;
     margin: 0;
     border: 0.1rem solid #c3c3c3;
   }
@@ -68,7 +69,7 @@ const SubscribeAreaStyle = styled.section`
       padding-right: 5rem;
     }
   }
-  @media only screen and (min-width: 992px) and (max-width: 1500px) {
+  @media only screen and (min-width: 992px) and (max-width: 1800px) {
     .subscribe-content.subscribe-right-content,
     .subscribe-content.subscribe-left-content {
       padding-left: 8rem;

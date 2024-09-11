@@ -11,43 +11,34 @@ const ContactUsStyle = styled.section`
     -webkit-box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
     box-shadow: 0px 11px 109px 0px rgba(0, 0, 0, 0.14);
     border-radius: 2rem;
-    backgroud: #fff;
+    backgroud-color: var(--site-bg-color);
     overflow: hidden;
+  }
+  .contact-right-content .site-title{
+    color: var(--site-alt-text-color);
   }
   .contact-content {
     padding: 3rem;
   }
   .site-contact-section  .column-row-collapse > .column-6:last-child {
-    background: linear-gradient(
-      90deg,
-      rgba(0, 155, 19, 1) 0%,
-      rgba(0, 255, 100, 1) 100%
-    );
-    color: var(--site-alt-text-color);
+     background:linear-gradient(233deg, rgba(0, 185, 139, 1) 10%, rgba(220, 179, 20, 1) 95%, rgba(220, 179, 20, 1) 100%, rgba(0, 212, 255, 1) 100%);
   }
   input[type="text"],
   input[type="number"],
   input[type="email"] {
     background: transparent;
-    border: none !important;
-    border-bottom: 0.2rem solid var(--site-bg-color) !important;
+    border: none;
+    border-bottom: 0.2rem solid var(--site-bg-color);
     outline: none;
     border-radius: 0;
     font-size: var(--site-font-size-normal);
-    padding: 3rem 1rem 1rem 0 !important;
-    margin: 0 !important;
+    padding: 3rem 1rem 1rem 0;
+    margin: 0;
+    color: var(--site-alt-text-color)
   }
   ::placeholder {
     color: var(--site-alt-text-color);
     font-weight: 500;
-  }
-  .contact-submit {
-    // background-color: var(--site-secondary-bg-color);
-    display: inline-block;
-    border: none;
-    border-radius: 0.4rem;
-    margin-top: 4rem;
-    padding: 2rem 4rem;
   }
   .contact-left-content img {
     width: 100%;
@@ -64,7 +55,7 @@ const ContactUsStyle = styled.section`
     font-weight: 500;
   }
   .contact-left-content .title-content {
-    font-size: var(--site-font-size-medium) !important;
+    font-size: var(--site-font-size-medium);
     font-weight: 600;
     font-family: var(--site-font-family-heading);
   }
@@ -77,7 +68,7 @@ const ContactUsStyle = styled.section`
     border: none;
   }
   .contact-left-content .MuiAccordionSummary-root {
-    padding: 0 !important;
+    padding: 0;
     background: transparent;
   }
   .contact-left-content .MuiAccordionSummary-content {

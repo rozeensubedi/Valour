@@ -36,6 +36,7 @@ function Testimonial() {
   return (
     <TestimonialStyle>
       <div className="site-section site-testimonial-section">
+        <div className="testimonial-linear-gradient"></div>
         <div className="wrapper">
           <header className="section-header section-header-center">
             <span className="sub-title">Testimonials </span>

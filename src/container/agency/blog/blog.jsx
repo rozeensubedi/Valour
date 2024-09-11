@@ -78,7 +78,7 @@ function Blog() {
               {agencyBlogs &&
                 agencyBlogs.map(
                   (
-                    { date, image, title, contnet, link, buttonText },
+                    { date, image, title, content, link, buttonText },
                     index
                   ) => {
                     const newImage = getImage(image.childImageSharp)

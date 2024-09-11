@@ -3,27 +3,61 @@ import TestimonialBgImg from "../../../common/assets/images/travel/testimonial/t
 
 const TestimonialStyle = styled.div`
   .site-section.site-testimonial-section {
-    background-color: var(--site-secondary-bg-color);
     background-image: url(${TestimonialBgImg});
+    background-position: center center;
+    background-size: contain;
     margin: 6rem 0;
     position: relative;
     color: var(--site-alt-text-color);
-    background-position: center center;
-    background-size: cover;
-    z-index: 1;
+    position: relative;
   }
   .site-section.site-testimonial-section:before {
     content: "";
     position: absolute;
-    top: 0;
-    left: 0;
     width: 100%;
     height: 100%;
-    background-color: transparent;
-    background: linear-gradient(302deg, rgba(2, 0, 36, 0.9) 0%, rgba(32, 165, 40, 0.9) 100%);
-    opacity: 0.9;
-    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
-    z-index: -1;
+    background: radial-gradient(
+      circle,
+      rgba(0, 185, 139, 0.9) 12%,
+      rgba(220, 179, 20, 0.9) 100%,
+      rgba(220, 179, 20, 1) 100%,
+      rgba(0, 212, 255, 1) 100%
+    );
+    filter: blur(200px);
+    z-index: 1;
+  }
+  .site-testimonial-section .section-header{
+    position: relative;
+    z-index: 3;
+  } 
+  
+  .site-testimonial-section .site-title {
+    color: var(--site-alt-text-color);
+  }
+  .testimonial-linear-gradient:before,
+  .testimonial-linear-gradient:after {
+    content: "";
+    position: absolute;
+    bottom: -18rem;
+    left: 0;
+    width: 40%;
+    height: 80%;
+    background: radial-gradient(
+      circle,
+      rgba(0, 185, 139, 1) 12%,
+      rgba(220, 179, 20, 1) 100%,
+      rgba(220, 179, 20, 1) 100%,
+      rgba(0, 212, 255, 1) 100%
+    );
+    z-index: 1;
+    filter: blur(150px);
+  }
+  .testimonial-linear-gradient:after {
+    top: -5rem;
+    bottom: auto;
+    right: 0;
+    left: auto;
+    filter: blur(200px);
   }
   .testimonial-left-content {
     position: relative;
@@ -105,8 +139,7 @@ const TestimonialStyle = styled.div`
   }
   .testimonial-right-content p {
     font-size: 2rem;
-    padding-right: 5rem;
-    font-weight: 500;
+    font-weight: 400;
     display: -webkit-box;
     -webkit-line-clamp: 5;
     -webkit-box-orient: vertical;

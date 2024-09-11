@@ -22,8 +22,8 @@ function Newsletter() {
                 <header className="section-header">
                   <h2 className="site-title site-title-large">Newsletter</h2>
                   <div className="section-subtitle">
-                    Sign up for our monthly newsletter to get the latest news,
-                    volunteer opportunities.
+                    Stay Informed and Inspired – Join Our Newsletter to See How
+                    Your Support Changes Lives!
                   </div>
                 </header>
                 <form onSubmit={handleSubmit}>

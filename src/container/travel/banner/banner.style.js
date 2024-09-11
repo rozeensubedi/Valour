@@ -4,9 +4,13 @@ const BannerStyle = styled.div`
   .site-section.site-banner-section {
     padding-top: 0;
   }
-    .banner-content-detail .site-title{
+  .banner-content-detail .site-title {
     color: var(--site-alt-text-color);
-    }
+    margin: 0 1rem;
+  }
+  .swiper-slide.swiper-slide-prev .banner-content-detail .site-title {
+    margin: 0;
+  }
   .banner-sub-title {
     background-color: var(--site-secondary-bg-color);
     border-radius: 2rem;
@@ -105,6 +109,13 @@ const BannerStyle = styled.div`
     .swiper-slide.swiper-slide-active .banner-content-detail {
       transform: none;
       writing-mode: horizontal-tb;
+      margin: 0;
+    }
+    .swiper-slide.swiper-slide-active .banner-content-detail .site-title {
+      margin: 0;
+    }
+    .section-header .site-title{
+      font-size: 6rem;
     }
   }
   @media only screen and (min-width: 1501px) {
