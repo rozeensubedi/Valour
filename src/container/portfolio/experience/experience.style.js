@@ -12,23 +12,24 @@ const ExperienceStyle = styled.section`
   }
   .resume-category li {
     border-radius: 2rem;
-
     text-align: center;
     background-color: var(--site-primary-color);
   }
-  .resume-category li:hover,
-  .selected-resume-category,
   .selected-resume-category button {
-    background-color: var(--site-secondary-color) !important;
+    background-color: var(--site-secondary-color);
     outline: none;
+    overflow: hidden;
   }
-  .resume-category > button,
-  .selected-resume-category > button {
+  .resume-category button,
+  .selected-resume-category button {
     display: inline-block;
     transition: none;
     border-radius: 2rem;
   }
-
+  .resume-category button,
+  .resume-category button:focus {
+    outline: none;
+  }
   .resume-category li a {
     color: var(--site-alt-text-color);
   }
@@ -137,8 +138,8 @@ const ExperienceStyle = styled.section`
     width: var(--percentage-width, 0);
     background: linear-gradient(
       145deg,
-      #fff 0%,
-      var(--site-primary-color) 100%
+      var(--site-primary-color) 0%,
+      #997ad5 100%
     );
     height: 1rem;
     border-radius: 1rem;
