@@ -78,13 +78,13 @@ function Blog() {
               {agencyBlogs &&
                 agencyBlogs.map(
                   (
-                    { date, image, title, contnet, link, buttonText },
+                    { date, image, title, content, link, buttonText },
                     index
                   ) => {
                     const newImage = getImage(image.childImageSharp)
 
                     return (
-                      <SwiperSlide>
+                      <SwiperSlide key={index}>
                         <div className="blog-section-content">
                           <div className="blog-content-image">
                             <img
@@ -108,7 +108,7 @@ function Blog() {
                             </Link>
                             <Link
                               className="button button-transparent"
-                              href={link}
+                              to={link}
                             ></Link>
                           </div>
                         </div>

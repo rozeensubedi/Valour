@@ -27,7 +27,7 @@ function BannerItem({ idx, image, semiTitle, title, content }) {
             <Link
               to="/"
               className="button button-big button-gradient button-rounded-big"
-              alt
+              
             >
               Discover more
             </Link>

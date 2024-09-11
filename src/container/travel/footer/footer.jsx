@@ -15,9 +15,9 @@ function Footer({ footerList, socialLinks }) {
         {footerList &&
           footerList.map(({ title, contentItems }, index) => {
             return (
-              <div className="acrd-container">
-                <div className="acrd">
-                  <AccordianItem
+              <div className="acrd-container" key={title + index}>           
+                <div className="acrd">      
+                  <AccordianItem    
                     expanded={panel}
                     closingIcon={<MdKeyboardArrowDown size={25} />}
                     openingIcon={<MdKeyboardArrowUp size={25} />}
@@ -30,10 +30,10 @@ function Footer({ footerList, socialLinks }) {
                     content={
                       <ul>
                         {contentItems &&
-                          contentItems.map(({ text, link }, index) => {
-                            return (
+                          contentItems.map(({ text, link }, itemIndex) => {     
+                            return (     
                               <ListItem
-                              key={`${text}-${index}`}
+                              key={`${text}-${itemIndex}`}
                                 listClass={"acrd-list-item"}
                                 link={link}
                                 text={text}
@@ -55,7 +55,7 @@ function Footer({ footerList, socialLinks }) {
             {footerList &&
               footerList.map(({ title, contentItems }, index) => {
                 return (
-                  <div className="column column-2">
+                  <div className="column column-2" key={title + index}>
                     <div className="detail-rowcolumn">
                       <FooterList
                         className="footer-list"
@@ -65,10 +65,10 @@ function Footer({ footerList, socialLinks }) {
                           <>
                             {" "}
                             {contentItems &&
-                              contentItems.map(({ text, link }, index) => {
+                              contentItems.map(({ text, link }, itemIndex) => {
                                 return (
                                   <ListItem
-                                  key={`${text}-${index}`}
+                                  key={`${text}-${itemIndex}`}
                                     listClass={"list-item"}
                                     link={link}
                                     text={text}
@@ -93,7 +93,7 @@ function Footer({ footerList, socialLinks }) {
                     socialLinks.map(({ link, icon }, index) => {
                       return (
                         <a
-                          key={`${link}-${index}`}
+                          key={`${link}-${index}`}      //unique key
                           href={link}
                           aria-label={`Follow us on social ${index}`} // Provide context about what the link is for
                           target="_blank"

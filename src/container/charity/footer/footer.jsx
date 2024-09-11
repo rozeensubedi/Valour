@@ -22,8 +22,8 @@ function Footer({ footerList }) {
                 </Link>
               </div>
               <p className="mb-30">
-                We're curious, passionate, and committed to helping nonprofits
-                learn and grow. Donate now !
+                Transforming Communities and Lives with Compassionate Actions
+                and Shared Dedication!
               </p>
               <Link
                 href="#"
@@ -60,7 +60,7 @@ function Footer({ footerList }) {
                     <div>
                       <FaPhoneAlt color="var(--site-primary-color)" size={21} />
 
-                      <span>+123 456 780</span>
+                      <span>666-888 0000</span>
                     </div>
                   </>
                 }

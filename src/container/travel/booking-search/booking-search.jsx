@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useState } from "react"
 import BookingSearchStyle from "./booking-search.style"
 import { FaLocationDot, FaPersonSwimming } from "react-icons/fa6"
 import { MdDateRange, MdOutlineFlight } from "react-icons/md"
@@ -6,6 +6,22 @@ import { RiSearch2Line } from "react-icons/ri"
 import BookingSearchItem from "./booking-search-item/booking-search-item"
 
 function BookingSearch() {
+  const [fromState, setFromState] = useState({
+    location: "",
+    activity: "",
+    dateFrom: "",
+    tourType: "",
+  });
+  
+
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+    setFromState((prevState) => ({
+      ...prevState,
+      [name]: value,
+    }));
+  };
+
   return (
     <BookingSearchStyle aria-label="Booking Search">
       <div className="site-section section-spacing-medium site-booking-search">
@@ -16,8 +32,8 @@ function BookingSearch() {
                 title="Location"
                 icon={<FaLocationDot size={20} />}
               >
-                <select>
-                  <option value="" disabled selected hidden>Where To Next?</option>
+                <select value={fromState.location} onChange={handleChange} name="location">
+                  <option value="" disabled hidden>Where To Next?</option>
                   <option value="canada">Canada</option>
                   <option value="emirates3">Brazil</option>
                   <option value="europe">Europe</option>
@@ -31,8 +47,8 @@ function BookingSearch() {
                 title="Activity"
                 icon={<FaPersonSwimming size={20} />}
               >
-                <select>
-                  <option value="" disabled selected hidden>Select Activity</option>
+                <select value={fromState.activity} onChange={handleChange} name="activity">
+                  <option value="" disabled hidden>Select Activity</option>
                   <option value="boating">Boating</option>
                   <option value="city-tour">City Tour</option>
                   <option value="kayaking">Kayaking</option>
@@ -43,14 +59,14 @@ function BookingSearch() {
                 title="Date From"
                 icon={<MdDateRange size={20} />}
               >
-                <input type="date" placeholder="Select Date" value=""></input>
+                <input type="date" placeholder="Select Date" value={fromState.dateFrom} onChange={handleChange} name="dateFrom"></input>
               </BookingSearchItem>
               <BookingSearchItem
                 title="Tour"
                 icon={<MdOutlineFlight size={25} />}
               >
-                <select>
-                  <option value="" disabled selected hidden>Select Type</option>
+                <select value={fromState.tourType} onChange={handleChange} name="tourType">
+                  <option value="" disabled hidden>Select Type</option>
                   <option value="luxury">Luxury</option>
                   <option value="premium">Premium</option>
                   <option value="standard">Standard</option>

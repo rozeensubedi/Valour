@@ -49,21 +49,21 @@ function CaseStudy() {
                         <div className="case-study-image">
                           <img
                             src={newImage.images.fallback.src}
-                            alt={`Background ${index}`}
+                            alt={`Background for ${index}`}
                           />
                         </div>
                       </div>
                       <div className="column column-5 column-sm-12">
                         <div className="case-study-content">
                           <div className="meta-tag">
-                            {tags.map((tagItem, index) => {
+                            {tags.map((tagItem, tagIndex) => {
                               return (
-                                <>
-                                  <a key={`${tagItem}-${index}`} href="#">
+                                <React.Fragment key={`${tagItem}-${tagIndex}`}>
+                                  <a  href="#">
                                     {tagItem}
                                   </a>
-                                  {`${index < tagItem.length - 1 ? "," : ""}`}
-                                </>
+                                  {`${tagIndex < tagItem.length - 1 ? "," : ""}`}
+                                </React.Fragment>
                               )
                             })}
                           </div>

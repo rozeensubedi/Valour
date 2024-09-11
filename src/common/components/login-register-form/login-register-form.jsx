@@ -177,7 +177,7 @@ export default function BasicModal({ buttonClass }) {
                             placeholder="Enter your password"
                           />
                         </label>
-                        <label htmlFor="remember-me">
+                        <label htmlFor="remember-me" hidden>
                           <input
                             type="checkbox"
                             name="remember-me"

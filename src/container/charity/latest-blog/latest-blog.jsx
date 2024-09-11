@@ -14,15 +14,17 @@ function LatestBlog({ blogs }) {
               <header className="section-header">
                 <span className="sub-title">Blog & news</span>
                 <h2 className="site-title site-title-large">
-                  Latest News Blog Articles & Tips
+                  Stories of Change and Hope
                 </h2>
                 <div className="section-subtitle">
-                  Course of study directed toward to persons seeking to become
-                  physicians the knowledge and skills required for the
-                  prevention and treatment of disease.
+                  Explore inspiring stories of change and stay updated on the
+                  latest news from our charity. Discover how your support is
+                  making a real difference in communities.
                 </div>
               </header>
-              <Link to="/" className="button button-rounded-medium">Learn More</Link>
+              <Link to="/" className="button button-rounded-medium">
+                Learn More
+              </Link>
             </div>
             {blogs &&
               blogs.map(({ title, date, description, link, image }, index) => {
