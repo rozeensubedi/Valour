@@ -47,11 +47,7 @@ function Hosting({ pageContext }) {
         <LazySearchDomain />
         <LazyContactUs />
         <LazyBlogSection />
-        <LazyFooter
-          socialLinks={data.socialLinks}
-          navItems={data.navItems}
-          footerAcceptedPayments={data.footerAcceptedPayments}
-        />
+        <LazyFooter/>
       </Suspense>
     </>
   )

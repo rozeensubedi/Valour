@@ -84,13 +84,6 @@ const PopularTourItemStyle = styled.div`
   .review-text {
     font-size: 1.4rem;
   }
-    @media (max-width: 1200px) {
-
-    .site-title{
-    width: 100%;
-    // height: 100px;
-    }
-    }
     
 `
 export default PopularTourItemStyle

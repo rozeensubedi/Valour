@@ -21,9 +21,6 @@ const HeaderStyle = styled.header`
     color: var(--site-text-color);
     font-size: 1.8rem;
   }
-  .header-section-left .brand-logo img {
-    max-height: 6rem;
-  }
   .sticky {
     position: fixed;
     top: 0;
@@ -40,6 +37,17 @@ const HeaderStyle = styled.header`
     .site-header-section {
       padding-left: 5rem;
       padding-right: 5rem;
+    }
+  }
+  @media only screen and (min-width: 501px) {
+    .header-section-left .brand-logo img {
+      max-height: 6rem;
+    }
+  }
+  @media only screen and (max-width: 500px) {
+    .site-header-section {
+      padding-left: 2rem;
+      padding-right: 2rem;
     }
   }
 `

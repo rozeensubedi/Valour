@@ -2,10 +2,29 @@ import React from "react"
 import ServiceStyle from "./service.style"
 import { CiMobile3 } from "react-icons/ci"
 import { MdArrowOutward } from "react-icons/md"
+import { graphql, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
 function Service() {
+  const data = useStaticQuery(graphql`
+    query portfolioService {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioSpecialties {
+              icon
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioSpecialties } = data.allPortfolioJson.edges[0].node
+
   return (
-    <ServiceStyle>
+    <ServiceStyle id="#services">
       <div className="site-section site-service-section">
         <div className="wrapper">
           <div className="column-row">
@@ -26,72 +45,23 @@ function Service() {
           <div className="column-row">
             <div className="column column-8 column-sm-12 mb-sm-30">
               <div className="service-section-content">
-                <div className="service-content-items">
-                  <span className="service-icons">
-                    <CiMobile3 size={35} />
-                  </span>
-                  <h3 className="site-title site-title-small">
-                    Mobile Apps design
-                    <span>
-                      <MdArrowOutward />
-                    </span>
-                  </h3>
-                </div>
-                <div className="service-content-items">
-                  <span className="service-icons">
-                    <CiMobile3 size={35} />
-                  </span>
-                  <h3 className="site-title site-title-small">
-                    UI/UX design
-                    <span>
-                      <MdArrowOutward />
-                    </span>
-                  </h3>
-                </div>
-                <div className="service-content-items">
-                  <span className="service-icons">
-                    <CiMobile3 size={35} />
-                  </span>
-                  <h3 className="site-title site-title-small">
-                    Website design
-                    <span>
-                      <MdArrowOutward />
-                    </span>
-                  </h3>
-                </div>
-                <div className="service-content-items">
-                  <span className="service-icons">
-                    <CiMobile3 size={35} />
-                  </span>
-                  <h3 className="site-title site-title-small">
-                    Webflow development
-                    <span>
-                      <MdArrowOutward />
-                    </span>
-                  </h3>
-                </div>
-                <div className="service-content-items">
-                  <span className="service-icons">
-                    <CiMobile3 size={35} />
-                  </span>
-                  <h3 className="site-title site-title-small">
-                    Brand identity
-                    <span>
-                      <MdArrowOutward />
-                    </span>
-                  </h3>
-                </div>
-                <div className="service-content-items">
-                  <span className="service-icons">
-                    <CiMobile3 size={35} />
-                  </span>
-                  <h3 className="site-title site-title-small">
-                    Interaction design
-                    <span>
-                      <MdArrowOutward />
-                    </span>
-                  </h3>
-                </div>
+                {portfolioSpecialties &&
+                  portfolioSpecialties.map(({ icon, title }, index) => {
+                    const Icon = socialIcons[icon]
+                    return (
+                      <div className="service-content-items">
+                        <span className="service-icons">
+                          {Icon && <Icon size={35} />}
+                        </span>
+                        <h3 className="site-title site-title-small">
+                          {title}
+                          <span>
+                            <MdArrowOutward />
+                          </span>
+                        </h3>
+                      </div>
+                    )
+                  })}
               </div>
             </div>
             <div className="column column-4 column-sm-12">
@@ -102,7 +72,7 @@ function Service() {
                 <div className="service-info">
                   <span>Say hello!</span>
                   <h3 className="site-title site-title-medium">
-                    hello@henry.com
+                  no-reply@wpmotif.com
                   </h3>
                 </div>
               </div>

@@ -3,13 +3,34 @@ import FooterStyle from "./footer.style"
 import FooterList from "../../../common/components/footer-list"
 import ListItem from "../../../common/components/list-item"
 import { FaHandHoldingHeart } from "react-icons/fa"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import { IoLocationSharp } from "react-icons/io5"
 import { MdEmail } from "react-icons/md"
 import { FaPhoneAlt } from "react-icons/fa"
 import FooterLogo from "../../../common/assets/images/charity/header/logo.webp"
 
-function Footer({ footerList }) {
+function Footer() {
+
+  const data = useStaticQuery(graphql`
+    query charityFooter {
+  allCharityJson {
+    edges {
+      node {
+        charityFooterList {
+          list {
+            link
+            text
+          }
+          title
+        }
+      }
+    }
+  }
+}
+    `);
+
+    const {charityFooterList} = data.allCharityJson.edges[0].node;
+
   return (
     <FooterStyle>
       <div className="site-section site-footer-section">
@@ -66,8 +87,8 @@ function Footer({ footerList }) {
                 }
               />
             </div>
-            {footerList &&
-              footerList.map(({ title, list }, index) => {
+            {charityFooterList &&
+              charityFooterList.map(({ title, list }, index) => {
                 return (
                   <div
                     key={`${title}-${index}`}

@@ -1,26 +1,48 @@
-import React, { useCallback, useEffect, useState } from "react"
+import React, { useCallback, useEffect, useRef, useState } from "react"
 import HeaderStyle from "./header.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 import LogoImg from "../../../common/assets/images/charity/header/logo.webp"
 
-function Header({ navList }) {
+function Header() {
+  const data = useStaticQuery(graphql`
+    query charityHeader {
+      allCharityJson {
+        edges {
+          node {
+            charityNavList {
+              link
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { charityNavList } = data.allCharityJson.edges[0].node
+
   const [isSticky, setIsSticky] = useState(false)
+  const stickyPostionRef = useRef(0);
+  const [setValue, changeSetValue] = useState(false);
 
   const handleScroll = useCallback(() => {
     const header = document.querySelector(`.site-header-section`)
-
     const sticky = header.offsetTop
+   if(setValue == false){
 
-    if (window.pageYOffset > sticky) {
+    stickyPostionRef.current = sticky
+    changeSetValue(true);
+   }
+    if (window.pageYOffset > stickyPostionRef.current) {
       setIsSticky(true)
     } else {
       setIsSticky(false)
     }
-  }, [])
+  }, [stickyPostionRef, setValue])
 
   useEffect(() => {
-    const debouncedHandleScroll = debounce(handleScroll)
+    const debouncedHandleScroll = handleScroll
     window.addEventListener("scroll", debouncedHandleScroll)
     return () => {
       window.removeEventListener("scroll", debouncedHandleScroll)
@@ -45,8 +67,8 @@ function Header({ navList }) {
             </div>
             <div className="header-section header-section-middle hide-on-small">
               <ul>
-                {navList &&
-                  navList.map(({ text, link }, index) => {
+                {charityNavList &&
+                  charityNavList.map(({ text, link }, index) => {
                     return (
                       <li key={`${text}-${index}`}>
                         <Link to={link} aria-label={text}>
@@ -66,8 +88,8 @@ function Header({ navList }) {
               </Link>
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
-                  {navList &&
-                    navList.map(({ text, link }, index) => {
+                  {charityNavList &&
+                    charityNavList.map(({ text, link }, index) => {
                       return (
                         <li>
                           <a href={link} aria-label={text}>
@@ -86,17 +108,16 @@ function Header({ navList }) {
   )
 }
 
-function debounce(func, wait) {
-  let timeout;
-  return function (...args) {
-    const later = () => {
-      clearTimeout(timeout);
-      func(...args);
-    };
-    clearTimeout(timeout);
-    timeout = setTimeout(later, wait);
-  };
-}
+// function debounce(func, wait) {
+//   let timeout
+//   return function (...args) {
+//     const later = () => {
+//       clearTimeout(timeout)
+//       func(...args)
+//     }
+//     clearTimeout(timeout)
+//     timeout = setTimeout(later, wait)
+//   }
+// }
 
-export default React.memo(Header);
-
+export default React.memo(Header)

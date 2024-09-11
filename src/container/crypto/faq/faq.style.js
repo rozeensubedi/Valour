@@ -17,11 +17,12 @@ const FaqStyle = styled.div`
   }
   .faq-accordian-item .accordian-content {
     color: #888e9e;
-    font-size: 1.7rem;
+    font-size: 1.8rem;
     background-color: rgba(242, 242, 254, 0.09);
   }
   .faq-accordian-item .MuiAccordionDetails-root {
     padding: 2.5rem 3rem 3rem;
+    min-height: 14rem;
   }
   .faq-accordian-item .MuiPaper-root {
     border-radius: 1.5rem;
@@ -40,7 +41,7 @@ const FaqStyle = styled.div`
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-left: 0;
+    margin: 2rem 0;
   }
   .accordian-title svg {
     animation: rotate180 0.5s forwards;

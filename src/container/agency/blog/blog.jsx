@@ -84,7 +84,7 @@ function Blog() {
                     const newImage = getImage(image.childImageSharp)
 
                     return (
-                      <SwiperSlide key={index}>
+                      <SwiperSlide key={`${title}-${index}`}>
                         <div className="blog-section-content">
                           <div className="blog-content-image">
                             <img

@@ -37,6 +37,7 @@ const AboutStyle = styled.section`
     align-items: center;
     margin-bottom: 3rem;
     padding-right: 2rem;
+    position: relative;
   }
   .about-video-detail a {
     width: 5rem;
@@ -128,6 +129,48 @@ const AboutStyle = styled.section`
     left: 3rem;
     animation: bounce 3s linear 0s infinite;
   }
+
+   .modal-video{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,.8);
+    z-index: 1000;
+  }
+  .modal-video-inner{
+    display: flex;
+    max-width: 96rem;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    justify-content: center;
+  }
+  .modal-video-wrapper{
+    position: relative;
+    display: flex;
+    width: 1139px;
+    height: 100%;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 56.25%:
+  }
+  .modal-video-wrapper > iframe{
+    position: absolute;
+    width: 90%;
+    height: 90%;
+    left: 3rem;
+    top: 3rem;
+  }
+  .close-video{
+    position: absolute;
+    top: 2rem;
+    right: -11.8rem;
+    background: none;
+  }
+
   @keyframes move {
     0%,
     100% {
@@ -164,6 +207,15 @@ const AboutStyle = styled.section`
     .site-about-section .column-6:first-child {
       margin-bottom: 10rem;
     }
+      .modal-video-wrapper > iframe{
+        width: 70%;
+        height: 65%;
+        left: 8rem;
+        top: 10rem;
+      }
+        .modal-video-wrapper >  button{
+          right:2.2rem;
+        }
   }
   @media only screen and (max-width: 767px) {
     .about-featured-detail ul {
@@ -192,7 +244,7 @@ const AboutStyle = styled.section`
     .about-image-two img {
       border: none;
       margin-bottom: 2rem;
-      width: 70%;
+      width: 100%;
     }
     .site-about-section .column-6:first-child {
       margin-bottom: 2rem;

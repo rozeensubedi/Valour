@@ -1,7 +1,7 @@
 import React from "react"
 import TestimonialItem from "./testimonial-item/testimonial-item"
 
-import { Navigation, Pagination, A11y } from "swiper/modules"
+import { Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 
 import "swiper/css"
@@ -44,7 +44,7 @@ function Testimonials() {
     <TestimonialStyleWrapper>
       <div className="site-section site-testimonial-section">
         <div className="wrapper">
-          <header className="text-center mb-50">
+          <header className="section-header section-header-center">
             <span className="sub-title">Testimonials</span>
             <h2 className="site-title site-title-big">
               What Our Customers Are Saying
@@ -53,18 +53,17 @@ function Testimonials() {
 
           <div className="testimonial-section-content">
             <Swiper
-              modules={[Navigation, Pagination, A11y]}
+              modules={[Navigation, Pagination]}
               spaceBetween={30}
               loop={true}
               slidesPerView={1}
               breakpoints={{
-                768: {
+                992: {
                   slidesPerView: 2,
                 },
               }}
               navigation={false}
-              pagination={false}
-              scrollbar={{ draggable: true }}
+              pagination={true}
               onSwiper={swiper => {}}
               onSlideChange={() => {}}
             >

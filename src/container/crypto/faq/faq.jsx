@@ -1,8 +1,34 @@
- import React, { useState } from "react"
+import React, { useState } from "react"
 import FaqStyle from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function Faq({ faqOne, faqTwo }) {
+function Faq() {
+  const data = useStaticQuery(graphql`
+    query cryptoFaq {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoFaqsOne {
+              closingIcon
+              content
+              openingIcon
+              titleText
+            }
+            cryptoFaqsTwo {
+              closingIcon
+              content
+              openingIcon
+              titleText
+            }
+          }
+        }
+      }
+    }
+  `)
+  const {cryptoFaqsOne, cryptoFaqsTwo} = data.allCryptoJson.edges[0].node;
+
   const [panel1, setPanel1] = useState("panel10")
   const [panel2, setPanel2] = useState("panel20")
   return (
@@ -13,25 +39,27 @@ function Faq({ faqOne, faqTwo }) {
             <span className="sub-title">Faq's</span>
             <h2 className="site-title site-title-big">Have Any Questions?</h2>
             <div className="section-subtitle">
-            Frequently Asked Questions (FAQ) or Questions and Answers (Q&A) provide a list of common queries and their answers, addressing the most common concerns in a given context.
-
+              Frequently Asked Questions (FAQ) or Questions and Answers (Q&A)
+              provide a list of common queries and their answers, addressing the
+              most common concerns in a given context.
             </div>
             <p></p>
           </header>
           <div className="column-row">
-            <div className="column column-6 column-sm-12 mb-sm-10">
+            <div className="column column-6 column-sm-12">
               <div className="faq-left-content">
-                {faqOne &&
-                  faqOne.map(
+                {cryptoFaqsOne &&
+                  cryptoFaqsOne.map(
                     (
                       { titleText, openingIcon, closingIcon, content },
                       index
                     ) => {
+                      const OpeningIcon = socialIcons[openingIcon];
+                      const ClosingIcon = socialIcons[closingIcon];
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item mb-20 ${(index ===
-                            faqOne.length - 1 ? "" : "mb-10")}`}
+                          className={`faq-accordian-item mb-20`}
                         >
                           <AccordianItem
                             title={
@@ -42,8 +70,8 @@ function Faq({ faqOne, faqTwo }) {
                                 </h3>
                               </div>
                             }
-                            openingIcon={openingIcon}
-                            closingIcon={closingIcon}
+                            openingIcon={OpeningIcon && <OpeningIcon size={20}/>}
+                            closingIcon={ClosingIcon && <ClosingIcon size={20}/>}
                             content={content}
                             expanded={panel1}
                             handleChange={() => {
@@ -59,17 +87,19 @@ function Faq({ faqOne, faqTwo }) {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="faq-right-content">
-                {faqTwo &&
-                  faqTwo.map(
+                {cryptoFaqsTwo &&
+                  cryptoFaqsTwo.map(
                     (
                       { titleText, openingIcon, closingIcon, content },
                       index
                     ) => {
+                      let OpeningIcon = socialIcons[openingIcon];
+                      let ClosingIcon = socialIcons[closingIcon];
+
                       return (
                         <div
                           key={`${titleText}-${index}`}
-                          className={`faq-accordian-item mb-20 ${(index ===
-                            faqTwo.length - 1 ? "" : "mb-10")}`}
+                          className={`faq-accordian-item mb-20 `}
                         >
                           <AccordianItem
                             title={
@@ -80,8 +110,8 @@ function Faq({ faqOne, faqTwo }) {
                                 </h3>
                               </div>
                             }
-                            openingIcon={openingIcon}
-                            closingIcon={closingIcon}
+                            openingIcon={OpeningIcon && <OpeningIcon size={20}/>}
+                            closingIcon={ClosingIcon && <ClosingIcon size={20}/>}
                             content={content}
                             expanded={panel2}
                             handleChange={() => {
@@ -102,4 +132,4 @@ function Faq({ faqOne, faqTwo }) {
   )
 }
 
-export default Faq 
+export default Faq

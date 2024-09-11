@@ -1,6 +1,8 @@
 import styled from "styled-components"
 
 const PricingTableStyling = styled.section`
+  position: relative;
+  z-index: 5;
   .pricing-content {
     padding: 7rem 5rem;
     border-radius: 2rem;
@@ -19,6 +21,10 @@ const PricingTableStyling = styled.section`
   .pricing-right-content {
     background: var(--site-primary-color);
   }
+  .pricing-center-content .site-title,
+  .pricing-right-content .site-title {
+    color: var(--site-alt-text-color);
+  }
   .pricing-area {
     display: flex;
     align-items: flex-end;
@@ -35,6 +41,7 @@ const PricingTableStyling = styled.section`
   .site-pricing-section p {
     color: #6e6e6e;
     margin: 0;
+    font-size: var(--site-font-size-small);
   }
   @media only screen and (max-width: 1200px) {
     .pricing-content {

@@ -3,22 +3,29 @@ import styled from "styled-components"
 const DiscountAreaStyle = styled.section`
   .site-section.site-discount-section {
     position: relative;
-    background: linear-gradient(
-      278deg,
-      rgba(2, 0, 36, 1) 0%,
-      var(--site-primary-color) 0%,
-      var(--site-secondary-color) 46%,
-      rgba(32, 165, 40, 1) 89%
-    );
     margin: 16rem 0rem;
   }
+  .site-discount-section: before {
+    content: "";
+    position: absolute;
+    width: 90%;
+    height: 75%;
+    background: radial-gradient(
+      circle,
+      rgba(0, 185, 139, 0.9) 12%,
+      rgba(220, 179, 20, 0.9) 100%,
+      rgba(220, 179, 20, 1) 100%,
+      rgba(0, 212, 255, 1) 100%
+    );
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    filter: blur(225px);
+  }
+
   .site-discount-section .section-header {
     padding-right: 20rem;
     margin-bottom: 0;
-  }
-  .site-discount-section .section-header .button {
-    background-color: var(--site-secondary-color);
-    border: none;
   }
   .discount-image {
     position: absolute;

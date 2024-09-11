@@ -25,6 +25,7 @@ const TopHeader = React.memo(({ socialLinks }) => {
         <div className="top-area-item top-area-right">
           {socialLinks &&
             socialLinks.map(({ link, text }, index) => {
+              const Icon = socialIcons[text.toLowerCase()];
               return (
                 <a
                   key={`keys${index}`}
@@ -34,7 +35,7 @@ const TopHeader = React.memo(({ socialLinks }) => {
                   arial-label={index + "-icon"}
                   rel="noopener noreferrer"
                 >
-                  {socialIcons[text.toLowerCase()]}
+                  {Icon ? <Icon /> : null}
                 </a>
               )
             })}

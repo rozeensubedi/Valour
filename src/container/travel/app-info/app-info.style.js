@@ -1,6 +1,8 @@
 import styled from "styled-components"
 
 const AppInfoStyle = styled.section`
+  position: relative;
+  z-index: 5;
   .site-app-section .section-header {
     margin-bottom: 2rem;
   }
@@ -17,6 +19,7 @@ const AppInfoStyle = styled.section`
   .app-image-two {
     border-radius: 2rem;
     height: 30rem;
+    margin-top: 2rem;
     overflow: hidden;
   }
   .app-image img {
@@ -36,9 +39,11 @@ const AppInfoStyle = styled.section`
     -webkit-transition: all 1000ms ease;
     transition: all 1000ms ease;
     background: linear-gradient(
-      180deg,
-      rgba(162, 176, 91, 1) 10%,
-      rgba(0, 155, 19, 1) 100%
+      359deg,
+      rgba(0, 185, 139, 0.9) 12%,
+      rgba(220, 179, 20, 0.9) 100%,
+      rgba(220, 179, 20, 1) 100%,
+      rgba(0, 212, 255, 1) 100%
     );
     border-radius: 20rem 20rem 2rem 2rem;
   }
@@ -65,12 +70,13 @@ const AppInfoStyle = styled.section`
   .app-button-list,
   .app-button-list a {
     display: flex;
-    gap: 3rem;
+    gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
   }
   .app-button-list .button:not(:hover) {
     background: var(--site-tertiary-bg-color);
-    border: none;
+    border-color: transparent;
   }
   .app-button-list span {
     text-align: left;
@@ -103,14 +109,11 @@ const AppInfoStyle = styled.section`
     }
     .app-image-two {
       max-width: 30rem;
-      
     }
     .app-image.app-image-two {
       position: absolute;
       bottom: -5rem;
       right: -6rem;
-      
-      
     }
   }
   @media only screen and (max-width: 767px) {
@@ -123,17 +126,11 @@ const AppInfoStyle = styled.section`
       width: 85%;
     }
   }
-  @media only screen and (min-width: 992px) {
+  @media only screen and (min-width: 1201px) {
     .site-app-section .column-6:last-child {
       align-self: center;
       padding-left: 4rem;
     }
-      
   }
-    @media (max-width: 1200px) {
-    .app-image {
-        margin-bottom: 4rem;
-      }
-      }
 `
 export default AppInfoStyle

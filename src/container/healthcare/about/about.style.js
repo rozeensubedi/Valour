@@ -8,6 +8,9 @@ const AboutStyle = styled.section`
     display: flex;
     gap: 3rem;
   }
+  .site-about-section .column-6 {
+    align-self: center;
+  }
   .about-image-one,
   .about-image-two {
     width: 50%;
@@ -32,9 +35,6 @@ const AboutStyle = styled.section`
     border-radius: 1rem;
     object-fit: cover;
   }
-  .about-right-content {
-    padding-left: 5rem;
-  }
   .about-section-feature ul {
     margin: 0;
     list-style: none;
@@ -46,28 +46,33 @@ const AboutStyle = styled.section`
   }
   .about-section-feature svg {
     fill: var(--site-primary-color);
+    width: 2.5rem;
+    height: 2.5rem;
   }
   .about-section-feature li {
-    width: 50%;
+    width: 100%;
     display: flex;
     align-items: center;
     gap: 1.5rem;
     padding-bottom: 1rem;
-    font-size: var(--site-font-size-normal);
+    font-size: var(--site-font-size-small);
+    font-weight: 500;
   }
-    .about-section-feature .button{
-      border-radius: 0.4rem;
-    }
-  @media only screen and (max-width: 991px) {
+  .about-section-feature .button {
+    border-radius: 0.4rem;
+  }
+  @media only screen and (min-width: 992px) {
     .about-right-content {
-      padding-left: 0;
+      padding-left: 3rem;
+    }
   }
   @media only screen and (max-width: 767px) {
     .about-image-one {
       display: none;
-  }
+    }
     .about-image-two {
       width: 100%;
+    }
   }
 `
 export default AboutStyle

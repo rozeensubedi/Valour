@@ -5,19 +5,45 @@ import ListItem from "../../../common/components/list-item"
 import AccordianItem from "../../../common/components/faq-item"
 import FooterLogoImg from "../../../common/assets/images/travel/header/logo.webp"
 import { MdKeyboardArrowDown, MdKeyboardArrowUp } from "react-icons/md"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
+import { socialIcons } from "../../../common/data/social-icons"
 
-function Footer({ footerList, socialLinks }) {
+function Footer() {
+  const data = useStaticQuery(graphql`
+    query travelFooter {
+      allTravelJson {
+        edges {
+          node {
+            travelFooterList {
+              contentItems {
+                link
+                text
+              }
+              title
+            }
+            travelSocialLinks {
+              link
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { travelFooterList, travelSocialLinks } =
+    data.allTravelJson.edges[0].node
+
   const [panel, setPanel] = useState("panel1")
   return (
     <FooterStyle>
       <div className="acrd-wrapper">
-        {footerList &&
-          footerList.map(({ title, contentItems }, index) => {
+        {travelFooterList &&
+          travelFooterList.map(({ title, contentItems }, index) => {
             return (
-              <div className="acrd-container" key={title + index}>           
-                <div className="acrd">      
-                  <AccordianItem    
+              <div key={`${title}-${index}`} className="acrd-container">
+                <div className="acrd">
+                  <AccordianItem
                     expanded={panel}
                     closingIcon={<MdKeyboardArrowDown size={25} />}
                     openingIcon={<MdKeyboardArrowUp size={25} />}
@@ -52,10 +78,10 @@ function Footer({ footerList, socialLinks }) {
       <div className="site-section site-footer-section">
         <div className="wrapper">
           <div className="column-row mb-50">
-            {footerList &&
-              footerList.map(({ title, contentItems }, index) => {
+            {travelFooterList &&
+              travelFooterList.map(({ title, contentItems }, index) => {
                 return (
-                  <div className="column column-2" key={title + index}>
+                  <div key={`${title}-${index}`} className="column column-2">
                     <div className="detail-rowcolumn">
                       <FooterList
                         className="footer-list"
@@ -89,8 +115,9 @@ function Footer({ footerList, socialLinks }) {
                   Keep Up to Date with the Most Important News
                 </h2>
                 <div className="social-links-wrapper">
-                  {socialLinks &&
-                    socialLinks.map(({ link, icon }, index) => {
+                  {travelSocialLinks &&
+                    travelSocialLinks.map(({ link, text }, index) => {
+                      const Icon = socialIcons[text.toLowerCase()]
                       return (
                         <a
                           key={`${link}-${index}`}      //unique key
@@ -99,7 +126,7 @@ function Footer({ footerList, socialLinks }) {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          {icon}
+                          <Icon />
                         </a>
                       )
                     })}
@@ -111,13 +138,12 @@ function Footer({ footerList, socialLinks }) {
           <div className="footer-bottom-content">
             <div className="footer-bottom-details">
               <div className=" column-row">
-                <div className="column column-4 column-sm-12 mb-20">
-                  <img
-                    src={FooterLogoImg}
-                    alt="site-logo"
-                    height={"100%"}
-                    width={"100%"}
-                  />
+                <div className="column column-4 column-sm-12 mb-40">
+                  <div className="footer-branding mb-20">
+                    <Link to="/" className="brand-logo">
+                      <img src={FooterLogoImg} alt="Hotel"></img>
+                    </Link>
+                  </div>
                 </div>
                 <div className="column column-8 column-sm-12">
                   <div className="footer-bottom-area">

@@ -86,6 +86,9 @@ const FaqStyle = styled.section`
     padding: 1.5rem;
     overflow: hidden;
   }
+  .faq-accordian-wrapper .MuiPaper-root:last-child {
+    margin-bottom: 0rem;
+  }
   .faq-accordian-wrapper .MuiButtonBase-root.MuiAccordionSummary-root {
     background-color: transparent;
   }

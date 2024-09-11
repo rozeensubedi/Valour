@@ -1,22 +1,39 @@
 import React from "react"
 import MySkillsStyle from "./my-skills.style"
-import SkillImgOne from "../../../common/assets/images/portfolio/skills/skills-image-one.webp"
-import SkillImgTwo from "../../../common/assets/images/portfolio/skills/skills-image-two.webp"
-import SkillImgThree from "../../../common/assets/images/portfolio/skills/skills-image-three.webp"
-import SkillImgFour from "../../../common/assets/images/portfolio/skills/skills-image-four.webp"
-import SkillImgFive from "../../../common/assets/images/portfolio/skills/skills-image-five.webp"
-import SkillImgSix from "../../../common/assets/images/portfolio/skills/skills-image-six.webp"
-import SkillImgSeven from "../../../common/assets/images/portfolio/skills/skills-image-seven.webp"
-import SkillImgEight from "../../../common/assets/images/portfolio/skills/skills-image-eight.webp"
+
 import { Navigation, Pagination, Autoplay } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "swiper/css/navigation"
 import "swiper/css/pagination"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
 function MySkills() {
+  const data = useStaticQuery(graphql`
+    query portfolioMySkills {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioMySkills {
+              percentage
+              text
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioMySkills } = data.allPortfolioJson.edges[0].node
+
   return (
-    <MySkillsStyle>
+    <MySkillsStyle id="skills">
       <div className="site-section site-skill-section">
         <div className="wrapper">
           <header className="section-header section-header-center">
@@ -56,94 +73,26 @@ function MySkills() {
               onSwiper={swiper => console.log(swiper)}
               onSlideChange={() => console.log("slide change")}
             >
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgOne} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">90%</span>
-                  </div>
-                  <p>React</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgTwo} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">85%</span>
-                  </div>
-                  <p>XD</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgThree} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">80%</span>
-                  </div>
-                  <p>JavaScript</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgFour} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">92%</span>
-                  </div>
-                  <p>Figma</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgFive} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">98%</span>
-                  </div>
-                  <p>WordPress</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgSix} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">86%</span>
-                  </div>
-                  <p>Sketch</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgSeven} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">87%</span>
-                  </div>
-                  <p>Python</p>
-                </div>
-              </SwiperSlide>
-              <SwiperSlide>
-                <div className="skill-section-content text-center">
-                  <div className="skill-inner-contnet">
-                    <div className="skill-content-image">
-                      <img src={SkillImgEight} alt="Skills imsge" />
-                    </div>
-                    <span className="skill-percentage">75%</span>
-                  </div>
-                  <p>Joomla</p>
-                </div>
-              </SwiperSlide>
+              {portfolioMySkills &&
+                portfolioMySkills.map(({ image, text, percentage }, index) => {
+                  const newImage = getImage(image.childImageSharp)
+                  return (
+                    <SwiperSlide key={`${text}-${index}`}>
+                      <div className="skill-section-content text-center">
+                        <div className="skill-inner-contnet">
+                          <div className="skill-content-image">
+                            <img
+                              src={newImage.images.fallback.src}
+                              alt="Skills imsge"
+                            />
+                          </div>
+                          <span className="skill-percentage">{percentage}</span>
+                        </div>
+                        <p>{text}</p>
+                      </div>
+                    </SwiperSlide>
+                  )
+                })}
             </Swiper>
           </div>
         </div>

@@ -1,9 +1,27 @@
 import React from "react"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import HeaderStyle from "./header.style"
 import LogoImg from "../../../common/assets/images/portfolio/header/logo.webp"
+import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 
 function Header() {
+  const data = useStaticQuery(graphql`
+    query portfolioHeader {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioNavList {
+              link
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioNavList } = data.allPortfolioJson.edges[0].node
+
   return (
     <HeaderStyle>
       <div className="site-header-section">
@@ -22,30 +40,37 @@ function Header() {
             </div>
             <div className="header-section header-section-middle hide-on-small">
               <ul>
-                <li>
-                  <Link to="/">Services</Link>
-                </li>
-                <li>
-                  <Link to="/">Works</Link>
-                </li>
-                <li>
-                  <Link to="/">Resume</Link>
-                </li>
-                <li>
-                  <Link to="/">Skills</Link>
-                </li>
-                <li>
-                  <Link to="/">Testimonials</Link>
-                </li>
-                <li>
-                  <Link to="/">Contact</Link>
-                </li>
+                {portfolioNavList &&
+                  portfolioNavList.map(({ link, title }, index) => {
+                    return (
+                      <li key={`${title}-${index}`}>
+                        <Link to={link}>{title}</Link>
+                      </li>
+                    )
+                  })}
               </ul>
             </div>
             <div className="header-section header-section-right">
-              <Link to="/" className="button button-rounded-medium hide-on-small">
+              <Link
+                to="#contact"
+                className="button button-rounded-medium hide-on-small"
+              >
                 Hire me!
               </Link>
+              <SwipeableTemporaryDrawer>
+                <ul className="drawer-list">
+                  {portfolioNavList &&
+                    portfolioNavList.map(({ title, link }, index) => {
+                      return (
+                        <li className="drawer-nav-item" key={`${title}-${index}`}>
+                          <a href={link} aria-label={title}>
+                            {title}
+                          </a>
+                        </li>
+                      )
+                    })}
+                </ul>
+              </SwipeableTemporaryDrawer>
             </div>
           </div>
         </div>

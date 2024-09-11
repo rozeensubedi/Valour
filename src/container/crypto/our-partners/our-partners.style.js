@@ -3,8 +3,7 @@ import styled from "styled-components"
 const OurPartnersStyle = styled.section`
   .site-section.site-partner-section {
     background-color: rgba(74, 84, 119, 0.1);
-    padding: 9rem 0;
-    margin: 7rem 0;
+    margin: 9rem 0;
   }
   .partner-content-image {
     text-align: center;

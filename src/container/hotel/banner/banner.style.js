@@ -25,7 +25,7 @@ const BannerStyle = styled.div`
     height: 100%;
     background-color: transparent;
     background-image: linear-gradient(180deg, #000000 0%, #000000a3 100%);
-    opacity: 0.5;
+    opacity: 0.6;
     transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
   }
   @media only screen and (min-width: 768px) and (max-width: 1200px) {

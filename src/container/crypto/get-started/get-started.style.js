@@ -22,9 +22,9 @@ const GetStartedStyling = styled.section`
   }
 
   .started-content-detail {
+    min-height: 20rem;
     padding: 2rem 1.8rem;
   }
-
   .started-content-detail h3 {
     font-weight: 600;
   }

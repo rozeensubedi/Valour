@@ -10,6 +10,9 @@ const HeaderStyle = styled.div`
     color: var(--site-alt-text-color);
     border-bottom: 0.1rem solid #9b9b9b;
   }
+  .site-header-section .wrapper-fluid {
+    padding: 0;
+  }
   .site-header-section a {
     color: var(--site-alt-text-color);
   }
@@ -28,6 +31,9 @@ const HeaderStyle = styled.div`
     border-color: var(--site-alt-text-color);
     padding: 1.5rem 2rem;
   }
+  .hamburger-menu svg {
+    color: var(--site-alt-text-color);
+  }
   @media only screen and (max-width: 991px) {
     .site-header.site-header-section {
       padding-left: 3rem;
@@ -38,7 +44,7 @@ const HeaderStyle = styled.div`
     .site-header-section .site-header-wrapper {
       grid-template-columns: auto auto;
     }
-    .header-section.header-section-right{
+    .header-section.header-section-right {
       display: none;
     }
   }

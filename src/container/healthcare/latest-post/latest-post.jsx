@@ -36,16 +36,12 @@ function LatestBlog() {
     <LatestBlogStyle>
       <div className="site-section site-blog-section">
         <div className="wrapper">
-          <div className="column-row mb-40">
-            <div className="column column-12">
-              <header className="text-center">
+              <header className="section-header section-header-center">
                 <span className="sub-title"> UPDATE NEWS AND BLOGS</span>
                 <h2 className="site-title site-title-big">
                   Recent Articles And News
                 </h2>
               </header>
-            </div>
-          </div>
           <div className="column-row">
             {healthcareBlogs &&
               healthcareBlogs.map(

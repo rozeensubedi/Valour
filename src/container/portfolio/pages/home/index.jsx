@@ -19,20 +19,20 @@ function Index() {
   return (
     <>
       <PortfolioStyle />
-      <Highlights/>
+      <Highlights />
       <Header />
       <Banner />
-      <Counter/>
+      <Counter />
       <Service />
-      <AboutMe/>
-      <MySkills/>
-      <Experience/>
-      <Testimonials/>
+      <AboutMe />
+      <MySkills />
+      <Experience />
+      <Testimonials />
       <RecentWork />
-      <ContactUs/>
-      <Blog/>
-      <Pricing/>
-      <Footer/>
+      <ContactUs />
+      <Blog />
+      <Pricing />
+      <Footer />
     </>
   )
 }

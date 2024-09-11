@@ -54,6 +54,8 @@ function DiscountArea() {
             alt="Special discount offer"
             height={"100%"}
             width={"100%"}
+            loading="lazy"
+
           />
         </div>
       </div>

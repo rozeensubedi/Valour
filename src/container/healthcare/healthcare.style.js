@@ -22,26 +22,9 @@ const HealthcareStyle = createGlobalStyle`
   --site-font-family-heading: "Poppins", sans-serif;
   --site-line-height-normal: 1.6;
 }
-ul {
-list-style-type: none;
+.site-section{
+  overflow: hidden;
 }
-a{
-text-decoration: none; 
-}
-button, .button{
- border-radius: 0.4rem;
-}
- ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
-button, .button{
- padding: 1.6rem 2rem;
- font-size: 1.6rem;
- font-weight: 500;
-}
-
 `
 
 export default HealthcareStyle

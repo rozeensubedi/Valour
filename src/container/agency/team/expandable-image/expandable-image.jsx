@@ -46,7 +46,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
           <div className="team-social-share">
             {links &&
               links.map(({ link, text }, idx) => {
-                console.log(text);
+                let Icon = socialIcons[text.toLowerCase()];
                 return (
                   <a
                     key={`links${idx}`}
@@ -54,7 +54,7 @@ function ExpandableImage({ image, isExpanded, content, links, name }) {
                     className={`team-social-share-icon team-share-icon-${text.toLowerCase()}`}
                     aria-label={text - "icon"}
                   >
-                    <span>{socialIcons[text.toLowerCase()]}</span>
+                    <span>{<Icon/>}</span>
                   </a>
                 )
               })}

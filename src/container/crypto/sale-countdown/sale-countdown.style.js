@@ -33,6 +33,7 @@ const SaleCountdownStyle = styled.section`
   .countdown-left-content .countdown-timer {
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
   }
@@ -44,6 +45,7 @@ const SaleCountdownStyle = styled.section`
   }
   .total-and-targeted {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     margin-bottom: 1rem;
     font-weight: 600;
@@ -55,9 +57,9 @@ const SaleCountdownStyle = styled.section`
   .progress-bar {
     height: 2rem;
     width: 100%;
-    background: #000;
+    background-color: var(--site-secondary-bg-color);
     border-radius: 2rem;
-    border: 1px dashed #262933;
+    border: 0.1rem dashed #262933;
     position: relative;
   }
   .active-progress-bar {
@@ -71,35 +73,10 @@ const SaleCountdownStyle = styled.section`
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
   }
-  .countdown-left-content .site-button {
-    border: 0.1rem solid var(--site-text-color) !important;
-    background: transparent;
-    position: relative;
-    overflow: hidden;
-  }
-  .countdown-left-content .site-button:before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    background: var(--site-primary-color);
-    transform: scaleX(0);
-    height: 100%;
-    width: 100%;
-    transition: all 0.5s ease-in-out;
-    z-index: -1;
-  }
-  .countdown-left-content .site-button:hover:before {
-    transform: scaleX(1);
-  }
-  .countdown-left-content .site-button:hover {
-    border-color: var(--site-primary-color) !important;
-    background: none;
-  }
   .token-feature-list {
-    display: grid;
-    row-gap: 1.5rem;
-    grid-template-columns: auto auto;
+    display: flex;
+    gap: 1.5rem;
+    flex-direction: column;
     margin-bottom: 4rem;
   }
   .token-feature-list li {
@@ -119,13 +96,13 @@ const SaleCountdownStyle = styled.section`
   }
   .input-button-wrapper {
     border-radius: 1rem;
-    background-color: #fff;
+    background-color: var(--site-tertiary-bg-color);
     position: relative;
   }
   .input-button-wrapper input[type="email"] {
     color: var(--site-alt-text-color);
     height: 5.6rem;
-    background: #fff;
+    background-color: var(--site-tertiary-bg-color);
     border-radius: 0.5rem;
     padding-left: 2rem;
     padding-right: 2rem;
@@ -148,20 +125,11 @@ const SaleCountdownStyle = styled.section`
     .countdown-left-content {
       padding: 6rem 3rem;
     }
-
   }
   @media only screen and (max-width: 700px) {
-      text-align: center;
     .countdown-left-content {
       padding: 4rem 3rem;
     }
-    .countdown-timer {
-      flex-direction: column;
-    }
-
-     .token-feature-list {
-      grid-template-columns: 1fr;
-     }
   }
   @media only screen and (min-width: 1201px) {
     .token-countdown-section .wrapper > .column-row > .column-6:last-child {

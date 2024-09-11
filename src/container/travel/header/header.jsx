@@ -1,27 +1,52 @@
 import React from "react"
 import LogoImg from "../../../common/assets/images/travel/header/logo.webp"
 import HeaderStyle from "./header.style"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer.jsx"
+import { socialIcons } from "../../../common/data/social-icons.js"
 
-function Header({ navLinks, socialLinks }) {
+function Header() {
+  const data = useStaticQuery(graphql`
+    query travelHeader {
+      allTravelJson {
+        edges {
+          node {
+            travelNavLinks {
+              link
+              title
+            }
+            travelSocialLinks {
+              link
+              text
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { travelNavLinks, travelSocialLinks } = data.allTravelJson.edges[0].node
+
   return (
     <HeaderStyle>
       <div className="site-header site-header-section">
         <div className="wrapper-fluid">
           <div className="site-header-wrapper">
             <div className="header-section header-section-left">
-              <Link
-                to="/"
-                className="brand-logo"
-                aria-label="Valour Travel Home"
-              ></Link>
-              <img src={LogoImg} alt="Site Logo" />
+              <div className="header-branding">
+                <Link
+                  to="/"
+                  className="brand-logo"
+                  aria-label="Valour Hosting Home"
+                >
+                  <img src={LogoImg} alt="Heathcare Logo" loading="lazy" />
+                </Link>
+              </div>
             </div>
             <div className="header-section header-section-middle hide-on-small">
               <ul>
-                {navLinks &&
-                  navLinks.map(({ title, link }, index) => {
+                {travelNavLinks &&
+                  travelNavLinks.map(({ title, link }, index) => {
                     return (
                       <li key={`${title}-${index}`}>
                         <Link to={link}>{title}</Link>
@@ -32,12 +57,13 @@ function Header({ navLinks, socialLinks }) {
             </div>
             <div className="header-section header-section-right">
               <ul className="hide-on-small">
-                {socialLinks &&
-                  socialLinks.map(({ link, icon }, index) => {
+                {travelSocialLinks &&
+                  travelSocialLinks.map(({ link, text }, index) => {
+                    const Icon = socialIcons[text.toLowerCase()]
                     return (
-                      <li key={`link-${index}`}>
+                      <li key={`${text}-${index}`}>
                         <a href={link} aria-label="social-link">
-                          {icon}
+                          {<Icon />}
                         </a>
                       </li>
                     )
@@ -46,11 +72,11 @@ function Header({ navLinks, socialLinks }) {
               {/* Offcanvas */}
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
-                  {navLinks &&
-                    navLinks.map(({ title, link }, index) => {
+                  {travelNavLinks &&
+                    travelNavLinks.map(({ title, link }, index) => {
                       return (
                         <li key={`title-${index}`} className="sub-nav-item">
-                          <a href={link}>{title}</a>
+                          <Link to={link}>{title}</Link>
                         </li>
                       )
                     })}

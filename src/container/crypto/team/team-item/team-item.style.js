@@ -31,6 +31,7 @@ const TeamItemStyle = styled.div`
   .team-content-info span {
     color: #888e9e;
     display: block;
+    font-size: 1.8rem;
     font-weight: 400;
     margin-bottom: 2rem;
   }

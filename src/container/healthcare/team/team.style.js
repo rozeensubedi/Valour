@@ -11,7 +11,9 @@ const TeamStyle = styled.div`
     object-fit: cover;
   }
   .team-section-content {
+    border-radius: 2rem;
     box-shadow: 4px 2px 12px 1px #cccccc96;
+    overflow: hidden;
   }
   .team-social-link {
     display: flex;
@@ -20,7 +22,7 @@ const TeamStyle = styled.div`
     align-items: center;
     margin: 0;
     list-style: none;
-    margin: 1rem 0;
+    margin: 2rem 0;
   }
   .team-social-link a {
     display: flex;
@@ -31,7 +33,7 @@ const TeamStyle = styled.div`
     height: 3.5rem;
     color: var(--site-alt-text-color);
     border-radius: 50%;
-    background-color: #4e4feb;
+    background-color: var(--site-secondary-color);
   }
   .team-social-link svg {
     width: 1.5rem;
@@ -54,11 +56,11 @@ const TeamStyle = styled.div`
     padding-bottom: 3rem;
   }
   .team-section-slider .swiper {
-    padding: 1rem 1rem 6rem !important;
+    padding: 1rem 1rem 6rem;
   }
   @media only screen and (min-width: 768px) {
     .site-team-section .column-4 {
-      align-self: end;
+      align-self: center;
       text-align: end;
     }
   }

@@ -1,9 +1,26 @@
 import React from "react"
 import FooterStyle from "./footer.style"
 import footerLogo from "../../../common/assets/images/portfolio/header/logo.webp"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
 function Footer() {
+  const data = useStaticQuery(graphql`
+    query portfolioFooter {
+      allPortfolioJson {
+        edges {
+          node {
+            portfolioNavList {
+              link
+              title
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const { portfolioNavList } = data.allPortfolioJson.edges[0].node
+
   return (
     <FooterStyle>
       <div className="site-section site-footer-section">
@@ -13,11 +30,10 @@ function Footer() {
               <img src={footerLogo} alt="Hosting"></img>
             </Link>
             <div className="footer-menu mb-30">
-              <a href="/">Services</a>
-              <a href="/">SKill</a>
-              <a href="/">Experience</a>
-              <a href="/">Portfolio</a>
-              <a href="/">Blog</a>
+              {portfolioNavList &&
+                portfolioNavList.map(({ link, title }, index) => {
+                  return <Link key={`${title}-${index}`} to={link}>{title}</Link>
+                })}
             </div>
             <div className="footer-bottom">
               <p>

@@ -2,14 +2,41 @@ import React, { useState } from "react"
 import ContactUsStyle from "./contact-us.style"
 import AccordianItem from "../../../common/components/faq-item"
 import { FaLongArrowAltRight } from "react-icons/fa"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function ContactUs({ accordianList }) {
+function ContactUs() {
+  const data = useStaticQuery(graphql`
+    query travelContactUs {
+     allTravelJson {
+    edges {
+      node {
+        travelAccordions {
+          content
+          contentList
+          title
+          image {
+            childImageSharp {
+              gatsbyImageData
+            }
+          }
+        }
+      }
+    }
+  }
+    }
+  `)
+
+  const {travelAccordions} = data.allTravelJson.edges[0].node;
+  console.log(travelAccordions);
+
+
   const [panel, setPanel] = useState("panel1")
 
-  const handleFormSubmit = (event) => {
-    event.preventDefault();
+  const handleFormSubmit = event => {
+    event.preventDefault()
     // Add form submission logic here
-  };
+  }
 
   return (
     <ContactUsStyle>
@@ -18,24 +45,26 @@ function ContactUs({ accordianList }) {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-sm-12">
               <div className="contact-content contact-left-content">
-                {accordianList &&
-                  accordianList.map(
+                {travelAccordions &&
+                  travelAccordions.map(
                     ({ title, image, content, contentList }, index) => {
+                      const newImage = getImage(image.childImageSharp);
                       return (
                         <AccordianItem
                           key={`${title}-${index}`}
                           title={title}
                           content={
                             <div className="column-row">
-                              <div className="column column-4">
+                              <div className="column column-4 column-xs-12 mb-xs-20">
                                 <img
-                                  src={image}
+                                  src={newImage.images.fallback.src}
                                   alt={title}
                                   height={"100%"}
                                   width={"100%"}
+                                  loading="lazy"
                                 />
                               </div>
-                              <div className="column column-8">
+                              <div className="column column-8 column-xs-12">
                                 <h3 className="site-title site-title-small mb-10">
                                   {content}{" "}
                                 </h3>
@@ -70,7 +99,7 @@ function ContactUs({ accordianList }) {
                 <h3 className="site-title site-title-big">Keep In Touch</h3>
                 <form action="" onSubmit={handleFormSubmit}>
                   <div className="column-row">
-                    <div className="column column-6 column-xs-12">
+                    <div className="column column-6 column-xs-12 mb-20">
                       <input
                         type="text"
                         id="firstName"
@@ -90,7 +119,7 @@ function ContactUs({ accordianList }) {
                         placeholder="How Can I Help you?"
                       />
                     </div>
-                    <div className="column column-6 column-xs-12">
+                    <div className="column column-6 column-xs-12 mb-xs-20">
                       <input
                         type="text"
                         id="query"

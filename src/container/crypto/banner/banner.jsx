@@ -1,13 +1,61 @@
-import React from "react"
+import React, { useEffect, useState } from "react"
 import BannerStyle from "./banner.style"
 import CounterItemTime from "./counter-time-item/counter-time-item"
-import SiteButton from "./site-button/site-button"
 import { Link } from "gatsby"
 import Box from "@mui/material/Box"
 import Slider from "@mui/material/Slider"
 import { styled } from "@mui/material/styles"
 
-function Banner({ cryptoLogo, bannerImage }) {
+function Banner() {
+
+  const [timeLeft, setTimeLeft] = useState({
+    daysTens: 0,
+    daysUnits: 0,
+    hoursTens: 0,
+    hoursUnits: 0,
+    minutesTens: 0,
+    minutesUnits: 0,
+    secondsTens: 0,
+    secondsUnits: 0,
+  });
+
+  const getTargetDate = () => {
+    const today = new Date();
+    const targetDate = new Date(today.setMonth(today.getMonth() + 1));
+    targetDate.setHours(0, 0, 0, 0); // Set to start of the day
+    return targetDate;
+  };
+  const [targetDate, setTargetDate] = useState(getTargetDate());
+  useEffect(() => {
+    const intervalId = setInterval(() => {
+      const now = new Date();
+      const timeDiff = targetDate - now;
+
+      if (timeDiff >= 0) {
+        const days = Math.floor(timeDiff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((timeDiff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((timeDiff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((timeDiff % (1000 * 60)) / 1000);
+
+        setTimeLeft({
+          daysTens: Math.floor(days / 10),
+          daysUnits: days % 10,
+          hoursTens: Math.floor(hours / 10),
+          hoursUnits: hours % 10,
+          minutesTens: Math.floor(minutes / 10),
+          minutesUnits: minutes % 10,
+          secondsTens: Math.floor(seconds / 10),
+          secondsUnits: seconds % 10,
+        });
+      } else {
+        clearInterval(intervalId); // Stop the timer when the target date is reached
+      }
+    }, 1000);
+
+    return () => clearInterval(intervalId);
+  }, []);
+
+
   function valuetext(value) {
     return `${value}°C`
   }
@@ -59,23 +107,23 @@ function Banner({ cryptoLogo, bannerImage }) {
                 </h3>
                 <div className="counter-time text-center mb-40">
                   <CounterItemTime
-                    numberone={"0"}
-                    numbertwo={"0"}
+                    numberone={timeLeft.daysTens}
+                    numbertwo={timeLeft.daysUnits}
                     title={"days"}
                   />
                   <CounterItemTime
-                    numberone={"0"}
-                    numbertwo={"0"}
+                      numberone={timeLeft.hoursTens}
+                      numbertwo={timeLeft.hoursUnits}
                     title={"hours"}
                   />
                   <CounterItemTime
-                    numberone={"0"}
-                    numbertwo={"0"}
+                     numberone={timeLeft.minutesTens}
+                     numbertwo={timeLeft.minutesUnits}
                     title={"minutes"}
                   />
                   <CounterItemTime
-                    numberone={"0"}
-                    numbertwo={"0"}
+                      numberone={timeLeft.secondsTens}
+                      numbertwo={timeLeft.secondsUnits}
                     title={"seconds"}
                   />
                 </div>
@@ -91,7 +139,7 @@ function Banner({ cryptoLogo, bannerImage }) {
                     <CustomSlider
                       disabled
                       aria-label="Funding Progress"
-                      value={(5/55)*100}
+                      value={(25/55)*100}
                       getAriaValueText={valuetext}
                       color="secondary"
                     />

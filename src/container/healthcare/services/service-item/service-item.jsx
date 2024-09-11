@@ -23,7 +23,7 @@ function ServiceItem({animationAttribute, shapeImage, image, name, title, conten
           <span>{name}</span>
           <h3 className="site-title site-title-medium">{title}</h3>
           <p>{content}</p>
-          <Link className="button" to="/service">{buttonText}</Link>
+          <Link className="button button-rounded-small" to="/service">{buttonText}</Link>
         </div>
       </div>
     </ServiceItemStyle>

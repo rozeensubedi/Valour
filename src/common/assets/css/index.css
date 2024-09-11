@@ -1345,7 +1345,7 @@ input[type="submit"]:hover {
   position: relative;
 }
 
-.swiper-pagination-bullet {
+.swiper-pagination-bullets .swiper-pagination-bullet {
   display: inline-block;
   margin: 0 0.4rem;
   padding: 0;
@@ -1362,7 +1362,7 @@ input[type="submit"]:hover {
   border: 0;
 }
 
-.swiper-pagination-bullet:after {
+.swiper-pagination-bullets .swiper-pagination-bullet:after {
   content: "";
   position: absolute;
   top: 0.6rem;
@@ -1380,21 +1380,25 @@ input[type="submit"]:hover {
   transition: height 0.3s ease-in-out;
 }
 
-.swiper-pagination-bullet.swiper-pagination-bullet-active {
+.swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active {
   webkit-box-shadow: inset 0 0 0 2px var(--site-primary-color);
   box-shadow: inset 0 0 0 2px var(--site-primary-color);
 }
 
-.swiper-button-prev,
-.swiper-button-next {
+.swiper .swiper-button-prev,
+.swiper .swiper-button-next {
   width: 5rem;
   height: 5rem;
   border-radius: 50%;
   background-color: var(--site-primary-color);
 }
+.swiper .swiper-button-prev:hover,
+.swiper .swiper-button-next:hover {
+  background-color: var(--site-secondary-color);
+}
 
-.swiper-button-prev:after,
-.swiper-button-next:after {
+.swiper .swiper-button-prev:after,
+.swiper .swiper-button-next:after {
   font-size: 1.2rem;
   font-weight: 800;
   color: var(--site-alt-text-color);
@@ -1443,7 +1447,10 @@ input[type="submit"]:hover {
 .drawer-list {
   padding-top: 8rem;
   padding-right: 1rem;
-  padding-left: 0.5rem;
+  padding-left: 2rem;
+}
+.drawer-list li{
+  padding: 0.5rem 0;
 }
 
 @media (max-width: 991px) {

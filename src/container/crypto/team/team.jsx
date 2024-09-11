@@ -1,8 +1,39 @@
 import React from "react"
 import TeamStyle from "./team.style"
 import TeamItem from "./team-item/team-item"
+import { graphql, useStaticQuery } from "gatsby"
+import { getImage } from "gatsby-plugin-image"
 
-function Team({ teamList }) {
+function Team() {
+  const data = useStaticQuery(graphql`
+    query cryptoTeam {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoTeamList {
+              designation
+              name
+              socialLinkOne {
+                link
+                text
+              }
+              socialLinkTwo {
+                link
+                text
+              }
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+  const {cryptoTeamList} = data.allCryptoJson.edges[0].node;
+
   return (
     <TeamStyle id="team">
       <div className="site-section site-team-section">
@@ -17,16 +48,17 @@ function Team({ teamList }) {
           </header>
           <div className="team-section-content">
             <div className="column-row">
-              {teamList &&
-                teamList.map(
+              {cryptoTeamList &&
+                cryptoTeamList.map(
                   (
                     { image, name, designation, socialLinkOne, socialLinkTwo },
                     index
                   ) => {
+                    const newImage = getImage(image.childImageSharp);
                     return (
-                      <div className="column column-3 column-md-6 column-sm-6 column-xs-12 mb-50">
+                      <div key={`${name}-${index}`} className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-50">
                         <TeamItem
-                          image={image}
+                          image={newImage}
                           name={name}
                           designation={designation}
                           rating="5.0"

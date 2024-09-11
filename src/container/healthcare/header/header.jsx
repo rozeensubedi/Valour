@@ -50,10 +50,11 @@ function Header() {
                 <ul>
                   {healthcareBasicInfo &&
                     healthcareBasicInfo.map(({ icon, text }, index) => {
+                      let Icon = socialIcons[icon];
                       return (
                         <li key={`${text}-${index}`}>
                           <span className="icons-items">
-                            {socialIcons[icon]}
+                            {<Icon/>}
                           </span>
                           <span className="title-items" aria-hidden="true">
                             {text}
@@ -67,6 +68,7 @@ function Header() {
                 <ul>
                   {healthcareSocialLinks &&
                     healthcareSocialLinks.map(({ link, name }, index) => {
+                      const Icon = socialIcons[name];
                       return (
                         <li key={`${name}-${index}`}>
                           <a
@@ -75,7 +77,7 @@ function Header() {
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            {socialIcons[name]}
+                            {Icon()}
                           </a>
                         </li>
                       )
@@ -87,15 +89,15 @@ function Header() {
         </div>
         <div className="main-header-section">
           <div className="wrapper">
-            <div className="header-section-wrapper">
-              <div className="header-section header-left-content">
+            <div className="site-header-wrapper">
+              <div className="header-section header-section-left">
                 <div className="header-branding">
                   <Link to="/" className="brand-logo">
                     <img src={LogoImg} alt="Heathcare Logo"></img>
                   </Link>
                 </div>
               </div>
-              <div className="header-section header-center-content">
+              <div className="header-section header-section-middle hide-on-small">
                 <ul>
                   {healthcareNavbar &&
                     healthcareNavbar.map(({ link, title }, index) => {
@@ -107,7 +109,7 @@ function Header() {
                     })}
                 </ul>
               </div>
-              <div className="header-section header-right-content">
+              <div className="header-section header-section-right">
                 <button
                   onClick={openSearchBar}
                   className="navbar-search"
@@ -115,7 +117,7 @@ function Header() {
                 >
                   <CiSearch color={"#333"} />
                 </button>
-                <Link to="/contact" className="button">
+                <Link to="/contact" className="button button-rounded-small hide-on-small">
                   Appointment
                 </Link>
                 <div className="hamburger-wrapper">
@@ -123,34 +125,38 @@ function Header() {
                   <SwipeableTemporaryDrawer>
                     <ul className="drawer-list">
                       {healthcareNavbar &&
-                        healthcareNavbar.map(({ title, link, dropdownList }, index) => {
-                          return (
-                            <li key={`healthcareNavbarContent${index}`}>
-                              <a className="nav-item" href={link}>
-                                {title}
-                                {dropdownList && <IoIosArrowDown size={16} />}
-                              </a>
-                              {/*  */}
-                              {dropdownList && (
-                                <div className="responsive-sub-menu">
-                                  <ul>
-                                    {dropdownList.map((dropdownItem, index) => {
-                                      return (
-                                        <li
-                                          key={`swipeableDropdownList${index}`}
-                                        >
-                                          <a href={dropdownItem.link}>
-                                            {dropdownItem.title}
-                                          </a>
-                                        </li>
-                                      )
-                                    })}
-                                  </ul>
-                                </div>
-                              )}
-                            </li>
-                          )
-                        })}
+                        healthcareNavbar.map(
+                          ({ title, link, dropdownList }, index) => {
+                            return (
+                              <li key={`healthcareNavbarContent${index}`}>
+                                <a className="nav-item" href={link}>
+                                  {title}
+                                  {dropdownList && <IoIosArrowDown size={16} />}
+                                </a>
+                                {/*  */}
+                                {dropdownList && (
+                                  <div className="responsive-sub-menu">
+                                    <ul>
+                                      {dropdownList.map(
+                                        (dropdownItem, index) => {
+                                          return (
+                                            <li
+                                              key={`swipeableDropdownList${index}`}
+                                            >
+                                              <a href={dropdownItem.link}>
+                                                {dropdownItem.title}
+                                              </a>
+                                            </li>
+                                          )
+                                        }
+                                      )}
+                                    </ul>
+                                  </div>
+                                )}
+                              </li>
+                            )
+                          }
+                        )}
                     </ul>
                   </SwipeableTemporaryDrawer>
                   {/*  */}

@@ -7,12 +7,16 @@ import { graphql, Link, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
 import { socialIcons } from "../../../common/data/social-icons.js"
 
-function Footer({ navbar, blogs, socialLinks, popularServices }) {
+function Footer() {
   const data = useStaticQuery(graphql`
     query healthcareFooter {
       allHealthcareJson {
         edges {
           node {
+                  healthcareSocialLinks {
+          link
+          name
+        }
             healthcareNavbar {
               link
               title
@@ -50,6 +54,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
     healthcareBlogs,
     healthcarePopularServices,
     healthcareBasicInfo,
+    healthcareSocialLinks
   } = data.allHealthcareJson.edges[0].node
 
   return (
@@ -59,7 +64,7 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
           <div className="column-row mb-20">
             <div className="column column-4 column-md-6 column-sm-6 column-xs-12">
               <div className="footer-section-content">
-                <div className="footer-branding">
+                <div className="footer-branding mb-30">
                   <Link to="/" className="brand-logo">
                     <img src={LogoImg} alt="Heathcare Logo"></img>
                   </Link>
@@ -71,9 +76,10 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                 <ul>
                   {healthcareBasicInfo &&
                     healthcareBasicInfo.map(({icon, text}, index) => {
+                      const Icon = socialIcons[icon];
                       return (
-                        <li>
-                          {socialIcons[icon]}
+                        <li key={`${text}-${index}`}>
+                         { Icon()}
                           {text}
                         </li>
                       )
@@ -155,11 +161,12 @@ function Footer({ navbar, blogs, socialLinks, popularServices }) {
                   All Rights Reserved.
                 </p>
                 <ul className="social-links-wrapper">
-                  {socialLinks &&
-                    socialLinks.map(({ link, icon }, index) => {
+                  {healthcareSocialLinks &&
+                    healthcareSocialLinks.map(({ link, name }, index) => {
+                      const Icon = socialIcons[name.toLowerCase()];
                       return (
                         <li key={`socialLinkFooter-${index}`}>
-                          <a href={link}>{icon}</a>
+                          <a href={link}>{Icon ? Icon(): null}</a>
                         </li>
                       )
                     })}

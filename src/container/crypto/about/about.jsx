@@ -3,9 +3,23 @@ import AboutStyle from "./about.style"
 import AboutImg from "../../../common/assets/images/crypto/about/about-image.webp"
 import { FaSquare } from "react-icons/fa"
 import ShapeRight from "../shape-right/shape-right"
-import { Link } from "gatsby"
+import { graphql, Link, useStaticQuery } from "gatsby"
 
-function About({ aboutItems, aboutImage }) {
+function About() {
+  const data = useStaticQuery(graphql`
+    query cryptoAbout {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoAboutItems
+          }
+        }
+      }
+    }
+  `)
+
+  const { cryptoAboutItems } = data.allCryptoJson.edges[0].node
+
   return (
     <AboutStyle>
       <div className="site-section site-about-section">
@@ -24,25 +38,26 @@ function About({ aboutItems, aboutImage }) {
               <header className="section-header">
                 <span className="sub-title">About us</span>
                 <h2 className="site-title site-title-big">
-                ValourCrypto: The Ultimate Theme for Your ICO
+                  ValourCrypto: The Ultimate Theme for Your ICO
                 </h2>
                 <div className="section-subtitle">
-                ValourCrypto is dedicated to promoting financial freedom. We enable global participation in Bitcoin’s decentralized, permissionless network, fighting against financial exclusion.
-
+                  ValourCrypto is dedicated to promoting financial freedom. We
+                  enable global participation in Bitcoin’s decentralized,
+                  permissionless network, fighting against financial exclusion.
                 </div>
               </header>
               <div className="about-feature-list mb-30">
                 <ul>
-                  {aboutItems &&
-                    aboutItems.map((item, index) => {
+                  {cryptoAboutItems &&
+                    cryptoAboutItems.map((item, index) => {
                       return (
-                        <li>
+                        <li key={`${item}-${index}`}>
                           <FaSquare
                             size={15}
                             color="var(--site-primary-color)"
                             aria-hidden="true"
                           />
-                          {item}{" "}
+                          {item}
                         </li>
                       )
                     })}

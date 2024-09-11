@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useState } from "react"
 import AboutStyle from "./about.style"
 import AboutImgOne from "../../../common/assets/images/charity/about/about-image-one.webp"
 import AboutImgTwo from "../../../common/assets/images/charity/about/about-image-two.webp"
@@ -8,8 +8,11 @@ import { FaRegCheckCircle, FaPlay } from "react-icons/fa"
 import AboutShapeOne from "../../../common/assets/images/charity/about/about-shape-one.webp"
 import AboutShapeTwo from "../../../common/assets/images/charity/about/about-shape-two.webp"
 import { Link } from "gatsby"
+import { RxCross1 } from "react-icons/rx"
 
 function About() {
+  const [showVideo, setShowVideo] = useState(false)
+
   return (
     <AboutStyle id="about-us">
       <div className="site-section site-about-section">
@@ -30,11 +33,44 @@ function About() {
                   loading="lazy"
                 />{" "}
                 <div className="about-video-detail">
-                  <a href="#" aria-label="Play video about our mission">
-                    <FaPlay size={25} />
-                  </a>
+                  <button
+                    className="button-small"
+                    aria-label="Play video about our mission"
+                    onClick={()=>{
+                      setShowVideo(true);
+                    }}
+                  >
+                    <FaPlay size={20} />
+                  </button>
                   Watch Our Story!
-                  </div>
+                  {showVideo && (
+                    <div className="modal-video">
+                      <div className="modal-video-inner">
+                        <div className="modal-video-wrapper">
+                          <button
+                            aria-label="Close Video"
+                            onClick={()=>{
+                              setShowVideo(false);
+                            }}
+                            className="close-video button-medium"
+                          >
+                            <RxCross1 size={20}/>
+                          </button>
+                          <iframe
+                            title="Vimeo Link"
+                            width="460"
+                            height="230"
+                            src="https://www.youtube.com/embed/XKiufX6n1uQ?si=L8De3ihgeRulGg3D"
+                            frameBorder="0"
+                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                            tabIndex="-1"
+                          ></iframe>{" "}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+                </div>
               </div>
               <div className="about-shape-one">
                 <img
@@ -55,12 +91,12 @@ function About() {
               <header className="section-header">
                 <span className="sub-title">About us</span>
                 <h2 className="site-title site-title-big">
-                Changing Lives Through Compassion and Action.
+                  Changing Lives Through Compassion and Action.
                 </h2>
                 <div className="section-subtitle">
-                Our mission is to uplift communities by providing essential resources 
-                and support. Through dedicated action, we strive to bring lasting positive
-                change to those in need.
+                  Our mission is to uplift communities by providing essential
+                  resources and support. Through dedicated action, we strive to
+                  bring lasting positive change to those in need.
                 </div>
               </header>
               <div className="about-featured-detail">
@@ -85,7 +121,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    Every donation changes a life.
+                      Every donation changes a life.
                     </span>
                   </li>
                   <li>
@@ -96,7 +132,7 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    We appreciate every contribution, large or small.
+                      We appreciate every contribution, large or small.
                     </span>
                   </li>
                 </ul>
@@ -112,8 +148,8 @@ function About() {
                       />
                     </span>
                     <span className="featured-sub-title">
-                    We assist businesses in creating effective social responsibility initiatives.
-
+                      We assist businesses in creating effective social
+                      responsibility initiatives.
                     </span>
                   </li>
                   <li>
@@ -123,14 +159,15 @@ function About() {
                         color="var(--site-primary-color)"
                       />
                     </span>
+
                     <span className="featured-sub-title">
-                    Successfully funded numerous projects for those in need.
+                      Successfully funded numerous projects for those in need.
                     </span>
                   </li>
                 </ul>
               </div>
               <Link to="/" className="button button-rounded-medium">
-               Learn more
+                Learn more
               </Link>
             </div>
             {/*  */}

@@ -4,7 +4,7 @@ import FooterStyleWrapper from "./footer.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
 import FooterForm from "./footer-form/footer-form"
-import {  getImage } from "gatsby-plugin-image"
+import { getImage } from "gatsby-plugin-image"
 import { socialIcons } from "../../../common/data/social-icons"
 
 function Footer() {
@@ -110,13 +110,14 @@ function Footer() {
                 <div className="social-links">
                   {hostingSocialLinks &&
                     hostingSocialLinks.map(({ name, link }, index) => {
+                      const Icon = socialIcons[name.toLowerCase()]
                       return (
                         <a
                           key={`${link}-${index}`}
                           href={link}
                           aria-label="social-icon"
                         >
-                          {socialIcons[name.toLowerCase()]}
+                          {Icon()}
                         </a>
                       )
                     })}

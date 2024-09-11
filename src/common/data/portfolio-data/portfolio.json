@@ -1,0 +1,400 @@
+[
+    {
+        "portfolioNavList": [
+            {
+                "title": "Services",
+                "link": "#services"
+            },
+            {
+                "title": "Works",
+                "link": "#work"
+            },
+            {
+                "title": "Resume",
+                "link": "#resume"
+            },
+            {
+                "title": "Skills",
+                "link": "#skills"
+            },
+            {
+                "title": "Contact",
+                "link": "#contact"
+            }
+        ],
+        "designSkills": [
+            {
+                "text": "Illustrator",
+                "percentage": "95%"
+            },
+            {
+                "text": "Figma",
+                "percentage": "90%"
+            },
+            {
+                "text": "Sketch",
+                "percentage": "85%"
+            },
+            {
+                "text": "InDesign",
+                "percentage": "80%"
+            }
+        ],
+        "developmentSkills": [
+            {
+                "text": "React",
+                "percentage": "90%"
+            },
+            {
+                "text": "JavaScript",
+                "percentage": "85%"
+            },
+            {
+                "text": "Node.js",
+                "percentage": "80%"
+            },
+            {
+                "text": "TypeScript",
+                "percentage": "75%"
+            },
+            {
+                "text": "GraphQL",
+                "percentage": "70%"
+            },
+            {
+                "text": "Next.js",
+                "percentage": "85%"
+            },
+            {
+                "text": "CSS/SASS",
+                "percentage": "88%"
+            }
+        ],
+        "portfolioSocialLinks": [
+            {
+                "title": "facebook",
+                "link": "https://www.facebook.com"
+            },
+            {
+                "title": "linkedin",
+                "link": "https://www.linkedin.com"
+            },
+            {
+                "title": "dribbble",
+                "link": "https://www.dribbble.com"
+            },
+            {
+                "title": "github",
+                "link": "https://www.github.com"
+            }
+        ],
+        "portfolioCounter": [
+            {
+                "counterNumber": "14",
+                "text": "Years of <br/> Experience"
+            },
+            {
+                "counterNumber": "50+",
+                "text": "Project <br/> Completed"
+            },
+            {
+                "counterNumber": "1.5K",
+                "text": "Happy <br/> Clients"
+            },
+            {
+                "counterNumber": "14",
+                "text": "Years of <br/> Experience"
+            }
+        ],
+        "portfolioSpecialties": [
+            {
+                "icon": "CiMobile3",
+                "title": "Mobile App Design"
+            },
+            {
+                "icon": "DiPhotoshop",
+                "title": "UI/UX Design"
+            },
+            {
+                "icon": "CgWebsite",
+                "title": "Responsive Website Design"
+            },
+            {
+                "icon": "TbBrandWebflow",
+                "title": "Webflow Development & Customization"
+            },
+            {
+                "icon": "MdOutlinePermIdentity",
+                "title": "Brand Identity & Strategy"
+            },
+            {
+                "icon": "AiOutlineInteraction",
+                "title": "Interactive Prototyping"
+            }
+        ],
+        "portfolioAboutMe": [
+            {
+                "number": "08",
+                "text": "Industry Awards"
+            },
+            {
+                "number": "1.2k",
+                "text": "Global Clients"
+            },
+            {
+                "number": "3.5k",
+                "text": "Projects Successfully Completed"
+            }
+        ],
+        "portfolioMySkills": [
+            {
+                "percentage": "80%",
+                "image": "../../assets/images/portfolio/skills/skills-image-one.webp",
+                "text": "React"
+            },
+            {
+                "percentage": "85%",
+                "image": "../../assets/images/portfolio/skills/skills-image-two.webp",
+                "text": "XD"
+            },
+            {
+                "percentage": "80%",
+                "image": "../../assets/images/portfolio/skills/skills-image-three.webp",
+                "text": "Javascript"
+            },
+            {
+                "percentage": "92%",
+                "image": "../../assets/images/portfolio/skills/skills-image-four.webp",
+                "text": "Figma"
+            },
+            {
+                "percentage": "98%",
+                "image": "../../assets/images/portfolio/skills/skills-image-five.webp",
+                "text": "WordPress"
+            },
+            {
+                "percentage": "86%",
+                "image": "../../assets/images/portfolio/skills/skills-image-six.webp",
+                "text": "Sketch"
+            },
+            {
+                "percentage": "87%",
+                "image": "../../assets/images/portfolio/skills/skills-image-seven.webp",
+                "text": "Python"
+            },
+            {
+                "percentage": "75%",
+                "image": "../../assets/images/portfolio/skills/skills-image-eight.webp",
+                "text": "Joomla"
+            },
+            {
+                "percentage": "75%",
+                "image": "../../assets/images/portfolio/skills/skills-image-eight.webp",
+                "text": "Joomla"
+            }
+        ],
+        "portfolioEducation": [
+            {
+                "degree": "BSc in Computer Science",
+                "university": "University of DVI (2006 - 2010)",
+                "gpa": "3.90/4",
+                "description": "Graduated with a Bachelor of Science in Computer Science, focusing on software development, algorithms, and data structures."
+            },
+            {
+                "degree": "MSc in Software Engineering",
+                "university": "Institute of Tech (2011 - 2013)",
+                "gpa": "3.85/4",
+                "description": "Completed a Master of Science in Software Engineering with specialization in advanced software development methodologies and project management."
+            },
+            {
+                "degree": "Certified UX Designer",
+                "university": "Design Academy (2017)",
+                "gpa": "N/A",
+                "description": "Earned a certification in User Experience Design, focusing on user-centered design principles, prototyping, and usability testing."
+            }
+        ],
+        "portfolioExperience": [
+            {
+                "jobTitle": "Software Engineer",
+                "company": "Tech Solutions Inc.",
+                "duration": "June 2015 - Present",
+                "description": "Develop and maintain software applications using modern technologies. Lead a team of developers to build scalable and efficient solutions. Contribute to the design and implementation of software architectures and project planning."
+            },
+            {
+                "jobTitle": "Frontend Developer",
+                "company": "Creative Web Agency",
+                "duration": "January 2013 - May 2015",
+                "description": "Worked on developing and optimizing frontend interfaces for various client projects. Collaborated with designers and backend developers to deliver high-quality web applications. Implemented responsive design and improved user experience."
+            },
+            {
+                "jobTitle": "Intern - Software Development",
+                "company": "Innovate Tech Labs",
+                "duration": "June 2012 - December 2012",
+                "description": "Assisted senior developers in coding, testing, and debugging software. Gained hands-on experience in software development practices and contributed to small projects. Engaged in learning and applying new technologies."
+            }
+        ],
+        "portfolioInterviewExperience": [
+            {
+                "company": "Tech Innovators Inc.",
+                "date": "August 15, 2024",
+                "description": "Interviewed for a Frontend Developer role, involving a technical interview and system architecture discussion with the CTO. Received a job offer two weeks later."
+            },
+            {
+                "company": "NextGen Solutions",
+                "date": "September 2, 2024",
+                "description": "Applied for a Full Stack Developer position. The process included a take-home assignment and a technical presentation. Declined the offer after completing the interviews."
+            },
+            {
+                "company": "InnovateTech Corp",
+                "date": "October 5, 2024",
+                "description": "Interviewed for a Backend Developer role. The process focused on system design, REST API development, and scalability challenges. Awaiting feedback from the team."
+            }
+        ],
+        "portFolioInstructorExperience": [
+            {
+                "institution": "Code Academy",
+                "date": "March 2021 - Present",
+                "description": "Instructor for JavaScript and React courses, guiding students through hands-on projects and mentoring them on best coding practices. Developed course materials and provided personalized feedback."
+            },
+            {
+                "institution": "Tech Skills Bootcamp",
+                "date": "June 2019 - February 2021",
+                "description": "Led full-stack web development bootcamps, teaching HTML, CSS, JavaScript, and Node.js. Conducted workshops and coding challenges, helping students build portfolio projects."
+            },
+            {
+                "institution": "Online Learning Hub",
+                "date": "January 2018 - May 2019",
+                "description": "Taught remote workshops on web development fundamentals. Created interactive learning modules and assisted students in completing real-world projects using modern frameworks like Vue.js and Angular."
+            }
+        ],
+        "portfolioTestimonials": [
+            {
+                "image": "../../assets/images/portfolio/testimonial/testimonial-image-one.webp",
+                "alt": "Testimonial from Brooklyn Simmons",
+                "stars": [
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar"
+                ],
+                "description": "Thanks to your web agency team for their professional work. The website they created for my business exceeded my expectations, and my clients have given positive feedback about its design and user-friendliness.",
+                "name": "Brooklyn Simmons",
+                "designation": "UI/UX Designer"
+            },
+            {
+                "image": "../../assets/images/portfolio/testimonial/testimonial-image-two.webp",
+                "alt": "Testimonial from Jordan Lee",
+                "stars": [
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar"
+                ],
+                "description": "The team delivered an exceptional project on time and within budget. Their attention to detail and innovative approach truly set them apart. I'm thrilled with the results!",
+                "name": "Jordan Lee",
+                "designation": "Product Manager"
+            },
+            {
+                "image": "../../assets/images/portfolio/testimonial/testimonial-image-three.webp",
+                "alt": "Testimonial from Taylor Martinez",
+                "stars": [
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar"
+                ],
+                "description": "I was impressed with their creative solutions and prompt communication. They made the entire process smooth and the end product is exactly what we envisioned.",
+                "name": "Taylor Martinez",
+                "designation": "Marketing Specialist"
+            },
+            {
+                "image": "../../assets/images/portfolio/testimonial/testimonial-image-four.webp",
+                "alt": "Testimonial from Alex Johnson",
+                "stars": [
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar",
+                    "FaStar"
+                ],
+                "description": "Outstanding work! The team understood our needs and delivered a top-notch solution that has significantly improved our online presence. Highly recommended!",
+                "name": "Alex Johnson",
+                "designation": "CEO"
+            }
+        ],
+        "portfolioRecentWorks": [
+            {
+                "title": "Agency Website Redesign",
+                "description": "Redesigned a comprehensive website for a marketing agency, including a modern layout, client case studies, and service offerings. Enhanced user experience with improved navigation and responsive design.",
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
+            },
+            {
+                "title": "Hosting Service Platform",
+                "description": "Developed a user-friendly website for a web hosting company. Features include a service comparison tool, customer account management, and a knowledge base. Optimized for performance and scalability.",
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
+            },
+            {
+                "title": "Healthcare Clinic Portal",
+                "description": "Created a secure and accessible website for a healthcare clinic, featuring online appointment scheduling, patient information management, and a health blog. Focused on accessibility and user-friendly design.",
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
+            },
+            {
+                "title": "Crypto Trading Platform",
+                "description": "Designed and developed a sophisticated website for a cryptocurrency trading platform, including real-time data integration, trading tools, and user account management. Emphasized security and ease of use.",
+                "image": "../../assets/images/portfolio/recent-works/works-image-one.webp"
+            }
+        ],
+        "portfolioBlogs": [
+            {
+                "title": "The Role of Technology in Modern Logistics Management",
+                "date": "May 10, 2024",
+                "comments": "No comments",
+                "image": "../../assets/images/portfolio/blog/blog-image-one.webp",
+                "tags": [
+                    "Technology"
+                ]
+            },
+            {
+                "title": "5 Essential Tips for Designing User-Friendly Websites",
+                "date": "June 15, 2024",
+                "comments": "3 comments",
+                "image": "../../assets/images/portfolio/blog/blog-image-two.webp",
+                "tags": [
+                    "Design"
+                ]
+            },
+            {
+                "title": "Understanding the Basics of Cryptocurrency Trading",
+                "date": "July 20, 2024",
+                "comments": "5 comments",
+                "image": "../../assets/images/portfolio/blog/blog-image-three.webp",
+                "tags": [
+                    "Cryptocurrency"
+                ]
+            }
+        ],
+        "portfolioYourPlan": [
+            {
+                "type": "Basic",
+                "price": "$50/hr",
+                "totalHour": "20 hrs",
+                "perWeek": "10 hrs"
+            },
+            {
+                "type": "Standard",
+                "price": "$65/hr",
+                "totalHour": "40 hrs",
+                "perWeek": "15 hrs"
+            },
+            {
+                "type": "Premium",
+                "price": "$85/hr",
+                "totalHour": "60 hrs",
+                "perWeek": "20 hrs"
+            }
+        ]
+    }
+]
