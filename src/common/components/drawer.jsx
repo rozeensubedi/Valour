@@ -16,12 +16,12 @@ export default function SwipeableTemporaryDrawer({
 
   const toggleDrawer = useCallback(
     (anchor, open) => event => {
-      // if (event &&
-      //   event.type === "keydown" &&
-      //   (event.key === "Tab" || event.key === "Shift")
-      // ) {
-      //   return;
-      // }
+      if (event &&
+        event.type === "keydown" &&
+        (event.key === "Tab" || event.key === "Shift")
+      ) {
+        return;
+      }
       setDrawerOpen({ ...isDrawerOpen, [anchor]: open })
     },
     []
