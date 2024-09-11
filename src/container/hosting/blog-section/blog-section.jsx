@@ -2,36 +2,35 @@ import React from "react"
 import { BlogStyleWrapper } from "./blog-section.style"
 import BlogItem from "./blog-item/blog-item"
 import { graphql, useStaticQuery } from "gatsby"
-import { getImage } from "gatsby-plugin-image";
+import { getImage } from "gatsby-plugin-image"
 
 function BlogSection() {
-
   const data = useStaticQuery(graphql`
     query hostingBlog {
-  allHostingJson {
-    edges {
-      node {
-        hostingBlogItems {
-          buttonText
-          cat
-          commentsCount
-          link
-          publishedAt
-          title
-          image {
-            childImageSharp {
-              gatsbyImageData
+      allHostingJson {
+        edges {
+          node {
+            hostingBlogItems {
+              buttonText
+              cat
+              commentsCount
+              content
+              link
+              publishedAt
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
             }
           }
         }
       }
     }
-  }
-}
-    `);
+  `)
 
-
-    const { hostingBlogItems } = data.allHostingJson.edges[0].node
+  const { hostingBlogItems } = data.allHostingJson.edges[0].node
 
   return (
     <BlogStyleWrapper className="site-section site-blog-section">
@@ -49,36 +48,38 @@ function BlogSection() {
       </div>
       <div className="wrapper">
         <div className="column-row">
-          {hostingBlogItems && hostingBlogItems.map(
-            (
-              {
-                image,
-                link,
-                title,
-                publishedAt,
-                cat,
-                commentsCount,
-                buttonText,
-              },
-              index
-            ) => {
+          {hostingBlogItems &&
+            hostingBlogItems.map(
+              (
+                {
+                  image,
+                  link,
+                  title,
+                  publishedAt,
+                  cat,
+                  commentsCount,
+                  buttonText,
+                  content
+                },
+                index
+              ) => {
+                const newImage = getImage(image.childImageSharp)
 
-              const newImage = getImage(image.childImageSharp);
-
-              return (
-                <BlogItem
-                  key={`hostingBlogItems${index}`}
-                  image={newImage}
-                  link={link}
-                  title={title}
-                  publishedAt={publishedAt}
-                  cat={cat}
-                  commentsCount={commentsCount}
-                  buttonText={buttonText}
-                />
-              )
-            }
-          )}
+                return (
+                  <BlogItem
+                    key={`hostingBlogItems${index}`}
+                    image={newImage}
+                    link={link}
+                    title={title}
+                    publishedAt={publishedAt}
+                    cat={cat}
+                    commentsCount={commentsCount}
+                    buttonText={buttonText}
+                    content={content}
+                  />
+                )
+              }
+            )}
         </div>
       </div>
     </BlogStyleWrapper>

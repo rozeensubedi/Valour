@@ -2,13 +2,14 @@ import styled from "styled-components"
 import blogImg from "../../../../common/assets/images/hosting/blog/blog-img.webp"
 
 const BlogPageStyle = styled.div`
+  --site-heading-color: #fff;
   .blog-page-banner {
     min-height: 30rem;
     position: relative;
     color: var(--site-alt-text-color);
     padding: 12rem 0;
     background-image: url(${blogImg});
-    margin-bottom: 10rem;
+    margin-bottom: 5rem;
   }
   .blog-page-banner: before {
     content: "";
@@ -99,9 +100,9 @@ const BlogPageStyle = styled.div`
     font-weight: 500;
   }
   @media only screen and (max-width: 600px) {
-    .blog-bammer-header ul{
-       flex-direction: column;
-       align-items: start;
+    .blog-bammer-header ul {
+      flex-direction: column;
+      align-items: start;
     }
   }
 `

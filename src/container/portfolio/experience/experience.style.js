@@ -18,7 +18,7 @@ const ExperienceStyle = styled.section`
   }
   .resume-category li:hover,
   .selected-resume-category,
-  .selected-resume-category > button {
+  .selected-resume-category button {
     background-color: var(--site-secondary-color) !important;
     outline: none;
   }

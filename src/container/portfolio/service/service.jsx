@@ -1,6 +1,5 @@
 import React from "react"
 import ServiceStyle from "./service.style"
-import { CiMobile3 } from "react-icons/ci"
 import { MdArrowOutward } from "react-icons/md"
 import { graphql, useStaticQuery } from "gatsby"
 import { socialIcons } from "../../../common/data/social-icons"
@@ -24,7 +23,7 @@ function Service() {
   const { portfolioSpecialties } = data.allPortfolioJson.edges[0].node
 
   return (
-    <ServiceStyle id="#services">
+    <ServiceStyle id="services">
       <div className="site-section site-service-section">
         <div className="wrapper">
           <div className="column-row">
