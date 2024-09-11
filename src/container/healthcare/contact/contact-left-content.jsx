@@ -14,99 +14,97 @@ function ContactLeftContent() {
         <div className="column-row">
           <div className="column column-6 column-xs-12">
             <div className="form-group">
-              <label htmlFor="name"></label>
+              <label htmlFor="name " hidden>Name</label>
 
               <input
                 type="text"
                 id="name"
                 name="name"
-                className="from-items"
+                className="form-items"
                 placeholder="Your Name:"
               />
             </div>
           </div>
           <div className="column column-6 column-xs-12">
             <div className="form-group">
-              <label htmlFor="email"></label>
+              <label htmlFor="email" hidden>Email</label>
 
               <input
-                type="text"
+                type="email"
                 id="email"
                 name="email"
-                className="from-items"
+                className="form-items"
                 placeholder="Email address:"
               />
             </div>
           </div>
           <div className="column column-6 column-xs-12">
             <div className="form-group">
-              <label htmlFor="department"></label>
+              <label htmlFor="department" hidden>Department</label>
 
               <select
                 id="department"
                 name="department"
-                className="from-items"
-                placeholder="Choose Your Department"
+                className="form-items"
+                defaultValue=""
               >
-                <option value="" disabled selected hidden>
+                <option value="" disabled  hidden>
                   Choose Your Department
                 </option>
 
                 <option value="Department 1">Department 1</option>
                 <option value="Department 2">Department 2</option>
                 <option value="Department 3">Department 3</option>
-                {/* <option value="Department 4">Department 4</option> */}
               </select>
             </div>
           </div>
           <div className="column column-6 column-xs-12">
             <div className="form-group">
-              <label htmlFor="doctor"></label>
+              <label htmlFor="doctor" hidden>Doctor</label>
 
               <select
                 id="doctor"
                 name="doctor"
-                className="from-items"
-                placeholder="Choose Your Doctors"
+                className="form-items"
+                defaultValue=""
               >
-                <option value="" disabled selected hidden>
+                <option value="" disabled hidden>
                   Choose Your Doctor
                 </option>
                 <option value="Doctor 1">Doctor 1</option>
                 <option value="Doctor 2">Doctor 2</option>
                 <option value="Doctor 3">Doctor 3</option>
-                {/* <option value="Doctor 4">Doctor 4</option> */}
               </select>
             </div>
           </div>
           <div className="column column-6 column-xs-12">
             <div className="form-group">
-              <label htmlFor="date"></label>
+              <label htmlFor="date" hidden>Date</label>
 
               <input
                 type="date"
                 id="date"
                 name="date"
-                className="from-items"
+                className="form-items"
                 placeholder="mm/dd/yyyy"
               />
             </div>
           </div>
           <div className="column column-6 column-xs-12">
             <div className="form-group">
-              <label htmlFor="phone"></label>
+              <label htmlFor="phone" hidden>Phone</label>
 
               <input
-                type="text"
+                type="number"
                 id="phone"
                 name="phone"
-                className="from-items"
+                className="form-items"
                 placeholder="Phone Number"
               />
             </div>
           </div>
           <div className="column column-12">
-            <label htmlFor="send-message"></label>
+            <label htmlFor="send-message" hidden>Message</label>
 
             <input
               id="send-message"

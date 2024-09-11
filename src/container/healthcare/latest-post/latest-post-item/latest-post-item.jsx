@@ -33,7 +33,7 @@ function LatestPostItem({animationAttribute, image, tags, author, date, title, c
           {title}
         </h3>
         <p>{content}</p>
-        <Link href={link}>View Blog Post</Link>
+        <Link to={link}>View Blog Post</Link>
       </div>
     </div>
   </LatestPostItemStyle>

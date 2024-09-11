@@ -31,7 +31,7 @@ export default function SwipeableTemporaryDrawer({
       
       setDrawerOpen(prevState => ({...prevState, [anchor]: open}))
     },
-    [isDrawerOpen]
+    []
   )
 
   return (
