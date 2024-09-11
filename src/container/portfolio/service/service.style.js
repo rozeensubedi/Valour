@@ -39,6 +39,9 @@ const ServiceStyle = styled.section`
     justify-content: space-between;
     font-weight: 600;
   }
+  .service-info h3{
+    font-size: 2.5rem;
+  } 
   .service-content-image img {
     width: 100%;
     height: 44rem;

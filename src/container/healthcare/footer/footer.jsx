@@ -25,6 +25,7 @@ function Footer() {
               animationAttribute
               author
               content
+              description
               date
               link
               tags
@@ -134,7 +135,7 @@ function Footer() {
                     .slice(0, 2)
                     .map(
                       (
-                        { title, link, date, author, tags, image, content },
+                        { title, link, date, author, tags, image, content, description },
                         index
                       ) => {
                         const newImage = getImage(image.childImageSharp)
@@ -146,6 +147,8 @@ function Footer() {
                             image={newImage}
                             title={title}
                             date={date}
+                            content={content}
+                            description={description}
                           />
                         )
                       }

@@ -7,16 +7,14 @@ import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
 import { graphql, useStaticQuery } from "gatsby"
 
-function BlogPage() {
+function BlogPage({ location }) {
+  console.log(location)
+  const { state } = location
   const data = useStaticQuery(graphql`
     query HostingBlogQuery {
       allHostingJson {
         edges {
           node {
-            hostingBlogItemInfo {
-              content
-              title
-            }
             hostingBlogItems {
               buttonText
               cat
@@ -36,8 +34,7 @@ function BlogPage() {
     }
   `)
 
-  const { hostingBlogItemInfo, hostingBlogItems } =
-    data.allHostingJson.edges[0].node
+  const { hostingBlogItems } = data.allHostingJson.edges[0].node
 
   return (
     <>
@@ -68,10 +65,11 @@ function BlogPage() {
           </div>
         </div>
         <BlogDetailContent
-          title={hostingBlogItemInfo.title}
+          title={state.title}
           blogs={hostingBlogItems}
+          imageSrc={state.imageSrc}
         >
-          {hostingBlogItemInfo.content}
+          <div dangerouslySetInnerHTML={{ __html: state.content }} />
         </BlogDetailContent>
         <Footer />
       </BlogPageStyle>

@@ -8,16 +8,21 @@ const MarketUpdateStyle = styled.section`
     align-items: center;
     margin: 0 0 5rem;
   }
-  .market-tables-detail li {
+  .market-tables-detail button {
     padding: 0.6rem 2rem;
     border-radius: 2.4rem;
     font-size: 1.4rem;
     font-weight: 600;
     cursor: pointer;
-    background-color: var(--site-primary-color);
+    background-color: transparent;
+        color: var(--site-primary-color);
+
   }
-  .market-tables-detail li a {
-    color: var(--site-alt-text-color);
+  
+  .selected-tag{
+    background-color: var(--site-primary-color) !important;
+  color: var(--site-alt-text-color) !important;
+
   }
   .site-market-section .column-4 {
     text-align: right;

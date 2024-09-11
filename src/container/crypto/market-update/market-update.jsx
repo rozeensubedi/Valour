@@ -6,34 +6,34 @@ import { getImage } from "gatsby-plugin-image"
 
 function MarketUpdate() {
   const data = useStaticQuery(graphql`
-   query cryptoMarketUpdate {
-  allCryptoJson {
-    edges {
-      node {
-        cryptoTableItems {
-          coinIcon {
-            color
-            icon
-            size
-          }
-          coinLink
-          coinName
-          coinSubName
-          lastPrice
-          marketCap
-          percentage
-          graph {
-            childImageSharp {
-              gatsbyImageData
+    query cryptoMarketUpdate {
+      allCryptoJson {
+        edges {
+          node {
+            cryptoTableItems {
+              coinIcon {
+                color
+                icon
+                size
+              }
+              coinLink
+              coinName
+              coinSubName
+              lastPrice
+              marketCap
+              percentage
+              graph {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
             }
           }
         }
       }
     }
-  }
-}
   `)
-  const {cryptoTableItems} = data.allCryptoJson.edges[0].node;
+  const { cryptoTableItems } = data.allCryptoJson.edges[0].node
 
   return (
     <MarketUpdateStyle>
@@ -56,25 +56,109 @@ function MarketUpdate() {
               <div className="market-tables-detail">
                 <ul>
                   <li>
-                    <a href="#">View All</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small selected-tag"
+                    >
+                      View All
+                    </button>
                   </li>
                   <li>
-                    <a href="#">Metaverse</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small"
+                    >
+                      Metaverse
+                    </button>
                   </li>
                   <li>
-                    <a href="#">Entertainment</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small"
+                    >
+                      Entertainment
+                    </button>
                   </li>
                   <li>
-                    <a href="#">Energy</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small"
+                    >
+                      Energy
+                    </button>
                   </li>
                   <li>
-                    <a href="#">NFT</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small"
+                    >
+                      NFT
+                    </button>
                   </li>
                   <li>
-                    <a href="#">Gaming</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small"
+                    >
+                      Gaming
+                    </button>
                   </li>
                   <li>
-                    <a href="#">Music</a>
+                    <button
+                      onClick={e => {
+                        let prevSelected =
+                          document.querySelectorAll(`.selected-tag`)
+                        prevSelected.forEach(element => {
+                          element.classList.remove("selected-tag")
+                        })
+                        e.target.classList.add("selected-tag")
+                      }}
+                      className="button-small"
+                    >
+                      Music
+                    </button>
                   </li>
                 </ul>
                 <div className="market-tables-info">

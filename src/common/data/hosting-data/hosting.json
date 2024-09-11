@@ -298,16 +298,18 @@
                 "publishedAt": "June 16, 2024",
                 "cat": "Wordpress",
                 "commentsCount": 0,
-                "buttonText": "View Full Post"
+                "buttonText": "View Full Post",
+                "content": "<p>Website hosting is the backbone of your online presence, enabling your website to be accessible to users across the internet.</p><p>Understanding how website hosting works is essential for anyone looking to establish a digital footprint, whether it’s a personal blog, a business website, or an online store. In essence, website hosting involves storing your website’s files and data on a server, making them available to visitors who type in your domain name.</p><p>Server basics: A server is a powerful computer that’s always connected to the internet. Hosting companies maintain these servers in data centers, equipped with high-speed internet connections, backup power supplies, and security measures to ensure continuous website availability.</p><p>Uploading Website Files: When you create a website, you generate various files such as HTML, CSS, JavaScript, images, and videos. These files collectively form your website’s content. These files need to be uploaded to a server for others to access.</p><p>Domain Name System (DNS): Every website has an associated domain name (e.g., www.example.com). When a user enters your domain name in their web browser, the browser sends a request to a Domain Name System (DNS) server to translate the human-readable domain into an IP address, which is a unique numerical identifier for a server.</p><p>Hosting Servers and IP Address: The DNS server directs the request to the hosting company’s server associated with your domain name. Each server has an IP address. Think of this like the street address of a physical location on the internet.</p><p>Retrieving Website Content: Once the browser knows the IP address, it connects to the hosting server and requests the website’s files. The server then sends the requested files back to the browser, which assembles and displays the web page to the user.</p>"
             },
             {
                 "image": "../../../common/assets/images/hosting/blog/blog-img-four.webp",
                 "link": "/blog-item",
-                "title": "How can I Host My Own Website?",
+                "title": "How Can I Host My Own Website?",
                 "publishedAt": "June 18, 2024",
                 "cat": "Wordpress",
                 "commentsCount": 1,
-                "buttonText": "View Full Post"
+                "buttonText": "View Full Post",
+                "content": "<p>Hosting your own website can seem like a daunting task, but with the right tools and understanding, it’s quite achievable. There are two main methods for hosting your website: using a web hosting provider or setting up your own server.</p><p>Option 1: Using a Web Hosting Provider – This is the most common and easiest method. You choose a hosting plan, upload your website’s files, and the provider takes care of server management, maintenance, and security. Popular hosting providers include Bluehost, HostGator, and GoDaddy.</p><p>Option 2: Hosting Your Own Server – If you’re more tech-savvy, you can host your website on your own server. This involves setting up a computer with server software like Apache or Nginx and ensuring it has a static IP address. You’ll also need to configure DNS settings, handle security updates, and ensure the server stays online 24/7.</p><p>Domain Name Registration: Whichever option you choose, you’ll need to register a domain name (yourwebsite.com) so users can find your site. Many hosting providers offer domain registration services as well.</p><p>Server Setup: If you’re self-hosting, you’ll need to install software like cPanel or Plesk to manage your server, configure firewall settings, and set up secure connections via SSL certificates.</p><p>Maintaining Uptime: One of the biggest challenges of self-hosting is ensuring your server is always online. Power outages or internet connectivity issues can cause downtime, so it's important to have backup systems in place.</p>"
             },
             {
                 "image": "../../../common/assets/images/hosting/blog/blog-img-five.webp",
@@ -316,7 +318,8 @@
                 "publishedAt": "June 20, 2024",
                 "cat": "Wordpress",
                 "commentsCount": 2,
-                "buttonText": "View Full Post"
+                "buttonText": "View Full Post",
+                "content": "<p>Yes, many hosting providers offer a script auto-installer to simplify the process of setting up a website or application. A script auto-installer allows users to install various web applications such as WordPress, Joomla, or Drupal with just a few clicks, without needing any technical expertise.</p><p>Auto-installers typically support a wide range of scripts, including CMS (Content Management Systems), e-commerce platforms, and forum software. These tools streamline the installation process by handling the database creation, file uploading, and configuration settings for you.</p><p>Some popular auto-installer tools include Softaculous, Fantastico, and Installatron. They come with user-friendly interfaces where you can select the software you want to install, choose your domain, and configure basic settings like your admin username and password.</p><p>Benefits of Using Auto-Installers:</p><ul><li>Ease of Use: No need for technical skills or manually uploading files.</li><li>Quick Setup: Most applications can be installed within minutes.</li><li>Regular Updates: Many auto-installers also allow for easy updates to ensure your website remains secure and up to date.</li></ul><p>If you’re using our hosting service, we offer Softaculous, which supports over 400 applications that can be installed with a single click. This includes popular CMS platforms, e-commerce stores, and more.</p>"
             }
         ],
         "hostingCtaItems": [

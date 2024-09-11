@@ -7,7 +7,7 @@
             },
             {
                 "title": "Works",
-                "link": "#work"
+                "link": "#works"
             },
             {
                 "title": "Resume",
@@ -181,11 +181,6 @@
                 "percentage": "87%",
                 "image": "../../assets/images/portfolio/skills/skills-image-seven.webp",
                 "text": "Python"
-            },
-            {
-                "percentage": "75%",
-                "image": "../../assets/images/portfolio/skills/skills-image-eight.webp",
-                "text": "Joomla"
             },
             {
                 "percentage": "75%",

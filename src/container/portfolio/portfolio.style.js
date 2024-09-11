@@ -23,23 +23,6 @@ const PortfolioStyle = createGlobalStyle`
   --site-font-family-heading: "Montserrat", sans-serif;
   --site-line-height-normal: 1.6;
 }
-.bg-overlay{
-  position: relative;
-}
-.bg-overlay:before{
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 22rem;
-    height: 22rem;
-    border-radius: 50%;
-    background: linear-gradient(260deg, var(--site-primary-color) 100%, rgba(115, 67, 210, 0) 0%);
-    filter: blur(150px);
-    margin-left: -5%;
-    margin-bottom: -5%;
-    z-index: -1;
-}
 `
 
 export default PortfolioStyle
