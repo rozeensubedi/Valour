@@ -56,10 +56,10 @@ function Footer() {
                     content={
                       <ul>
                         {contentItems &&
-                          contentItems.map(({ text, link }, index) => {
-                            return (
+                          contentItems.map(({ text, link }, itemIndex) => {     
+                            return (     
                               <ListItem
-                                key={`${text}-${index}`}
+                              key={`${text}-${itemIndex}`}
                                 listClass={"acrd-list-item"}
                                 link={link}
                                 text={text}
@@ -91,10 +91,10 @@ function Footer() {
                           <>
                             {" "}
                             {contentItems &&
-                              contentItems.map(({ text, link }, index) => {
+                              contentItems.map(({ text, link }, itemIndex) => {
                                 return (
                                   <ListItem
-                                    key={`${text}-${index}`}
+                                  key={`${text}-${itemIndex}`}
                                     listClass={"list-item"}
                                     link={link}
                                     text={text}
@@ -120,7 +120,7 @@ function Footer() {
                       const Icon = socialIcons[text.toLowerCase()]
                       return (
                         <a
-                          key={`${link}-${index}`}
+                          key={`${link}-${index}`}      //unique key
                           href={link}
                           aria-label={`Follow us on social ${index}`} // Provide context about what the link is for
                           target="_blank"

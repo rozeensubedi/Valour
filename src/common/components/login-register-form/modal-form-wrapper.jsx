@@ -9,7 +9,7 @@ function ModalFormWrapper({ children }) {
         Welcome to Mate Family. Please login with your personal account
         information letter.
       </p>
-      <a href="#" className="button-big sign-with-google">
+      <a href="/" className="button-big sign-with-google">
         <FcGoogle size={30} />
         <span>Sign In With Google</span>
       </a>

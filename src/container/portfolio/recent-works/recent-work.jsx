@@ -28,7 +28,7 @@ function RecentWork() {
   const { portfolioRecentWorks } = data.allPortfolioJson.edges[0].node
 
   return (
-    <RecentWorkStyle id="#work">
+    <RecentWorkStyle id="works">
       <div className="site-section site-recent-work">
         <div className="wrapper">
           <header className="section-header section-header-center">

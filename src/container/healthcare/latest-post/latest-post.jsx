@@ -14,6 +14,7 @@ function LatestBlog() {
               animationAttribute
               author
               content
+              description
               date
               link
               tags
@@ -55,6 +56,7 @@ function LatestBlog() {
                     image,
                     content,
                     animationAttribute,
+                    description
                   },
                   index
                 ) => {
@@ -71,6 +73,7 @@ function LatestBlog() {
                       title={title}
                       content={content}
                       link={link}
+                      description={description}
                     />
                   )
                 }

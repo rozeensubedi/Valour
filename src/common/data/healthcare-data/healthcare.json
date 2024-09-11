@@ -355,7 +355,8 @@
                 ],
                 "image": "../../assets/images/healthcare/blog/blog-img-one.webp",
                 "animationAttribute": "fade-right",
-                "content": "Explore the latest advancements in transplantation techniques and heart surgery. This article delves into innovative methods improving patient outcomes and recovery times, highlighting cutting-edge practices in the field."
+                "description": "Explore the latest advancements in transplantation techniques and heart surgery. This article delves into innovative methods improving patient outcomes and recovery times, highlighting cutting-edge practices in the field.",
+                "content": "<p>Transplantation techniques and heart surgeries have seen significant breakthroughs in recent years. With advancements in surgical procedures, organ preservation, and post-operative care, patient survival rates are at an all-time high.</p><p>New methods, such as minimally invasive surgeries and robotic-assisted procedures, are reducing recovery times and improving outcomes. Moreover, advancements in immunosuppressive drugs are increasing the success rates of heart transplants by reducing the risk of rejection.</p><p>In this blog, we’ll explore how these innovations are transforming the field of heart surgery and making complex procedures safer and more effective for patients.</p>"
             },
             {
                 "title": "Advancements in Neurological Treatments",
@@ -368,7 +369,8 @@
                 ],
                 "image": "../../assets/images/healthcare/blog/blog-img-two.webp",
                 "animationAttribute": "zoom-out",
-                "content": "Discover groundbreaking developments in neurological treatments. This blog post covers new therapies and technologies that are enhancing the diagnosis and management of neurological disorders, offering hope for better patient care."
+                "description": "Discover groundbreaking developments in neurological treatments. This blog post covers new therapies and technologies that are enhancing the diagnosis and management of neurological disorders, offering hope for better patient care.",
+                "content": "<p>The field of neurology is constantly evolving, with new treatments emerging that offer better outcomes for patients with neurological conditions. These advancements range from innovative drug therapies to breakthrough technologies like deep brain stimulation and neuroprosthetics.</p><p>Additionally, improvements in diagnostic tools, such as advanced brain imaging techniques, allow for earlier and more accurate detection of neurological diseases. New rehabilitative approaches are also aiding in faster recovery and better long-term management of conditions like stroke, Parkinson’s disease, and epilepsy.</p><p>This article provides an in-depth look at these advancements and what they mean for the future of neurology.</p>"
             },
             {
                 "title": "Innovative Approaches to Pediatric Care",
@@ -381,7 +383,8 @@
                 ],
                 "image": "../../assets/images/healthcare/blog/blog-img-three.webp",
                 "animationAttribute": "fade-left",
-                "content": "Learn about the latest innovations in pediatric care. This article discusses new approaches and techniques designed to improve healthcare delivery for children, from preventive care to advanced treatments."
+                "description": "Learn about the latest innovations in pediatric care. This article discusses new approaches and techniques designed to improve healthcare delivery for children, from preventive care to advanced treatments.",
+                "content": "<p>Pediatric care is undergoing a transformation, with innovative approaches being developed to address the unique needs of children. From advanced diagnostic tools that detect conditions earlier to personalized treatment plans that cater specifically to pediatric patients, healthcare for children is becoming more precise and effective.</p><p>New technologies, such as wearable health monitors and telemedicine, are making it easier for parents and healthcare providers to track and manage children's health. Additionally, cutting-edge treatments for chronic conditions, such as pediatric cancers and congenital diseases, are improving survival rates and quality of life.</p><p>This blog explores these innovations and how they are shaping the future of pediatric healthcare.</p>"
             }
         ],
         "healthcareOurPartners": [

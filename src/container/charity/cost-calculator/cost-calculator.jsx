@@ -107,7 +107,7 @@ function CostCalculator() {
                     </h3>
                     <label htmlFor="payment-select"></label>
                     <select id="payment-select" value={paymentType} onChange={handlePaymentChange}>
-                      <option>Select Option</option>
+                      <option disabled selected hidden  >Select Option</option>
                       <option>Credit Card</option>
                       <option>Bank Transfer</option>
                       <option>Donation By Hand</option>

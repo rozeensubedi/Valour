@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import React, { useEffect, useState } from "react"
 import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 // Import Swiper styles
@@ -34,6 +34,14 @@ function Testimonial() {
   const { hostingTestimonialItems } = data.allHostingJson.edges[0].node
 
   const [newImages, setNewImages] = useState([])
+
+  useEffect(() => {
+    const images = hostingTestimonialItems.map(
+      item => item.image.childImageSharp.gatsbyImageData.images.fallback.src
+    )
+    setNewImages(images)
+
+  }, [hostingTestimonialItems])
 
   return (
     <TestimonialStyle className="site-section site-testimonial-section">

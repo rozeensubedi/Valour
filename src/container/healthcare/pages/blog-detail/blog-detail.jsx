@@ -3,16 +3,16 @@ import BlogDetailContent from "../../../../common/components/blog-detail-content
 import HealthcareLayout from "../../healthcare-layout"
 import { graphql, useStaticQuery } from "gatsby"
 
-function BlogDetail({ pageContext }) {
+function BlogDetail({ location }) {
+  console.log(location);
+
+  const {content, image, title, description} = location.state;
+
   const data = useStaticQuery(graphql`
     query healthcareBlogDetail {
       allHealthcareJson {
         edges {
           node {
-            healthcareBlogItemInfo {
-              content
-              title
-            }
             healthcareBlogs {
               animationAttribute
               author
@@ -33,18 +33,17 @@ function BlogDetail({ pageContext }) {
     }
   `)
 
-  const {healthcareBlogItemInfo, healthcareBlogs} = data.allHealthcareJson.edges[0].node;
+  const { healthcareBlogs} = data.allHealthcareJson.edges[0].node;
 
 
   return (
     <HealthcareLayout
-      bannerTitle={"Blog Title"}
-      bannerContent={"Blog SemiTitle"}
-      pageContext={pageContext}
+      bannerTitle={title}
+      bannerContent={description}
     >
-      <BlogDetailContent title={healthcareBlogItemInfo.title} blogs={healthcareBlogs}>
-        {healthcareBlogItemInfo.content}
-      </BlogDetailContent>
+      <BlogDetailContent title={title} blogs={healthcareBlogs} imageSrc={image}>
+       <div dangerouslySetInnerHTML={{__html: content}}/>
+             </BlogDetailContent>
     </HealthcareLayout>
   )
 }

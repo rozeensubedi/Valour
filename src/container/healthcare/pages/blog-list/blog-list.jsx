@@ -9,32 +9,32 @@ import { GatsbyImage, getImage } from "gatsby-plugin-image"
 
 function BlogList({ pageContext }) {
   const data = useStaticQuery(graphql`
-   query heathcareBlogList {
-  allHealthcareJson {
-    edges {
-      node {
-        healthcareBlogs {
-          animationAttribute
-          author
-          content
-          date
-          link
-          tags
-          title
-          image {
-            childImageSharp {
-              gatsbyImageData
+    query heathcareBlogList {
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareBlogs {
+              animationAttribute
+              author
+              content
+              description
+              date
+              link
+              tags
+              title
+              image {
+                childImageSharp {
+                  gatsbyImageData
+                }
+              }
             }
           }
         }
       }
     }
-  }
-}
-    `)
+  `)
 
   const { healthcareBlogs } = data.allHealthcareJson.edges[0].node
-
 
   return (
     <HealthcareLayout
@@ -53,14 +53,26 @@ function BlogList({ pageContext }) {
                   {healthcareBlogs &&
                     healthcareBlogs.map(
                       (
-                        { author, content, date, image, link, tags, title },
+                        {
+                          author,
+                          content,
+                          description,
+                          date,
+                          image,
+                          link,
+                          tags,
+                          title,
+                        },
                         index
                       ) => {
-                        const newImage = getImage(image.childImageSharp);
+                        const newImage = getImage(image.childImageSharp)
                         return (
                           <article key={`${title}-${index}`} className="mb-50">
                             <div className="blog-list-image mb-20">
-                              <GatsbyImage image={newImage} alt={`Blog item - ${index}`} />
+                              <GatsbyImage
+                                image={newImage}
+                                alt={`Blog item - ${index}`}
+                              />
                               <div className="blog-list-category">
                                 {tags &&
                                   tags.map((tagItem, index) => {
@@ -79,13 +91,29 @@ function BlogList({ pageContext }) {
                             </div>
                             <div className="blog-list-detail">
                               <div className="blog-list-meta mb-10">
-                                <Link to={link}>
+                                <Link to={link}
+                                  state={{
+                                    title: title,
+                                    description:
+                                    description,
+                                    content: content,
+                                    image: newImage.images.fallback.src,
+                                  }}
+                                >
                                   <span>
                                     <FaRegCalendarAlt color="var(--site-primary-color)" />
                                     {author}
                                   </span>
                                 </Link>
-                                <Link to={link}>
+                                <Link to={link}
+                                  state={{
+                                    title: title,
+                                    description:
+                                    description,
+                                    content: content,
+                                    image: newImage.images.fallback.src,
+                                  }}
+                                >
                                   <span>
                                     <FaRegUserCircle color="var(--site-primary-color)" />
                                     {date}
@@ -93,10 +121,28 @@ function BlogList({ pageContext }) {
                                 </Link>
                               </div>
                               <h3 className="site-title site-title-medium">
-                                <Link to={link}>{title}</Link>
+                                <Link to={link}
+                                  state={{
+                                    title: title,
+                                    description:
+                                    description,
+                                    content: content,
+                                    image: newImage.images.fallback.src,
+                                  }}
+                                >{title}</Link>
                               </h3>
-                              <p>{content}</p>
-                              <Link className="button" to={link}>
+                              <p>{description}</p>
+                              <Link
+                                className="button"
+                                to={link}
+                                state={{
+                                  title: title,
+                                  description:
+                                  description,
+                                  content: content,
+                                  image: newImage.images.fallback.src,
+                                }}
+                              >
                                 Read More
                               </Link>
                             </div>
