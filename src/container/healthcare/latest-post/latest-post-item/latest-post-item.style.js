@@ -6,6 +6,7 @@ const LatestPostItemStyle = styled.div`
     border-radius: 0.5rem 0.5rem 0 0;
     overflow: hidden;
   }
+   
   .blog-content-image img {
     width: 100%;
     height: 26rem;
@@ -15,6 +16,13 @@ const LatestPostItemStyle = styled.div`
   .blog-content-image img:hover {
     transform: scale(1.06);
   }
+    button{
+    color: var(--site-primary-color);
+    padding: 0;
+    }
+    button:hover{
+    color: var(--site-primary-color)
+    }
   .blog-content-category {
     position: absolute;
     right: 2rem;

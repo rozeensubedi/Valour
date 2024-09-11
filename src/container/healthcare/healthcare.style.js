@@ -25,6 +25,9 @@ const HealthcareStyle = createGlobalStyle`
 .site-section{
   overflow: hidden;
 }
+   .blog-page-content{
+    padding: 5rem 0;
+    }
 `
 
 export default HealthcareStyle
