@@ -27,11 +27,11 @@ export default function SwipeableTemporaryDrawer({
   //   []
   // )
   const toggleDrawer = useCallback(
-    (anchor, open) => ()=> {
+    (anchor, open) => () => {
       
       setDrawerOpen(prevState => ({...prevState, [anchor]: open}))
     },
-  
+    []
   )
 
   return (
