@@ -17,9 +17,7 @@ function About() {
               infoContent
               infoTitle
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
           }
@@ -61,14 +59,13 @@ function About() {
               {hostingAboutFeatureItems &&
                 hostingAboutFeatureItems.map(
                   ({ image, imageAlt, infoContent, infoTitle }, index) => {
-                    const imageNew = getImage(image.childImageSharp)
 
                     return (
                       <AboutFeatureItem
                         key={`aboutFeatureItems${index}`}
                         itemClass="about-feature-details"
                         iconWrapperClass="featured-icons"
-                        iconImage={imageNew}
+                        iconImage={image.publicURL}
                         imageAlt={imageAlt}
                         infoWrapperClass="featured-info"
                         infoTitleClass="site-title site-title-small"

@@ -169,7 +169,7 @@ function Footer() {
                       const Icon = socialIcons[name.toLowerCase()];
                       return (
                         <li key={`socialLinkFooter-${index}`}>
-                          <a href={link}>{Icon ? Icon(): null}</a>
+                          <a href={link} aria-label={`${name}-icon`}>{Icon ? Icon(): null}</a>
                         </li>
                       )
                     })}

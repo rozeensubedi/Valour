@@ -8,7 +8,6 @@ import BlogDetailContent from "../../../../common/components/blog-detail-content
 import { graphql, useStaticQuery } from "gatsby"
 
 function BlogPage({ location }) {
-  console.log(location)
   const { state } = location
   const data = useStaticQuery(graphql`
     query HostingBlogQuery {
@@ -23,9 +22,7 @@ function BlogPage({ location }) {
               publishedAt
               title
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
           }

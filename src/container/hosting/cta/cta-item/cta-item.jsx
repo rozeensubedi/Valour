@@ -21,7 +21,7 @@ function CtaItem({
         image={image}
         alt={imageAlt}
         /> */}
-        <img src={image.images.fallback.src} alt={imageAlt} loading="lazy"/>
+        <img src={image} alt={imageAlt} loading="lazy"/>
       </div>
       <div className={ctaDetailClass}>
         <h3 className={titleClass}>{title}</h3>

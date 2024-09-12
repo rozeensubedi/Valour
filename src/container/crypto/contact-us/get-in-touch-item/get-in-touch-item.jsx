@@ -1,5 +1,4 @@
 import React from "react"
-import { FaRegAddressCard } from "react-icons/fa"
 
 function GetInTouchItem({ icon, text }) {
   return (

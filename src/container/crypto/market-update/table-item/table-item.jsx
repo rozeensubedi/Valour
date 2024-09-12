@@ -31,7 +31,7 @@ function TableItem({
       <td className="tabel-price">{lastPrice}</td>
       <td
         className={
-          percentage.charAt(0) == "+"
+          percentage.charAt(0) === "+"
             ? "table-percentage-up"
             : "table-percentage-down"
         }
@@ -41,7 +41,7 @@ function TableItem({
       <td className="table-cap">{marketCap}</td>
       <td
         className={
-          percentage.startsWith(0) == "+"
+          percentage.startsWith(0) === "+"
             ? "table-graph-up"
             : "table-graph-down"
         }

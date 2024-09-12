@@ -14,9 +14,7 @@ function Cta() {
                 buttonText
                 content
                 image {
-                  childImageSharp {
-                    gatsbyImageData
-                  }
+                  publicURL
                 }
                 imageAlt
                 title
@@ -29,7 +27,6 @@ function Cta() {
   )
 
   const { hostingCtaItems } = data.allHostingJson.edges[0].node
-
 
   return (
     <CtaStyle className="site-section site-cta-section">
@@ -51,7 +48,6 @@ function Cta() {
             {hostingCtaItems &&
               hostingCtaItems.map(
                 ({ image, imageAlt, title, content, buttonText }, index) => {
-                  const newImage = getImage(image.childImageSharp)
                   return (
                     <div
                       className="column column-6 column-xs-12 mb-sm-20"
@@ -61,7 +57,7 @@ function Cta() {
                         key={`cta${index}`}
                         itemClass={"cta-section-info"}
                         imageWrapperClass={"cta-image"}
-                        image={newImage}
+                        image={image.publicURL}
                         imageAlt={imageAlt}
                         ctaDetailClass="cta-detail"
                         titleClass="site-title site-title-small"

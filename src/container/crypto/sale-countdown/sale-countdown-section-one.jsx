@@ -39,7 +39,7 @@ function SaleCountdownSectionOne() {
     }, 1000);
 
     return () => clearInterval(intervalId); // Cleanup the interval on component unmount
-  }, []);
+  }, [targetDate]);
   return (
     <div className="column column-6 column-sm-12 mb-sm-50">
       <div className="countdown-left-content">

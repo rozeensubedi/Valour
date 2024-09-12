@@ -59,10 +59,10 @@ function GetStarted() {
                 />
               </div>
               {cryptoGetStartedSteps &&
-                cryptoGetStartedSteps.map(({ image, title, content }) => {
+                cryptoGetStartedSteps.map(({ image, title, content }, index) => {
                   const newImage = getImage(image.childImageSharp);
                   return (
-                    <div className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
+                    <div key={`${title}-${index}`} className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30">
                       <StartedContentInfo
                         image={newImage}
                         title={title}

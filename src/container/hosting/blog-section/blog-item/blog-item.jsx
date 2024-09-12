@@ -22,7 +22,7 @@ function BlogItem({
             image={image}
             alt={title}
             /> */}
-            <img src={image.images.fallback.src} alt={title} />
+            <img src={image} alt={title} />
           </a>
         </div>
         <h3 className="site-title site-title-small">
@@ -44,7 +44,7 @@ function BlogItem({
           navigate(link, {state: {
             content: content,
             title: title,
-            imageSrc: image.images.fallback.src
+            imageSrc: image
           }});
         }}
         className="button-small button-block view-post" >

@@ -8,7 +8,7 @@ function AboutFeatureItem({ itemClass, iconWrapperClass, iconImage, imageAlt, in
         image={iconImage}
         alt={imageAlt}
         /> */}
-<img src={iconImage.images.fallback.src} alt={imageAlt}/>
+<img src={iconImage} alt={imageAlt} loading="lazy"/>
       </div>
       <div className={infoWrapperClass}>
         <h4 className={infoTitleClass}>{infoTitle}</h4>

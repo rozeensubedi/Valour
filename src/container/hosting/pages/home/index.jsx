@@ -34,7 +34,7 @@ function Hosting({ pageContext }) {
       <Header />
       <Banner />
 
-      <Suspense fallback={<div></div>}>
+      <Suspense fallback={<></>}>
         <LazyAbout />
         <LazyServices />
         <LazyRegisterNewDomain />

@@ -26,13 +26,7 @@ export default function SwipeableTemporaryDrawer({
     },
     []
   )
-  // const toggleDrawer = useCallback(
-  //   (anchor, open) => ()=> {
-      
-  //     setDrawerOpen(prevState => ({...prevState, [anchor]: open}))
-  //   },
-  
-  // )
+
 
   return (
     <div className="site-offcanvas">

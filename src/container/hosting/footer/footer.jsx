@@ -27,9 +27,7 @@ function Footer() {
               text
             }
             hostingFooterAcceptedPayments {
-              childImageSharp {
-                gatsbyImageData
-              }
+              publicURL
             }
             hostingSocialLinks {
               link
@@ -138,7 +136,6 @@ function Footer() {
                   <span>We Accept</span>
                   {hostingFooterAcceptedPayments &&
                     hostingFooterAcceptedPayments.map((item, index) => {
-                      const newImage = getImage(item.childImageSharp)
                       return (
                         <Link
                           key={`hostingFooterAcceptedPayments${index}`}
@@ -150,7 +147,7 @@ function Footer() {
                             loading="lazy"
                           /> */}
                           <img
-                            src={newImage.images.fallback.src}
+                            src={item.publicURL}
                             alt={`Accepted Payment ${index + 1}`}
                             loading="lazy"
                           />
