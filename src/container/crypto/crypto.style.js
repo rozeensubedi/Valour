@@ -29,7 +29,7 @@ p{
   margin: 1rem 0;
   color: #888E9E;
 }
-.form-wrapper .section-one{
+.form-wrapper.form-user-access .section-one{
     background-image: url(${LoginImage});
     background-size: cover;
     background-repeat: no-repeat;

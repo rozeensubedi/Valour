@@ -95,8 +95,9 @@ const LRFormStyle = styled.div`
   .form-user-access input[type="password"] {
     border-width: 0 0 0.2rem 0;
     border-style: solid;
+    background: transparent;
     border-color: #eaeaea;
-    padding: 1rem !important;
+    padding: 1rem 0 !important;
     display: block;
     width: 100%;
     margin: 1rem 0 2rem !important;
