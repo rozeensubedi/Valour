@@ -38,8 +38,11 @@ function TeamItem({ image, name, designation, socialLinkOne, socialLinkTwo }) {
             socialLinkTwo.map((socialItem, index) => {
               const Icon = socialIcons[socialItem.text.toLowerCase()]
               return (
-                <span>
+                <span
+                key={`${socialItem.text}-${index}`}
+                >
                   <a
+
                     href={socialItem.link}
                     aria-label={`Visit ${socialItem.link} profile`}
                   >

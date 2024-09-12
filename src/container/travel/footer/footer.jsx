@@ -88,7 +88,7 @@ function Footer() {
                         titleClass={"site-title site-title-medium"}
                         title={title}
                         childElement={
-                          <>
+                          <ul>
                             {" "}
                             {contentItems &&
                               contentItems.map(({ text, link }, itemIndex) => {
@@ -101,7 +101,7 @@ function Footer() {
                                   />
                                 )
                               })}
-                          </>
+                          </ul>
                         }
                       />
                     </div>

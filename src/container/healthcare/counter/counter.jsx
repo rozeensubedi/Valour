@@ -30,14 +30,14 @@ function Counter() {
               {healthcareCounterContent &&
                 healthcareCounterContent.map(({ number, suffix, text }, index) => {
                   return (
-                    <>
+                    
                       <CounterItem
                         key={`healthcareCounterContentItem${index}`}
                         number={number}
                         suffix={suffix}
                         text={text}
                       />
-                    </>
+                    
                   )
                 })}
             </div>

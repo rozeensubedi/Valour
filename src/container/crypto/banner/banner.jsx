@@ -53,7 +53,7 @@ function Banner() {
     }, 1000);
 
     return () => clearInterval(intervalId);
-  }, []);
+  }, [targetDate]);
 
 
   function valuetext(value) {

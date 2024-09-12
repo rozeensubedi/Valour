@@ -1,10 +1,12 @@
-import React from "react"
+import React, { useState } from "react"
 import MarketUpdateStyle from "./market-update.style"
 import TableItem from "./table-item/table-item"
 import { graphql, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
 
 function MarketUpdate() {
+  const [marketCategory, setCategory] = useState("All")
+
   const data = useStaticQuery(graphql`
     query cryptoMarketUpdate {
       allCryptoJson {
@@ -64,6 +66,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("All")
                       }}
                       className="button-small selected-tag"
                     >
@@ -79,6 +82,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("Metaverse")
                       }}
                       className="button-small"
                     >
@@ -94,6 +98,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("Entertainment")
                       }}
                       className="button-small"
                     >
@@ -109,6 +114,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("Energy")
                       }}
                       className="button-small"
                     >
@@ -124,6 +130,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("NFT")
                       }}
                       className="button-small"
                     >
@@ -139,6 +146,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("Gaming")
                       }}
                       className="button-small"
                     >
@@ -154,6 +162,7 @@ function MarketUpdate() {
                           element.classList.remove("selected-tag")
                         })
                         e.target.classList.add("selected-tag")
+                        setCategory("Music")
                       }}
                       className="button-small"
                     >
@@ -175,39 +184,259 @@ function MarketUpdate() {
                         <th scope="col"></th>
                       </tr>
                     </thead>
-                    <tbody>
-                      {cryptoTableItems &&
-                        cryptoTableItems.map(
-                          (
-                            {
-                              coinName,
-                              coinSubName,
-                              coinLink,
-                              coinIcon,
-                              lastPrice,
-                              percentage,
-                              marketCap,
-                              graph,
-                            },
-                            index
-                          ) => {
-                            const newImage = getImage(graph.childImageSharp)
-                            return (
-                              <TableItem
-                                number={index + 1}
-                                coinName={coinName}
-                                coinSubName={coinSubName}
-                                coinLink={coinLink}
-                                coinIcon={coinIcon}
-                                lastPrice={lastPrice}
-                                percentage={percentage}
-                                marketCap={marketCap}
-                                graph={newImage}
-                              />
-                            )
-                          }
-                        )}
-                    </tbody>
+                    {marketCategory === "All" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
+                    {marketCategory === "Metaverse" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
+                    {marketCategory === "Entertainment" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
+                    {marketCategory === "Energy" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
+                    {marketCategory === "NFT" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
+                    {marketCategory === "Gaming" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
+                    
+                    {marketCategory === "Music" && (
+                      <tbody>
+                        {cryptoTableItems &&
+                          cryptoTableItems.map(
+                            (
+                              {
+                                coinName,
+                                coinSubName,
+                                coinLink,
+                                coinIcon,
+                                lastPrice,
+                                percentage,
+                                marketCap,
+                                graph,
+                              },
+                              index
+                            ) => {
+                              const newImage = getImage(graph.childImageSharp)
+                              return (
+                                <TableItem
+                                  key={`${coinName}-${index}`}
+                                  number={index + 1}
+                                  coinName={coinName}
+                                  coinSubName={coinSubName}
+                                  coinLink={coinLink}
+                                  coinIcon={coinIcon}
+                                  lastPrice={lastPrice}
+                                  percentage={percentage}
+                                  marketCap={marketCap}
+                                  graph={newImage}
+                                />
+                              )
+                            }
+                          )}
+                      </tbody>
+                    )}
                   </table>
                 </div>
               </div>

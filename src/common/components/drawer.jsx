@@ -14,25 +14,19 @@ export default function SwipeableTemporaryDrawer({
     right: false,
   })
 
-  // const toggleDrawer = useCallback(
-  //   (anchor, open) => event => {
-  //     // if (event &&
-  //     //   event.type === "keydown" &&
-  //     //   (event.key === "Tab" || event.key === "Shift")
-  //     // ) {
-  //     //   return;
-  //     // }
-  //     setDrawerOpen({ ...isDrawerOpen, [anchor]: open })
-  //   },
-  //   []
-  // )
   const toggleDrawer = useCallback(
-    (anchor, open) => ()=> {
-      
-      setDrawerOpen(prevState => ({...prevState, [anchor]: open}))
+    (anchor, open) => event => {
+      if (event &&
+        event.type === "keydown" &&
+        (event.key === "Tab" || event.key === "Shift")
+      ) {
+        return;
+      }
+      setDrawerOpen({ ...isDrawerOpen, [anchor]: open })
     },
-  
+    []
   )
+
 
   return (
     <div className="site-offcanvas">

@@ -4,9 +4,13 @@ import HealthcareLayout from "../../healthcare-layout"
 import { graphql, useStaticQuery } from "gatsby"
 
 function BlogDetail({ location }) {
-  console.log(location);
 
-  const {content, image, title, description} = location.state;
+  const { state = {} } = location || {}; // Fallback for location.state being undefined
+
+  const bannerTitle = state.title || "Default Title";
+  const bannerContent = state.description || "Default Description";
+  const content = state.content || "<p>No content available</p>";
+  const imageSrc = state.image || null; // Assuming you handle the absence of images in your componen
 
   const data = useStaticQuery(graphql`
     query healthcareBlogDetail {
@@ -33,17 +37,20 @@ function BlogDetail({ location }) {
     }
   `)
 
-  const { healthcareBlogs} = data.allHealthcareJson.edges[0].node;
-
+  const { healthcareBlogs } = data.allHealthcareJson.edges[0].node
 
   return (
     <HealthcareLayout
-      bannerTitle={title}
-      bannerContent={description}
+      bannerTitle={bannerTitle}
+      bannerContent={bannerContent}
     >
-      <BlogDetailContent title={title} blogs={healthcareBlogs} imageSrc={image}>
-       <div dangerouslySetInnerHTML={{__html: content}}/>
-             </BlogDetailContent>
+      <BlogDetailContent
+        title={bannerTitle}
+        blogs={healthcareBlogs}
+        imageSrc={imageSrc}
+      >
+        <div dangerouslySetInnerHTML={{ __html: content }} />
+      </BlogDetailContent>
     </HealthcareLayout>
   )
 }

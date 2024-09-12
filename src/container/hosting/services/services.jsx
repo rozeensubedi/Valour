@@ -13,9 +13,7 @@ function Services() {
               content
               title
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
           }
@@ -43,14 +41,12 @@ function Services() {
         <div className="column-row">
           {hostingOurServices &&
             hostingOurServices.map(({ title, image, content }, index) => {
-              let newImage = getImage(image.childImageSharp)
-
               return (
                 <ServiceCard
                   key={`ourServices${index}`}
                   classes="column column-4 column-sm-6 column-xs-12 mb-30"
                   title={title}
-                  img={newImage}
+                  img={image.publicURL}
                   paragraphContent={content}
                   footerTitle="Starting at:"
                   footerTitleSpan="$20.00/mo"

@@ -1,7 +1,6 @@
 import React, { Suspense } from "react"
 import HostingStyle from "../../hosting.style"
 import Header from "../../header/header"
-import { data } from "../../../../common/data/hosting"
 import Banner from "../../banner/banner"
 import "../../../../common/assets/css/index.css"
 import { Seo } from "../../../../common/components/seo"
@@ -35,7 +34,7 @@ function Hosting({ pageContext }) {
       <Header />
       <Banner />
 
-      <Suspense fallback={<div></div>}>
+      <Suspense fallback={<></>}>
         <LazyAbout />
         <LazyServices />
         <LazyRegisterNewDomain />

@@ -18,7 +18,7 @@ function TeamCard({
       <div className={contentWrapperClass}>
         <div className={imageWrapperClass}>
           {/* <GatsbyImage image={image} alt={altImage}/> */}
-          <img src={image.images.fallback.src} alt={altImage}/>
+          <img src={image} alt={altImage}/>
         </div>
         <div className={detailWrapperClass}>
           <div className={infoWrapperClass}>

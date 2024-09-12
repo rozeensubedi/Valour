@@ -56,7 +56,7 @@ const ContactUsStyle = styled.div`
   .site-contact-section .column-6:first-child {
     align-self: center;
   }
-  .from-items::placeholder {
+  .form-items::placeholder {
     color: var(--site-alt-text-color);
   }
   @media only screen and (max-width: 1300px) {

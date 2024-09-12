@@ -143,7 +143,7 @@ function BlogList({ pageContext }) {
                                   image: newImage.images.fallback.src,
                                 }}
                               >
-                                Read More
+                                View In Detail
                               </Link>
                             </div>
                           </article>

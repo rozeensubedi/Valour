@@ -16,9 +16,7 @@ function TeamSection() {
               designation
               name
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
           }
@@ -55,14 +53,13 @@ function TeamSection() {
                 },
                 index
               ) => {
-                const newImage = getImage(image.childImageSharp);
                 return (
                   <TeamCard
                     key={`teamList${index}`}
                     itemClass="column column-3 column-md-4 column-sm-6 column-xs-12"
                     contentWrapperClass="team-section-content"
                     imageWrapperClass="team-section-image"
-                    image={newImage}
+                    image={image.publicURL}
                     altImage={altImage}
                     detailWrapperClass="team-section-detail"
                     infoWrapperClass="team-name-info"

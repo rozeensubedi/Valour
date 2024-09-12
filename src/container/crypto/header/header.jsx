@@ -54,7 +54,7 @@ function Header({ navList, logoImage }) {
                 {cryptoNavList &&
                   cryptoNavList.map(({ link, title }, index) => {
                     return (
-                      <li key={index}>
+                      <li key={`${title}-${index}`}>
                         <a href={link}>{title}</a>
                       </li>
                     )
@@ -70,7 +70,7 @@ function Header({ navList, logoImage }) {
                   {cryptoNavList &&
                     cryptoNavList.map(({ title, link }, index) => {
                       return (
-                        <li>
+                        <li key={`${title}-${index}`}>
                           <a href={link} aria-label={title}>
                             {title}
                           </a>

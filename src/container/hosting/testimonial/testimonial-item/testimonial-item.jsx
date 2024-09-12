@@ -7,7 +7,7 @@ function TestimonialItem({
       <div className={itemClass}>
         <div className={imageWrapperClass}>
           {/* <GatsbyImage image={image} alt={altImage}/> */}
-          <img src={image.images.fallback.src} alt={altImage} />
+          <img src={image} alt={altImage} />
         </div>
         <div className={infoClass}>
           <BiSolidLeftArrow />

@@ -2,7 +2,6 @@ import React from "react"
 import { BlogStyleWrapper } from "./blog-section.style"
 import BlogItem from "./blog-item/blog-item"
 import { graphql, useStaticQuery } from "gatsby"
-import { getImage } from "gatsby-plugin-image"
 
 function BlogSection() {
   const data = useStaticQuery(graphql`
@@ -19,9 +18,7 @@ function BlogSection() {
               publishedAt
               title
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
           }
@@ -59,16 +56,15 @@ function BlogSection() {
                   cat,
                   commentsCount,
                   buttonText,
-                  content
+                  content,
                 },
                 index
               ) => {
-                const newImage = getImage(image.childImageSharp)
 
                 return (
                   <BlogItem
                     key={`hostingBlogItems${index}`}
-                    image={newImage}
+                    image={image.publicURL}
                     link={link}
                     title={title}
                     publishedAt={publishedAt}

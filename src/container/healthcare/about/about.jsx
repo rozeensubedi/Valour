@@ -75,7 +75,7 @@ function About() {
                 </div>
 
                 <Link className="button button-rounded-small" to="/about">
-                  Read More
+                Discover Our Story
                 </Link>
               </div>
             </div>

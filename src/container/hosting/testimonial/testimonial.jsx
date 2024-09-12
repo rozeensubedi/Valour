@@ -8,7 +8,6 @@ import "swiper/css/pagination"
 import TestimonialItem from "./testimonial-item/testimonial-item"
 import { TestimonialStyle } from "./testimonial.style"
 import { graphql, useStaticQuery } from "gatsby"
-import { getImage } from "gatsby-plugin-image"
 function Testimonial() {
   const data = useStaticQuery(graphql`
     query hostingTestimonial {
@@ -20,9 +19,7 @@ function Testimonial() {
               semiTitle
               title
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
           }
@@ -36,11 +33,8 @@ function Testimonial() {
   const [newImages, setNewImages] = useState([])
 
   useEffect(() => {
-    const images = hostingTestimonialItems.map(
-      item => item.image.childImageSharp.gatsbyImageData.images.fallback.src
-    )
+    const images = hostingTestimonialItems.map(item => item.publicURL)
     setNewImages(images)
-
   }, [hostingTestimonialItems])
 
   return (
@@ -78,16 +72,13 @@ function Testimonial() {
           {hostingTestimonialItems &&
             hostingTestimonialItems.map(
               ({ image, infoContent, title, semiTitle }, index) => {
-                newImages.push(
-                  image.childImageSharp.gatsbyImageData.images.fallback.src
-                )
-                const newImage = getImage(image.childImageSharp)
+                newImages.push(image.publicURL)
                 return (
                   <SwiperSlide key={`testimonialItems${index}`}>
                     <TestimonialItem
                       itemClass="testimonial-section-content"
                       imageWrapperClass="testimonial-image"
-                      image={newImage}
+                      image={image.publicURL}
                       altImage="Client Image"
                       infoClass="testimonial-info"
                       infoContent={infoContent}
