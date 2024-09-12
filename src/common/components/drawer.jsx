@@ -24,7 +24,7 @@ export default function SwipeableTemporaryDrawer({
       }
       setDrawerOpen({ ...isDrawerOpen, [anchor]: open })
     },
-    []
+    [isDrawerOpen]
   )
 
 

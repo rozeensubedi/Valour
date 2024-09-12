@@ -64,7 +64,7 @@ function LatestBlog({ blogs }) {
                         <div className="blog-content-image">
                           <img
                             src={newImage.images.fallback.src}
-                            alt={`Image for blog post titled ${title}`}
+                            alt={`blog post titled ${title}`}
                           />
                         </div>
                         <div className="blog-content-info">

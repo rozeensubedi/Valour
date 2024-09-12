@@ -29,7 +29,7 @@ function AboutMe() {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="about-content-image">
-                <img src={IntroImage} alt="About image" />
+                <img src={IntroImage} alt="About" />
                 <div className="experince-year-detail">
                   <span className="experince-year-number">14+</span>
                   <span className="experince-year-title">

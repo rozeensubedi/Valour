@@ -29,7 +29,7 @@ function Header() {
   const handleScroll = useCallback(() => {
     const header = document.querySelector(`.site-header-section`)
     const sticky = header.offsetTop
-   if(setValue == false){
+   if(setValue === false){
 
     stickyPostionRef.current = sticky
     changeSetValue(true);
@@ -91,7 +91,7 @@ function Header() {
                   {charityNavList &&
                     charityNavList.map(({ text, link }, index) => {
                       return (
-                        <li>
+                        <li key={`${text}-${index}`}>
                           <a href={link} aria-label={text}>
                             {text}
                           </a>

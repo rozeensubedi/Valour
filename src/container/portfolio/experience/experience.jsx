@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react"
 import ExperienceStyle from "./experience.style"
-import { graphql, Link, useStaticQuery } from "gatsby"
+import { graphql, useStaticQuery } from "gatsby"
 import ResumeItem from "./resume-item/resume-item"
 
 function Experience() {
@@ -91,7 +91,7 @@ function Experience() {
                   onClick={() => {
                     setSelectedCategory("Education")
                   }}
-                  class="button-transparent button-medium"
+                  className="button-transparent button-medium"
                 >
                   Education
                 </button>
@@ -107,7 +107,7 @@ function Experience() {
                   onClick={() => {
                     setSelectedCategory("Professional Skills")
                   }}
-                  class="button-transparent button-medium"
+                  className="button-transparent button-medium"
                 >
                   Professional Skills
                 </button>
@@ -123,7 +123,7 @@ function Experience() {
                   onClick={() => {
                     setSelectedCategory("Experience")
                   }}
-                  class="button-transparent button-medium"
+                  className="button-transparent button-medium"
                 >
                   Experience
                 </button>
@@ -139,14 +139,14 @@ function Experience() {
                   onClick={() => {
                     setSelectedCategory("Interview")
                   }}
-                  class="button-transparent button-medium"
+                  className="button-transparent button-medium"
                 >
                   Interview
                 </button>
               </li>
             </ul>
           </div>
-          {selectedCategory == "Education" && (
+          {selectedCategory === "Education" && (
             <div className="column-row">
               <div className="column column-6 column-sm-12 mb-sm-50">
                 <ResumeItem subTitle="1998 - 2019" title="Education Quality">
@@ -154,7 +154,7 @@ function Experience() {
                     portfolioEducation.map(
                       ({ degree, description, gpa, university }, index) => {
                         return (
-                          <div className="experience-list-detail">
+                          <div key={`${description}-${index}`} className="experience-list-detail">
                             <div className="experience-title-date">
                               <div className="experience-title">
                                 <h4 className="site-title site-title-small">
@@ -199,7 +199,7 @@ function Experience() {
               </div>
             </div>
           )}
-          {selectedCategory == "Experience" && (
+          {selectedCategory === "Experience" && (
             <div className="column-row">
               <div className="column column-6 column-sm-12">
                 <ResumeItem subTitle={"2010-PRESENT"} title="Job Experience">
@@ -258,7 +258,7 @@ function Experience() {
               </div>
             </div>
           )}
-          {selectedCategory == "Interview" && (
+          {selectedCategory === "Interview" && (
             <div className="column-row">
               <div className="column column-6 column-sm-12">
                 <ResumeItem subTitle={"2010-PRESENT"} title="Job Experience">
@@ -317,7 +317,7 @@ function Experience() {
               </div>
             </div>
           )}
-          {selectedCategory == "Professional Skills" && (
+          {selectedCategory === "Professional Skills" && (
             <div className="column-row">
               <div className="column column-6 column-sm-12">
                 <h4 className="site-title site-title-medium mb-30">

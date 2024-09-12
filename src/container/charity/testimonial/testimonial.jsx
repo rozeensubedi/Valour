@@ -43,7 +43,7 @@ function Testimonial() {
               <div className="testimonial-section-image">
                 <img
                   src={TestimonialImg}
-                  alt="Testimonial section image"
+                  alt="Testimonial section"
                   loading="lazy"
                 />{" "}
                 {/* Added alt text */}
@@ -64,8 +64,8 @@ function Testimonial() {
                   spaceBetween={0}
                   slidesPerView={1}
                   pagination={{ clickable: true }}
-                  onSwiper={swiper => console.log(swiper)}
-                  onSlideChange={() => console.log("slide change")}
+                  onSwiper={swiper => {}}
+                  onSlideChange={() =>{}}
                   aria-label="Testimonials carousel"
                 >
                   {charityTestimonials &&

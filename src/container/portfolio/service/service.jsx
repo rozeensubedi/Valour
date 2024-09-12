@@ -48,7 +48,7 @@ function Service() {
                   portfolioSpecialties.map(({ icon, title }, index) => {
                     const Icon = socialIcons[icon]
                     return (
-                      <div className="service-content-items">
+                      <div key={`${title}-${index}`} className="service-content-items">
                         <span className="service-icons">
                           {Icon && <Icon size={35} />}
                         </span>

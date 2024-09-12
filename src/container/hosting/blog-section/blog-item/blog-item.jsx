@@ -39,7 +39,7 @@ function BlogItem({
             </a>
           </span>
         </p>
-        <button
+        {/* <button
         onClick={()=>{
           navigate(link, {state: {
             content: content,
@@ -50,7 +50,7 @@ function BlogItem({
         className="button-small button-block view-post" >
           <span>{buttonText}</span>
           <IoIosArrowRoundForward size={30} />
-        </button>
+        </button> */}
       </div>
     </BlogItemStyle>
   )

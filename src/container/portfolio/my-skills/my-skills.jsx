@@ -70,8 +70,8 @@ function MySkills() {
                   slidesPerView: 5,
                 },
               }}
-              onSwiper={swiper => console.log(swiper)}
-              onSlideChange={() => console.log("slide change")}
+              onSwiper={swiper => {}}
+              onSlideChange={() => {}}
             >
               {portfolioMySkills &&
                 portfolioMySkills.map(({ image, text, percentage }, index) => {

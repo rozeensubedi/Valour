@@ -79,17 +79,17 @@ function Faq({ faqs }) {
                 <div className="faq-image faq-image-one">
                   <img
                     src={FaqImgOne}
-                    alt="FAQ section image one"
+                    alt="FAQ section one"
                     loading="lazy"
                   />
                 </div>
                 <div className="faq-image faq-image-two">
-                  <img src={FaqImgTwo} alt="Faq section image" loading="lazy" />
+                  <img src={FaqImgTwo} alt="Faq section" loading="lazy" />
                 </div>
                 <div className="faq-image faq-image-three">
                   <img
                     src={FaqImgThree}
-                    alt="Faq section image"
+                    alt="Faq section"
                     loading="lazy"
                   />
                 </div>

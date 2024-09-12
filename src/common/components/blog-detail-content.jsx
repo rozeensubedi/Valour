@@ -4,7 +4,6 @@ import RecentPosts from "./blog-sidebar-recent-posts"
 import BlogSidebarRecentComments from "./blog-sidebar-recent-comments"
 
 function BlogDetailContent({ title, children, blogs, imageSrc }) {
-  console.log(imageSrc);
   return (
     <>
         <div className="blog-page-content">

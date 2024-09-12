@@ -53,9 +53,9 @@ function Banner() {
                       const Icon = socialIcons[title];
                       return (
                         <li key={`${title}-${index}`}>
-                          <Link to={link} className="social-icons">
+                          <a href={link} className="social-icons">
                            {Icon && <Icon/>}
-                          </Link>
+                          </a>
                         </li>
                       )
                     })}
@@ -64,7 +64,7 @@ function Banner() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="banner-content-image">
-                <img src={BannerImg} alt="Banner Image" />
+                <img src={BannerImg} alt="Banner" />
               </div>
             </div>
           </div>
