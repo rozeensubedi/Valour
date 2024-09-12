@@ -17,8 +17,7 @@ function TeamCard({
     <div className={itemClass}>
       <div className={contentWrapperClass}>
         <div className={imageWrapperClass}>
-          {/* <GatsbyImage image={image} alt={altImage}/> */}
-          <img src={image} alt={altImage}/>
+          <img src={image} alt={altImage} loading="lazy" />
         </div>
         <div className={detailWrapperClass}>
           <div className={infoWrapperClass}>

@@ -3,12 +3,12 @@ import Header from "../header/header"
 import PageBannerStyle from "./pageBanner.style"
 import {Link} from "gatsby"
 
-function PageBanner({semiTitle, title, content, buttonText, image, imageAlt}) {
+function PageBanner({semiTitle, title, content, buttonText, image, imageAlt, navItems}) {
     return (
         <PageBannerStyle>
             <div className="page-banner-layout">
                 <div className="site-section page-banner-content">
-                    <Header/>
+                    <Header navItems={navItems}/>
                     <div className="site-page-banner">
                         <div className="wrapper">
                             <div className="column-row">

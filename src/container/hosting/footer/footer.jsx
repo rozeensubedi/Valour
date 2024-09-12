@@ -1,55 +1,20 @@
 import React, { useEffect, useState } from "react"
 import FooterList from "../../../common/components/footer-list"
 import FooterStyleWrapper from "./footer.style"
-import { graphql, Link, useStaticQuery } from "gatsby"
+import { Link } from "gatsby"
 import footerLogo from "../../../common/assets/images/hosting/header/hosting-logo-color.webp"
 import FooterForm from "./footer-form/footer-form"
-import { getImage } from "gatsby-plugin-image"
-import { socialIcons } from "../../../common/data/social-icons"
-
-function Footer() {
+function Footer({ navItems, footerAcceptedPayments, socialLinks }) {
   const [hostingLinks, setHostingLinks] = useState([])
-
-  const data = useStaticQuery(graphql`
-    query HostingFooterItemList {
-      allHostingJson {
-        edges {
-          node {
-            hostingNavItems {
-              link
-              subMenu {
-                description
-                imageVariable
-                link
-                title
-              }
-              subMenuType
-              text
-            }
-            hostingFooterAcceptedPayments {
-              publicURL
-            }
-            hostingSocialLinks {
-              link
-              name
-            }
-          }
-        }
-      }
-    }
-  `)
-
-  const { hostingNavItems, hostingFooterAcceptedPayments, hostingSocialLinks } =
-    data.allHostingJson.edges[0].node
   useEffect(() => {
     let subMenu = []
-    hostingNavItems.forEach((element, index) => {
+    navItems.forEach((element, index) => {
       if (element.text === "Hosting") {
         subMenu = element.subMenu
       }
     })
     setHostingLinks(subMenu)
-  }, [hostingNavItems])
+  }, [navItems])
   return (
     <FooterStyleWrapper>
       <div className="site-footer-section">
@@ -68,14 +33,13 @@ function Footer() {
               title={"Hosting"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingLinks &&
-                    hostingLinks.map(({ title, link }, index) => {
-                      return (
-                        <li key={`hostingLinks${index}`}>
-                          <Link to={link}>{title}</Link>
-                        </li>
-                      )
-                    })}
+                  {hostingLinks.map(({ title, link }, index) => {
+                    return (
+                      <li key={`hostingLinks${index}`}>
+                        <Link to={link}>{title}</Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               }
             />
@@ -85,14 +49,13 @@ function Footer() {
               title={"Company"}
               childElement={
                 <ul className="footer-list-items">
-                  {hostingNavItems &&
-                    hostingNavItems.map(({ link, text }, index) => {
-                      return (
-                        <li key={`footerListhostingNavItems${index}`}>
-                          <Link to={link}>{text}</Link>
-                        </li>
-                      )
-                    })}
+                  {navItems.map(({ link, text }, index) => {
+                    return (
+                      <li key={`footerListnavItems${index}`}>
+                        <Link to={link}>{text}</Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               }
             />
@@ -106,16 +69,15 @@ function Footer() {
               <div className="social-link-wrapper">
                 <h3 className="site-title site-title-small">Follow Us on</h3>
                 <div className="social-links">
-                  {hostingSocialLinks &&
-                    hostingSocialLinks.map(({ name, link }, index) => {
-                      const Icon = socialIcons[name.toLowerCase()]
+                  {socialLinks &&
+                    socialLinks.map(({ icon, link }, index) => {
                       return (
                         <a
-                          key={`${link}-${index}`}
+                          key={`${link}-index`}
                           href={link}
                           aria-label="social-icon"
                         >
-                          {Icon()}
+                          {icon}
                         </a>
                       )
                     })}
@@ -134,26 +96,17 @@ function Footer() {
               <div className="column column-6 column-xs-12">
                 <div className="site-payment-gateway">
                   <span>We Accept</span>
-                  {hostingFooterAcceptedPayments &&
-                    hostingFooterAcceptedPayments.map((item, index) => {
-                      return (
-                        <Link
-                          key={`hostingFooterAcceptedPayments${index}`}
-                          to="/"
-                        >
-                          {/* <GatsbyImage
-                            image={newImage}
-                            alt={`Accepted Payment ${index + 1}`}
-                            loading="lazy"
-                          /> */}
-                          <img
-                            src={item.publicURL}
-                            alt={`Accepted Payment ${index + 1}`}
-                            loading="lazy"
-                          />
-                        </Link>
-                      )
-                    })}
+                  {footerAcceptedPayments.map((item, index) => {
+                    return (
+                      <Link key={`footerAcceptedPayments${index}`} to="/">
+                        <img
+                          src={item}
+                          alt={`Accepted Payment ${index + 1}`}
+                          loading="lazy"
+                        />
+                      </Link>
+                    )
+                  })}
                 </div>
               </div>
             </div>

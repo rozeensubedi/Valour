@@ -1,34 +1,8 @@
 import React from "react"
 import { BlogStyleWrapper } from "./blog-section.style"
 import BlogItem from "./blog-item/blog-item"
-import { graphql, useStaticQuery } from "gatsby"
 
-function BlogSection() {
-  const data = useStaticQuery(graphql`
-    query hostingBlog {
-      allHostingJson {
-        edges {
-          node {
-            hostingBlogItems {
-              buttonText
-              cat
-              commentsCount
-              content
-              link
-              publishedAt
-              title
-              image {
-                publicURL
-              }
-            }
-          }
-        }
-      }
-    }
-  `)
-
-  const { hostingBlogItems } = data.allHostingJson.edges[0].node
-
+function BlogSection({ blogItems }) {
   return (
     <BlogStyleWrapper className="site-section site-blog-section">
       <div className="wrapper">
@@ -45,37 +19,33 @@ function BlogSection() {
       </div>
       <div className="wrapper">
         <div className="column-row">
-          {hostingBlogItems &&
-            hostingBlogItems.map(
-              (
-                {
-                  image,
-                  link,
-                  title,
-                  publishedAt,
-                  cat,
-                  commentsCount,
-                  buttonText,
-                  content,
-                },
-                index
-              ) => {
-
-                return (
-                  <BlogItem
-                    key={`hostingBlogItems${index}`}
-                    image={image.publicURL}
-                    link={link}
-                    title={title}
-                    publishedAt={publishedAt}
-                    cat={cat}
-                    commentsCount={commentsCount}
-                    buttonText={buttonText}
-                    content={content}
-                  />
-                )
-              }
-            )}
+          {blogItems.map(
+            (
+              {
+                image,
+                link,
+                title,
+                publishedAt,
+                cat,
+                commentsCount,
+                buttonText,
+              },
+              index
+            ) => {
+              return (
+                <BlogItem
+                  key={`blogItems${index}`}
+                  image={image}
+                  link={link}
+                  title={title}
+                  publishedAt={publishedAt}
+                  cat={cat}
+                  commentsCount={commentsCount}
+                  buttonText={buttonText}
+                />
+              )
+            }
+          )}
         </div>
       </div>
     </BlogStyleWrapper>
