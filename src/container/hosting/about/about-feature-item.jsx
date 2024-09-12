@@ -4,11 +4,7 @@ function AboutFeatureItem({ itemClass, iconWrapperClass, iconImage, imageAlt, in
   return (
     <div className={itemClass}>
       <div className={iconWrapperClass}>
-        {/* <GatsbyImage
-        image={iconImage}
-        alt={imageAlt}
-        /> */}
-<img src={iconImage} alt={imageAlt} loading="lazy"/>
+        <img src={iconImage}  alt={imageAlt} loading="lazy"></img>
       </div>
       <div className={infoWrapperClass}>
         <h4 className={infoTitleClass}>{infoTitle}</h4>

@@ -1,28 +1,14 @@
 import React from "react"
 import BlogItemStyle from "./blog-item.style"
-import { IoIosArrowRoundForward } from "react-icons/io"
-import {navigate} from "gatsby";
+import { IoIosArrowRoundForward } from "react-icons/io";
 
-function BlogItem({
-  image,
-  link,
-  title,
-  publisdedAt,
-  cat,
-  commentsCount,
-  buttonText,
-  content
-}) {
+function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonText}) {
   return (
     <BlogItemStyle className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
           <a href={link}>
-            {/* <GatsbyImage
-            image={image}
-            alt={title}
-            /> */}
-            <img src={image} alt={title} />
+            <img src={image} alt={title} loading="lazy"/>
           </a>
         </div>
         <h3 className="site-title site-title-small">
@@ -33,24 +19,14 @@ function BlogItem({
           in
           <a href="#header-wrapper">{cat}</a>|
           <span className="comments-number">
-            <a href="#header-wrapper">
-              {commentsCount}{" "}
-              {parseInt(commentsCount) > 1 ? "comments" : "comment"}
-            </a>
+            <a href="#header-wrapper">{commentsCount} {parseInt(commentsCount) > 1 ? 'comments': 'comment'}</a>
           </span>
         </p>
-        {/* <button
-        onClick={()=>{
-          navigate(link, {state: {
-            content: content,
-            title: title,
-            imageSrc: image
-          }});
-        }}
-        className="button-small button-block view-post" >
+        <a className="button button-small button-block view-post" href={link}>
           <span>{buttonText}</span>
-          <IoIosArrowRoundForward size={30} />
-        </button> */}
+          <IoIosArrowRoundForward size={30}/>
+
+        </a>
       </div>
     </BlogItemStyle>
   )

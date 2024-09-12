@@ -7,36 +7,12 @@ import "swiper/css/navigation"
 import "swiper/css/pagination"
 import TestimonialItem from "./testimonial-item/testimonial-item"
 import { TestimonialStyle } from "./testimonial.style"
-import { graphql, useStaticQuery } from "gatsby"
-function Testimonial() {
-  const data = useStaticQuery(graphql`
-    query hostingTestimonial {
-      allHostingJson {
-        edges {
-          node {
-            hostingTestimonialItems {
-              infoContent
-              semiTitle
-              title
-              image {
-                publicURL
-              }
-            }
-          }
-        }
-      }
-    }
-  `)
-
-  const { hostingTestimonialItems } = data.allHostingJson.edges[0].node
-
+function Testimonial({ testimonialItems }) {
   const [newImages, setNewImages] = useState([])
-
   useEffect(() => {
-    const images = hostingTestimonialItems.map(item => item.publicURL)
+    const images = testimonialItems.map(({ image }) => image)
     setNewImages(images)
-  }, [hostingTestimonialItems])
-
+  }, [testimonialItems])
   return (
     <TestimonialStyle className="site-section site-testimonial-section">
       <div className="wrapper">
@@ -69,28 +45,27 @@ function Testimonial() {
           onSwiper={swiper => {}}
           onSlideChange={() => {}}
         >
-          {hostingTestimonialItems &&
-            hostingTestimonialItems.map(
-              ({ image, infoContent, title, semiTitle }, index) => {
-                newImages.push(image.publicURL)
-                return (
-                  <SwiperSlide key={`testimonialItems${index}`}>
-                    <TestimonialItem
-                      itemClass="testimonial-section-content"
-                      imageWrapperClass="testimonial-image"
-                      image={image.publicURL}
-                      altImage="Client Image"
-                      infoClass="testimonial-info"
-                      infoContent={infoContent}
-                      titleClass="site-title site-title-medium"
-                      title={title}
-                      semiTitleClass="testimonial-sub-title"
-                      semiTitle={semiTitle}
-                    />
-                  </SwiperSlide>
-                )
-              }
-            )}
+          {testimonialItems.map(
+            ({ image, infoContent, title, semiTitle }, index) => {
+              newImages.push(image)
+              return (
+                <SwiperSlide key={`testimonialItems${index}`}>
+                  <TestimonialItem
+                    itemClass="testimonial-section-content"
+                    imageWrapperClass="testimonial-image"
+                    image={image}
+                    altImage="Client Image"
+                    infoClass="testimonial-info"
+                    infoContent={infoContent}
+                    titleClass="site-title site-title-medium"
+                    title={title}
+                    semiTitleClass="testimonial-sub-title"
+                    semiTitle={semiTitle}
+                  />
+                </SwiperSlide>
+              )
+            }
+          )}
           <div className="custom-pagination"></div>
         </Swiper>
       </div>

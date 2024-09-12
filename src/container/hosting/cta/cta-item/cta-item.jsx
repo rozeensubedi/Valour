@@ -17,11 +17,7 @@ function CtaItem({
   return (
     <div className={itemClass}>
       <div className={imageWrapperClass}>
-        {/* <GatsbyImage
-        image={image}
-        alt={imageAlt}
-        /> */}
-        <img src={image} alt={imageAlt} loading="lazy"/>
+        <img src={image} alt={imageAlt} loading="lazy"></img>
       </div>
       <div className={ctaDetailClass}>
         <h3 className={titleClass}>{title}</h3>

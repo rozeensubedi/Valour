@@ -19,9 +19,7 @@ function ServiceCard({
         <div className="service-content-details">
           {img && (
             <div className="service-content-image">
-              {/* <GatsbyImage image={img} alt="service-content"/> */}
-              {/* <img src={img.images.fallback.src} alt="service-content" loading="lazy"/> */}
-              <img src={img}/>
+              <img src={img} alt="Service" loading="lazy"/>
             </div>
           )}
 
