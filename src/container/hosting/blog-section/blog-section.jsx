@@ -55,6 +55,7 @@ function BlogSection() {
                 cat,
                 commentsCount,
                 buttonText,
+                content
               },
               index
             ) => {
@@ -68,6 +69,7 @@ function BlogSection() {
                   cat={cat}
                   commentsCount={commentsCount}
                   buttonText={buttonText}
+                  content={content}
                 />
               )
             }
