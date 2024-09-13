@@ -47,7 +47,7 @@ function ContactUs() {
                   </h3>
                   <form>
                     <div className="form-item mb-20">
-                      <label htmlFor="name">
+                      <label htmlFor="name" hidden >Name
                         <input
                           type="text"
                           name="name"
@@ -57,23 +57,26 @@ function ContactUs() {
                       </label>
                     </div>
                     <div className="form-item mb-20">
-                      <label htmlFor="email">
-                        <input
+                      <label htmlFor="email" hidden>Email
+                        
+                      </label>
+                      <input
                           type="text"
                           name="email"
                           id="email"
                           placeholder="Email Address"
                         />
-                      </label>
                     </div>
                     <div className="form-item mb-20">
-                      <label htmlFor="text">
-                        <textarea
+                      <label htmlFor="text" hidden>
+                        Messages
+                      </label>
+                      <textarea
                           name="Message"
                           id="message"
                           placeholder="Message"
-                        ></textarea>
-                      </label>
+                        >
+                        </textarea>
                     </div>
                     <input
                       type="submit"

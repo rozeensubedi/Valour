@@ -16,7 +16,7 @@ const path = require("path")
 exports.createPages = async ({ actions, graphql }) => {
   const { createPage } = actions
 
-  let route = hostingRoutes
+  let route = cryptoRoutes
 
   const result = await graphql(`
   query hostingBlogItemQ {

@@ -110,22 +110,25 @@ export default function BasicModal({ buttonClass }) {
                           e.preventDefault()
                         }}
                       >
-                        <label htmlFor="email">
-                          <input
-                            type="email"
-                            name="email"
-                            id="email"
-                            placeholder="Enter your email"
-                          />
+                        <label htmlFor="email" style={{ position: 'absolute', width: '1px', height: '1px', margin: '-1px', padding: 0, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
+                          Email
                         </label>
-                        <label htmlFor="password">
-                          <input
-                            type="password"
-                            name="password"
-                            id="password"
-                            placeholder="Enter your password"
-                          />
+                        <input
+                          type="email"
+                          name="email"
+                          id="email"
+                          placeholder="Enter your email"
+                        />
+                        <label htmlFor="password" style={{ position: 'absolute', width: '1px', height: '1px', margin: '-1px', padding: 0, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
+                          {" "}
+                          Password
                         </label>
+                        <input
+                          type="password"
+                          name="password"
+                          id="password"
+                          placeholder="Enter your password"
+                        />
                         <label htmlFor="remember-me">
                           <input
                             type="checkbox"
@@ -153,31 +156,34 @@ export default function BasicModal({ buttonClass }) {
                           e.preventDefault()
                         }}
                       >
-                        <label htmlFor="name">
-                          <input
-                            type="text"
-                            name="name"
-                            id="name"
-                            placeholder="Enter your full name"
-                          />
+                        <label htmlFor="name" style={{ position: 'absolute', width: '1px', height: '1px', margin: '-1px', padding: 0, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
+                          Full Name
                         </label>
-                        <label htmlFor="email">
-                          <input
-                            type="email"
-                            name="email"
-                            id="email"
-                            placeholder="Enter your email"
-                          />
+                        <input
+                          type="text"
+                          name="name"
+                          id="name"
+                          placeholder="Enter your full name"
+                        />
+                        <label htmlFor="email" style={{ position: 'absolute', width: '1px', height: '1px', margin: '-1px', padding: 0, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
+                          Email
                         </label>
-                        <label htmlFor="password">
-                          <input
-                            type="password"
-                            name="password"
-                            id="password"
-                            placeholder="Enter your password"
-                          />
+                        <input
+                          type="email"
+                          name="email"
+                          id="email"
+                          placeholder="Enter your email"
+                        />
+                        <label htmlFor="password" style={{ position: 'absolute', width: '1px', height: '1px', margin: '-1px', padding: 0, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
+                          Password
                         </label>
-                        <label htmlFor="remember-me" hidden>
+                        <input
+                          type="password"
+                          name="password"
+                          id="password"
+                          placeholder="Enter your password"
+                        />
+                        <label htmlFor="remember-me">
                           <input
                             type="checkbox"
                             name="remember-me"

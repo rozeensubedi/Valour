@@ -67,6 +67,7 @@ const LRFormStyle = styled.div`
     max-width: 40rem;
     width: 40rem;
     overflow-x: hidden;
+    color: rgba(52, 61, 72, 0.8);
   }
   .login-register-wrapper {
     display: flex;
