@@ -8,12 +8,12 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
     <BlogItemStyle className="column column-4 column-sm-6 column-xs-12 mb-sm-30">
       <div className="blog-item-wrapper">
         <div className="blog-thumbnail">
-          <Link to={link}  state= {{title, image, content}}>
+          <Link to={link}>
             <img src={image} alt={title} loading="lazy"/>
           </Link>
         </div>
         <h3 className="site-title site-title-small">
-          <Link to={link}  state= {{title, image, content}}>{title}</Link>
+          <Link to={link}>{title}</Link>
         </h3>
         <p className="blog-meta">
           <span className="published-at">{publisdedAt}</span>
@@ -23,7 +23,7 @@ function BlogItem({image, link, title, publisdedAt, cat, commentsCount, buttonTe
             {commentsCount} {parseInt(commentsCount) > 1 ? 'comments': 'comment'}
           </span>
         </p>
-        <Link className="button button-small button-block view-post" to={link}  state= {{title, image, content}}>
+        <Link className="button button-small button-block view-post" to={link}>
           <span>{buttonText}</span>
           <IoIosArrowRoundForward size={30}/>
 
