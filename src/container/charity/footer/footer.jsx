@@ -9,6 +9,8 @@ import { MdEmail } from "react-icons/md"
 import { FaPhoneAlt } from "react-icons/fa"
 import FooterLogo from "../../../common/assets/images/charity/header/logo.webp"
 
+
+
 function Footer() {
 
   const data = useStaticQuery(graphql`
@@ -47,7 +49,7 @@ function Footer() {
                 and Shared Dedication!
               </p>
               <Link
-                href="#"
+                to="#"
                 className="button button-rounded-medium button-outline"
                 aria-label="Donate Now"
               >
@@ -105,7 +107,7 @@ function Footer() {
                               <ListItem
                                 key={`${text}-${idx}`}
                                 listClass={"list-item"}
-                                link={link}
+                                to={link}
                                 text={text}
                               />
                             )
