@@ -1,8 +1,34 @@
 import React from "react"
 import { BlogStyleWrapper } from "./blog-section.style"
 import BlogItem from "./blog-item/blog-item"
+import { graphql, useStaticQuery } from "gatsby"
 
-function BlogSection({ blogItems }) {
+function BlogSection() {
+  const data = useStaticQuery(graphql`
+    query hostingBlogSection {
+      allHostingJson {
+        edges {
+          node {
+            hostingBlogItems {
+              buttonText
+              cat
+              commentsCount
+              content
+              link
+              publishedAt
+              title
+              image {
+                publicURL
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {hostingBlogItems} = data.allHostingJson.edges[0].node;
+
   return (
     <BlogStyleWrapper className="site-section site-blog-section">
       <div className="wrapper">
@@ -19,7 +45,7 @@ function BlogSection({ blogItems }) {
       </div>
       <div className="wrapper">
         <div className="column-row">
-          {blogItems.map(
+          {hostingBlogItems && hostingBlogItems.map(
             (
               {
                 image,
@@ -35,7 +61,7 @@ function BlogSection({ blogItems }) {
               return (
                 <BlogItem
                   key={`blogItems${index}`}
-                  image={image}
+                  image={image.publicURL}
                   link={link}
                   title={title}
                   publishedAt={publishedAt}

@@ -3,8 +3,30 @@ import aboutImgOne from "../../../common/assets/images/hosting/about/about-image
 import aboutImgTwo from "../../../common/assets/images/hosting/about/about-image-two.webp"
 import AboutStyle from "./about.style"
 import AboutFeatureItem from "./about-feature-item"
+import { graphql, useStaticQuery } from "gatsby"
 
-function About({ aboutFeatureItems }) {
+function About() {
+  const data = useStaticQuery(graphql`
+    query hostingAbout {
+      allHostingJson {
+        edges {
+          node {
+            hostingAboutFeatureItems {
+              imageAlt
+              infoContent
+              infoTitle
+              image {
+                publicURL
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {hostingAboutFeatureItems} = data.allHostingJson.edges[0].node;
+
   return (
     <AboutStyle className="site-section site-about-section">
       <div className="wrapper">
@@ -33,14 +55,14 @@ function About({ aboutFeatureItems }) {
             </header>
 
             <div className="about-feature-list">
-              {aboutFeatureItems.map(
+              {hostingAboutFeatureItems && hostingAboutFeatureItems.map(
                 ({ image, imageAlt, infoContent, infoTitle }, index) => {
                   return (
                     <AboutFeatureItem
                       key={`aboutFeatureItems${index}`}
                       itemClass="about-feature-details"
                       iconWrapperClass="featured-icons"
-                      iconImage={image}
+                      iconImage={image.publicURL}
                       imageAlt={imageAlt}
                       infoWrapperClass="featured-info"
                       infoTitleClass="site-title site-title-small"

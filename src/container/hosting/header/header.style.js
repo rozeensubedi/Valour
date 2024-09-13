@@ -70,6 +70,9 @@ const HeaderStyleWrapper = styled.header`
     align-items: flex-start;
     justify-content: flex-start;
   }
+    .sub-menu-title{
+    cursor: pointer;
+    }
 
   .sub-menu-item {
     width: 100%;

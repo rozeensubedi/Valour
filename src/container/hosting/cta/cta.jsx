@@ -1,7 +1,30 @@
 import React from "react"
 import { CtaStyle } from "./cta.style"
 import CtaItem from "./cta-item/cta-item"
-function Cta({ ctaItems }) {
+import { graphql, useStaticQuery } from "gatsby"
+function Cta() {
+  const data = useStaticQuery(graphql`
+    query MyQuery {
+      allHostingJson {
+        edges {
+          node {
+            hostingCtaItems {
+              content
+              buttonText
+              imageAlt
+              title
+              image {
+                publicURL
+              }
+            }
+          }
+        }
+      }
+    }
+  `)
+
+  const {hostingCtaItems} = data.allHostingJson.edges[0].node;
+
   return (
     <CtaStyle className="site-section site-cta-section">
       <header className="section-header section-header-center">
@@ -17,30 +40,31 @@ function Cta({ ctaItems }) {
       <div className="cta-section-content">
         <div className="wrapper-small">
           <div className="column-row">
-            {ctaItems && ctaItems.map(
-              ({ image, imageAlt, title, content, buttonText }, index) => {
-                return (
-                  <div
-                    className="column column-6 column-xs-12 mb-sm-20"
-                    key={`cta${index}`}
-                  >
-                    <CtaItem
+            {hostingCtaItems &&
+              hostingCtaItems.map(
+                ({ image, imageAlt, title, content, buttonText }, index) => {
+                  return (
+                    <div
+                      className="column column-6 column-xs-12 mb-sm-20"
                       key={`cta${index}`}
-                      itemClass={"cta-section-info"}
-                      imageWrapperClass={"cta-image"}
-                      image={image}
-                      imageAlt={imageAlt}
-                      ctaDetailClass="cta-detail"
-                      titleClass="site-title site-title-small"
-                      title={title}
-                      content={content}
-                      buttonClass="cta-button"
-                      buttonText={buttonText}
-                    />
-                  </div>
-                )
-              }
-            )}
+                    >
+                      <CtaItem
+                        key={`cta${index}`}
+                        itemClass={"cta-section-info"}
+                        imageWrapperClass={"cta-image"}
+                        image={image.publicURL}
+                        imageAlt={imageAlt}
+                        ctaDetailClass="cta-detail"
+                        titleClass="site-title site-title-small"
+                        title={title}
+                        content={content}
+                        buttonClass="cta-button"
+                        buttonText={buttonText}
+                      />
+                    </div>
+                  )
+                }
+              )}
           </div>
         </div>
       </div>
