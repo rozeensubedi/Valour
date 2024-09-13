@@ -7,13 +7,9 @@ import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
 import { graphql, useStaticQuery } from "gatsby"
 
-function BlogPage({ location }) {
+function BlogPage() {
 
-  const { state = {} } = location || {}; // Fallback for location.state being undefined
-
-  const bannerTitle = state.title || "Default Title";
-  const content = state.content || "<p>No content available</p>";
-  const imageSrc = state.image || null; // Assuming you handle the absence of images in your componen
+  
 
   const data = useStaticQuery(graphql`
     query hostingBlogPage {
@@ -42,8 +38,8 @@ function BlogPage({ location }) {
     }
   `)
 
-  const { hostingBlogItemInfo, hostingBlogItems } =
-    data.allHostingJson.edges[0].node
+  const {hostingBlogItemInfo, hostingBlogItems} = data.allHostingJson.edges[0].node;
+
 
   return (
     <>
@@ -73,12 +69,8 @@ function BlogPage({ location }) {
             </div>
           </div>
         </div>
-        <BlogDetailContent
-          title={bannerTitle}
-          blogs={hostingBlogItems}
-          image={imageSrc}
-        >
-          {content}
+        <BlogDetailContent title={hostingBlogItemInfo.title} blogs={hostingBlogItems} >
+          {hostingBlogItemInfo.content}
         </BlogDetailContent>
         <Footer />
       </BlogPageStyle>
