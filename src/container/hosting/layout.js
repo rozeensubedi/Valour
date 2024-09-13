@@ -7,13 +7,14 @@ import PageBanner from "./page-banner/page-banner"
 import '../../common/assets/css/index.css';
 import { Seo } from "../../common/components/seo"
 
-function Layout({ children,bannerSemiTitle,buttonText, bannerTitle, bannerContent, bannerImage}) {
+function Layout({ children,bannerSemiTitle, navItems,buttonText, bannerTitle, bannerContent, bannerImage, pageContext}) {
   return (
     <>
       <HostingStyle />
       <Seo/>
       <div className="page-layout">
         <PageBanner
+          navItems={navItems}
           title={bannerTitle}
           semiTitle={bannerSemiTitle}
           content={bannerContent}
@@ -22,7 +23,9 @@ function Layout({ children,bannerSemiTitle,buttonText, bannerTitle, bannerConten
         />
         {children}
         <Footer
-
+          navItems={data.navItems}
+          footerAcceptedPayments={data.footerAcceptedPayments}
+          socialLinks={data.socialLinks}
         />
       </div>
     </>
