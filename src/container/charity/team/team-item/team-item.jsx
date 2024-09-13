@@ -1,4 +1,4 @@
-import { Link } from "gatsby"
+// import { Link } from "gatsby"
 import React from "react"
 import { socialIcons } from "../../../../common/data/social-icons"
 
@@ -18,9 +18,9 @@ function TeamItem({ name, designation, image, socialLinks }) {
                 const Icon = socialIcons[text.toLowerCase()]
 
                 return (
-                  <Link key={`${text}-${index}`} to={link}>
+                  <a key={`${text}-${index}`} href={link}>
                     {Icon && <Icon />}
-                  </Link>
+                  </a>
                 )
               })}
           </div>
