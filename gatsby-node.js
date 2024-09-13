@@ -11,58 +11,64 @@ const { portfolioRoutes } = require("./src/routes/portfolio")
 
 const path = require("path")
 
-
-
 exports.createPages = async ({ actions, graphql }) => {
   const { createPage } = actions
 
-  let route = cryptoRoutes
+  let route = healthCareRoutes
 
   const result = await graphql(`
-  query hostingBlogItemQ {
-  allHostingJson {
-    edges {
-      node {
-        hostingBlogItemInfo {
-          content
-          title
-        }
-        hostingBlogItems {
-          buttonText
-          cat
-          commentsCount
-          content
-          link
-          publishedAt
-          title
-          image {
-            publicURL
+    query hostingBlogItemQ {
+      allHostingJson {
+        edges {
+          node {
+            hostingBlogItems {
+              buttonText
+              cat
+              commentsCount
+              content
+              link
+              publishedAt
+              title
+              image {
+                publicURL
+              }
+            }
           }
         }
       }
     }
-  }
-}
-  `);
+  `)
 
-  const {hostingBlogItems, hostingBlogItemInfo} = result.data.allHostingJson.edges[0].node;
+  const { hostingBlogItems } = result.data.allHostingJson.edges[0].node
 
-
-
-  route.forEach(({ path, component }) => {
-    hostingBlogItems.forEach((blogItem, index)=>{
-      if(path === "/blog-item"){
-        createPage({
-          path: `${path}/blog-${index}`,
-          component: component,
-          context: {
-            blogItem: blogItem,
-            itemInfo: hostingBlogItemInfo[index]
-          },
-        })
-      }
+  if (route == hostingRoutes) {
+    route.forEach(({ path, component }) => {
+      hostingBlogItems.forEach((blogItem, index) => {
+        if (path === "/blog-item") {
+          createPage({
+            path: `${path}-${index + 1}`,
+            component: component,
+            context: {
+              blogItem: blogItem,
+            },
+          })
+        } else {
+          createPage({
+            path: path,
+            component: component, // Placeholder or redirect component
+          })
+        }
+      })
     })
-  })
+  } else {
+    route.forEach(({ path, component }) => {
+        createPage({
+          path: path,
+          component: component, // Placeholder or redirect component
+        })
+    })
+  }
+
   createPage({
     path: route[0].path,
     component: route[0].component, // Placeholder or redirect component
@@ -74,8 +80,6 @@ exports.createPages = async ({ actions, graphql }) => {
     component: path.resolve("./src/pages/404.js"), // Placeholder or redirect component
   })
 }
-
-
 
 // Do not delete this code part as it handles undefined routes.
 exports.onCreatePage = ({ page, actions }) => {

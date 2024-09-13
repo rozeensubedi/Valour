@@ -293,7 +293,7 @@
         "hostingBlogItems": [
             {
                 "image": "../../../common/assets/images/hosting/blog/blog-img-three.webp",
-                "link": "/blog-item",
+                "link": "/blog-item-1",
                 "title": "How Does Website Hosting Work?",
                 "publishedAt": "June 16, 2024",
                 "cat": "Wordpress",
@@ -303,7 +303,7 @@
             },
             {
                 "image": "../../../common/assets/images/hosting/blog/blog-img-four.webp",
-                "link": "/blog-item",
+                "link": "/blog-item-2",
                 "title": "How Can I Host My Own Website?",
                 "publishedAt": "June 18, 2024",
                 "cat": "Wordpress",
@@ -313,7 +313,7 @@
             },
             {
                 "image": "../../../common/assets/images/hosting/blog/blog-img-five.webp",
-                "link": "/blog-item",
+                "link": "/blog-item-3",
                 "title": "Do You Offer a Script Auto-Installer?",
                 "publishedAt": "June 20, 2024",
                 "cat": "Wordpress",
