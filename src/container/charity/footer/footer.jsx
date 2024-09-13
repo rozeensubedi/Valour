@@ -118,7 +118,7 @@ function Footer() {
                   </div>
                 )
               })}
-          </div>
+          </div> 
           <div className="footer-bottom">
             <div className="footer-bottom-left">
               <Link to="/">Terms of use</Link>
