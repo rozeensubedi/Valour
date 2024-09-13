@@ -105,9 +105,9 @@ function CostCalculator() {
                     <h3 className="site-title site-title-medium mb-20">
                       Type of payment
                     </h3>
-                    <label htmlFor="payment-select"></label>
+                    <label htmlFor="payment-select" hidden>Type of payment</label>
                     <select id="payment-select" value={paymentType} onChange={handlePaymentChange}>
-                      <option disabled selected hidden  >Select Option</option>
+                      <option disabled  hidden  >Select Option</option>
                       <option>Credit Card</option>
                       <option>Bank Transfer</option>
                       <option>Donation By Hand</option>
@@ -118,7 +118,7 @@ function CostCalculator() {
                     <h3 className="site-title site-title-medium mb-20">
                       Support
                     </h3>
-                    <label htmlFor="handle-support"></label>
+                    <label htmlFor="handle-support" hidden>Support</label>
 
                     <select id="handle-support" value={supportType} onChange={handleSupportChange}>
                       <option>Local</option>
