@@ -3,7 +3,7 @@ import "../assets/css/blog-detail.css"
 import RecentPosts from "./blog-sidebar-recent-posts"
 import BlogSidebarRecentComments from "./blog-sidebar-recent-comments"
 
-function BlogDetailContent({ title, children, blogs }) {
+function BlogDetailContent({ title, children, blogs, image }) {
   return (
     <>
       <div className="blog-page-content">
@@ -11,7 +11,7 @@ function BlogDetailContent({ title, children, blogs }) {
           <div className="column-row">
             <div className="column column-8 column-sm-12">
               <div className="blog-content-image mb-20">
-                {/* <img src={image} alt={`${title}-blog`}></img> */}
+                <img src={image.publicURL} alt={`${title}-blog`}></img>
               </div>
               <div className="blog-content-header">
                 <h3 className="site-title site-title-medium">{title}</h3>
@@ -19,7 +19,7 @@ function BlogDetailContent({ title, children, blogs }) {
               <div
                 className="blog-content-info"
                 dangerouslySetInnerHTML={{ __html: children }}
-              />{" "}
+              />
             </div>
             <div className="column column-4 column-sm-12">
               <div className="blog-page-sidebar">

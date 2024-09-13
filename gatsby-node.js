@@ -11,15 +11,56 @@ const { portfolioRoutes } = require("./src/routes/portfolio")
 
 const path = require("path")
 
-exports.createPages = async ({ actions }) => {
+
+
+exports.createPages = async ({ actions, graphql }) => {
   const { createPage } = actions
 
   let route = hostingRoutes
 
+  const result = await graphql(`
+  query hostingBlogItemQ {
+  allHostingJson {
+    edges {
+      node {
+        hostingBlogItemInfo {
+          content
+          title
+        }
+        hostingBlogItems {
+          buttonText
+          cat
+          commentsCount
+          content
+          link
+          publishedAt
+          title
+          image {
+            publicURL
+          }
+        }
+      }
+    }
+  }
+}
+  `);
+
+  const {hostingBlogItems, hostingBlogItemInfo} = result.data.allHostingJson.edges[0].node;
+
+
+
   route.forEach(({ path, component }) => {
-    createPage({
-      path: path,
-      component: component,
+    hostingBlogItems.forEach((blogItem, index)=>{
+      if(path === "/blog-item"){
+        createPage({
+          path: `${path}/blog-${index}`,
+          component: component,
+          context: {
+            blogItem: blogItem,
+            itemInfo: hostingBlogItemInfo[index]
+          },
+        })
+      }
     })
   })
   createPage({
@@ -33,6 +74,8 @@ exports.createPages = async ({ actions }) => {
     component: path.resolve("./src/pages/404.js"), // Placeholder or redirect component
   })
 }
+
+
 
 // Do not delete this code part as it handles undefined routes.
 exports.onCreatePage = ({ page, actions }) => {
@@ -49,4 +92,3 @@ exports.onCreatePage = ({ page, actions }) => {
     })
   }
 }
-
