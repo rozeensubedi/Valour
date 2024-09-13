@@ -2,50 +2,19 @@ import React from "react"
 import BlogPageStyle from "./blog-page.style"
 import Header from "../../header/header"
 import HostingStyle from "../../hosting.style"
+import { data } from "../../../../common/data/hosting/index"
 import Footer from "../../footer/footer"
 import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
-import { graphql, useStaticQuery } from "gatsby"
 
 function BlogPage() {
-
-  
-
-  const data = useStaticQuery(graphql`
-    query hostingBlogPage {
-      allHostingJson {
-        edges {
-          node {
-            hostingBlogItemInfo {
-              content
-              title
-            }
-            hostingBlogItems {
-              buttonText
-              cat
-              commentsCount
-              content
-              link
-              publishedAt
-              title
-              image {
-                publicURL
-              }
-            }
-          }
-        }
-      }
-    }
-  `)
-
-  const {hostingBlogItemInfo, hostingBlogItems} = data.allHostingJson.edges[0].node;
-
+  const { blogItemInfo, blogItems } = data
 
   return (
     <>
       <HostingStyle />
       <BlogPageStyle>
-        <Header />
+        <Header navItems={data.navItems} />
         <div className="blog-page-banner">
           <div className="wrapper">
             <div className="column-row">
@@ -69,10 +38,13 @@ function BlogPage() {
             </div>
           </div>
         </div>
-        <BlogDetailContent title={hostingBlogItemInfo.title} blogs={hostingBlogItems} >
-          {hostingBlogItemInfo.content}
+        <BlogDetailContent title={blogItemInfo.title} blogs={blogItems}>
+          {blogItemInfo.content}
         </BlogDetailContent>
-        <Footer />
+        <Footer
+          navItems={data.navItems}
+          footerAcceptedPayments={data.footerAcceptedPayments}
+        />
       </BlogPageStyle>
     </>
   )
