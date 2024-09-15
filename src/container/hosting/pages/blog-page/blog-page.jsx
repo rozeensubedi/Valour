@@ -10,7 +10,6 @@ import BlogDetailContent from "../../../../common/components/blog-detail-content
 function BlogPage({ pageContext }) {
   const { blogItem } = pageContext
 
-  const { blogItems } = data
 
   return (
     <>
