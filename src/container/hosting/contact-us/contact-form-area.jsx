@@ -19,14 +19,14 @@ function ContactFormArea() {
                         <div className="column-row">
                             <div className="column column-6">
                                 <div className="form-group">
-                                    <label htmlFor="name"></label>
+                                    <label htmlFor="name" hidden>Name</label>
 
                                     <input type="text" id="name" name="name" placeholder="Name"/>
                                 </div>
                             </div>
                             <div className="column column-6">
                                 <div className="form-group">
-                                    <label htmlFor="email"></label>
+                                    <label htmlFor="email" hidden>Email</label>
 
                                     <input
                                         type="text"
@@ -39,7 +39,7 @@ function ContactFormArea() {
 
                             <div className="column column-6">
                                 <div className="form-group">
-                                    <label htmlFor="phone"></label>
+                                    <label htmlFor="phone" hidden>Phone</label>
 
                                     <input
                                         type="number"
@@ -51,7 +51,7 @@ function ContactFormArea() {
                             </div>
                             <div className="column column-6">
                                 <div className="form-group">
-                                    <label htmlFor="subject"></label>
+                                    <label htmlFor="subject" hidden>Subject</label>
 
                                     <input
                                         type="text"
@@ -64,7 +64,7 @@ function ContactFormArea() {
 
                             <div className="column column-12">
                                 <div className="form-group">
-                                    <label htmlFor="message"></label>
+                                    <label htmlFor="message" hidden>Message</label>
                                     <textarea id="message" name="message" placeholder="Message"></textarea>
                                 </div>
                             </div>
