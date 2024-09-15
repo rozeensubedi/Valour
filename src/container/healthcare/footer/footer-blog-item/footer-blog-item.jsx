@@ -11,13 +11,13 @@ function FooterBlogItem({link, image, title,date, content}) {
     
     className="post-wrapper"
   >
-    <Link to={link} state={{title: title, content: content, image: image.images.fallback.src}}>
+    <Link to={link} >
       {" "}
       <GatsbyImage image={image} alt="footer blog item" />
     </Link>
     <div className="post-title-wrapper">
       <h4>
-      <Link to={link} state={{title: title, content: content, image: image.images.fallback.src}}>
+      <Link to={link} >
       {title}
       </Link>
       </h4>

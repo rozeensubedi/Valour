@@ -1,55 +1,25 @@
 import React from "react"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
 import HealthcareLayout from "../../healthcare-layout"
-import { graphql, useStaticQuery } from "gatsby"
+import data  from "../../../../common/data/healthcare-data/healthcare.json";
 
-function BlogDetail({ location }) {
+function BlogDetail({ pageContext }) {
 
-  const { state = {} } = location || {}; // Fallback for location.state being undefined
-
-  const bannerTitle = state.title || "Default Title";
-  const bannerContent = state.description || "Default Description";
-  const content = state.content || "<p>No content available</p>";
-  const imageSrc = state.image || null; // Assuming you handle the absence of images in your componen
-
-  const data = useStaticQuery(graphql`
-    query healthcareBlogDetail {
-      allHealthcareJson {
-        edges {
-          node {
-            healthcareBlogs {
-              animationAttribute
-              author
-              content
-              date
-              link
-              tags
-              title
-              image {
-                childImageSharp {
-                  gatsbyImageData
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  `)
-
-  const { healthcareBlogs } = data.allHealthcareJson.edges[0].node
+  const {blogItem} = pageContext;
+  const {title, content, image, description} = blogItem;
+  console.log(data);
 
   return (
     <HealthcareLayout
-      bannerTitle={bannerTitle}
-      bannerContent={bannerContent}
+      bannerTitle={title}
+      bannerContent={description}
     >
       <BlogDetailContent
-        title={bannerTitle}
-        blogs={healthcareBlogs}
-        imageSrc={imageSrc}
+        title={title}
+        blogs={data[0].healthcareBlogs}
+        image={image}
       >
-        <div dangerouslySetInnerHTML={{ __html: content }} />
+        {content}
       </BlogDetailContent>
     </HealthcareLayout>
   )

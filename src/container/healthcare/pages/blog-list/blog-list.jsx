@@ -91,29 +91,13 @@ function BlogList({ pageContext }) {
                             </div>
                             <div className="blog-list-detail">
                               <div className="blog-list-meta mb-10">
-                                <Link to={link}
-                                  state={{
-                                    title: title,
-                                    description:
-                                    description,
-                                    content: content,
-                                    image: newImage.images.fallback.src,
-                                  }}
-                                >
+                                <Link to={link}>
                                   <span>
                                     <FaRegCalendarAlt color="var(--site-primary-color)" />
                                     {author}
                                   </span>
                                 </Link>
-                                <Link to={link}
-                                  state={{
-                                    title: title,
-                                    description:
-                                    description,
-                                    content: content,
-                                    image: newImage.images.fallback.src,
-                                  }}
-                                >
+                                <Link to={link}>
                                   <span>
                                     <FaRegUserCircle color="var(--site-primary-color)" />
                                     {date}
@@ -121,28 +105,10 @@ function BlogList({ pageContext }) {
                                 </Link>
                               </div>
                               <h3 className="site-title site-title-medium">
-                                <Link to={link}
-                                  state={{
-                                    title: title,
-                                    description:
-                                    description,
-                                    content: content,
-                                    image: newImage.images.fallback.src,
-                                  }}
-                                >{title}</Link>
+                                <Link to={link}>{title}</Link>
                               </h3>
                               <p>{description}</p>
-                              <Link
-                                className="button"
-                                to={link}
-                                state={{
-                                  title: title,
-                                  description:
-                                  description,
-                                  content: content,
-                                  image: newImage.images.fallback.src,
-                                }}
-                              >
+                              <Link className="button" to={link}>
                                 View In Detail
                               </Link>
                             </div>
