@@ -18,7 +18,7 @@ function SaleCountdownSectionOne() {
     targetDate.setHours(0, 0, 0, 0); // Set to start of the day
     return targetDate;
   };
-  const [targetDate, setTargetDate] = useState(getTargetDate());
+  const [targetDate] = useState(getTargetDate());
 
 
   useEffect(() => {
