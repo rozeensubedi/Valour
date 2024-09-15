@@ -91,8 +91,8 @@ function Footer() {
                 </p>
               </div>
               <div className="column column-4 column-xs-12">
-                <a href="#">Team</a>
-                <a href="#">Privacy Policy</a>
+                <a href="/">Team</a>
+                <a href="/">Privacy Policy</a>
               </div>
             </div>
           </div>
