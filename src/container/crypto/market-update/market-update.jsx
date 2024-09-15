@@ -48,7 +48,7 @@ function MarketUpdate() {
               </header>
             </div>
             <div className="column column-4">
-              <a href="#" aria-label="See all coins">
+              <a href="/" aria-label="See all coins">
                 See All Coins
               </a>
             </div>
@@ -101,6 +101,7 @@ function MarketUpdate() {
                         setCategory("Entertainment")
                       }}
                       className="button-small"
+                      aria-label="Entertainment category"
                     >
                       Entertainment
                     </button>
@@ -174,14 +175,14 @@ function MarketUpdate() {
                   <table className="market-table">
                     <thead>
                       <tr>
-                        <th scope="col"></th>
+                        <th scope="col" aria-label="Icon"></th>
                         <th scope="col"> #</th>
                         <th scope="col">Name</th>
                         <th scope="col">Last Price</th>
                         <th scope="col"> 24h %</th>
                         <th scope="col">Market Cap</th>
                         <th scope="col">Last 7 Days</th>
-                        <th scope="col"></th>
+                        <th scope="col" aria-label="Actions"></th>
                       </tr>
                     </thead>
                     {marketCategory === "All" && (
@@ -400,7 +401,7 @@ function MarketUpdate() {
                           )}
                       </tbody>
                     )}
-                    
+
                     {marketCategory === "Music" && (
                       <tbody>
                         {cryptoTableItems &&

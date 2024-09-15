@@ -13,28 +13,32 @@ function ContactUs() {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-50">
               <div className="form-group">
-                <label htmlFor="fullname">
-                  <input
-                    type="text"
-                    name="fullname"
-                    id="fullname"
-                    placeholder="Full Name"
-                  />
+                <label htmlFor="fullname" hidden>
+                  {" "}
+                  Name
                 </label>
+                <input
+                  type="text"
+                  name="fullname"
+                  id="fullname"
+                  placeholder="Full Name"
+                />
               </div>
               <div className="column-row">
                 <div className="form-group column column-6 column-xs-12">
-                  <label htmlFor="email">
-                    <input
-                      type="email"
-                      name="email"
-                      id="email"
-                      placeholder="Enter Your Email"
-                    />
+                  <label htmlFor="email" hidden>
+                    Email
                   </label>
+                  <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="Enter Your Email"
+                  />
                 </div>
                 <div className="form-group column column-6 column-xs-12">
-                  <label htmlFor="subject">
+                  <label htmlFor="subject" hidden>
+                    Subject
                     <input
                       type="text"
                       name="subject"
@@ -45,13 +49,14 @@ function ContactUs() {
                 </div>
               </div>
               <div className="form-group mb-10">
-                <label htmlFor="message">
-                  <textarea
-                    name="message"
-                    id="message"
-                    placeholder="Tell Us About Project"
-                  ></textarea>
+                <label htmlFor="message" hidden>
+                  Message
                 </label>
+                <textarea
+                  name="message"
+                  id="message"
+                  placeholder="Tell Us About Project"
+                ></textarea>
               </div>
               <input
                 className="button button-big button-rounded-small"
