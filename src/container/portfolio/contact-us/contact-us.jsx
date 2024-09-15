@@ -39,13 +39,13 @@ function ContactUs() {
                 <div className="form-group column column-6 column-xs-12">
                   <label htmlFor="subject" hidden>
                     Subject
-                    <input
-                      type="text"
-                      name="subject"
-                      id="subject"
-                      placeholder="Subject"
-                    />
                   </label>
+                  <input
+                    type="text"
+                    name="subject"
+                    id="subject"
+                    placeholder="Subject"
+                  />
                 </div>
               </div>
               <div className="form-group mb-10">
@@ -66,10 +66,10 @@ function ContactUs() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="contact-section-image">
-                <img src={ContactImg} alt="Contact image" />
+                <img src={ContactImg} alt="ContactImage" />
               </div>
             </div>
-          </div>
+          </div>  
         </div>
       </div>
     </ContactUsStyle>
