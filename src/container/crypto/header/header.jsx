@@ -5,7 +5,7 @@ import BasicModal from "../../../common/components/login-register-form/login-reg
 import { getImage } from "gatsby-plugin-image"
 import SwipeableTemporaryDrawer from "../../../common/components/drawer"
 
-function Header({ navList, logoImage }) {
+function Header() {
   const data = useStaticQuery(graphql`
     query CryptoHeader {
       allCryptoJson {
@@ -44,7 +44,6 @@ function Header({ navList, logoImage }) {
                   <img
                     src={cryptoLogo.images.fallback.src}
                     alt="Crypto"
-                    loading="lazy"
                   />
                 </Link>
               </div>
