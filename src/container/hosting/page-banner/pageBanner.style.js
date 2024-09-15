@@ -12,7 +12,11 @@ const PageBannerStyle = styled.section`
     min-height: 70rem;
     padding: 21rem 0 16rem;
     color: var(--site-alt-text-color);
-    background: linear-gradient(180deg, var(--site-primary-color) 0%, var(--site-secondary-color) 100%);
+    background: linear-gradient(
+      180deg,
+      var(--site-primary-color) 0%,
+      var(--site-secondary-color) 100%
+    );
   }
   .site-page-banner:before {
     content: "";
@@ -39,6 +43,9 @@ const PageBannerStyle = styled.section`
     left: 0;
     width: 100%;
     z-index: 222;
+  }
+  .section-header .site-title {
+  color: #fff !important;
   }
   .page-banner-image {
     text-align: right;

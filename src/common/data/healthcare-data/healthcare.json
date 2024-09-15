@@ -346,7 +346,7 @@
         "healthcareBlogs": [
             {
                 "title": "Transplantation Techniques & Heart Surgery",
-                "link": "/blog-item",
+                "link": "/blog-item-1",
                 "date": "June 11, 2024",
                 "author": "Dr. Emily Carter",
                 "tags": [
@@ -360,7 +360,7 @@
             },
             {
                 "title": "Advancements in Neurological Treatments",
-                "link": "/blog-item",
+                "link": "/blog-item-2",
                 "date": "July 5, 2024",
                 "author": "Dr. Michael Chen",
                 "tags": [
@@ -374,7 +374,7 @@
             },
             {
                 "title": "Innovative Approaches to Pediatric Care",
-                "link": "/blog-item",
+                "link": "/blog-item-3",
                 "date": "August 20, 2024",
                 "author": "Dr. Lisa Kumar",
                 "tags": [
