@@ -6,45 +6,55 @@ import Banner from "../../banner/banner"
 import Header from "../../header/header"
 import { Seo } from "../../../../common/components/seo"
 import Highlights from "../../highlights/highlights"
+import ContactUs from "../../contact-us/contact-us"
+import Footer from "../../footer/footer"
+import About from "../../about/about"
+import Roadmap from "../../roadmap/roadmap"
 
-// Lazy load components
 const GetStarted = lazy(() => import("../../get-started/get-started"))
 const SaleCountdown = lazy(() => import("../../sale-countdown/sale-countdown"))
 const OurPartners = lazy(() => import("../../our-partners/our-partners"))
 const OurApp = lazy(() => import("../../our-app/our-app"))
 const Blogs = lazy(() => import("../../blogs/blogs"))
-const About = lazy(() => import("../../about/about"))
+
 const Faq = lazy(() => import("../../faq/faq"))
 const Team = lazy(() => import("../../team/team"))
 const MarketUpdate = lazy(() => import("../../market-update/market-update"))
-const Roadmap = lazy(() => import("../../roadmap/roadmap"))
-const ContactUs = lazy(() => import("../../contact-us/contact-us"))
-const Footer = lazy(() => import("../../footer/footer"))
+
 
 function Home() {
   return (
     <>
       <CryptoGlobalStyle />
       <Seo />
-      <Highlights/>
-      <Header  />
-      <Banner  />
+      <Highlights />
+      <Header />
+      <Banner />
+      <About />
+
       <Suspense fallback={<div>Loading...</div>}>
-        <About />
         <MarketUpdate />
-        <Roadmap />
-        <IntroToUs />
+      </Suspense>
+
+      <Roadmap />
+      <IntroToUs />
+
+      <Suspense fallback={<div>Loading...</div>}>
         <OurPartners />
         <SaleCountdown />
         <OurApp />
         <GetStarted />
         <Team />
         <Faq />
-        <ContactUs />
-        <Blogs />
-        <Footer />
-
       </Suspense>
+
+      <ContactUs />
+
+      <Suspense fallback={<div>Loading...</div>}>
+        <Blogs />
+      </Suspense>
+
+      <Footer />
     </>
   )
 }
