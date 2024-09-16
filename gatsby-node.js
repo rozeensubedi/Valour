@@ -62,10 +62,10 @@ exports.createPages = async ({ actions, graphql }) => {
     })
   } else {
     route.forEach(({ path, component }) => {
-        createPage({
-          path: path,
-          component: component, // Placeholder or redirect component
-        })
+      createPage({
+        path: path,
+        component: component, // Placeholder or redirect component
+      })
     })
   }
 
