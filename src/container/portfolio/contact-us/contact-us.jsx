@@ -22,6 +22,7 @@ function ContactUs() {
                   name="fullname"
                   id="fullname"
                   placeholder="Full Name"
+                  aria-required="true"
                 />
               </div>
               <div className="column-row">
@@ -34,6 +35,7 @@ function ContactUs() {
                     name="email"
                     id="email"
                     placeholder="Enter Your Email"
+                    aria-required="true"
                   />
                 </div>
                 <div className="form-group column column-6 column-xs-12">
@@ -45,6 +47,7 @@ function ContactUs() {
                     name="subject"
                     id="subject"
                     placeholder="Subject"
+                    aria-required="true"
                   />
                 </div>
               </div>
@@ -56,6 +59,7 @@ function ContactUs() {
                   name="message"
                   id="message"
                   placeholder="Tell Us About Project"
+                  aria-required="true"
                 ></textarea>
               </div>
               <input
@@ -66,7 +70,7 @@ function ContactUs() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="contact-section-image">
-                <img src={ContactImg} alt="ContactImage" />
+                <img src={ContactImg} alt="Contact Placeholder" loading="lazy"/>
               </div>
             </div>
           </div>  

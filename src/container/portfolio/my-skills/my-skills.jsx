@@ -51,8 +51,7 @@ function MySkills() {
               spaceBetween={30}
               slidesPerView={1}
               loop={true}
-              pagination={{ clickable: true }}
-              autoplay={{
+              pagination={{ clickable: true, ariaLabel: "Skill navigation" }}              autoplay={{
                 delay: 6000,
                 disableOnInteraction: false,
               }}
@@ -83,7 +82,7 @@ function MySkills() {
                           <div className="skill-content-image">
                             <img
                               src={newImage.images.fallback.src}
-                              alt="Skills imsge"
+                              alt={`Skill related to ${text}`}
                             />
                           </div>
                           <span className="skill-percentage">{percentage}</span>

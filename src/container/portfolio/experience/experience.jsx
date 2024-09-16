@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react"
+import React, { useLayoutEffect, useState } from "react"
 import ExperienceStyle from "./experience.style"
 import { graphql, useStaticQuery } from "gatsby"
 import ResumeItem from "./resume-item/resume-item"
@@ -6,7 +6,7 @@ import ResumeItem from "./resume-item/resume-item"
 function Experience() {
   const [selectedCategory, setSelectedCategory] = useState("Education")
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     setTimeout(() => {
       if (selectedCategory === "Professional Skills") {
         let skillExperience = document.querySelectorAll(`.skill-percentage`)

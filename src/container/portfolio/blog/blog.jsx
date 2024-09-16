@@ -1,7 +1,6 @@
 import React from "react"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import BlogStyle from "./blog.style"
-import { FaCalendarAlt, FaRegCommentAlt } from "react-icons/fa"
 import { getImage } from "gatsby-plugin-image"
 
 function Blog() {
@@ -47,35 +46,16 @@ function Blog() {
                 ({ comments, date, tags, title, image }, index) => {
                   const newImage = getImage(image.childImageSharp)
                   return (
-                    <div
-                      key={`${title}-${index}`}
-                      className="column column-4 column-sm-6 column-xs-12 mb-sm-30"
-                    >
-                      <div className="blog-section-content">
-                        <div className="blog-content-image">
-                          <img
-                            src={newImage.images.fallback.src}
-                            alt={`${title}-${index}`}
-                          />
-                          <div className="blog-content-category">{tags[0]}</div>
-                        </div>
-                        <div className="blog-content-detail">
-                          <div className="blog-content-meta mb-15">
-                            <Link to="/">
-                              <FaCalendarAlt />
-                              {date}
-                            </Link>
-                            <Link to="/">
-                              <FaRegCommentAlt />
-                              {comments}
-                            </Link>
-                          </div>
-                          <h3 className="site-title site-title-small">
-                            {title}
-                          </h3>
-                        </div>
-                      </div>
-                    </div>
+                    <BlogItem
+                    key={`${title}-${index}`}
+
+                      title={title}
+                      index={index}
+                      image={newImage}
+                      tags={tags}
+                      date={date}
+                      comments={comments}
+                    />
                   )
                 }
               )}

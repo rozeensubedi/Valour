@@ -29,7 +29,7 @@ function AboutMe() {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="about-content-image">
-                <img src={IntroImage} alt="About" />
+                <img src={IntroImage} alt="Mark Henry, Product Designer" loading="lazy"/>
                 <div className="experince-year-detail">
                   <span className="experince-year-number">14+</span>
                   <span className="experince-year-title">
@@ -62,7 +62,7 @@ function AboutMe() {
                     )
                   })}
               </ul>
-              <Link to="/" className="button button-big button-rounded-medium">
+              <Link to="/" className="button button-big button-rounded-medium" aria-label="Download my resume">
                 Download My Resume
                 <MdArrowOutward size={18} />
               </Link>

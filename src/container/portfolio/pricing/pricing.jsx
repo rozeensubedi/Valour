@@ -37,7 +37,7 @@ function Pricing() {
               </header>
             </div>
             <div className="column column-4 column-sm-12">
-              <Link to="/" className="button button-big button-rounded-small">
+              <Link to="/" className="button button-big button-rounded-small" aria-label="Contact us for a custom project">
                 Contact for Custom Project
                 <span>
                   <MdArrowOutward size={18} />
