@@ -1,20 +1,27 @@
-import React from "react"
+import React, { lazy, Suspense } from "react"
 import Service from "../../service/service"
 import "../../../../common/assets/css/index.css"
 import PortfolioStyle from "../../portfolio.style"
-import AboutMe from "../../about-me/about-me"
-import RecentWork from "../../recent-works/recent-work"
-import Testimonials from "../../testimonial/testimonial"
 import ContactUs from "../../contact-us/contact-us"
-import Blog from "../../blog/blog"
-import MySkills from "../../my-skills/my-skills"
-import Experience from "../../experience/experience"
 import Banner from "../../banner/banner"
 import Footer from "../../footer/footer"
 import Header from "../../header/header"
 import Counter from "../../counter/counter"
-import Pricing from "../../pricing/pricing"
 import Highlights from "../../highlights/highlights"
+import Pricing from "../../pricing/pricing"
+
+
+
+
+const AboutMe = lazy(() => import("../../about-me/about-me"))
+const RecentWork = lazy(() => import("../../recent-works/recent-work"))
+const Testimonials = lazy(() => import("../../testimonial/testimonial"))
+const Blog = lazy(() => import("../../blog/blog"))
+const MySkills = lazy(() => import("../../my-skills/my-skills"))
+const Experience = lazy(() => import("../../experience/experience"))
+
+
+
 function Index() {
   return (
     <>
@@ -24,13 +31,20 @@ function Index() {
       <Banner />
       <Counter />
       <Service />
+
+      <Suspense fallback={<div>Loading...</div>}>
       <AboutMe />
       <MySkills />
       <Experience />
       <Testimonials />
       <RecentWork />
+      </Suspense>
+
       <ContactUs />
+      <Suspense fallback={<div>Loading...</div>}>
       <Blog />
+      
+      </Suspense>
       <Pricing />
       <Footer />
     </>
