@@ -4,7 +4,7 @@ import CtaItem from "./cta-item/cta-item"
 import { graphql, useStaticQuery } from "gatsby"
 function Cta() {
   const data = useStaticQuery(graphql`
-    query MyQuery {
+    query hostingCta {
       allHostingJson {
         edges {
           node {
