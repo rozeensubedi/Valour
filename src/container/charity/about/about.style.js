@@ -29,11 +29,12 @@ const AboutStyle = styled.section`
   .about-video-detail {
     background: var(--site-secondary-color);
     display: flex;
+    flex-wrap: wrap;
     gap: 2rem;
     color: var(--site-alt-text-color);
     font-size: 2rem;
     font-weight: 500;
-    min-width: 25rem;
+    max-width: 30rem;
     align-items: center;
     margin-bottom: 3rem;
     padding-right: 2rem;

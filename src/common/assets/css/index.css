@@ -1380,7 +1380,8 @@ input[type="submit"]:hover {
   transition: height 0.3s ease-in-out;
 }
 
-.swiper-pagination-bullets .swiper-pagination-bullet.swiper-pagination-bullet-active {
+.swiper-pagination-bullets
+  .swiper-pagination-bullet.swiper-pagination-bullet-active {
   webkit-box-shadow: inset 0 0 0 2px var(--site-primary-color);
   box-shadow: inset 0 0 0 2px var(--site-primary-color);
 }
@@ -1449,10 +1450,16 @@ input[type="submit"]:hover {
   padding-right: 1rem;
   padding-left: 2rem;
 }
-.drawer-list li{
+.drawer-list li {
   padding: 0.5rem 0;
 }
-
+@media only screen and (max-width: 300px) {
+  .header-branding .brand-logo img,
+  .footer-branding .brand-logo img {
+    height: 100% !important;
+    width: 100% !important;
+  }
+}
 @media (max-width: 991px) {
   .hamburger-menu {
     display: flex;
