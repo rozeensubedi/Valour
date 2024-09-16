@@ -37,6 +37,9 @@ const FooterStyle = styled.footer`
   .footer-bottom-details > .column-row {
     width: 100%;
   }
+  .footer-bottom-details .column-row .column-8 {
+    align-self: center;
+  }
   .footer-branding .brand-logo img {
     max-height: 7rem;
     max-width: 32rem;
@@ -124,6 +127,9 @@ const FooterStyle = styled.footer`
   @media only screen and (max-width: 991px) {
     .footer-bottom-area {
       justify-content: center;
+    }
+    .footer-bottom-details .footer-branding{
+      text-align: center;
     }
   }
   @media (max-width: 1200px) {

@@ -40,6 +40,10 @@ const RecentWorkStyle = styled.section`
   }
   .recent-work-detail p {
     margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .recent-work-image:hover .recent-work-detail {
     bottom: 2rem;

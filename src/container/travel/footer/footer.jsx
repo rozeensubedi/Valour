@@ -138,8 +138,8 @@ function Footer() {
           <div className="footer-bottom-content">
             <div className="footer-bottom-details">
               <div className=" column-row">
-                <div className="column column-4 column-sm-12 mb-40">
-                  <div className="footer-branding mb-20">
+                <div className="column column-4 column-sm-12">
+                  <div className="footer-branding mb-sm-50">
                     <Link to="/" className="brand-logo">
                       <img src={FooterLogoImg} alt="Hotel"></img>
                     </Link>
