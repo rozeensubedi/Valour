@@ -1,4 +1,5 @@
 import React, { lazy, Suspense } from "react"
+import React, { lazy, Suspense } from "react"
 import Service from "../../service/service"
 import "../../../../common/assets/css/index.css"
 import PortfolioStyle from "../../portfolio.style"
@@ -7,7 +8,6 @@ import Banner from "../../banner/banner"
 import Footer from "../../footer/footer"
 import Header from "../../header/header"
 import Counter from "../../counter/counter"
-import Pricing from "../../pricing/pricing"
 import Highlights from "../../highlights/highlights"
 import { Seo } from "../../../../common/components/seo"
 

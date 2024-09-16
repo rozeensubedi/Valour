@@ -31,7 +31,8 @@ function SubscribeArea() {
                   <br /> Sign up for our newsletter!
                 </p>
                 <form className="subscribe-form">
-                <label htmlFor="email" className="visually-hidden">
+                <label htmlFor="email" hidden>
+                  Email
                   </label>
                   <input
                     type="email"

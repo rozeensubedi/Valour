@@ -59,34 +59,36 @@ function Testimonial() {
               }}
               modules={[EffectFade, Autoplay]}
             >
-              {travelTestimonials &&
+              {/* {travelTestimonials &&
                 travelTestimonials.map(
                   ({ image, content, name, designation }, index) => {
                     const newSideImg = getImage(travelTestimonials[0].image.childImageSharp);
 
                     let sideImage = newSideImg.images.fallback.src;
                     const newImage = getImage(image.childImageSharp);
-                    if (index > 0) {
-                      return (
-                        <SwiperSlide key={`${name}-${index}`}>
-                          <TestimonialItem
-                            image={newImage}
-                            content={content}
-                            name={name}
-                            designation={designation}
-                            sideImage={sideImage}
-                          />
-                        </SwiperSlide>
-                      )
-                    }
-                  }
-                )}
+                    if (index > 0) { */}
+                    {travelTestimonials.map(({ image, content, name, designation }, index) => {
+                const newImage = getImage(image.childImageSharp);
+                const sideImage = getImage(travelTestimonials[0].image.childImageSharp)?.images?.fallback?.src || '';
+
+                return (
+                  <SwiperSlide key={`${name}-${index}`}>
+                    <TestimonialItem
+                      image={newImage}
+                      content={content}
+                      name={name}
+                      designation={designation}
+                      sideImage={sideImage}
+                    />
+                  </SwiperSlide>
+                );
+              })}
             </Swiper>
           </div>
         </div>
       </div>
     </TestimonialStyle>
-  )
+  );
 }
 
 export default Testimonial
