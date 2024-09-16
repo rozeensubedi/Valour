@@ -4,6 +4,7 @@ const TestimonialItemStyle = styled.div`
   .client-info {
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
     align-items: center;
   }
   .client-info img {
