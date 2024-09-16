@@ -43,18 +43,27 @@ function Banner() {
               <div className="banner-icons">
                 <ul>
                   <li>
-                    <Link to="/" className="button button-rounded-big">
+                    <Link
+                      to="/"
+                      className="button button-rounded-big"
+                      aria-label="Download my CV"
+                    >
                       Download CV
                       <PiDownloadSimple size={18} />
                     </Link>
                   </li>
                   {portfolioSocialLinks &&
                     portfolioSocialLinks.map(({ link, title }, index) => {
-                      const Icon = socialIcons[title];
+                      const Icon = socialIcons[title]
                       return (
                         <li key={`${title}-${index}`}>
-                          <a href={link} className="social-icons">
-                           {Icon && <Icon/>}
+                          <a
+                            href={link}
+                            className="social-icons"
+                            aria-label={`Follow me on ${title}`}
+                            rel="noopener noreferrer"
+                          >
+                            {Icon && <Icon />}
                           </a>
                         </li>
                       )
@@ -64,7 +73,7 @@ function Banner() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="banner-content-image">
-                <img src={BannerImg} alt="Banner" />
+                <img src={BannerImg} alt="Web Developer Banner" />
               </div>
             </div>
           </div>

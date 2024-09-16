@@ -50,7 +50,7 @@ function Service() {
                     return (
                       <div key={`${title}-${index}`} className="service-content-items">
                         <span className="service-icons">
-                          {Icon && <Icon size={35} />}
+                          {Icon && <Icon size={35} loading="lazy"/>}
                         </span>
                         <h3 className="site-title site-title-small">
                           {title}

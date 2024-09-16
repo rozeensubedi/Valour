@@ -4,12 +4,13 @@ const RecentWorkStyle = styled.section`
   .recent-work-image {
     position: relative;
     overflow: hidden;
+    border-radius: 2rem;
+    box-shadow: 0 10px 30px 0 #2b2b2b33;
   }
   .recent-work-image img {
     width: 100%;
     height: 50rem;
     object-fit: cover;
-    border-radius: 2rem;
   }
   .recent-work-detail {
     display: flex;
@@ -53,10 +54,10 @@ const RecentWorkStyle = styled.section`
     transform: rotate(360deg);
   }
   @media only screen and (max-width: 567px) {
-    .recent-work-detail{
+    .recent-work-detail {
       padding: 1rem 2rem;
     }
-    .recent-work-image img{
+    .recent-work-image img {
       height: 40rem;
     }
   }
