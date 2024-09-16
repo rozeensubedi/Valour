@@ -110,15 +110,15 @@ function Header() {
               <Button
                 classList="button button-outline button-medium button-rounded-big hide-on-mobile"
                 text="Client Area"
-                link={"/support"}
+                link={"/"}
               />
               <SwipeableTemporaryDrawer>
                 <ul className="drawer-list">
                   {hostingNavItems &&
                     hostingNavItems.map((item, index) => {
                       return (
-                        <div key={`swipeableNavItem${index}`} className="">
-                          <li
+                        <div key={`swipeableNavItem${index}`}>
+                          <button
                             onKeyDown={e => {
                               changeSubMenuSetting(e.currentTarget)
                             }}
@@ -129,7 +129,7 @@ function Header() {
                           >
                             <span className="sub-menu-title">{item.text}</span>
                             {item.subMenu && <MdOutlineKeyboardArrowDown />}
-                          </li>
+                          </button>
                           {item.subMenu && (
                             <ul className="submenu-list">
                               {item.subMenu.map((subMenuItem, index) => {

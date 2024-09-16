@@ -6,18 +6,20 @@ import Banner from "../../banner/banner"
 import Header from "../../header/header"
 import BookingSearch from "../../booking-search/booking-search"
 import { Seo } from "../../../../common/components/seo"
+import DiscountArea from "../../discount-area/discount-area"
+import PricingTable from "../../pricing-table/pricing-table"
+import SubscribeArea from "../../subscribe-area/subscrible-area"
+import Footer from "../../footer/footer"
 
 const About = lazy(() => import("../../about/about"))
 const Destination = lazy(() => import("../../top-destination/top-destination"))
 const PopularTours = lazy(() => import("../../popular-tours/popular-tours"))
 const NewsArticles = lazy(() => import("../../news-articles/news-articles"))
-const DiscountArea = lazy(() => import("../../discount-area/discount-area"))
-const SubscribeArea = lazy(() => import("../../subscribe-area/subscrible-area"))
+
 const AppInfo = lazy(() => import("../../app-info/app-info"))
 const ContactUs = lazy(() => import("../../contact-us/contact-us"))
 const Testimonial = lazy(() => import("../../testimonial/testimonial"))
-const PricingTable = lazy(() => import("../../pricing-table/pricing-table"))
-const Footer = lazy(() => import("../../footer/footer"))
+
 
 function Index() {
   return (
@@ -27,19 +29,31 @@ function Index() {
       <Header />
       <Banner />
       <BookingSearch />
-      <Suspense fallback={<></>}>
+
+      <Suspense fallback={<div>Loading...</div>}>
         <About />
         <Destination />
-        <DiscountArea />
+        
+      </Suspense>
+
+      <DiscountArea />
+
+        <Suspense fallback={<div>Loading...</div>}>
         <PopularTours/>
         <AppInfo />
         <Testimonial/>
+        </Suspense>
+
         <PricingTable />
         <SubscribeArea />
+
+        <Suspense fallback={<div>Loading...</div>}>
         <NewsArticles />
         <ContactUs />
+        </Suspense>
+
+
         <Footer  />
-      </Suspense>
     </>
   )
 }
