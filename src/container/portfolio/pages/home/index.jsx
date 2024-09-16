@@ -1,5 +1,4 @@
 import React, { lazy, Suspense } from "react"
-import React, { lazy, Suspense } from "react"
 import Service from "../../service/service"
 import "../../../../common/assets/css/index.css"
 import PortfolioStyle from "../../portfolio.style"
