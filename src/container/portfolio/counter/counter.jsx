@@ -28,7 +28,7 @@ function Counter() {
             {portfolioCounter &&
               portfolioCounter.map(({ text, counterNumber }, index) => {
                 return (
-                  <div
+                  <article
                     key={`${text}-${index}`}
                     className="column column-3 column-md-4 column-sm-6 column-xs-12 mb-md-30 mb-sm-30"
                   >
@@ -41,7 +41,7 @@ function Counter() {
                         }}
                       ></div>
                     </div>
-                  </div>
+                  </article>
                 )
               })}
           </div>

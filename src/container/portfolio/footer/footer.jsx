@@ -27,17 +27,17 @@ function Footer() {
         <div className="wrapper">
           <div className="footer-branding">
             <Link to="/" className="brand-logo">
-              <img src={footerLogo} alt="Hosting"></img>
+              <img src={footerLogo} alt="Valour Portfolio Logo"></img>
             </Link>
             <div className="footer-menu mb-30">
               {portfolioNavList &&
                 portfolioNavList.map(({ link, title }, index) => {
-                  return <Link key={`${title}-${index}`} to={link}>{title}</Link>
+                  return <Link key={`${title}-${index}`} to={link} aria-label={title}>{title}</Link>
                 })}
             </div>
             <div className="footer-bottom">
               <p>
-                © 2024 All Rights Reserved by <a href="/">Valour</a>
+                © 2024 All Rights Reserved by <a href="/" aria-label="Valour homepage">Valour</a>
               </p>
             </div>
           </div>

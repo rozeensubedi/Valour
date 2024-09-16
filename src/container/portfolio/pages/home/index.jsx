@@ -8,43 +8,39 @@ import Footer from "../../footer/footer"
 import Header from "../../header/header"
 import Counter from "../../counter/counter"
 import Highlights from "../../highlights/highlights"
-import Pricing from "../../pricing/pricing"
+import { Seo } from "../../../../common/components/seo"
+import Pricing from "../../pricing/pricing";
 
-
-
+// Lazy Loading
 
 const AboutMe = lazy(() => import("../../about-me/about-me"))
-const RecentWork = lazy(() => import("../../recent-works/recent-work"))
-const Testimonials = lazy(() => import("../../testimonial/testimonial"))
-const Blog = lazy(() => import("../../blog/blog"))
 const MySkills = lazy(() => import("../../my-skills/my-skills"))
 const Experience = lazy(() => import("../../experience/experience"))
-
-
+const Testimonials = lazy(() => import("../../testimonial/testimonial"))
+const RecentWork = lazy(() => import("../../recent-works/recent-work"))
+const Blog = lazy(() => import("../../blog/blog"))
 
 function Index() {
   return (
     <>
       <PortfolioStyle />
+      <Seo />
       <Highlights />
       <Header />
       <Banner />
       <Counter />
       <Service />
-
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<></>}>
       <AboutMe />
       <MySkills />
       <Experience />
       <Testimonials />
       <RecentWork />
       </Suspense>
-
       <ContactUs />
-      <Suspense fallback={<div>Loading...</div>}>
-      <Blog />
-      
-      </Suspense>
+     <Suspense fallback={<></>}>
+     <Blog />
+     </Suspense>
       <Pricing />
       <Footer />
     </>

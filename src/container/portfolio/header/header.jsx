@@ -34,7 +34,7 @@ function Header() {
                   className="brand-logo"
                   aria-label="Valour Portfolio Home"
                 >
-                  <img src={LogoImg} alt="Portfolio Logo" loading="lazy" />
+                  <img src={LogoImg} alt="Portfolio Logo" />
                 </Link>
               </div>
             </div>
@@ -44,7 +44,7 @@ function Header() {
                   portfolioNavList.map(({ link, title }, index) => {
                     return (
                       <li key={`${title}-${index}`}>
-                        <Link to={link}>{title}</Link>
+                        <Link to={link} aria-label={`Navigate to ${title}`}>{title}</Link>
                       </li>
                     )
                   })}
@@ -63,7 +63,7 @@ function Header() {
                     portfolioNavList.map(({ title, link }, index) => {
                       return (
                         <li className="drawer-nav-item" key={`${title}-${index}`}>
-                          <a href={link} aria-label={title}>
+                          <a href={link} aria-label={`Go to ${title}`} rel="noopener noreferrer">
                             {title}
                           </a>
                         </li>

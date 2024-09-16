@@ -14,36 +14,75 @@ const path = require("path")
 exports.createPages = async ({ actions, graphql }) => {
   const { createPage } = actions
 
-  let route = hotelRoutes
+  let route = hostingRoutes
 
   const result = await graphql(`
-    query hostingBlogItemQ {
-      allHostingJson {
-        edges {
-          node {
-            hostingBlogItems {
-              buttonText
-              cat
-              commentsCount
-              content
-              link
-              publishedAt
-              title
-              image {
-                publicURL
-              }
-            }
+    query HNHBlogInfo {
+  allHealthcareJson {
+    edges {
+      node {
+        healthcareBlogs {
+          animationAttribute
+          author
+          content
+          date
+          description
+          link
+          tags
+          title
+          image {
+            publicURL
           }
         }
       }
     }
+  }
+  allHostingJson {
+    edges {
+      node {
+        hostingBlogItems {
+          buttonText
+          cat
+          commentsCount
+          content
+          link
+          publishedAt
+          title
+          image {
+            publicURL
+          }
+        }
+      }
+    }
+  }
+}
   `)
 
   const { hostingBlogItems } = result.data.allHostingJson.edges[0].node
+  const { healthcareBlogs } = result.data.allHealthcareJson.edges[0].node
 
   if (route == hostingRoutes) {
     route.forEach(({ path, component }) => {
       hostingBlogItems.forEach((blogItem, index) => {
+        if (path === "/blog-item") {
+          createPage({
+            path: `${path}-${index + 1}`,
+            component: component,
+            context: {
+              blogItem: blogItem,
+            },
+          })
+        } else {
+          createPage({
+            path: path,
+            component: component, // Placeholder or redirect component
+          })
+        }
+      })
+    })
+  } else if (route == healthCareRoutes) {
+    route.forEach(({ path, component }) => {
+      healthcareBlogs.forEach((blogItem, index) => {
         if (path === "/blog-item") {
           createPage({
             path: `${path}-${index + 1}`,
