@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 const RoadmapStyle = styled.section`
   .site-roadmap-section .wrapper-fluid {
-    padding: 0 10rem;
+    padding: 0;
   }
   .roadmap-top-items {
     position: relative;
@@ -73,7 +73,8 @@ const RoadmapStyle = styled.section`
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-left: 5rem;
+    padding-left: 9rem;
+    padding-right: 6rem;
   }
   .roadmap-bottom-content .roadmap-top-items {
     display: flex;
