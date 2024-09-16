@@ -19,10 +19,7 @@ function Counter() {
       }
     }
   `)
-
-  console.log(data)
-
-  const { healthcareCounterContent } = data.allHealthcareJson.edges[0].node
+  const {healthcareCounterContent} = data.allHealthcareJson.edges[0].node;
 
   return (
     <CounterItemStyleWrapper>
@@ -31,18 +28,18 @@ function Counter() {
           <div className="counter-wrapper">
             <div className="column-row">
               {healthcareCounterContent &&
-                healthcareCounterContent.map(
-                  ({ number, suffix, text }, index) => {
-                    return (
+                healthcareCounterContent.map(({ number, suffix, text }, index) => {
+                  return (
+                    
                       <CounterItem
                         key={`healthcareCounterContentItem${index}`}
                         number={number}
                         suffix={suffix}
                         text={text}
                       />
-                    )
-                  }
-                )}
+                    
+                  )
+                })}
             </div>
           </div>
         </div>

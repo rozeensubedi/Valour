@@ -6,18 +6,17 @@ import "../../../../common/assets/css/index.css"
 import AOS from "aos"
 import "aos/dist/aos.css"
 import { Seo } from "../../../../common/components/seo"
-import Banner from "../../banner/banner";
-import Categories from "../../categories/categories"
-import About from "../../about/about"
-import Service from "../../services/services"
-import ContactUs from "../../contact/contact"
-import Cta from "../../cta/cta"
-
+const Banner = lazy(() => import("../../banner/banner"))
+const Categories = lazy(() => import("../../categories/categories"))
+const About = lazy(() => import("../../about/about"))
+const Service = lazy(() => import("../../services/services"))
 const Faq = lazy(() => import("../../faq/faq"))
 const Testimonials = lazy(() => import("../../testimonial/testimonial"))
+const ContactUs = lazy(() => import("../../contact/contact"))
 const Counter = lazy(() => import("../../counter/counter"))
 const Team = lazy(() => import("../../team/team"))
 const Partner = lazy(() => import("../../partner/partner"))
+const Cta = lazy(() => import("../../cta/cta"))
 const LatestBlog = lazy(() => import("../../latest-post/latest-post"))
 
 function Index() {
@@ -30,23 +29,18 @@ function Index() {
       <HealthcareStyle />
       <Seo />
       <Header />
-      <Banner />
-      <Categories />
-      <About />
-      <Service />
-
       <Suspense fallback={<></>}>
+        <Banner />
+        <Categories />
+        <About />
+        <Service />
         <Faq />
         <Testimonials />
-      </Suspense>
         <ContactUs />
-        <Suspense fallback={<></>}>
         <Counter />
         <Team />
         <Partner />
-        </Suspense>
         <Cta />
-        <Suspense fallback={<></>}>
         <LatestBlog />
       </Suspense>
       <Footer />

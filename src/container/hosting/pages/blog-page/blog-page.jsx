@@ -10,6 +10,7 @@ import BlogDetailContent from "../../../../common/components/blog-detail-content
 function BlogPage({ pageContext }) {
   const { blogItem } = pageContext
 
+  const { blogItems } = data
 
   return (
     <>
@@ -26,12 +27,12 @@ function BlogPage({ pageContext }) {
                 <div className="blog-bammer-header">
                   <ul>
                     <li>
-                      <a href="/">Home</a>
+                      <a href="">Home</a>
                       <MdKeyboardDoubleArrowRight />
                     </li>
 
                     <li>
-                      <a href="/">{blogItem.title}</a>
+                      <a href="">{blogItem.title}</a>
                     </li>
                   </ul>
                 </div>
