@@ -9,6 +9,7 @@ import Header from "../../header/header"
 import Counter from "../../counter/counter"
 import Highlights from "../../highlights/highlights"
 import { Seo } from "../../../../common/components/seo"
+import Pricing from "../../pricing/pricing";
 
 // Lazy Loading
 

@@ -2,6 +2,7 @@ import React, { useLayoutEffect, useState } from "react"
 import ExperienceStyle from "./experience.style"
 import { graphql, useStaticQuery } from "gatsby"
 import ResumeItem from "./resume-item/resume-item"
+import ResumeSubItem from "./resume-sub-item/resume-sub-item"
 
 function Experience() {
   const [selectedCategory, setSelectedCategory] = useState("Education")
@@ -10,7 +11,7 @@ function Experience() {
     setTimeout(() => {
       if (selectedCategory === "Professional Skills") {
         let skillExperience = document.querySelectorAll(`.skill-percentage`)
-        skillExperience.forEach((element, index) => {
+        skillExperience.forEach((element) => {
           if (element.getAttribute("data-percentage")) {
             const percentage = element.getAttribute("data-percentage")
             element.style.setProperty("--percentage-width", percentage + "%")
@@ -154,18 +155,18 @@ function Experience() {
                     portfolioEducation.map(
                       ({ degree, description, gpa, university }, index) => {
                         return (
-                          <div key={`${description}-${index}`} className="experience-list-detail">
-                            <div className="experience-title-date">
-                              <div className="experience-title">
-                                <h4 className="site-title site-title-small">
-                                  {degree}
-                                </h4>
-                                <span>{university}</span>
-                              </div>
-                              <div className="experience-date">{gpa}</div>
-                            </div>
-                            <p>{description}</p>
-                          </div>
+                          <ResumeSubItem
+                            key={`${degree}-${index}`}
+                            description={description}
+                            index={index}
+                            itemTitle={degree}
+                            place={university}
+                            ribbon={gpa}
+                            mainClass={"experience-list-detail"}
+                            subClass={"experience-title-date"}
+                            titleWrapperClass={"experience-title"}
+                            ribbonClass={"experience-date"}
+                          />
                         )
                       }
                     )}
@@ -177,21 +178,17 @@ function Experience() {
                     portfolioExperience.map(
                       ({ company, description, duration, jobTitle }, index) => {
                         return (
-                          <div
+                          <ResumeSubItem
                             key={`${company}-${index}`}
-                            className="experience-list-detail"
-                          >
-                            <div className="experience-title-date">
-                              <div className="experience-title">
-                                <h4 className="site-title site-title-small">
-                                  {jobTitle}
-                                </h4>
-                                <span>{duration}</span>
-                              </div>
-                              {/* <div className="experience-date">3.90/4</div> */}
-                            </div>
-                            <p>{description}</p>
-                          </div>
+                            description={description}
+                            index={index}
+                            itemTitle={jobTitle}
+                            place={`${company} (${duration})`}
+                            mainClass={"experience-list-detail"}
+                            subClass={"experience-title-date"}
+                            titleWrapperClass={"experience-title"}
+                            ribbonClass={"experience-date"}
+                          />
                         )
                       }
                     )}
@@ -207,21 +204,17 @@ function Experience() {
                     portfolioExperience.map(
                       ({ company, description, duration, jobTitle }, index) => {
                         return (
-                          <div
+                          <ResumeSubItem
                             key={`${company}-${index}`}
-                            className="experience-list-detail"
-                          >
-                            <div className="experience-title-date">
-                              <div className="experience-title">
-                                <h4 className="site-title site-title-small">
-                                  {jobTitle}
-                                </h4>
-                                <span>{duration}</span>
-                              </div>
-                              {/* <div className="experience-date">3.90/4</div> */}
-                            </div>
-                            <p>{description}</p>
-                          </div>
+                            description={description}
+                            index={index}
+                            itemTitle={jobTitle}
+                            place={`${company} (${duration})`}
+                            mainClass={"experience-list-detail"}
+                            subClass={"experience-title-date"}
+                            titleWrapperClass={"experience-title"}
+                            ribbonClass={"experience-date"}
+                          />
                         )
                       }
                     )}
@@ -236,21 +229,17 @@ function Experience() {
                     portFolioInstructorExperience.map(
                       ({ institution, description, date }, index) => {
                         return (
-                          <div
+                          <ResumeSubItem
                             key={`${institution}-${index}`}
-                            className="experience-list-detail"
-                          >
-                            <div className="experience-title-date">
-                              <div className="experience-title">
-                                <h4 className="site-title site-title-small">
-                                  {institution}
-                                </h4>
-                                <span>{date}</span>
-                              </div>
-                              {/* <div className="experience-date">3.90/4</div> */}
-                            </div>
-                            <p>{description}</p>
-                          </div>
+                            description={description}
+                            index={index}
+                            itemTitle={institution}
+                            place={date}
+                            mainClass={"experience-list-detail"}
+                            subClass={"experience-title-date"}
+                            titleWrapperClass={"experience-title"}
+                            ribbonClass={"experience-date"}
+                          />
                         )
                       }
                     )}
@@ -266,21 +255,17 @@ function Experience() {
                     portfolioExperience.map(
                       ({ company, description, duration, jobTitle }, index) => {
                         return (
-                          <div
+                          <ResumeSubItem
                             key={`${company}-${index}`}
-                            className="experience-list-detail"
-                          >
-                            <div className="experience-title-date">
-                              <div className="experience-title">
-                                <h4 className="site-title site-title-small">
-                                  {jobTitle}
-                                </h4>
-                                <span>{duration}</span>
-                              </div>
-                              {/* <div className="experience-date">3.90/4</div> */}
-                            </div>
-                            <p>{description}</p>
-                          </div>
+                            description={description}
+                            index={index}
+                            itemTitle={jobTitle}
+                            place={`${company} (${duration})`}
+                            mainClass={"experience-list-detail"}
+                            subClass={"experience-title-date"}
+                            titleWrapperClass={"experience-title"}
+                            ribbonClass={"experience-date"}
+                          />
                         )
                       }
                     )}
@@ -295,21 +280,17 @@ function Experience() {
                     portfolioInterviewExperience.map(
                       ({ company, date, description }, index) => {
                         return (
-                          <div
+                          <ResumeSubItem
                             key={`${company}-${index}`}
-                            className="experience-list-detail"
-                          >
-                            <div className="experience-title-date">
-                              <div className="experience-title">
-                                <h4 className="site-title site-title-small">
-                                  {company}
-                                </h4>
-                                <span>{date}</span>
-                              </div>
-                              {/* <div className="experience-date">3.90/4</div> */}
-                            </div>
-                            <p>{description}</p>
-                          </div>
+                            description={description}
+                            index={index}
+                            itemTitle={company}
+                            place={date}
+                            mainClass={"experience-list-detail"}
+                            subClass={"experience-title-date"}
+                            titleWrapperClass={"experience-title"}
+                            ribbonClass={"experience-date"}
+                          />
                         )
                       }
                     )}
