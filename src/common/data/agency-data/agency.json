@@ -428,11 +428,11 @@
           "Branding",
           "Web Design"
         ],
-        "title": "Innovative Health Solutions",
+        "title": "Worldwide Reach for Innovators",
         "content": "Service: Web Development, Branding. Client: HealthPlus. Industry: Healthcare. We helped HealthPlus rebrand and launch a new, responsive website, driving 30% more engagement and boosting patient signups through optimized user experiences.",
         "buttonText": "View Case Study",
         "link": "/",
-        "image": "../../assets/images/agency/case-study/cause-study-img.webp"
+        "image": "../../assets/images/agency/case-study/cause-image-one.webp"
       },
       {
         "tags": [
@@ -443,7 +443,7 @@
         "content": "Service: Market Expansion, Digital Strategy. Client: TechWave. Industry: Technology. We assisted TechWave in expanding into new markets across Europe, providing a tailored digital marketing strategy that increased their revenue by 25% within six months.",
         "buttonText": "View Case Study",
         "link": "/",
-        "image": "../../assets/images/agency/case-study/cause-study-img.webp"
+        "image": "../../assets/images/agency/case-study/cause-image-two.webp"
       },
       {
         "tags": [
@@ -454,7 +454,7 @@
         "content": "Service: Branding, Marketing. Client: Umbrella Corp. Industry: Pharmaceuticals. We delivered a bold and creative branding campaign for Umbrella Corp., integrating digital art with a fresh visual identity that captured the market's attention.",
         "buttonText": "View Case Study",
         "link": "/",
-        "image": "../../assets/images/agency/case-study/cause-study-img.webp"
+        "image": "../../assets/images/agency/case-study/cause-image-three.webp"
       }
     ]
   }
