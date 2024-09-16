@@ -3,7 +3,7 @@ import {  Link } from "gatsby"
 
 import { FaCalendarAlt, FaRegCommentAlt } from "react-icons/fa"
 
-function BlogItem({title, index, image, tags, title, date, comments}) {
+function BlogItem({title, index, image, tags, date, comments}) {
   return (
     <div
       className="column column-4 column-sm-6 column-xs-12 mb-sm-30"

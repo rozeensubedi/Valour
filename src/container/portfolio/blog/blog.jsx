@@ -1,7 +1,8 @@
 import React from "react"
-import { graphql, Link, useStaticQuery } from "gatsby"
+import { graphql, useStaticQuery } from "gatsby"
 import BlogStyle from "./blog.style"
 import { getImage } from "gatsby-plugin-image"
+import BlogItem from "./blog-item/blog-item"
 
 function Blog() {
   const data = useStaticQuery(graphql`
