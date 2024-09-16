@@ -33,7 +33,7 @@ const NewsletterStyle = styled.section`
     gap: 2rem;
     align-items: center;
   }
-  .newsletter-right-content label {
+  .newsletter-right-content input[type="email"] {
     width: 72%;
     margin: 0;
   }

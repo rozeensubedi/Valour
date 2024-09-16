@@ -47,9 +47,10 @@ function Cta() {
                 <ul aria-label="Available payment options">
                   {hotelPaymentOptions &&
                     hotelPaymentOptions.map(({ name, text }, index) => {
+                        const Icon = socialIcons[text];
                       return (
-                        <li key={`paymentoption-${index}`}>
-                          {socialIcons[text]}
+                        <li key={`paymentoption-${name}-${index}`}>
+                          {Icon && <Icon/>}
                         </li>
                       )
                     })}

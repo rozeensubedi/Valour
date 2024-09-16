@@ -13,7 +13,7 @@ function LetsWorkTogether() {
               We're passionate about driving success for your business. Let's collaborate and create something extraordinary together.
 
               </p>
-              <a className="button button-big button-gradient button-rounded-big" href="#">
+              <a className="button button-big button-gradient button-rounded-big" href="/">
                 Get in Touch
               </a>
             </div>

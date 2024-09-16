@@ -27,13 +27,13 @@ function Home() {
       <Seo />
       <Header />
       <Banner />
-      <Suspense fallback={<></>}>
+      <Suspense fallback={<div>Loading...</div>}>
         <LazyAbout />
         <LazyRoomWrapper />
       </Suspense>
       <Cta />
       <Video />
-      <Suspense fallback={<></>}>
+      <Suspense fallback={<div>Loading...</div>}>
         <LazyServices />
         <LazyEvents />
         <LazyTestimonials />

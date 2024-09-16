@@ -25,15 +25,16 @@ function NewsLetter() {
                 className="newsletter-right-content"
                 aria-label="Newsletter Signup Form"
               >
-                <label>
-                  <input
+                <label htmlFor="email" hidden>Email
+                  
+                </label>
+                <input
                     type="email"
                     id="email"
                     name="email"
                     placeholder="Email Address"
                     aria-required="true"
                   />
-                </label>
                 <input
                   type="submit"
                   id="submit"

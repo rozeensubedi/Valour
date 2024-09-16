@@ -58,7 +58,7 @@ function CaseStudy() {
                             {tags.map((tagItem, tagIndex) => {
                               return (
                                 <React.Fragment key={`${tagItem}-${tagIndex}`}>
-                                  <a  href="#">
+                                  <a  href="/">
                                     {tagItem}
                                   </a>
                                   {`${tagIndex < tagItem.length - 1 ? "," : ""}`}
@@ -68,7 +68,7 @@ function CaseStudy() {
                           </div>
                           <header className="section-header">
                             <h2 className="site-title site-title-big">
-                              <a href="#">{title}</a>
+                              <a href="/">{title}</a>
                             </h2>
                             <div className="section-subtitle">{content}</div>
                           </header>

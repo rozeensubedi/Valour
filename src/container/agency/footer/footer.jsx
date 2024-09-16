@@ -60,7 +60,7 @@ function Footer() {
                   })}
               </ul>
               <div className="footer-copyright-area">
-                Copyright © <a href="#">Valour</a> {new Date().getFullYear()}.
+                Copyright © <a href="/">Valour</a> {new Date().getFullYear()}.
                 All rights reserved.
               </div>
             </div>
