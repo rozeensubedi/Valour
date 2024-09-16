@@ -4,16 +4,16 @@ import HotelStyle from "../../hotel.style"
 import Header from "../../header/header"
 import Banner from "../../banner/banner"
 import { Seo } from "../../../../common/components/seo"
+import Cta from "../../cta/cta"
+import Video from "../../video/video"
+import NewsLetter from "../../newsletter/newsletter"
+import Footer from "../../footer/footer"
 
 const LazyAbout = React.lazy(() => import("../../about/about"))
 const LazyEvents = React.lazy(() => import("../../events/events"))
-const LazyCta = React.lazy(() => import("../../cta/cta"))
-const LazyVideo = React.lazy(() => import("../../video/video"))
 const LazyFollowOnInstagram = React.lazy(() =>
   import("../../follow-on-instagram/follow-on-instagram")
 )
-const LazyFooter = React.lazy(() => import("../../footer/footer"))
-const LazyNewsLetter = React.lazy(() => import("../../newsletter/newsletter"))
 const LazyTestimonials = React.lazy(() =>
   import("../../testimonials/testimonial")
 )
@@ -30,15 +30,17 @@ function Home() {
       <Suspense fallback={<></>}>
         <LazyAbout />
         <LazyRoomWrapper />
-        <LazyCta />
-        <LazyVideo />
+      </Suspense>
+      <Cta />
+      <Video />
+      <Suspense fallback={<></>}>
         <LazyServices />
         <LazyEvents />
         <LazyTestimonials />
         <LazyFollowOnInstagram />
-        <LazyNewsLetter />
-        <LazyFooter />
       </Suspense>
+      <NewsLetter />
+      <Footer />
     </>
   )
 }

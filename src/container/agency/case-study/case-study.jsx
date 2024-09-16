@@ -1,4 +1,4 @@
-import React, { Fragment } from "react"
+import React from "react"
 import CaseStudyStyle from "./case-study.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import { getImage } from "gatsby-plugin-image"
