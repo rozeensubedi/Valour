@@ -1,18 +1,29 @@
-import React from "react"
+import React, { useState, useEffect } from "react"
 import CountUp from "react-countup"
-import VisibilitySensor from 'react-visibility-sensor';
+import { useInView } from "react-intersection-observer"
 
 function CounterItem({ number, suffix, text }) {
+  const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.1 })
+  const [startCounting, setStartCounting] = useState(false)
+
+  useEffect(() => {
+    if (inView) {
+      setStartCounting(true)
+    } else {
+      setStartCounting(false)
+    }
+  }, [inView])
+
   return (
-    <div className="column column-3 column-sm-6 column-xs-12">
+    <div className="column column-3 column-sm-6 column-xs-12" ref={ref}>
       <h2 className="box-number">
         <span>
-          <CountUp end={number}>
-            {({ countUpRef, start }) => (
-              <VisibilitySensor onChange={start} delayedCall>
-                <span ref={countUpRef} />
-              </VisibilitySensor>
-            )}
+          <CountUp
+            end={number}
+            start={startCounting ? 0 : undefined}
+            duration={2.5}
+          >
+            {({ countUpRef }) => <span ref={countUpRef} />}
           </CountUp>
         </span>{" "}
         <span className="plus">{suffix}</span>
