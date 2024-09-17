@@ -1,6 +1,7 @@
 import { createGlobalStyle } from "styled-components"
 
-const HostingStyle = createGlobalStyle`
+const 
+HostingStyle = createGlobalStyle`
     :root {
         --site-bg-color: #fff;
         --site-secondary-bg-color: #000;
