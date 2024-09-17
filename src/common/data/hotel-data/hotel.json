@@ -1,133 +1,188 @@
 [
   {
     "hotelNavbarItems": [
-      { "title": "Home", "link": "#home" },
-      { "title": "Rooms", "link": "#rooms" },
-      { "title": "Services", "link": "#services" },
-      { "title": "Testimonials", "link": "#testimonials" }
+      {
+        "title": "Home",
+        "link": "#home"
+      },
+      {
+        "title": "Rooms",
+        "link": "#rooms"
+      },
+      {
+        "title": "Services",
+        "link": "#services"
+      },
+      {
+        "title": "Testimonials",
+        "link": "#testimonials"
+      }
     ],
-
     "hotelTestimonials": [
       {
-        "image": "../../assets/images/hotel/testimonials/testimonial-image-one.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "date": "14 July",
         "content": "The serene atmosphere and impeccable service at the resort exceeded all my expectations. I left feeling rejuvenated and can't wait to return.",
         "name": "Lula C. Davila"
       },
       {
-        "image": "../../assets/images/hotel/testimonials/testimonial-image-two.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "date": "05 August",
         "content": "A perfect getaway! The attention to detail in every aspect of the stay, from the rooms to the activities, made this an unforgettable experience.",
         "name": "Mary Callahan"
       },
       {
-        "image": "../../assets/images/hotel/testimonials/testimonial-image-three.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "date": "19 August",
         "content": "The resort offers a unique blend of luxury and tranquility. Every moment spent here was pure bliss. Highly recommended for anyone seeking relaxation.",
         "name": "Bobby Chapman"
       },
       {
-        "image": "../../assets/images/hotel/testimonials/testimonial-image-four.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "date": "20 July",
         "content": "An incredible stay! The staff went above and beyond to ensure our comfort, and the amenities were top-notch. We'll definitely be back.",
         "name": "Bobby Chapman"
       }
     ],
-
     "hotelQuickLinks": [
-      { "title": "About Us", "link": "/" },
-      { "title": "Ocean Fanatics", "link": "/" },
-      { "title": "Villas", "link": "/" },
-      { "title": "Culinary", "link": "/" }
+      {
+        "title": "About Us",
+        "link": "/"
+      },
+      {
+        "title": "Ocean Fanatics",
+        "link": "/"
+      },
+      {
+        "title": "Villas",
+        "link": "/"
+      },
+      {
+        "title": "Culinary",
+        "link": "/"
+      }
     ],
-
     "hotelExtraLinks": [
-      { "title": "Contact Us", "link": "/" },
-      { "title": "Privacy Policy", "link": "/" },
-      { "title": "Terms Conditions", "link": "/" },
-      { "title": "FAQs", "link": "/" }
+      {
+        "title": "Contact Us",
+        "link": "/"
+      },
+      {
+        "title": "Privacy Policy",
+        "link": "/"
+      },
+      {
+        "title": "Terms Conditions",
+        "link": "/"
+      },
+      {
+        "title": "FAQs",
+        "link": "/"
+      }
     ],
-
     "hotelAddress": "606-3727 Ullamcorper, Street Roseville NH 11523",
     "hotelNumber": "+1 (414) 968 - 320",
     "hotelPaymentOptions": [
-      { "text": "FaCcVisa", "name": "Visa" },
-      { "text": "FaCcPaypal", "name": "PayPal" },
-      { "text": "FaCcMastercard", "name": "MasterCard" },
-      { "text": "FaCcStripe", "name": "Stripe" }
+      {
+        "text": "FaCcVisa",
+        "name": "Visa"
+      },
+      {
+        "text": "FaCcPaypal",
+        "name": "PayPal"
+      },
+      {
+        "text": "FaCcMastercard",
+        "name": "MasterCard"
+      },
+      {
+        "text": "FaCcStripe",
+        "name": "Stripe"
+      }
     ],
-
     "hotelRooms": [
       {
         "title": "River Suite",
         "people": "1-3",
         "beds": 2,
         "price": "$450",
-        "image": "../../assets/images/hotel/rooms/room-image-one.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       },
       {
         "title": "Marble Apartment",
         "people": "1-4",
         "beds": 3,
         "price": "$620",
-        "image": "../../assets/images/hotel/rooms/room-image-two.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       },
       {
         "title": "Ocean View Suite",
         "people": "1-5",
         "beds": 4,
         "price": "$980",
-        "image": "../../assets/images/hotel/rooms/room-image-three.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       },
       {
         "title": "Family Penthouse",
         "people": "1-6",
         "beds": 5,
         "price": "$1,250",
-        "image": "../../assets/images/hotel/rooms/room-image-four.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       }
     ],
-
     "hotelInstagramImages": [
-      "../../assets/images/hotel/instagram/instagram-image-one.webp",
-      "../../assets/images/hotel/instagram/instagram-image-two.webp",
-      "../../assets/images/hotel/instagram/instagram-image-three.webp",
-      "../../assets/images/hotel/instagram/instagram-image-four.webp",
-      "../../assets/images/hotel/instagram/instagram-image-five.webp",
-      "../../assets/images/hotel/instagram/instagram-image-six.webp",
-      "../../assets/images/hotel/instagram/instagram-image-seven.webp",
-      "../../assets/images/hotel/instagram/instagram-image-eight.webp"
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp",
+      "../../assets/images/placeholder-square.webp"
     ],
-
     "hotelActivites": [
-      { "image": "../../assets/images/hotel/service/service-items/service-items-one.webp", "text": "POOL & SPA" },
-      { "image": "../../assets/images/hotel/service/service-items/service-items-two.webp", "text": "LAUNDRY" },
-      { "image": "../../assets/images/hotel/service/service-items/service-items-three.webp", "text": "ROOM SERVICE" },
-      { "image": "../../assets/images/hotel/service/service-items/service-items-four.webp", "text": "PORTER" },
-      { "image": "../../assets/images/hotel/service/service-items/service-items-five.webp", "text": "DINING" }
+      {
+        "image": "../../assets/images/hotel/service/service-items/service-items-one.webp",
+        "text": "POOL & SPA"
+      },
+      {
+        "image": "../../assets/images/hotel/service/service-items/service-items-two.webp",
+        "text": "LAUNDRY"
+      },
+      {
+        "image": "../../assets/images/hotel/service/service-items/service-items-three.webp",
+        "text": "ROOM SERVICE"
+      },
+      {
+        "image": "../../assets/images/hotel/service/service-items/service-items-four.webp",
+        "text": "PORTER"
+      },
+      {
+        "image": "../../assets/images/hotel/service/service-items/service-items-five.webp",
+        "text": "DINING"
+      }
     ],
-
     "hotelServices": [
       {
-        "image": "../../assets/images/hotel/service/service-image-one.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "Gastronomic Dining",
         "content": "Our restaurants feature fresh, organic ingredients sourced locally. Enjoy delicious flavors and a warm atmosphere as you unwind.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/hotel/service/service-image-two.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "Spa & Wellness",
         "content": "Nestled in lush greenery, our modern spa offers a tranquil escape with exceptional visual and auditory experiences for relaxation and rejuvenation.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/hotel/service/service-image-three.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "Island Adventures",
         "content": "Explore a world of activities, both above and below the water. Enjoy surfing, diving, snorkeling, fishing, sailing, and scenic nature trails.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/hotel/service/service-image-four.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "Yoga Retreat",
         "content": "Immerse yourself in holistic wellness with expert-led yoga classes, serene outdoor sessions, and personalized instruction.",
         "link": "/"

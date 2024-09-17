@@ -1,7 +1,7 @@
 import React from "react"
 import CtaStyle from "./cta.style"
 
-import CtaImgOne from "../../../common/assets/images/hotel/cta/cta-image-one.webp"
+import InputPlaceholderSquare from "../../../common/assets/images/placeholder-square.webp"
 import { graphql, useStaticQuery } from "gatsby"
 import { socialIcons } from "../../../common/data/social-icons"
 
@@ -47,10 +47,10 @@ function Cta() {
                 <ul aria-label="Available payment options">
                   {hotelPaymentOptions &&
                     hotelPaymentOptions.map(({ name, text }, index) => {
-                        const Icon = socialIcons[text];
+                      const Icon = socialIcons[text]
                       return (
                         <li key={`paymentoption-${name}-${index}`}>
-                          {Icon && <Icon/>}
+                          {Icon && <Icon />}
                         </li>
                       )
                     })}
@@ -64,7 +64,11 @@ function Cta() {
                 <span aria-hidden="true">on selected rooms</span>
               </div>
               <div className="cta-section-image">
-                <img src={CtaImgOne} alt="Cta section" loading="lazy" />
+                <img
+                  src={InputPlaceholderSquare}
+                  alt="Cta section"
+                  loading="lazy"
+                />
               </div>
             </div>
           </div>

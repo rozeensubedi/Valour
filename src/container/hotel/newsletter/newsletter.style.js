@@ -1,10 +1,10 @@
 import styled from "styled-components"
-import NewsLetterImg from "../../../common/assets/images/hotel/newsletters/newsletter-bg.webp"
+import InputPlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp";
 
 const NewsletterStyle = styled.section`
   .site-section.site-newsletter-section {
     position: relative;
-    background-image: url(${NewsLetterImg});
+    background-image: url(${InputPlaceholderLandscape});
     background-position: top center;
     background-size: cover;
     color: var(--site-alt-text-color);
