@@ -33,7 +33,6 @@ function Hosting() {
       <Seo />
       <Header />
       <Banner />
-
       <Suspense fallback={<div></div>}>
         <LazyAbout />
         <LazyServices />
