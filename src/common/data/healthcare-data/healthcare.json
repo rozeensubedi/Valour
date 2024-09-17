@@ -1,405 +1,396 @@
 [
-    {
-        "healthcareSocialLinks": [
-            {
-                "link": "https://www.facebook.com",
-                "name": "facebook"
-            },
-            {
-                "link": "https://www.twitter.com",
-                "name": "twitter"
-            },
-            {
-                "link": "https://www.instagram.com",
-                "name": "instagram"
-            },
-            {
-                "link": "https://www.linkedin.com",
-                "name": "linkedin"
-            }
-        ],
-        "healthcareNavbar": [
-            {
-                "title": "Home",
-                "link": "/"
-            },
-            {
-                "title": "About",
-                "link": "/about"
-            },
-            {
-                "title": "Service",
-                "link": "/service"
-            },
-            {
-                "title": "Blog",
-                "link": "/blog-list"
-            },
-            {
-                "title": "Contact",
-                "link": "/contact"
-            }
-        ],
-        "healthcareBasicInfo": [
-            {
-                "text": "+1 (700) 230-0035",
-                "icon": "BsFillTelephoneFill"
-            },
-            {
-                "text": "no-reply@wpmotif.com",
-                "icon": "HiOutlineMail"
-            },
-            {
-                "text": "36D Street Brooklyn, New York",
-                "icon": "FaLocationDot"
-            }
-        ],
-        "healthcarePopularServices": [
-            {
-                "title": "Cardiology Care",
-                "link": "/"
-            },
-            {
-                "title": "Neurology Services",
-                "link": "/"
-            },
-            {
-                "title": "Pediatric Care",
-                "link": "/"
-            },
-            {
-                "title": "Orthopedic Treatments",
-                "link": "/"
-            }
-        ],
-        "healthcareBannerContent": [
-            {
-                "title": "Prioritize Your Health with Expert Care",
-                "content": "Explore tailored health solutions and expert care designed to meet your needs. Our team is dedicated to supporting your well-being with personalized services.",
-                "buttonText": "Schedule an Appointment",
-                "link": "#",
-                "image": "../../assets/images/healthcare/banner/banner-img-one.webp"
-            },
-            {
-                "title": "Key Strategies for Maintaining Your Health",
-                "content": "Discover essential practices and expert advice for safeguarding your health. Our resources are designed to help you stay informed and proactive about your well-being.",
-                "buttonText": "Book Your Visit",
-                "link": "#",
-                "image": "../../assets/images/healthcare/banner/banner-img-two.webp"
-            },
-            {
-                "title": "Healthy Habits for a Better Life",
-                "content": "Learn about effective healthcare habits and lifestyle changes to improve your overall well-being. Our guidance is rooted in the latest health research and practices.",
-                "buttonText": "Make an Appointment",
-                "link": "#",
-                "image": "../../assets/images/healthcare/banner/banner-img-three.webp"
-            }
-        ],
-        "healthcareCategory": [
-            {
-                "animationAttribute": "fade-down-right",
-                "title": "Schedule Hours",
-                "content": "<ul><li><span>Monday – Friday</span><span>08:00 AM - 18:00 PM</span></li><li><span>Saturday</span><span>09:30 AM - 17:30 PM</span></li><li><span>Sunday</span><span>10:00 AM - 15:30 PM</span></li><li><span>24/7 Service Available</span></li></ul>",
-                "icon": "FaRegCalendarAlt"
-            },
-            {
-                "animationAttribute": "fade-up",
-                "title": "Our Location",
-                "content": "<p>Search our locations to find the one nearest you Get the answers and assurance you deserve with accuracy you can trust.</p><a class='button button-rounded-medium button-transparent button-outline' href='/'>Get DIRECTIONS</a>",
-                "icon": "FaLocationDot"
-            },
-            {
-                "animationAttribute": "fade-down-left",
-                "title": "Emergency Service",
-                "content": "<div class='categories-detail-info'><p>Our Location Emergency Medical Services, more commonly known as EMS, is a system that responds</p></div><div class='categories-info-contact'><div class='contact-number'><span class='title'>Emergency Cases</span><span class='number'>1-800-123-4560</span></div></div>",
-                "icon": "FaUserDoctor"
-            }
-        ],
-        "healthcareAboutSectionFeatures": [
-            {
-                "icon": "BiSolidCheckCircle",
-                "item": "Comprehensive Monthly Checkups"
-            },
-            {
-                "icon": "BiSolidCheckCircle",
-                "item": "Advanced Cosmetic Dentistry"
-            },
-            {
-                "icon": "BiSolidCheckCircle",
-                "item": "Dedicated Medical Team"
-            },
-            {
-                "icon": "BiSolidCheckCircle",
-                "item": "State-of-the-Art Dental X-Rays"
-            }
-        ],
-        "healthcareServices": [
-            {
-                "image": "../../assets/images/healthcare/services/service-img-one.webp",
-                "shapeImage": "../../assets/images/healthcare/services/service-shape.webp",
-                "animationAttribute": "zoom-in-up",
-                "name": "Dr. Lenin Michel",
-                "title": "Health & Research",
-                "content": "Advancing medical science through cutting-edge research and innovative studies. Our focus is on improving treatments and global health outcomes.",
-                "buttonText": "Read More",
-                "link": "#"
-            },
-            {
-                "image": "../../assets/images/healthcare/services/service-img-two.webp",
-                "shapeImage": "../../assets/images/healthcare/services/service-shape.webp",
-                "animationAttribute": "zoom-in",
-                "name": "Dr. Sophia Carter",
-                "title": "Public Health Initiatives",
-                "content": "Enhancing community health through strategic programs and advocacy. We work collaboratively to address global health challenges and improve public health.",
-                "buttonText": "Learn More",
-                "link": "#"
-            },
-            {
-                "image": "../../assets/images/healthcare/services/service-img-three.webp",
-                "shapeImage": "../../assets/images/healthcare/services/service-shape.webp",
-                "animationAttribute": "zoom-in-up",
-                "name": "Dr. Mark Thompson",
-                "title": "Clinical Innovations",
-                "content": "Implementing advanced clinical practices and technologies to optimize patient care and treatment outcomes. We strive to set new standards in healthcare.",
-                "buttonText": "Discover More",
-                "link": "#"
-            }
-        ],
-        "healthcareFaqs": [
-            {
-                "title": "What services does the clinic offer?",
-                "openingIcon": "IoIosArrowDown",
-                "closingIcon": "IoIosArrowDown",
-                "content": "Our clinic is strategically located for easy access, ensuring that you can reach us conveniently from various parts of the community. We also provide accessibility."
-            },
-            {
-                "title": "How can I book an appointment?",
-                "openingIcon": "IoIosArrowDown",
-                "closingIcon": "IoIosArrowDown",
-                "content": "Booking an appointment with us is simple and convenient. You can book online through our website or call our clinic during business hours."
-            },
-            {
-                "title": "What are the clinic's operating hours?",
-                "openingIcon": "IoIosArrowDown",
-                "closingIcon": "IoIosArrowDown",
-                "content": "Our clinic operates Monday to Friday from 8 AM to 6 PM, Saturday from 9:30 AM to 5:30 PM, and Sunday from 10:00 AM to 3:30 PM. We are closed on public holidays."
-            }
-        ],
-        "healthcareTestimonials": [
-            {
-                "stars": "3.5",
-                "content": "Dr. Pelican Steve provided excellent care and really took the time to understand my condition. Their attention to detail and compassionate approach made a big difference in my treatment.",
-                "image": "../../../common/assets/images/healthcare/testimonial/testimonial-img-one.webp",
-                "name": "Pelican Steve",
-                "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
-                "designation": "Neurologist",
-                "animationAttribute": "fade-down"
-            },
-            {
-                "stars": "4.5",
-                "content": "I had a fantastic experience with Dr. John Doe. Their expertise in dermatology and thoroughness in addressing my concerns were top-notch. Highly recommended for anyone seeking quality skin care.",
-                "image": "../../../common/assets/images/healthcare/testimonial/testimonial-img-two.webp",
-                "name": "John Doe",
-                "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
-                "designation": "Dermatologist",
-                "animationAttribute": "fade-up"
-            },
-            {
-                "stars": "4.2",
-                "content": "Dr. Emily Brown's insights and treatment strategies have been incredibly effective. Their empathetic approach and thorough evaluations have greatly improved my mental health.",
-                "image": "../../../common/assets/images/healthcare/testimonial/testimonial-img-three.webp",
-                "name": "Emily Brown",
-                "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
-                "designation": "Psychiatrist",
-                "animationAttribute": "fade-down"
-            },
-            {
-                "stars": "4.7",
-                "content": "Dr. Laura Wilson provided exceptional care for my endocrine issues. Their professional demeanor and the effectiveness of the treatment plan were remarkable. I’m very pleased with the results.",
-                "image": "../../../common/assets/images/healthcare/testimonial/testimonial-img-four.webp",
-                "name": "Laura Wilson",
-                "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
-                "designation": "Endocrinologist",
-                "animationAttribute": "fade-up"
-            }
-        ],
-        "healthcareCounterContent": [
-            {
-                "number": 69,
-                "suffix": "K+",
-                "text": "Satisfied Patients"
-            },
-            {
-                "number": 150,
-                "suffix": "+",
-                "text": "Experienced Doctors"
-            },
-            {
-                "number": 8,
-                "suffix": "Years",
-                "text": "In Practice"
-            },
-            {
-                "number": 120,
-                "suffix": "K+",
-                "text": "Successful Surgeries"
-            }
-        ],
-        "healthcareOurDoctors": [
-            {
-                "name": "Dr. Natalie William",
-                "designation": "Assistant Surgeon",
-                "image": "../../assets/images/healthcare/team/team-img-one.webp",
-                "animationAttribute": "zoom-in-up",
-                "socialLinks": [
-                    {
-                        "link": "https://www.facebook.com",
-                        "icon": "facebook"
-                    },
-                    {
-                        "link": "https://www.twitter.com",
-                        "icon": "twitter"
-                    },
-                    {
-                        "link": "https://www.instagram.com",
-                        "icon": "instagram"
-                    },
-                    {
-                        "link": "https://www.linkedin.com",
-                        "icon": "linkedin"
-                    }
-                ]
-            },
-            {
-                "name": "Dr. James Smith",
-                "designation": "Chief Cardiologist",
-                "image": "../../assets/images/healthcare/team/team-img-two.webp",
-                "animationAttribute": "zoom-in-down",
-                "socialLinks": [
-                    {
-                        "link": "https://www.facebook.com",
-                        "icon": "facebook"
-                    },
-                    {
-                        "link": "https://www.twitter.com",
-                        "icon": "twitter"
-                    },
-                    {
-                        "link": "https://www.instagram.com",
-                        "icon": "instagram"
-                    },
-                    {
-                        "link": "https://www.linkedin.com",
-                        "icon": "linkedin"
-                    }
-                ]
-            },
-            {
-                "name": "Dr. Linda Johnson",
-                "designation": "Senior Dermatologist",
-                "image": "../../assets/images/healthcare/team/team-img-three.webp",
-                "animationAttribute": "zoom-in-up",
-                "socialLinks": [
-                    {
-                        "link": "https://www.facebook.com",
-                        "icon": "facebook"
-                    },
-                    {
-                        "link": "https://www.twitter.com",
-                        "icon": "twitter"
-                    },
-                    {
-                        "link": "https://www.instagram.com",
-                        "icon": "instagram"
-                    },
-                    {
-                        "link": "https://www.linkedin.com",
-                        "icon": "linkedin"
-                    }
-                ]
-            },
-            {
-                "name": "Dr. Michael Brown",
-                "designation": "Orthopedic Surgeon",
-                "image": "../../assets/images/healthcare/team/team-img-four.webp",
-                "animationAttribute": "zoom-in-down",
-                "socialLinks": [
-                    {
-                        "link": "https://www.facebook.com",
-                        "icon": "facebook"
-                    },
-                    {
-                        "link": "https://www.twitter.com",
-                        "icon": "twitter"
-                    },
-                    {
-                        "link": "https://www.instagram.com",
-                        "icon": "instagram"
-                    },
-                    {
-                        "link": "https://www.linkedin.com",
-                        "icon": "linkedin"
-                    }
-                ]
-            }
-        ],
-        "healthcareBlogs": [
-            {
-                "title": "Transplantation Techniques & Heart Surgery",
-                "link": "/blog-item-1",
-                "date": "June 11, 2024",
-                "author": "Dr. Emily Carter",
-                "tags": [
-                    "Heart Surgery",
-                    "Transplantation"
-                ],
-                "image": "../../assets/images/healthcare/blog/blog-img-one.webp",
-                "animationAttribute": "fade-right",
-                "description": "Explore the latest advancements in transplantation techniques and heart surgery. This article delves into innovative methods improving patient outcomes and recovery times, highlighting cutting-edge practices in the field.",
-                "content": "<p>Transplantation techniques and heart surgeries have seen significant breakthroughs in recent years. With advancements in surgical procedures, organ preservation, and post-operative care, patient survival rates are at an all-time high.</p><p>New methods, such as minimally invasive surgeries and robotic-assisted procedures, are reducing recovery times and improving outcomes. Moreover, advancements in immunosuppressive drugs are increasing the success rates of heart transplants by reducing the risk of rejection.</p><p>In this blog, we’ll explore how these innovations are transforming the field of heart surgery and making complex procedures safer and more effective for patients.</p>"
-            },
-            {
-                "title": "Advancements in Neurological Treatments",
-                "link": "/blog-item-2",
-                "date": "July 5, 2024",
-                "author": "Dr. Michael Chen",
-                "tags": [
-                    "Neurology",
-                    "Treatments"
-                ],
-                "image": "../../assets/images/healthcare/blog/blog-img-two.webp",
-                "animationAttribute": "zoom-out",
-                "description": "Discover groundbreaking developments in neurological treatments. This blog post covers new therapies and technologies that are enhancing the diagnosis and management of neurological disorders, offering hope for better patient care.",
-                "content": "<p>The field of neurology is constantly evolving, with new treatments emerging that offer better outcomes for patients with neurological conditions. These advancements range from innovative drug therapies to breakthrough technologies like deep brain stimulation and neuroprosthetics.</p><p>Additionally, improvements in diagnostic tools, such as advanced brain imaging techniques, allow for earlier and more accurate detection of neurological diseases. New rehabilitative approaches are also aiding in faster recovery and better long-term management of conditions like stroke, Parkinson’s disease, and epilepsy.</p><p>This article provides an in-depth look at these advancements and what they mean for the future of neurology.</p>"
-            },
-            {
-                "title": "Innovative Approaches to Pediatric Care",
-                "link": "/blog-item-3",
-                "date": "August 20, 2024",
-                "author": "Dr. Lisa Kumar",
-                "tags": [
-                    "Pediatrics",
-                    "Healthcare"
-                ],
-                "image": "../../assets/images/healthcare/blog/blog-img-three.webp",
-                "animationAttribute": "fade-left",
-                "description": "Learn about the latest innovations in pediatric care. This article discusses new approaches and techniques designed to improve healthcare delivery for children, from preventive care to advanced treatments.",
-                "content": "<p>Pediatric care is undergoing a transformation, with innovative approaches being developed to address the unique needs of children. From advanced diagnostic tools that detect conditions earlier to personalized treatment plans that cater specifically to pediatric patients, healthcare for children is becoming more precise and effective.</p><p>New technologies, such as wearable health monitors and telemedicine, are making it easier for parents and healthcare providers to track and manage children's health. Additionally, cutting-edge treatments for chronic conditions, such as pediatric cancers and congenital diseases, are improving survival rates and quality of life.</p><p>This blog explores these innovations and how they are shaping the future of pediatric healthcare.</p>"
-            }
-        ],
-        "healthcareOurPartners": [
-            "../../assets/images/healthcare/partner/partner-img-one.webp",
-            "../../assets/images/healthcare/partner/partner-img-two.webp",
-            "../../assets/images/healthcare/partner/partner-img-three.webp",
-            "../../assets/images/healthcare/partner/partner-img-four.webp",
-            "../../assets/images/healthcare/partner/partner-img-five.webp",
-            "../../assets/images/healthcare/partner/partner-img-four.webp",
-            "../../assets/images/healthcare/partner/partner-img-one.webp",
-            "../../assets/images/healthcare/partner/partner-img-two.webp"
-        ],
-        "healthcareBlogItemInfo": {
-            "title": "The Importance of Regular Health Check-Ups",
-            "content": "<><p>Regular health check-ups are a crucial part of maintaining overall well-being and early detection of potential health issues.</p><p>Understanding the significance of these check-ups can help individuals take proactive steps towards better health, whether it’s for preventive care, managing chronic conditions, or identifying new health concerns. Essentially, regular health check-ups involve a comprehensive evaluation of your health status by a healthcare professional, including various tests and screenings tailored to your age, gender, and medical history.</p><p>Preventive Care: One of the primary benefits of regular health check-ups is preventive care. By undergoing routine screenings and tests, healthcare providers can detect early signs of diseases such as hypertension, diabetes, and certain cancers, often before symptoms appear.</p><p>Managing Chronic Conditions: For individuals with chronic conditions such as heart disease, asthma, or arthritis, regular health check-ups are essential for monitoring the condition, adjusting treatments, and preventing complications.</p><p>Personalized Health Advice: During a health check-up, doctors provide personalized health advice based on the patient’s lifestyle, family history, and current health status. This may include recommendations on diet, exercise, stress management, and vaccinations.</p><p>Building a Health History: Regular visits to a healthcare provider help build a comprehensive health history, making it easier to identify patterns and make informed decisions about your health. This can be particularly valuable in diagnosing and treating conditions that may develop over time.</p><p>Early Detection Saves Lives: Early detection of serious health conditions can significantly improve treatment outcomes and survival rates. Regular screenings, such as mammograms, colonoscopies, and blood tests, can catch diseases in their earliest stages when they are most treatable.</p><p>Peace of Mind: Knowing that you are taking proactive steps to monitor and maintain your health can provide peace of mind. Regular health check-ups can alleviate anxiety about potential health issues and help you feel more in control of your well-being.</p></>"
-        }
+  {
+    "healthcareSocialLinks": [
+      {
+        "link": "https://www.facebook.com",
+        "name": "facebook"
+      },
+      {
+        "link": "https://www.twitter.com",
+        "name": "twitter"
+      },
+      {
+        "link": "https://www.instagram.com",
+        "name": "instagram"
+      },
+      {
+        "link": "https://www.linkedin.com",
+        "name": "linkedin"
+      }
+    ],
+    "healthcareNavbar": [
+      {
+        "title": "Home",
+        "link": "/"
+      },
+      {
+        "title": "About",
+        "link": "/about"
+      },
+      {
+        "title": "Service",
+        "link": "/service"
+      },
+      {
+        "title": "Blog",
+        "link": "/blog-list"
+      },
+      {
+        "title": "Contact",
+        "link": "/contact"
+      }
+    ],
+    "healthcareBasicInfo": [
+      {
+        "text": "+1 (700) 230-0035",
+        "icon": "BsFillTelephoneFill"
+      },
+      {
+        "text": "no-reply@wpmotif.com",
+        "icon": "HiOutlineMail"
+      },
+      {
+        "text": "36D Street Brooklyn, New York",
+        "icon": "FaLocationDot"
+      }
+    ],
+    "healthcarePopularServices": [
+      {
+        "title": "Cardiology Care",
+        "link": "/"
+      },
+      {
+        "title": "Neurology Services",
+        "link": "/"
+      },
+      {
+        "title": "Pediatric Care",
+        "link": "/"
+      },
+      {
+        "title": "Orthopedic Treatments",
+        "link": "/"
+      }
+    ],
+    "healthcareBannerContent": [
+      {
+        "title": "Prioritize Your Health with Expert Care",
+        "content": "Explore tailored health solutions and expert care designed to meet your needs. Our team is dedicated to supporting your well-being with personalized services.",
+        "buttonText": "Schedule an Appointment",
+        "link": "#",
+        "image": "../../assets/images/placeholder-landscape.webp"
+      },
+      {
+        "title": "Key Strategies for Maintaining Your Health",
+        "content": "Discover essential practices and expert advice for safeguarding your health. Our resources are designed to help you stay informed and proactive about your well-being.",
+        "buttonText": "Book Your Visit",
+        "link": "#",
+        "image": "../../assets/images/placeholder-landscape.webp"
+      },
+      {
+        "title": "Healthy Habits for a Better Life",
+        "content": "Learn about effective healthcare habits and lifestyle changes to improve your overall well-being. Our guidance is rooted in the latest health research and practices.",
+        "buttonText": "Make an Appointment",
+        "link": "#",
+        "image": "../../assets/images/placeholder-landscape.webp"
+      }
+    ],
+    "healthcareCategory": [
+      {
+        "animationAttribute": "fade-down-right",
+        "title": "Schedule Hours",
+        "content": "<ul><li><span>Monday – Friday</span><span>08:00 AM - 18:00 PM</span></li><li><span>Saturday</span><span>09:30 AM - 17:30 PM</span></li><li><span>Sunday</span><span>10:00 AM - 15:30 PM</span></li><li><span>24/7 Service Available</span></li></ul>",
+        "icon": "FaRegCalendarAlt"
+      },
+      {
+        "animationAttribute": "fade-up",
+        "title": "Our Location",
+        "content": "<p>Search our locations to find the one nearest you Get the answers and assurance you deserve with accuracy you can trust.</p><a class='button button-rounded-medium button-transparent button-outline' href='/'>Get DIRECTIONS</a>",
+        "icon": "FaLocationDot"
+      },
+      {
+        "animationAttribute": "fade-down-left",
+        "title": "Emergency Service",
+        "content": "<div class='categories-detail-info'><p>Our Location Emergency Medical Services, more commonly known as EMS, is a system that responds</p></div><div class='categories-info-contact'><div class='contact-number'><span class='title'>Emergency Cases</span><span class='number'>1-800-123-4560</span></div></div>",
+        "icon": "FaUserDoctor"
+      }
+    ],
+    "healthcareAboutSectionFeatures": [
+      {
+        "icon": "BiSolidCheckCircle",
+        "item": "Comprehensive Monthly Checkups"
+      },
+      {
+        "icon": "BiSolidCheckCircle",
+        "item": "Advanced Cosmetic Dentistry"
+      },
+      {
+        "icon": "BiSolidCheckCircle",
+        "item": "Dedicated Medical Team"
+      },
+      {
+        "icon": "BiSolidCheckCircle",
+        "item": "State-of-the-Art Dental X-Rays"
+      }
+    ],
+    "healthcareServices": [
+      {
+        "image": "../../assets/images/placeholder-landscape.webp",
+        "shapeImage": "../../assets/images/healthcare/services/service-shape.webp",
+        "animationAttribute": "zoom-in-up",
+        "name": "Dr. Lenin Michel",
+        "title": "Health & Research",
+        "content": "Advancing medical science through cutting-edge research and innovative studies. Our focus is on improving treatments and global health outcomes.",
+        "buttonText": "Read More",
+        "link": "#"
+      },
+      {
+        "image": "../../assets/images/placeholder-landscape.webp",
+        "shapeImage": "../../assets/images/healthcare/services/service-shape.webp",
+        "animationAttribute": "zoom-in",
+        "name": "Dr. Sophia Carter",
+        "title": "Public Health Initiatives",
+        "content": "Enhancing community health through strategic programs and advocacy. We work collaboratively to address global health challenges and improve public health.",
+        "buttonText": "Learn More",
+        "link": "#"
+      },
+      {
+        "image": "../../assets/images/placeholder-landscape.webp",
+        "shapeImage": "../../assets/images/healthcare/services/service-shape.webp",
+        "animationAttribute": "zoom-in-up",
+        "name": "Dr. Mark Thompson",
+        "title": "Clinical Innovations",
+        "content": "Implementing advanced clinical practices and technologies to optimize patient care and treatment outcomes. We strive to set new standards in healthcare.",
+        "buttonText": "Discover More",
+        "link": "#"
+      }
+    ],
+    "healthcareFaqs": [
+      {
+        "title": "What services does the clinic offer?",
+        "openingIcon": "IoIosArrowDown",
+        "closingIcon": "IoIosArrowDown",
+        "content": "Our clinic is strategically located for easy access, ensuring that you can reach us conveniently from various parts of the community. We also provide accessibility."
+      },
+      {
+        "title": "How can I book an appointment?",
+        "openingIcon": "IoIosArrowDown",
+        "closingIcon": "IoIosArrowDown",
+        "content": "Booking an appointment with us is simple and convenient. You can book online through our website or call our clinic during business hours."
+      },
+      {
+        "title": "What are the clinic's operating hours?",
+        "openingIcon": "IoIosArrowDown",
+        "closingIcon": "IoIosArrowDown",
+        "content": "Our clinic operates Monday to Friday from 8 AM to 6 PM, Saturday from 9:30 AM to 5:30 PM, and Sunday from 10:00 AM to 3:30 PM. We are closed on public holidays."
+      }
+    ],
+    "healthcareTestimonials": [
+      {
+        "stars": "3.5",
+        "content": "Dr. Pelican Steve provided excellent care and really took the time to understand my condition. Their attention to detail and compassionate approach made a big difference in my treatment.",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
+        "name": "Pelican Steve",
+        "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
+        "designation": "Neurologist",
+        "animationAttribute": "fade-down"
+      },
+      {
+        "stars": "4.5",
+        "content": "I had a fantastic experience with Dr. John Doe. Their expertise in dermatology and thoroughness in addressing my concerns were top-notch. Highly recommended for anyone seeking quality skin care.",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
+        "name": "John Doe",
+        "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
+        "designation": "Dermatologist",
+        "animationAttribute": "fade-up"
+      },
+      {
+        "stars": "4.2",
+        "content": "Dr. Emily Brown's insights and treatment strategies have been incredibly effective. Their empathetic approach and thorough evaluations have greatly improved my mental health.",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
+        "name": "Emily Brown",
+        "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
+        "designation": "Psychiatrist",
+        "animationAttribute": "fade-down"
+      },
+      {
+        "stars": "4.7",
+        "content": "Dr. Laura Wilson provided exceptional care for my endocrine issues. Their professional demeanor and the effectiveness of the treatment plan were remarkable. I’m very pleased with the results.",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
+        "name": "Laura Wilson",
+        "imageQuote": "../../assets/images/healthcare/testimonial/quote.svg",
+        "designation": "Endocrinologist",
+        "animationAttribute": "fade-up"
+      }
+    ],
+    "healthcareCounterContent": [
+      {
+        "number": 69,
+        "suffix": "K+",
+        "text": "Satisfied Patients"
+      },
+      {
+        "number": 150,
+        "suffix": "+",
+        "text": "Experienced Doctors"
+      },
+      {
+        "number": 8,
+        "suffix": "Years",
+        "text": "In Practice"
+      },
+      {
+        "number": 120,
+        "suffix": "K+",
+        "text": "Successful Surgeries"
+      }
+    ],
+    "healthcareOurDoctors": [
+      {
+        "name": "Dr. Natalie William",
+        "designation": "Assistant Surgeon",
+        "image": "../../assets/images/placeholder-square.webp",
+        "animationAttribute": "zoom-in-up",
+        "socialLinks": [
+          {
+            "link": "https://www.facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "link": "https://www.twitter.com",
+            "icon": "twitter"
+          },
+          {
+            "link": "https://www.instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "link": "https://www.linkedin.com",
+            "icon": "linkedin"
+          }
+        ]
+      },
+      {
+        "name": "Dr. James Smith",
+        "designation": "Chief Cardiologist",
+        "image": "../../assets/images/placeholder-square.webp",
+        "animationAttribute": "zoom-in-down",
+        "socialLinks": [
+          {
+            "link": "https://www.facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "link": "https://www.twitter.com",
+            "icon": "twitter"
+          },
+          {
+            "link": "https://www.instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "link": "https://www.linkedin.com",
+            "icon": "linkedin"
+          }
+        ]
+      },
+      {
+        "name": "Dr. Linda Johnson",
+        "designation": "Senior Dermatologist",
+        "image": "../../assets/images/placeholder-square.webp",
+        "animationAttribute": "zoom-in-up",
+        "socialLinks": [
+          {
+            "link": "https://www.facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "link": "https://www.twitter.com",
+            "icon": "twitter"
+          },
+          {
+            "link": "https://www.instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "link": "https://www.linkedin.com",
+            "icon": "linkedin"
+          }
+        ]
+      },
+      {
+        "name": "Dr. Michael Brown",
+        "designation": "Orthopedic Surgeon",
+        "image": "../../assets/images/placeholder-square.webp",
+        "animationAttribute": "zoom-in-down",
+        "socialLinks": [
+          {
+            "link": "https://www.facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "link": "https://www.twitter.com",
+            "icon": "twitter"
+          },
+          {
+            "link": "https://www.instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "link": "https://www.linkedin.com",
+            "icon": "linkedin"
+          }
+        ]
+      }
+    ],
+    "healthcareBlogs": [
+      {
+        "title": "Transplantation Techniques & Heart Surgery",
+        "link": "/blog-item-1",
+        "date": "June 11, 2024",
+        "author": "Dr. Emily Carter",
+        "tags": ["Heart Surgery", "Transplantation"],
+        "image": "../../assets/images/placeholder-landscape.webp",
+        "animationAttribute": "fade-right",
+        "description": "Explore the latest advancements in transplantation techniques and heart surgery. This article delves into innovative methods improving patient outcomes and recovery times, highlighting cutting-edge practices in the field.",
+        "content": "<p>Transplantation techniques and heart surgeries have seen significant breakthroughs in recent years. With advancements in surgical procedures, organ preservation, and post-operative care, patient survival rates are at an all-time high.</p><p>New methods, such as minimally invasive surgeries and robotic-assisted procedures, are reducing recovery times and improving outcomes. Moreover, advancements in immunosuppressive drugs are increasing the success rates of heart transplants by reducing the risk of rejection.</p><p>In this blog, we’ll explore how these innovations are transforming the field of heart surgery and making complex procedures safer and more effective for patients.</p>"
+      },
+      {
+        "title": "Advancements in Neurological Treatments",
+        "link": "/blog-item-2",
+        "date": "July 5, 2024",
+        "author": "Dr. Michael Chen",
+        "tags": ["Neurology", "Treatments"],
+        "image": "../../assets/images/placeholder-landscape.webp",
+        "animationAttribute": "zoom-out",
+        "description": "Discover groundbreaking developments in neurological treatments. This blog post covers new therapies and technologies that are enhancing the diagnosis and management of neurological disorders, offering hope for better patient care.",
+        "content": "<p>The field of neurology is constantly evolving, with new treatments emerging that offer better outcomes for patients with neurological conditions. These advancements range from innovative drug therapies to breakthrough technologies like deep brain stimulation and neuroprosthetics.</p><p>Additionally, improvements in diagnostic tools, such as advanced brain imaging techniques, allow for earlier and more accurate detection of neurological diseases. New rehabilitative approaches are also aiding in faster recovery and better long-term management of conditions like stroke, Parkinson’s disease, and epilepsy.</p><p>This article provides an in-depth look at these advancements and what they mean for the future of neurology.</p>"
+      },
+      {
+        "title": "Innovative Approaches to Pediatric Care",
+        "link": "/blog-item-3",
+        "date": "August 20, 2024",
+        "author": "Dr. Lisa Kumar",
+        "tags": ["Pediatrics", "Healthcare"],
+        "image": "../../assets/images/placeholder-landscape.webp",
+        "animationAttribute": "fade-left",
+        "description": "Learn about the latest innovations in pediatric care. This article discusses new approaches and techniques designed to improve healthcare delivery for children, from preventive care to advanced treatments.",
+        "content": "<p>Pediatric care is undergoing a transformation, with innovative approaches being developed to address the unique needs of children. From advanced diagnostic tools that detect conditions earlier to personalized treatment plans that cater specifically to pediatric patients, healthcare for children is becoming more precise and effective.</p><p>New technologies, such as wearable health monitors and telemedicine, are making it easier for parents and healthcare providers to track and manage children's health. Additionally, cutting-edge treatments for chronic conditions, such as pediatric cancers and congenital diseases, are improving survival rates and quality of life.</p><p>This blog explores these innovations and how they are shaping the future of pediatric healthcare.</p>"
+      }
+    ],
+    "healthcareOurPartners": [
+      "../../assets/images/healthcare/partner/partner-img-one.webp",
+      "../../assets/images/healthcare/partner/partner-img-two.webp",
+      "../../assets/images/healthcare/partner/partner-img-three.webp",
+      "../../assets/images/healthcare/partner/partner-img-four.webp",
+      "../../assets/images/healthcare/partner/partner-img-five.webp",
+      "../../assets/images/healthcare/partner/partner-img-four.webp",
+      "../../assets/images/healthcare/partner/partner-img-one.webp",
+      "../../assets/images/healthcare/partner/partner-img-two.webp"
+    ],
+    "healthcareBlogItemInfo": {
+      "title": "The Importance of Regular Health Check-Ups",
+      "content": "<><p>Regular health check-ups are a crucial part of maintaining overall well-being and early detection of potential health issues.</p><p>Understanding the significance of these check-ups can help individuals take proactive steps towards better health, whether it’s for preventive care, managing chronic conditions, or identifying new health concerns. Essentially, regular health check-ups involve a comprehensive evaluation of your health status by a healthcare professional, including various tests and screenings tailored to your age, gender, and medical history.</p><p>Preventive Care: One of the primary benefits of regular health check-ups is preventive care. By undergoing routine screenings and tests, healthcare providers can detect early signs of diseases such as hypertension, diabetes, and certain cancers, often before symptoms appear.</p><p>Managing Chronic Conditions: For individuals with chronic conditions such as heart disease, asthma, or arthritis, regular health check-ups are essential for monitoring the condition, adjusting treatments, and preventing complications.</p><p>Personalized Health Advice: During a health check-up, doctors provide personalized health advice based on the patient’s lifestyle, family history, and current health status. This may include recommendations on diet, exercise, stress management, and vaccinations.</p><p>Building a Health History: Regular visits to a healthcare provider help build a comprehensive health history, making it easier to identify patterns and make informed decisions about your health. This can be particularly valuable in diagnosing and treating conditions that may develop over time.</p><p>Early Detection Saves Lives: Early detection of serious health conditions can significantly improve treatment outcomes and survival rates. Regular screenings, such as mammograms, colonoscopies, and blood tests, can catch diseases in their earliest stages when they are most treatable.</p><p>Peace of Mind: Knowing that you are taking proactive steps to monitor and maintain your health can provide peace of mind. Regular health check-ups can alleviate anxiety about potential health issues and help you feel more in control of your well-being.</p></>"
     }
+  }
 ]
