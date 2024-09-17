@@ -91,10 +91,7 @@ function Footer() {
               </p>
               <FooterForm />
               <p>Your email is safe with us. We don't spam.</p>
-              <div className="social-link-wrapper">
-                <h3 className="site-title site-title-small">Follow Us on</h3>
-               
-              </div>
+             
             </div>
           </div>
           <div className="footer-bottom">

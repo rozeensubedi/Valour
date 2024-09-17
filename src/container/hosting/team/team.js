@@ -5,26 +5,23 @@ import { IoShareSocialSharp } from "react-icons/io5"
 import { graphql, useStaticQuery } from "gatsby"
 function TeamSection({ teamList }) {
   const data = useStaticQuery(graphql`
-    query hostingTeamQL {
-      allHostingJson {
-        edges {
-          node {
-            hostingTeam {
-              altImage
-              designation
-              name
-              socialLinks {
-                link
-                name
-              }
-              image {
-                publicURL
-              }
-            }
+   query hostingTeam2 {
+  allHostingJson {
+    edges {
+      node {
+        hostingTeam {
+          altImage
+          description
+          designation
+          name
+          image {
+            publicURL
           }
         }
       }
     }
+  }
+}
   `)
 
   const {hostingTeam} = data.allHostingJson.edges[0].node;
@@ -45,7 +42,7 @@ function TeamSection({ teamList }) {
         <div className="column-row column-row-collapse ">
           {hostingTeam && hostingTeam.map(
             (
-              { image, altImage, name, designation, socialLinks, description },
+              { image, altImage, name, designation, description },
               index
             ) => {
               return (
@@ -66,7 +63,6 @@ function TeamSection({ teamList }) {
                   sharePlaceholderIcon={
                     <IoShareSocialSharp size={20} color="#fff" />
                   }
-                  socialLinks={socialLinks}
                 />
               )
             }
