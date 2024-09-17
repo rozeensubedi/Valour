@@ -6,29 +6,29 @@ import footerLogo from "../../../common/assets/images/hosting/header/hosting-log
 import FooterForm from "./footer-form/footer-form"
 function Footer() {
   const data = useStaticQuery(graphql`
-    query hostingFooter {
-      allHostingJson {
-        edges {
-          node {
-            hostingNavItems {
-              link
-              subMenuType
-              text
-            }
-            hostingFooterAcceptedPayments {
-              publicURL
-            }
-            hostingSocialLinks {
-              link
-              name
-            }
+   query hostingFooterData {
+  allHostingJson {
+    edges {
+      node {
+        hostingNavItems {
+          link
+          subMenuType
+          text
+          subMenu {
+            link
+            title
           }
+        }
+        hostingFooterAcceptedPayments {
+          publicURL
         }
       }
     }
+  }
+}
   `)
 
-  const {hostingNavItems, hostingFooterAcceptedPayments, hostingSocialLinks} = data.allHostingJson.edges[0].node;
+  const {hostingNavItems, hostingFooterAcceptedPayments} = data.allHostingJson.edges[0].node;
 
   const [hostingLinks, setHostingLinks] = useState([])
   useEffect(() => {
@@ -93,20 +93,7 @@ function Footer() {
               <p>Your email is safe with us. We don't spam.</p>
               <div className="social-link-wrapper">
                 <h3 className="site-title site-title-small">Follow Us on</h3>
-                <div className="social-links">
-                  {hostingSocialLinks &&
-                    hostingSocialLinks.map(({ icon, link }, index) => {
-                      return (
-                        <a
-                          key={`${link}-index`}
-                          href={link}
-                          aria-label="social-icon"
-                        >
-                          {icon}
-                        </a>
-                      )
-                    })}
-                </div>
+               
               </div>
             </div>
           </div>
