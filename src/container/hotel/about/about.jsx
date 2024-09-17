@@ -1,7 +1,6 @@
 import React from "react"
 import AboutStyle from "./about.style"
-import AboutImgOne from "../../../common/assets/images/hotel/about/about-image-one.webp"
-import AboutImgTwo from "../../../common/assets/images/hotel/about/about-image-two.webp"
+import InputPlaceholderSquare from "../../../common/assets/images/placeholder-square.webp"
 import { Link } from "gatsby"
 
 function About() {
@@ -13,7 +12,7 @@ function About() {
             <div className="column column-3 column-sm-12 mb-sm-50">
               <div className="about-image about-left-image">
                 <img
-                  src={AboutImgOne}
+                  src={InputPlaceholderSquare}
                   alt="About section"
                   loading="lazy"
                 />
@@ -36,7 +35,7 @@ function About() {
             </div>
             <div className="column column-3 column-sm-12">
               <div className="about-image about-right-image">
-                <img src={AboutImgTwo} alt="About section" loading="lazy" />
+                <img src={InputPlaceholderSquare} alt="About section" loading="lazy" />
               </div>
             </div>
           </div>

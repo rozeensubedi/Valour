@@ -1,10 +1,10 @@
 import styled from "styled-components"
-import BannerImg from "../../../common/assets/images/hotel/banner/banner-image.webp"
+import InputPlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp";
 
 const BannerStyle = styled.div`
   .site-section.site-banner-section {
     background-color: #000000;
-    background-image: url(${BannerImg});
+    background-image: url(${InputPlaceholderLandscape});
     position: relative;
     color: var(--site-alt-text-color);
     background-position: center center;

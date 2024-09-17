@@ -1,10 +1,10 @@
 import styled from "styled-components"
-import ServicebgImg from "../../../common/assets/images/hotel/service/service-bg.webp"
+import InputPlaceholderSquare from "../../../common/assets/images/placeholder-square.webp";
 
 const ServicesStyle = styled.section`
   .site-section.site-service-section {
     position: relative;
-    background-image: url(${ServicebgImg});
+    background-image: url(${InputPlaceholderSquare});
     background-position: bottom center;
     background-size: cover;
     margin-top: 0;

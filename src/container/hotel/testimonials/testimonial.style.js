@@ -1,10 +1,10 @@
 import styled from "styled-components"
-import TestimonialImg from "../../../common/assets/images/hotel/testimonials/testimonial-bg.webp"
+import InputPlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp";
 
 const TestimonialStyle = styled.section`
   .site-section.site-testimonial-section {
     position: relative;
-    background-image: url(${TestimonialImg});
+    background-image: url(${InputPlaceholderLandscape});
     background-position: center center;
     background-size: cover;
     padding: 15rem 0;

@@ -233,17 +233,17 @@
     ],
     "cryptoGetStartedSteps": [
       {
-        "image": "../../assets/images/crypto/get-started/started-image-one.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "title": "Verify Your Identity",
         "content": "Complete KYC to access all features and comply with regulations."
       },
       {
-        "image": "../../assets/images/crypto/get-started/started-image-two.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "title": "Secure Your Account",
         "content": "Enable 2FA and use a strong password to protect your account."
       },
       {
-        "image": "../../assets/images/crypto/get-started/started-image-three.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "title": "Deposit Funds",
         "content": "Add funds to your wallet to start trading and investing."
       }
@@ -252,7 +252,7 @@
       {
         "name": "Li Qin Kuo",
         "designation": "Blockchain Architect",
-        "image": "../../assets/images/crypto/team/team-image-one.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -277,7 +277,7 @@
       {
         "name": "Kent S. Galloway",
         "designation": "Lead Contract Developer",
-        "image": "../../assets/images/crypto/team/team-image-two.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -302,7 +302,7 @@
       {
         "name": "Sophia Martinez",
         "designation": "Chief Technology Officer",
-        "image": "../../assets/images/crypto/team/team-image-three.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -327,7 +327,7 @@
       {
         "name": "Yuvhen Oleksiy",
         "designation": "Marketing Strategist",
-        "image": "../../assets/images/crypto/team/team-image-four.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -352,7 +352,7 @@
       {
         "name": "Gerardo Arambula",
         "designation": "Marketer",
-        "image": "../../assets/images/crypto/team/team-image-five.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -377,7 +377,7 @@
       {
         "name": "Candida Young",
         "designation": "Entrepreneur",
-        "image": "../../assets/images/crypto/team/team-image-six.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -402,7 +402,7 @@
       {
         "name": "Matthew Hudgins",
         "designation": "Blockchain Entrepreneur",
-        "image": "../../assets/images/crypto/team/team-image-seven.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -427,7 +427,7 @@
       {
         "name": "Sherry Buttram",
         "designation": "Fin-Tech Investor",
-        "image": "../../assets/images/crypto/team/team-image-eight.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "socialLinkOne": [
           {
             "text": "Facebook",
@@ -535,7 +535,7 @@
         "date": "30/08/2024",
         "time": "11:00 AM",
         "link": "/",
-        "image": "../../assets/images/crypto/events/event-image-one.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       },
       {
         "location": "Singapore",
@@ -543,7 +543,7 @@
         "date": "05/09/2024",
         "time": "2:00 PM",
         "link": "/",
-        "image": "../../assets/images/crypto/events/event-image-two.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       },
       {
         "location": "Tokyo, Japan",
@@ -551,7 +551,7 @@
         "date": "12/09/2024",
         "time": "10:00 AM",
         "link": "/",
-        "image": "../../assets/images/crypto/events/event-image-three.webp"
+        "image": "../../assets/images/placeholder-square.webp"
       }
     ],
     "cryptoFooterList": [

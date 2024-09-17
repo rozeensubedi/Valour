@@ -1,9 +1,9 @@
 import React from "react"
 import AboutStyle from "./about.style"
-import AboutImg from "../../../common/assets/images/crypto/about/about-image.webp"
 import { FaSquare } from "react-icons/fa"
 import ShapeRight from "../shape-right/shape-right"
 import { graphql, Link, useStaticQuery } from "gatsby"
+import InputImageSquare from "../../../common/assets/images/placeholder-square.webp";
 
 function About() {
   const data = useStaticQuery(graphql`
@@ -28,7 +28,7 @@ function About() {
             <div className="column column-6 column-md-12 column-sm-12 mb-md-40 mb-sm-40">
               <div className="about-image-content">
                 <img
-                  src={AboutImg}
+                  src={InputImageSquare}
                   alt="Cryptoland Theme Overview"
                   loading="lazy"
                 />

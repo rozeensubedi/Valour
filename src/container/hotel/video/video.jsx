@@ -1,6 +1,5 @@
 import React from "react"
 import VideoStyle from "./video.style"
-import VideoOne from "../../../common/assets/images/hotel/video/video-one.mp4"
 
 function Video() {
   return (
@@ -51,7 +50,7 @@ function Video() {
                   aria-label="Video showcasing summer vacation at our resort"
                   aria-live="polite"
                 >
-                  <source src={VideoOne} type="video/mp4" />
+                  <source src="" type="video/mp4" />
                 </video>
               </div>
             </div>

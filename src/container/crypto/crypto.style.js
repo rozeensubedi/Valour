@@ -1,5 +1,5 @@
 import { createGlobalStyle } from "styled-components"
-import LoginImage from "../../common/assets/images/crypto/header/login-image.webp"
+import InputImagePortrait from "../../common/assets/images/placeholder-portrait.webp";
 
 const CryptoGlobalStyle = createGlobalStyle`
   :root {
@@ -30,7 +30,7 @@ p{
   color: #888E9E;
 }
 .form-wrapper.form-user-access .section-one{
-    background-image: url(${LoginImage});
+    background-image: url(${InputImagePortrait});
     background-size: cover;
     background-repeat: no-repeat;
     background-position: bottom center;
