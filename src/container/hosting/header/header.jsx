@@ -118,7 +118,7 @@ function Header() {
                     hostingNavItems.map((item, index) => {
                       return (
                         <div key={`swipeableNavItem${index}`} className="">
-                          <li
+                          <button
                             onKeyDown={e => {
                               changeSubMenuSetting(e.currentTarget)
                             }}
@@ -129,7 +129,7 @@ function Header() {
                           >
                             <span className="sub-menu-title">{item.text}</span>
                             {item.subMenu && <MdOutlineKeyboardArrowDown />}
-                          </li>
+                          </button>
                           {item.subMenu && (
                             <ul className="submenu-list">
                               {item.subMenu.map((subMenuItem, index) => {
