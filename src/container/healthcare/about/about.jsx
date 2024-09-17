@@ -1,7 +1,5 @@
 import React from "react"
-import AboutImgOne from "../../../common/assets/images/healthcare/about/about-one.webp"
-import AboutImgTwo from "../../../common/assets/images/healthcare/about/about-two.webp"
-import AboutImgThree from "../../../common/assets/images/healthcare/about/about-three.webp"
+import PlaceholderSquare from "../../../common/assets/images/placeholder-square.webp"
 import AboutStyle from "./about.style"
 import { graphql, Link, useStaticQuery } from "gatsby"
 import { socialIcons } from "../../../common/data/social-icons"
@@ -36,11 +34,11 @@ function About() {
             >
               <div className="about-left-content">
                 <div className="about-image-one">
-                  <img src={AboutImgOne} alt="About" />
-                  <img src={AboutImgTwo} alt="About" />
+                  <img src={PlaceholderSquare} alt="About" />
+                  <img src={PlaceholderSquare} alt="About" />
                 </div>
                 <div className="about-image-two">
-                  <img src={AboutImgThree} alt="About" />
+                  <img src={PlaceholderSquare} alt="About" />
                 </div>
               </div>
             </div>

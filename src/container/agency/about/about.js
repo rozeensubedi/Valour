@@ -1,6 +1,6 @@
 import React, { memo } from "react"
-import aboutImageOne from "../../../common/assets/images/agency/about-us/about-image-one.webp"
-import aboutImageTwo from "../../../common/assets/images/agency/about-us/about-image-two.webp"
+import PlaceholderPortrait from "../../../common/assets/images/placeholder-portrait.webp"
+import PlaceholderSquare from "../../../common/assets/images/placeholder-square.webp"
 import { AboutStyle } from "./about.style"
 import { Link } from "gatsby"
 const About = memo(() => {
@@ -31,14 +31,14 @@ const About = memo(() => {
               <div className="about-section-image">
                 <div className="about-image about-image-one">
                   <img
-                    src={aboutImageOne}
+                    src={PlaceholderPortrait}
                     alt="about-us-img"
                     loading="lazy"
                   ></img>
                 </div>
                 <div className="about-image about-image-two">
                   <img
-                    src={aboutImageTwo}
+                    src={PlaceholderSquare}
                     alt="about-us-img"
                     loading="lazy"
                   ></img>

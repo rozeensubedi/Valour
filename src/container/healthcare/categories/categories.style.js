@@ -1,21 +1,20 @@
 import styled from "styled-components"
-import CategoriesImgThree from "../../../common/assets/images/healthcare/categories/categories-img-three.webp"
+import PlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 
 const CategoriesStyle = styled.section`
-  
   .site-categories-section .column-4:nth-child(2) .categories-detail,
   .site-categories-section .column-4:nth-child(2) .categories-image {
     background-color: var(--site-secondary-color);
   }
   .site-categories-section .column-4:nth-child(3) .categories-detail {
-    background-image: url(${CategoriesImgThree});
+    background-image: url(${PlaceholderLandscape});
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     position: relative;
     z-index: 1;
   }
-  .categories-detail .site-title{
+  .categories-detail .site-title {
     color: var(--site-alt-text-color);
   }
   .site-categories-section .column-4:nth-child(3) .categories-detail:before {

@@ -1,5 +1,5 @@
 import React, { useState } from "react"
-import FaqImage from "../../../common/assets/images/agency/faq/faq.webp"
+import PlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 import { FaqStyle } from "./faq.style.js"
 import AccordianItem from "./accordian-item"
 import { graphql, useStaticQuery } from "gatsby"
@@ -20,7 +20,6 @@ function Faq() {
   `)
 
   const { agencyFaqs } = data.allAgencyJson.edges[0].node
-
 
   const [expanded, setExpanded] = useState("panel0")
   const handleChange = panel => {
@@ -44,8 +43,7 @@ function Faq() {
                     {agencyFaqs &&
                       agencyFaqs.map((item, idx) => {
                         return (
-                          <li className="mb-30" key={`${item.title}-${idx}`}
->
+                          <li className="mb-30" key={`${item.title}-${idx}`}>
                             <AccordianItem
                               title={item.title}
                               content={item.content}
@@ -65,7 +63,13 @@ function Faq() {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="faq-right-content">
                 <div className="faq-section-image">
-                  <img src={FaqImage} alt="FAQ Section" loading="lazy" height="100%" width="100%" />
+                  <img
+                    src={PlaceholderLandscape}
+                    alt="FAQ Section"
+                    loading="lazy"
+                    height="100%"
+                    width="100%"
+                  />
                 </div>
                 <span>Why Choose Us</span>
               </div>
