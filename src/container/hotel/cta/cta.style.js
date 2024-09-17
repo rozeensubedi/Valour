@@ -1,10 +1,10 @@
 import styled from "styled-components"
-import CtaImg from "../../../common/assets/images/hotel/cta/cta-image.webp"
+import InputPlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 
 const CtaStyle = styled.section`
   .site-section.site-cta-section {
     position: relative;
-    background-image: url(${CtaImg});
+    background-image: url(${InputPlaceholderLandscape});
     background-position: right center;
     background-repeat: no-repeat;
     background-size: cover;
