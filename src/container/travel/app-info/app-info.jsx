@@ -1,7 +1,7 @@
 import React from "react"
 import AppInfoStyle from "./app-info.style"
-import AppImgOne from "../../../common/assets/images/travel/app-info/app-image-one.webp"
-import AppImgTwo from "../../../common/assets/images/travel/app-info/app-image-two.webp"
+import PlaceholderSquare from "../../../common/assets/images/placeholder-square.webp"
+import PlaceholderPortrait from "../../../common/assets/images/placeholder-portrait.webp"
 import { IoLogoApple } from "react-icons/io5"
 import AppInfoItem from "./app-info-item/app-info-item"
 import { FaCheck } from "react-icons/fa6"
@@ -17,22 +17,20 @@ function AppInfo() {
               <div className="app-image-area mb-50">
                 <div className="app-image app-image-one">
                   <img
-                    src={AppImgOne}
+                    src={PlaceholderPortrait}
                     alt="App feature 1"
                     height={"100%"}
                     width={"100%"}
                     loading="lazy"
-
                   />
                 </div>
                 <div className="app-image app-image-two">
                   <img
-                    src={AppImgTwo}
+                    src={PlaceholderSquare}
                     alt="App feature 2"
                     height={"100%"}
                     width={"100%"}
                     loading="lazy"
-
                   />
                 </div>
               </div>
@@ -40,31 +38,52 @@ function AppInfo() {
             <div className="column column-6 column-sm-12">
               <header className="section-header">
                 <h2 className="site-title site-title-large mb-20">
-                Get 5% Off Your First Booking with Us!
+                  Get 5% Off Your First Booking with Us!
                 </h2>
                 <div className="section-subtitle">
-                 We don’t just build travel experiences, we craft memorable journeys. Our commitment is to provide personalized, approachable service for all your travel needs.
-
+                  We don’t just build travel experiences, we craft memorable
+                  journeys. Our commitment is to provide personalized,
+                  approachable service for all your travel needs.
                 </div>
               </header>
               <div className="app-features-list  mb-20">
                 <ul>
-                <AppInfoItem
-      title="Fast Generation"
-      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-    />
-    <AppInfoItem
-      title="Superior Audio "
-      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-    />
-    <AppInfoItem
-      title="Intuitive Interface"
-      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-    />
-    <AppInfoItem
-      title="Customizable Features"
-      icon={<FaCheck size={23} color="var(--site-secondary-bg-color)" />}
-    />
+                  <AppInfoItem
+                    title="Fast Generation"
+                    icon={
+                      <FaCheck
+                        size={23}
+                        color="var(--site-secondary-bg-color)"
+                      />
+                    }
+                  />
+                  <AppInfoItem
+                    title="Superior Audio "
+                    icon={
+                      <FaCheck
+                        size={23}
+                        color="var(--site-secondary-bg-color)"
+                      />
+                    }
+                  />
+                  <AppInfoItem
+                    title="Intuitive Interface"
+                    icon={
+                      <FaCheck
+                        size={23}
+                        color="var(--site-secondary-bg-color)"
+                      />
+                    }
+                  />
+                  <AppInfoItem
+                    title="Customizable Features"
+                    icon={
+                      <FaCheck
+                        size={23}
+                        color="var(--site-secondary-bg-color)"
+                      />
+                    }
+                  />
                 </ul>
               </div>
               <div className="app-button-list">

@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import SubscribeImg from "../../../common/assets/images/travel/subscribe-area/subscribe-image.webp"
+import PlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 
 const SubscribeAreaStyle = styled.section`
   .site-section.site-subscribe-section {
@@ -14,7 +14,7 @@ const SubscribeAreaStyle = styled.section`
     color: var(--site-alt-text-color);
   }
   .subscribe-left-content {
-    background-image: url(${SubscribeImg});
+    background-image: url(${PlaceholderLandscape});
     background-size: cover;
     background-position: top center;
     position: relative;
