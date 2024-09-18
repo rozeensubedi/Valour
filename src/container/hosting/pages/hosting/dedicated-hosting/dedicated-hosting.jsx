@@ -3,7 +3,7 @@ import Layout from "../../../layout"
 import Faq from "../../../faq/faq"
 import Pricing from "../../../pricing/pricing"
 import Cta from "../../../cta/cta"
-import PageImage from "../../../../../common/assets/images/hosting/page-banner/dedicated-page-image.webp"
+import PlaceholderLandscape from "../../../../../common/assets/images/placeholder-landscape.webp"
 import SearchDomain from "../../../search-domain/search-domain"
 
 function DedicatedHosting() {
@@ -13,7 +13,7 @@ function DedicatedHosting() {
       bannerTitle="Powerful Dedicated Hosting Solutions"
       bannerContent="Experience unmatched performance and control with our dedicated hosting plans. Perfect for high-traffic websites and resource-intensive applications."
       buttonText="Get Started"
-      bannerImage={PageImage}
+      bannerImage={PlaceholderLandscape}
       bannerImageAlt="Dedicated Hosting Page Banner"
     >
       <Pricing />
