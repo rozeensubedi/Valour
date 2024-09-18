@@ -1,6 +1,6 @@
 import React from "react"
 import { BannerStyle } from "./banner.style"
-import bannerImage from "../../../common/assets/images/hosting/banner/banner-image.svg"
+import PlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 import BannerFeatureItem from "./banner-feature-item/banner-feature-item"
 import { graphql, Link, useStaticQuery } from "gatsby"
 
@@ -20,7 +20,7 @@ function Banner({ bannerFeatureItems }) {
     }
   `)
 
-  const { hostingBannerFeatureItems } = data.allHostingJson.edges[0].node;
+  const { hostingBannerFeatureItems } = data.allHostingJson.edges[0].node
 
   return (
     <BannerStyle className="site-section site-banner-section">
@@ -74,7 +74,7 @@ function Banner({ bannerFeatureItems }) {
           </div>
           <div className="column column-6 column-sm-12">
             <div className="banner-image">
-              <img src={bannerImage} alt="Banner" />
+              <img src={PlaceholderLandscape} alt="Banner" />
             </div>
           </div>
         </div>
