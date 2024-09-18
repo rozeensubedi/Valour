@@ -2,7 +2,7 @@ import React from "react"
 import DiscountAreaStyle from "./discount-area.style"
 import { Link } from "gatsby"
 import { IoRibbonSharp } from "react-icons/io5"
-import DiscountImg from "../../../common/assets/images/travel/discount/discount-image.webp"
+import PlaceholderPortrait from "../../../common/assets/images/placeholder-portrait.webp"
 import DiscountItem from "./discount-item/discount-item"
 
 function DiscountArea() {
@@ -50,7 +50,7 @@ function DiscountArea() {
         </div>
         <div className="discount-image">
           <img
-            src={DiscountImg}
+            src={PlaceholderPortrait}
             alt="Special discount offer"
             height={"100%"}
             width={"100%"}

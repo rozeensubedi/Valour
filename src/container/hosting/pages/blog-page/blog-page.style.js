@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import blogImg from "../../../../common/assets/images/hosting/blog/blog-img.webp"
+import PlaceholderLandscape from "../../../../common/assets/images/placeholder-landscape.webp"
 
 const BlogPageStyle = styled.div`
   --site-heading-color: #fff;
@@ -8,7 +8,7 @@ const BlogPageStyle = styled.div`
     position: relative;
     color: var(--site-alt-text-color);
     padding: 12rem 0;
-    background-image: url(${blogImg});
+    background-image: url(${PlaceholderLandscape});
     margin-bottom: 5rem;
   }
   .blog-page-banner: before {

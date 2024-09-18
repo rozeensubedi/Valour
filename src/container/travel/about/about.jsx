@@ -1,7 +1,6 @@
 import React from "react"
 import AboutStyle from "./about.style"
-import AboutImgOne from "../../../common/assets/images/travel/about/about-image-one.webp"
-import AboutImgTwo from "../../../common/assets/images/travel/about/about-image-two.webp"
+import PlaceholderSquare from "../../../common/assets/images/placeholder-square.webp"
 import AboutIcon from "../../../common/assets/images/travel/about/about-icon-three.webp"
 import AboutItem from "./about-item/about-item"
 import { graphql, Link, useStaticQuery } from "gatsby"
@@ -39,7 +38,7 @@ function About() {
               <div className="about-left-content">
                 <div className="about-image about-image-one">
                   <img
-                    src={AboutImgOne}
+                    src={PlaceholderSquare}
                     alt="About one"
                     height={"100%"}
                     width={"100%"}
@@ -58,7 +57,7 @@ function About() {
                     />
                   </span>
                   <img
-                    src={AboutImgTwo}
+                    src={PlaceholderSquare}
                     alt="About two"
                     height={"100%"}
                     width={"100%"}

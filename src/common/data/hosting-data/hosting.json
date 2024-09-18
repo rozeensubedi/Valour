@@ -20,56 +20,56 @@
     ],
     "hostingTeam": [
       {
-        "image": "../../../common/assets/images/hosting/team/team-1.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "Chief Technology Officer",
         "name": "Bethany Anthony",
         "description": "Leads technical strategies and innovations, ensuring our hosting solutions are secure and cutting-edge."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-2.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "Project Manager",
         "name": "Lucas Portus",
         "description": "Manages projects to deliver efficient solutions and exceptional service, ensuring seamless user experiences."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-3.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "Chief Operating Officer",
         "name": "Sarah Lee",
         "description": "Oversees daily operations, streamlining processes for efficient and smooth service delivery."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-4.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "HR Manager",
         "name": "James Smith",
         "description": "Leads recruitment and employee development, fostering a positive work environment and team growth."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-5.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "Systems Administrator",
         "name": "Claude C. Gray",
         "description": "Maintains and optimizes our server infrastructure, ensuring reliable performance and security."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-6.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "Web Developer",
         "name": "Grace Fowler",
         "description": "Creates user-friendly, responsive websites to enhance functionality and performance."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-7.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "DevOps Engineer",
         "name": "Robert P. Dunn",
         "description": "Streamlines development and operations, automating processes for efficient deployment and service reliability."
       },
       {
-        "image": "../../../common/assets/images/hosting/team/team-8.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "altImage": "Our Team",
         "designation": "Network Engineer",
         "name": "Milla Monckton",
@@ -252,7 +252,7 @@
     ],
     "hostingBlogItems": [
       {
-        "image": "../../../common/assets/images/hosting/blog/blog-img-three.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "link": "/blog-item-1",
         "title": "How Does Website Hosting Work?",
         "publishedAt": "June 16, 2024",
@@ -262,7 +262,7 @@
         "content": "<p>Website hosting is the backbone of your online presence, enabling your website to be accessible to users across the internet.</p><p>Understanding how website hosting works is essential for anyone looking to establish a digital footprint, whether it’s a personal blog, a business website, or an online store. In essence, website hosting involves storing your website’s files and data on a server, making them available to visitors who type in your domain name.</p><p>Server basics: A server is a powerful computer that’s always connected to the internet. Hosting companies maintain these servers in data centers, equipped with high-speed internet connections, backup power supplies, and security measures to ensure continuous website availability.</p><p>Uploading Website Files: When you create a website, you generate various files such as HTML, CSS, JavaScript, images, and videos. These files collectively form your website’s content. These files need to be uploaded to a server for others to access.</p><p>Domain Name System (DNS): Every website has an associated domain name (e.g., www.example.com). When a user enters your domain name in their web browser, the browser sends a request to a Domain Name System (DNS) server to translate the human-readable domain into an IP address, which is a unique numerical identifier for a server.</p><p>Hosting Servers and IP Address: The DNS server directs the request to the hosting company’s server associated with your domain name. Each server has an IP address. Think of this like the street address of a physical location on the internet.</p><p>Retrieving Website Content: Once the browser knows the IP address, it connects to the hosting server and requests the website’s files. The server then sends the requested files back to the browser, which assembles and displays the web page to the user.</p>"
       },
       {
-        "image": "../../../common/assets/images/hosting/blog/blog-img-four.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "link": "/blog-item-2",
         "title": "How Can I Host My Own Website?",
         "publishedAt": "June 18, 2024",
@@ -272,7 +272,7 @@
         "content": "<p>Hosting your own website can seem like a daunting task, but with the right tools and understanding, it’s quite achievable. There are two main methods for hosting your website: using a web hosting provider or setting up your own server.</p><p>Option 1: Using a Web Hosting Provider – This is the most common and easiest method. You choose a hosting plan, upload your website’s files, and the provider takes care of server management, maintenance, and security. Popular hosting providers include Bluehost, HostGator, and GoDaddy.</p><p>Option 2: Hosting Your Own Server – If you’re more tech-savvy, you can host your website on your own server. This involves setting up a computer with server software like Apache or Nginx and ensuring it has a static IP address. You’ll also need to configure DNS settings, handle security updates, and ensure the server stays online 24/7.</p><p>Domain Name Registration: Whichever option you choose, you’ll need to register a domain name (yourwebsite.com) so users can find your site. Many hosting providers offer domain registration services as well.</p><p>Server Setup: If you’re self-hosting, you’ll need to install software like cPanel or Plesk to manage your server, configure firewall settings, and set up secure connections via SSL certificates.</p><p>Maintaining Uptime: One of the biggest challenges of self-hosting is ensuring your server is always online. Power outages or internet connectivity issues can cause downtime, so it's important to have backup systems in place.</p>"
       },
       {
-        "image": "../../../common/assets/images/hosting/blog/blog-img-five.webp",
+        "image": "../../../common/assets/images/placeholder-landscape.webp",
         "link": "/blog-item-3",
         "title": "Do You Offer a Script Auto-Installer?",
         "publishedAt": "June 20, 2024",
@@ -336,79 +336,21 @@
         "link": "/domain"
       }
     ],
-    "hostingTeamList": [
-      {
-        "image": "../../../common/assets/images/hosting/team/team-1.webp",
-        "altImage": "Our Team",
-        "designation": "Chief Technology Officer",
-        "name": "Bethany Anthony",
-        "description": "Leads technical strategies and innovations, ensuring our hosting solutions are secure and cutting-edge."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-2.webp",
-        "altImage": "Our Team",
-        "designation": "Project Manager",
-        "name": "Lucas Portus",
-        "description": "Manages projects to deliver efficient solutions and exceptional service, ensuring seamless user experiences."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-3.webp",
-        "altImage": "Our Team",
-        "designation": "Chief Operating Officer",
-        "name": "Sarah Lee",
-        "description": "Oversees daily operations, streamlining processes for efficient and smooth service delivery."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-4.webp",
-        "altImage": "Our Team",
-        "designation": "HR Manager",
-        "name": "James Smith",
-        "description": "Leads recruitment and employee development, fostering a positive work environment and team growth."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-5.webp",
-        "altImage": "Our Team",
-        "designation": "Systems Administrator",
-        "name": "Claude C. Gray",
-        "description": "Maintains and optimizes our server infrastructure, ensuring reliable performance and security."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-6.webp",
-        "altImage": "Our Team",
-        "designation": "Web Developer",
-        "name": "Grace Fowler",
-        "description": "Creates user-friendly, responsive websites to enhance functionality and performance."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-7.webp",
-        "altImage": "Our Team",
-        "designation": "DevOps Engineer",
-        "name": "Robert P. Dunn",
-        "description": "Streamlines development and operations, automating processes for efficient deployment and service reliability."
-      },
-      {
-        "image": "../../../common/assets/images/hosting/team/team-8.webp",
-        "altImage": "Our Team",
-        "designation": "Network Engineer",
-        "name": "Milla Monckton",
-        "description": "Designs and manages network infrastructure, ensuring robust connectivity and optimal performance."
-      }
-    ],
     "hostingTestimonialItems": [
       {
-        "image": "../../../common/assets/images/hosting/testimonials/client-one.webp",
+        "image": "../../../common/assets/images/placeholder-square.webp",
         "infoContent": "Working with this team has been a game changer for our online presence. Their hosting is not only fast and reliable but also backed by outstanding support. We feel confident knowing our website is in good hands.",
         "title": "Jason Reynolds",
         "semiTitle": "CEO, TechWave Innovations"
       },
       {
-        "image": "../../../common/assets/images/hosting/testimonials/client-two.webp",
+        "image": "../../../common/assets/images/placeholder-square.webp",
         "infoContent": "The service we've received is top-notch. With their reliable hosting and robust cloud solutions, we've never had to worry about downtime. Their scalability perfectly matches our expanding needs.",
         "title": "Laura Kim",
         "semiTitle": "COO, Nexus Global"
       },
       {
-        "image": "../../../common/assets/images/hosting/testimonials/client-three.webp",
+        "image": "../../../common/assets/images/placeholder-square.webp",
         "infoContent": "Choosing their hosting services was a fantastic decision. We've experienced faster load times, improved security, and stellar support. Our online performance has greatly benefited from their expertise.",
         "title": "Daniel Lewis",
         "semiTitle": "Founder, NextGen Ventures"
