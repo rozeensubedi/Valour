@@ -45,9 +45,7 @@ function Hosting() {
         <LazySearchDomain />
         <LazyContactUs />
         <LazyBlogSection />
-        <LazyFooter
-          
-        />
+        <LazyFooter />
       </Suspense>
     </>
   )
