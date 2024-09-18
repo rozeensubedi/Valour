@@ -2,7 +2,7 @@ import React from "react"
 import Layout from "../../layout"
 import Faq from "../../faq/faq"
 import ContactUs from "../../contact-us/contact-us"
-import PageImage from "../../../../common/assets/images/hosting/page-banner/faq-page-image.webp"
+import PlaceholderLandscape from "../../../../common/assets/images/placeholder-landscape.webp"
 
 function FaqPage() {
   return (
@@ -13,7 +13,7 @@ function FaqPage() {
                     the process requires some technical knowledge since a single
                     mistake can break your entire site "
       buttonText="Ask a Question"
-      bannerImage={PageImage}
+      bannerImage={PlaceholderLandscape}
       bannerImageAlt="Page Banner"
     >
       <Faq />

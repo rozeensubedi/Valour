@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import ServiceImg from "../../../common/assets/images/portfolio/service/service-image.webp"
+import InputImagePortrait from "../../../../src/common/assets/images/placeholder-portrait.webp"
 
 const ServiceStyle = styled.section`
   .service-section-content {
@@ -56,7 +56,7 @@ const ServiceStyle = styled.section`
     height: 100%;
     background-color: #000;
     border-radius: 2rem;
-    background-image: url(${ServiceImg});
+    background-image: url(${InputImagePortrait});
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;

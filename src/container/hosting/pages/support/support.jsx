@@ -1,6 +1,6 @@
 import React from "react"
 import Layout from "../../layout"
-import PageImage from "../../../../common/assets/images/hosting/page-banner/support-page-image.webp"
+import PlaceholderLandscape from "../../../../common/assets/images/placeholder-landscape.webp"
 import About from "../../about/about"
 import Services from "../../services/services"
 import Testimonial from "../../testimonial/testimonial"
@@ -13,10 +13,10 @@ function SupportPage() {
       bannerTitle="Expert And Friendly Hosting Support"
       bannerContent="Our support team is famous for being fast, friendly and helpful. Our customers confirm. "
       buttonText="Support"
-      bannerImage={PageImage}
+      bannerImage={PlaceholderLandscape}
       bannerImageAlt="Page Banner Image"
     >
-      <About  />
+      <About />
       <Services />
       <ContactUs />
       <Testimonial />

@@ -1,8 +1,8 @@
 import React, { useState } from "react"
 import FaqStyle from "./faq.style"
-import FaqImgOne from "../../../common/assets/images/charity/faq/faq-image-one.webp"
-import FaqImgTwo from "../../../common/assets/images/charity/faq/faq-image-two.webp"
-import FaqImgThree from "../../../common/assets/images/charity/faq/faq-image-three.webp"
+import InputImageSquareOne from "../../../../src/common/assets/images/placeholder-square.webp"
+import InputImagePortrait from "../../../../src/common/assets/images/placeholder-portrait.webp"
+import InputImageSquareTwo from "../../../../src/common/assets/images/placeholder-square.webp"
 import AccordianItem from "../../../common/components/faq-item"
 import {
   MdOutlineKeyboardArrowUp,
@@ -78,17 +78,17 @@ function Faq({ faqs }) {
               <div className="faq-content-image">
                 <div className="faq-image faq-image-one">
                   <img
-                    src={FaqImgOne}
+                    src={InputImageSquareOne}
                     alt="FAQ section one"
                     loading="lazy"
                   />
                 </div>
                 <div className="faq-image faq-image-two">
-                  <img src={FaqImgTwo} alt="Faq section" loading="lazy" />
+                  <img src={InputImagePortrait} alt="Faq section" loading="lazy" />
                 </div>
                 <div className="faq-image faq-image-three">
                   <img
-                    src={FaqImgThree}
+                    src={InputImageSquareTwo}
                     alt="Faq section"
                     loading="lazy"
                   />
