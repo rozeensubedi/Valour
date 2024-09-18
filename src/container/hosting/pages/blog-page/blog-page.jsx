@@ -2,15 +2,13 @@ import React from "react"
 import BlogPageStyle from "./blog-page.style"
 import Header from "../../header/header"
 import HostingStyle from "../../hosting.style"
-import  data  from "../../../../common/data/hosting-data/hosting.json"
+import data from "../../../../common/data/hosting-data/hosting.json"
 import Footer from "../../footer/footer"
 import { MdKeyboardDoubleArrowRight } from "react-icons/md"
 import BlogDetailContent from "../../../../common/components/blog-detail-content"
 
 function BlogPage({ pageContext }) {
   const { blogItem } = pageContext
-
-  
 
   return (
     <>
@@ -40,7 +38,11 @@ function BlogPage({ pageContext }) {
             </div>
           </div>
         </div>
-        <BlogDetailContent title={blogItem.title} blogs={data[0].hostingBlogItems} image={blogItem.image}>
+        <BlogDetailContent
+          title={blogItem.title}
+          blogs={data[0].hostingBlogItems}
+          image={blogItem.image}
+        >
           {blogItem.content}
         </BlogDetailContent>
         <Footer />
