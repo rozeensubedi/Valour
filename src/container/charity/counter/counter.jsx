@@ -75,7 +75,7 @@ function Counter() {
                       ) : null}
 
                       <h3 className="site-title site-title-large">
-                        <CountUp end={number} start={isVisible ? 0 : number}>
+                        <CountUp end={number} start={isVisible ? 0 : number} duration={2}>
                           {({ countUpRef }) => (
                             <span ref={countUpRef} />
                           )}

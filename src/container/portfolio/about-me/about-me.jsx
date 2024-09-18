@@ -1,7 +1,7 @@
 import React from "react"
 import AboutMeStyle from "./about-me.style"
 import { MdArrowOutward } from "react-icons/md"
-import IntroImage from "../../../common/assets/images/portfolio/about/about-image.webp"
+import InputImagePortrait from "../../../../src/common/assets/images/placeholder-portrait.webp"
 import { graphql, Link, useStaticQuery } from "gatsby"
 
 function AboutMe() {
@@ -29,7 +29,7 @@ function AboutMe() {
           <div className="column-row">
             <div className="column column-6 column-sm-12 mb-sm-30">
               <div className="about-content-image">
-                <img src={IntroImage} alt="Mark Henry, Product Designer" loading="lazy"/>
+                <img src={InputImagePortrait} alt="Mark Henry, Product Designer" loading="lazy"/>
                 <div className="experince-year-detail">
                   <span className="experince-year-number">14+</span>
                   <span className="experince-year-title">

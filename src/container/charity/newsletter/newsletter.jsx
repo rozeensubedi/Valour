@@ -1,6 +1,6 @@
 import React from "react"
 import NewsletterStyle from "./newsletter.style"
-import NewsletterImage from "../../../common/assets/images/charity/newsletter/newsletter.jpg"
+import InputImageLandscape from "../../../../src/common/assets/images/placeholder-landscape.webp"
 
 function Newsletter() {
   const handleSubmit = event => {
@@ -14,7 +14,7 @@ function Newsletter() {
           <div className="column-row column-row-collapse">
             <div className="column column-6 column-xs-12">
               <div className="newsletter-content-image">
-                <img src={NewsletterImage} alt="Newsletter Signup" />
+                <img src={InputImageLandscape} alt="Newsletter Signup" />
               </div>
             </div>
             <div className="column column-6 column-xs-12">

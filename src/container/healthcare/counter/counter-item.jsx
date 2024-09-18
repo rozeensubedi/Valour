@@ -21,7 +21,7 @@ function CounterItem({ number, suffix, text }) {
           <CountUp
             end={number}
             start={startCounting ? 0 : undefined}
-            duration={2.5}
+            duration={2}
           >
             {({ countUpRef }) => <span ref={countUpRef} />}
           </CountUp>

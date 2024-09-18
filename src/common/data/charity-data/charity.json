@@ -5,28 +5,28 @@
         "subTitle": "Non-Profit Charity Foundation",
         "title": "Empower Children Through Education",
         "description": "Join us in providing quality education to underprivileged children. Together, we can break the cycle of poverty and build a brighter future.",
-        "image": "../../assets/images/charity/banner/banner-image-one.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "link": "/"
       },
       {
         "subTitle": "Non-Profit Charity Foundation",
         "title": "Fight Global Hunger",
         "description": "Millions of peo ple go to bed hungry every day. Your support can help provide nutritious meals to those in need and combat the hunger crisis.",
-        "image": "../../assets/images/charity/banner/banner-image-two.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "link": "/"
       },
       {
         "subTitle": "Non-Profit Charity Foundation",
         "title": "Support Education for All",
         "description": "Every child deserves a chance to learn. Your donation can help us bring education to remote areas and ensure no child is left behind.",
-        "image": "../../assets/images/charity/banner/banner-image-three.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "link": "/"
       },
       {
         "subTitle": "Non-Profit Charity Foundation",
         "title": "Raise Your Hands for Education",
         "description": "Help us provide essential learning materials and resources to children in need. Together, we can create a world where every child thrives.",
-        "image": "../../assets/images/charity/banner/banner-image-four.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "link": "/"
       }
     ],
@@ -58,37 +58,37 @@
     ],
     "charityServices": [
       {
-        "image": "../../assets/images/charity/services/service-image-one.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "title": "Fundraising for the Needy",
         "description": "Support communities in need by providing essential resources and education to improve living conditions.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/services/service-image-two.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "title": "Medical Treatment Assistance",
         "description": "Provide financial assistance for medical treatments to those who cannot afford critical healthcare services.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/services/service-image-three.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "title": "Helping Hands for Children",
         "description": "Offer a helping hand to children by funding educational programs and providing access to quality learning.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/services/service-image-four.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "title": "Inspiring Change Through Fundraising",
         "description": "Inspire change by raising funds for initiatives that empower individuals and strengthen communities.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/services/service-image-five.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "title": "Raising Funds for Child Education",
         "description": "Raise funds to ensure that every child has access to education, fostering growth and opportunity.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/services/service-image-six.webp",
+        "image": "../../../../src/common/assets/images/placeholder-landscape.webp",
         "title": "Education for Every Child",
         "description": "Empower the next generation by supporting educational programs that provide children with the tools they need to succeed.",
         "link": "/"
@@ -96,7 +96,7 @@
     ],
     "charityPopularCauses": [
       {
-        "image": "../../assets/images/charity/popular-causes/causes-image-one.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "progress": 10,
         "total": 1800,
         "title": "Nutritious Meals for Rural Children",
@@ -105,7 +105,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/popular-causes/causes-image-two.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "progress": 40,
         "total": 2500,
         "title": "Clean Water for Rural Communities",
@@ -114,7 +114,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/popular-causes/causes-image-three.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "progress": 65,
         "total": 3000,
         "title": "Educational Support for Underprivileged Kids",
@@ -123,7 +123,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/popular-causes/causes-image-four.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "progress": 20,
         "total": 1500,
         "title": "Medical Assistance for Vulnerable Children",
@@ -132,7 +132,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/popular-causes/causes-image-five.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "progress": 50,
         "total": 2000,
         "title": "Shelter for Homeless Families",
@@ -183,7 +183,7 @@
       {
         "name": "Ethel Daley",
         "designation": "Founder & CEO",
-        "image": "../../assets/images/charity/team/team-image-one.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "socialLinks": [
           {
             "link": "https://www.facebook.com",
@@ -202,7 +202,7 @@
       {
         "name": "James Smith",
         "designation": "Co-Founder & CTO",
-        "image": "../../assets/images/charity/team/team-image-two.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "socialLinks": [
           {
             "link": "https://www.facebook.com",
@@ -225,7 +225,7 @@
       {
         "name": "Sarah Johnson",
         "designation": "Project Manager",
-        "image": "../../assets/images/charity/team/team-image-three.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "socialLinks": [
           {
             "link": "https://www.facebook.com",
@@ -256,28 +256,28 @@
         "description": "The team’s dedication to keeping me informed with regular updates, including pictures and videos, truly enhanced my experience. Their commitment to clear communication and support was remarkable.",
         "name": "Somalia D. Silva",
         "designation": "Business Manager",
-        "authorImage": "../../assets/images/charity/testimonial/author-image-one.webp"
+        "authorImage": "../../../../src/common/assets/images/placeholder-square.webp"
       },
       {
         "title": "Exceptional service that surpassed all expectations!",
         "description": "The team’s professionalism and attentive service were outstanding. They demonstrated a high level of care and detail that went above and beyond, making the entire process smooth and satisfactory.",
         "name": "Johnathan M. Lee",
         "designation": "Project Coordinator",
-        "authorImage": "../../assets/images/charity/testimonial/author-image-two.webp"
+        "authorImage": "../../../../src/common/assets/images/placeholder-square.webp"
       },
       {
         "title": "Impressed by their dedication and quality of care!",
         "description": "From start to finish, their service was impeccable. They kept me engaged and assured with their thorough approach and dedication, making sure every detail was attended to with care.",
         "name": "Emma L. Williams",
         "designation": "Marketing Director",
-        "authorImage": "../../assets/images/charity/testimonial/author-image-three.webp"
+        "authorImage": "../../../../src/common/assets/images/placeholder-square.webp"
       },
       {
         "title": "Outstanding service that consistently exceeds expectations!",
         "description": "This team truly delivers on their promises. Their exceptional work ethic and commitment to client satisfaction make them stand out in a crowded field. Their dedication is truly unmatched.",
         "name": "Michael R. Scott",
         "designation": "CEO, Tech Innovators",
-        "authorImage": "../../assets/images/charity/testimonial/author-image-four.webp"
+        "authorImage": "../../../../src/common/assets/images/placeholder-square.webp"
       }
     ],
     "charityFaqs": [
@@ -300,14 +300,14 @@
     ],
     "charityBlogs": [
       {
-        "image": "../../assets/images/charity/blog/blog-image-one.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "date": "January 22, 2024",
         "title": "New Initiatives to Enhance Animal Well-being",
         "description": "Explore our latest efforts to improve the lives of animals through innovative projects and dedicated outreach.",
         "link": "/"
       },
       {
-        "image": "../../assets/images/charity/blog/blog-image-two.webp",
+        "image": "../../../../src/common/assets/images/placeholder-square.webp",
         "date": "February 15, 2024",
         "title": "The Impact of Your Donations: Success Stories",
         "description": "See how your contributions are making a real difference in the lives of those we support. Discover success stories and the positive changes made possible by your generosity.",

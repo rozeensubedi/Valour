@@ -1,7 +1,7 @@
 import React, { useState } from "react"
 import AboutStyle from "./about.style"
-import AboutImgOne from "../../../common/assets/images/charity/about/about-image-one.webp"
-import AboutImgTwo from "../../../common/assets/images/charity/about/about-image-two.webp"
+import InputImagePortrait from "../../../../src/common/assets/images/placeholder-portrait.webp"
+import InputImageSquare from "../../../../src/common/assets/images/placeholder-square.webp"
 import { GiReceiveMoney } from "react-icons/gi"
 import { FaHandHoldingHeart } from "react-icons/fa6"
 import { FaRegCheckCircle, FaPlay } from "react-icons/fa"
@@ -21,14 +21,14 @@ function About() {
             <div className="column column-6 column-md-12 column-sm-12">
               <div className="about-image-one">
                 <img
-                  src={AboutImgOne}
+                  src={InputImagePortrait}
                   alt="Our mission to support those in need"
                   loading="lazy"
                 />{" "}
               </div>
               <div className="about-image-two">
                 <img
-                  src={AboutImgTwo}
+                  src={InputImageSquare}
                   alt="Volunteers working together"
                   loading="lazy"
                 />{" "}

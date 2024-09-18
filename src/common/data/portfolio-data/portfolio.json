@@ -264,7 +264,7 @@
         ],
         "portfolioTestimonials": [
             {
-                "image": "../../assets/images/portfolio/testimonial/testimonial-image-one.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "alt": "Testimonial from Brooklyn Simmons",
                 "stars": [
                     "FaStar",
@@ -278,7 +278,7 @@
                 "designation": "UI/UX Designer"
             },
             {
-                "image": "../../assets/images/portfolio/testimonial/testimonial-image-two.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "alt": "Testimonial from Jordan Lee",
                 "stars": [
                     "FaStar",
@@ -292,7 +292,7 @@
                 "designation": "Product Manager"
             },
             {
-                "image": "../../assets/images/portfolio/testimonial/testimonial-image-three.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "alt": "Testimonial from Taylor Martinez",
                 "stars": [
                     "FaStar",
@@ -306,7 +306,7 @@
                 "designation": "Marketing Specialist"
             },
             {
-                "image": "../../assets/images/portfolio/testimonial/testimonial-image-four.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "alt": "Testimonial from Alex Johnson",
                 "stars": [
                     "FaStar",
@@ -347,7 +347,7 @@
                 "title": "The Role of Technology in Modern Logistics Management",
                 "date": "May 10, 2024",
                 "comments": "No comments",
-                "image": "../../assets/images/portfolio/blog/blog-image-one.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "tags": [
                     "Technology"
                 ]
@@ -356,7 +356,7 @@
                 "title": "5 Essential Tips for Designing User-Friendly Websites",
                 "date": "June 15, 2024",
                 "comments": "3 comments",
-                "image": "../../assets/images/portfolio/blog/blog-image-two.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "tags": [
                     "Design"
                 ]
@@ -365,7 +365,7 @@
                 "title": "Understanding the Basics of Cryptocurrency Trading",
                 "date": "July 20, 2024",
                 "comments": "5 comments",
-                "image": "../../assets/images/portfolio/blog/blog-image-three.webp",
+                "image": "../../../../src/common/assets/images/placeholder-square.webp",
                 "tags": [
                     "Cryptocurrency"
                 ]

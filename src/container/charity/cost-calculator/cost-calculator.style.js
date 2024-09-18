@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import CostCalculatorBg from "../../../common/assets/images/charity/cost-calculator/cost-calculator.jpg"
+import CostCalculatorBg from "../../../../src/common/assets/images/placeholder-landscape.webp"
 
 const CostCalculatorStyle = styled.section`
   .site-section.site-cost-section {

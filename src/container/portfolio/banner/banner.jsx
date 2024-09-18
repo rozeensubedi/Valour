@@ -1,6 +1,6 @@
 import React from "react"
 import BannerStyle from "./banner.style"
-import BannerImg from "../../../common/assets/images/portfolio/banner/banner-image-one.webp"
+import InputImagePortrait from "../../../../src/common/assets/images/placeholder-portrait.webp"
 import { PiDownloadSimple } from "react-icons/pi"
 
 import { graphql, Link, useStaticQuery } from "gatsby"
@@ -73,7 +73,7 @@ function Banner() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="banner-content-image">
-                <img src={BannerImg} alt="Web Developer Banner" />
+                <img src={InputImagePortrait} alt="Web Developer Banner" />
               </div>
             </div>
           </div>

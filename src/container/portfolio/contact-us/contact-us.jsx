@@ -1,6 +1,6 @@
 import React from "react"
 import ContactUsStyle from "./contact-us.style"
-import ContactImg from "../../../common/assets/images/portfolio/contact/contact-image.webp"
+import InputImagePortrait from "../../../../src/common/assets/images/placeholder-portrait.webp"
 
 function ContactUs() {
   return (
@@ -70,7 +70,7 @@ function ContactUs() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="contact-section-image">
-                <img src={ContactImg} alt="Contact Placeholder" loading="lazy"/>
+                <img src={InputImagePortrait} alt="Contact Placeholder" loading="lazy"/>
               </div>
             </div>
           </div>  
