@@ -1,6 +1,6 @@
 import React, { memo } from "react"
 import { FeaturedStyle } from "./featured.style"
-import featuredImageTwo from "../../../common/assets/images/agency/featured/featured.webp"
+import PlaceholderPortrait from "../../../common/assets/images/placeholder-portrait.webp"
 import FeaturedItem from "./featured-item/featured-item"
 import ClientSectionImage from "./client-section-image/client-section-image"
 import { graphql, useStaticQuery } from "gatsby"
@@ -57,7 +57,7 @@ const Featured = memo(() => {
               </div>
             </div>
             <ClientSectionImage
-              image={featuredImageTwo}
+              image={PlaceholderPortrait}
               clientNo="4200+"
               text="Satisfied Clients"
               buttonText="View All Service"

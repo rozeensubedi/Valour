@@ -18,44 +18,44 @@ exports.createPages = async ({ actions, graphql }) => {
 
   const result = await graphql(`
     query HNHBlogInfo {
-  allHealthcareJson {
-    edges {
-      node {
-        healthcareBlogs {
-          animationAttribute
-          author
-          content
-          date
-          description
-          link
-          tags
-          title
-          image {
-            publicURL
+      allHealthcareJson {
+        edges {
+          node {
+            healthcareBlogs {
+              animationAttribute
+              author
+              content
+              date
+              description
+              link
+              tags
+              title
+              image {
+                publicURL
+              }
+            }
+          }
+        }
+      }
+      allHostingJson {
+        edges {
+          node {
+            hostingBlogItems {
+              buttonText
+              cat
+              commentsCount
+              content
+              link
+              publishedAt
+              title
+              image {
+                publicURL
+              }
+            }
           }
         }
       }
     }
-  }
-  allHostingJson {
-    edges {
-      node {
-        hostingBlogItems {
-          buttonText
-          cat
-          commentsCount
-          content
-          link
-          publishedAt
-          title
-          image {
-            publicURL
-          }
-        }
-      }
-    }
-  }
-}
   `)
 
   const { hostingBlogItems } = result.data.allHostingJson.edges[0].node

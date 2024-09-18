@@ -1,6 +1,6 @@
 import React from "react"
 import ContactUsStyle from "./contact.style"
-import ContactImg from "../../../common/assets/images/healthcare/contact/contact-img.webp"
+import PlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 import ContactLeftContent from "./contact-left-content"
 
 function ContactUs() {
@@ -18,7 +18,7 @@ function ContactUs() {
             <div className="column column-6 column-md-5 column-sm-12">
               <div className="contact-right-content">
                 <img
-                  src={ContactImg}
+                  src={PlaceholderLandscape}
                   alt="Contact us"
                   data-aos="fade-left"
                   loading="lazy"

@@ -14,22 +14,22 @@
     ],
     "travelBannerItems": [
       {
-        "image": "../../assets/images/travel/banner/banner-image-one.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "activities": 30,
         "country": "Venice"
       },
       {
-        "image": "../../assets/images/travel/banner/banner-image-two.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "activities": 15,
         "country": "Nepal"
       },
       {
-        "image": "../../assets/images/travel/banner/banner-image-three.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "activities": 39,
         "country": "Brazil"
       },
       {
-        "image": "../../assets/images/travel/banner/banner-image-four.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "activities": 25,
         "country": "Canada"
       }
@@ -48,19 +48,19 @@
     ],
     "travelTopDestination": [
       {
-        "image": "../../assets/images/travel/destination/destination-image-one.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "destination": "Rome, Italy",
         "days": 4,
         "price": 1500
       },
       {
-        "image": "../../assets/images/travel/destination/destination-image-two.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "destination": "Venice, Italy",
         "days": 5,
         "price": 2000
       },
       {
-        "image": "../../assets/images/travel/destination/destination-image-three.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "destination": "Mumbai, India",
         "days": 2,
         "price": 300
@@ -68,7 +68,7 @@
     ],
     "travelPopularTours": [
       {
-        "image": "../../assets/images/travel/popular-tours/tour-image-one.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "ribbon": "Best Seller",
         "title": "Venice, Rome & Milan - 9 Days, 8 Nights",
         "duration": 9,
@@ -78,7 +78,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/travel/popular-tours/tour-image-two.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "ribbon": "Best Seller",
         "title": "Explore Switzerland - 5 Days, 4 Nights",
         "duration": 5,
@@ -88,7 +88,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/travel/popular-tours/tour-image-three.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "ribbon": "Best Seller",
         "title": "Discover Japan - 9 Days, 8 Nights",
         "duration": 9,
@@ -98,7 +98,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/travel/popular-tours/tour-image-four.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "ribbon": "Best Seller",
         "title": "Experience India - 9 Days, 8 Nights",
         "duration": 9,
@@ -108,7 +108,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/travel/popular-tours/tour-image-five.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "ribbon": "Best Seller",
         "title": "Switzerland Adventure - 6 Days, 5 Nights",
         "duration": 6,
@@ -118,7 +118,7 @@
         "link": "/"
       },
       {
-        "image": "../../assets/images/travel/popular-tours/tour-image-six.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "ribbon": "Best Seller",
         "title": "Rome Getaway - 5 Days, 4 Nights",
         "duration": 5,
@@ -130,31 +130,31 @@
     ],
     "travelTestimonials": [
       {
-        "image": "../../assets/images/travel/testimonial/testimonial-image-one.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "content": "Booking with this travel agency transformed our vacation into an unforgettable adventure. Their meticulous planning and personalized approach ensured every detail was perfect. From seamless logistics to discovering hidden gems, they made our travel dreams come true, earning our trust and loyalty.",
         "name": "Tasha Stewart",
         "designation": "Web Developer at Valour"
       },
       {
-        "image": "../../assets/images/travel/testimonial/testimonial-image-two.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "content": "This travel agency made our trip completely hassle-free. They took care of every detail, allowing us to fully relax and enjoy our vacation. Their insights into local culture and attractions added a special touch to our journey. Highly recommended!",
         "name": "Michael Brown",
         "designation": "Graphic Designer at CreativeWorks"
       },
       {
-        "image": "../../assets/images/travel/testimonial/testimonial-image-three.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "content": "The service from this travel agency was exceptional from start to finish. They went above and beyond to ensure our honeymoon was perfect. Their recommendations were spot-on, and their support throughout the trip was greatly appreciated. We couldn’t have asked for a better experience.",
         "name": "Sarah Johnson",
         "designation": "Marketing Manager at Innovatech"
       },
       {
-        "image": "../../assets/images/travel/testimonial/testimonial-image-four.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "content": "Our family vacation was a delight, thanks to the excellent services provided by this travel agency. They crafted an itinerary that suited all our preferences, ensuring everyone had a great time. The personal touches and attention to detail were truly impressive.",
         "name": "David Smith",
         "designation": "Product Manager at TechSavvy"
       },
       {
-        "image": "../../assets/images/travel/testimonial/testimonial-image-five.webp",
+        "image": "../../assets/images/placeholder-square.webp",
         "content": "Planning our corporate retreat was effortless with this travel agency. They understood our needs perfectly and organized everything flawlessly. From accommodations to activities, everything was top-notch. Our entire team was extremely satisfied with the experience.",
         "name": "Emily Davis",
         "designation": "HR Director at SynergyCorp"
@@ -205,7 +205,7 @@
         "content": "Explore the best practices for island hopping and how weather conditions can impact your travel plans. Our tips will help you make the most of your tropical adventures.",
         "date": "July 24, 2024",
         "author": "Emma Mark",
-        "image": "../../assets/images/travel/news-articles/blog-image-one.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "link": "/"
       },
       {
@@ -213,7 +213,7 @@
         "content": "Discover the top 10 must-visit beaches around the world. From hidden gems to popular spots, our guide will help you find your perfect beach getaway.",
         "date": "August 1, 2024",
         "author": "John Doe",
-        "image": "../../assets/images/travel/news-articles/blog-image-two.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "link": "/"
       },
       {
@@ -221,26 +221,26 @@
         "content": "Dive into the most exciting cultural events happening around the globe. Our curated list will ensure you don’t miss out on unique experiences and festivals.",
         "date": "August 3, 2024",
         "author": "Jane Smith",
-        "image": "../../assets/images/travel/news-articles/blog-image-three.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "link": "/"
       }
     ],
     "travelAccordions": [
       {
         "title": "What are the top attractions in Paris?",
-        "image": "../../assets/images/travel/accordian/accordian-image-one.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "content": "Paris is home to numerous world-famous attractions.",
         "contentList": ["Eiffel Tower views", "Louvre Museum masterpieces"]
       },
       {
         "title": "What activities can I do in New Zealand?",
-        "image": "../../assets/images/travel/accordian/accordian-image-two.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "content": "New Zealand is known for its adventurous activities and beautiful landscapes.",
         "contentList": ["Bungee jumping Queenstown", "Milford Sound boat tour"]
       },
       {
         "title": "Why should I visit Bali?",
-        "image": "../../assets/images/travel/accordian/accordian-image-three.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "content": "Bali is a popular destination for its beaches and cultural experiences.",
         "contentList": ["Beaches of Nusa Dua", "Cultural hub Ubud"]
       }

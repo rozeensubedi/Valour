@@ -4,8 +4,7 @@ import { IoIosArrowForward } from "react-icons/io"
 import LogoImg from "../../../common/assets/images/healthcare/logo/healtcare-logo-light.webp"
 import FooterBlogItem from "./footer-blog-item/footer-blog-item.jsx"
 import { graphql, Link, useStaticQuery } from "gatsby"
-import { getImage } from "gatsby-plugin-image"
-import { socialIcons } from "../../../common/data/social-icons.js"
+  import { socialIcons } from "../../../common/data/social-icons.js"
 
 function Footer() {
   const data = useStaticQuery(graphql`
@@ -13,10 +12,10 @@ function Footer() {
       allHealthcareJson {
         edges {
           node {
-                  healthcareSocialLinks {
-          link
-          name
-        }
+            healthcareSocialLinks {
+              link
+              name
+            }
             healthcareNavbar {
               link
               title
@@ -31,9 +30,7 @@ function Footer() {
               tags
               title
               image {
-                childImageSharp {
-                  gatsbyImageData
-                }
+                publicURL
               }
             }
             healthcarePopularServices {
@@ -55,7 +52,7 @@ function Footer() {
     healthcareBlogs,
     healthcarePopularServices,
     healthcareBasicInfo,
-    healthcareSocialLinks
+    healthcareSocialLinks,
   } = data.allHealthcareJson.edges[0].node
 
   return (
@@ -76,16 +73,15 @@ function Footer() {
                 </p>
                 <ul>
                   {healthcareBasicInfo &&
-                    healthcareBasicInfo.map(({icon, text}, index) => {
-                      const Icon = socialIcons[icon];
+                    healthcareBasicInfo.map(({ icon, text }, index) => {
+                      const Icon = socialIcons[icon]
                       return (
                         <li key={`${text}-${index}`}>
-                         { Icon()}
+                          {Icon()}
                           {text}
                         </li>
                       )
                     })}
-               
                 </ul>
               </div>
             </div>
@@ -135,10 +131,19 @@ function Footer() {
                     .slice(0, 2)
                     .map(
                       (
-                        { title, link, date, author, tags, image, content, description },
+                        {
+                          title,
+                          link,
+                          date,
+                          author,
+                          tags,
+                          image,
+                          content,
+                          description,
+                        },
                         index
                       ) => {
-                        const newImage = getImage(image.childImageSharp)
+                        const newImage = image.publicURL;
                         return (
                           <FooterBlogItem
                             key={`footerblog-${index}`}
@@ -147,7 +152,6 @@ function Footer() {
                             image={newImage}
                             title={title}
                             date={date}
-                            content={content}
                             description={description}
                           />
                         )
@@ -166,10 +170,12 @@ function Footer() {
                 <ul className="social-links-wrapper">
                   {healthcareSocialLinks &&
                     healthcareSocialLinks.map(({ link, name }, index) => {
-                      const Icon = socialIcons[name.toLowerCase()];
+                      const Icon = socialIcons[name.toLowerCase()]
                       return (
                         <li key={`socialLinkFooter-${index}`}>
-                          <a href={link} aria-label={`${name}-icon`}>{Icon ? Icon(): null}</a>
+                          <a href={link} aria-label={`${name}-icon`}>
+                            {Icon ? Icon() : null}
+                          </a>
                         </li>
                       )
                     })}

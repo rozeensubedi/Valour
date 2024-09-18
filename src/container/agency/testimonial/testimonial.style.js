@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import bgImage from "../../../common/assets/images/agency/testimonial/testimonial-bg-image.webp"
+import PlaceholderLandscape from "../../../common/assets/images/placeholder-landscape.webp"
 
 export const TestimonialWrapper = styled.div`
   .site-testimonial-section {
@@ -9,7 +9,7 @@ export const TestimonialWrapper = styled.div`
     position: relative;
     width: 100%;
     height: 60rem;
-    background-image: url(${bgImage});
+    background-image: url(${PlaceholderLandscape});
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

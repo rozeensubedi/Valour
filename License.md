@@ -54,3 +54,7 @@ Splitting
 Copyright (c) 2018 Stephen Shaw
 Full License Text: https://github.com/shshaw/Splitting/blob/master/LICENSE.md
 
+React Intersection Observer
+License: MIT
+Copyright (c) 2023 React Intersection Observer authors
+https://github.com/thebuilder/react-intersection-observer/blob/main/LICENSE

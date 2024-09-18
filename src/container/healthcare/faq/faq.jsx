@@ -1,5 +1,5 @@
 import React, { useState } from "react"
-import FaqImage from "../../../common/assets/images/healthcare/faq/faq-image.webp"
+import PlaceholderPortrait from "../../../common/assets/images/placeholder-portrait.webp"
 import FaqStyleWrapper from "./faq.style"
 import AccordianItem from "../../../common/components/faq-item"
 import { graphql, useStaticQuery } from "gatsby"
@@ -66,7 +66,7 @@ function Faq() {
             </div>
             <div className="column column-6 column-sm-12">
               <div className="faq-content-image">
-                <img src={FaqImage} loading="lazy" alt="Faq Placeholder" />
+                <img src={PlaceholderPortrait} loading="lazy" alt="Faq Placeholder" />
               </div>
             </div>
           </div>

@@ -111,7 +111,7 @@
     "agencyBlogs": [
       {
         "date": "August 15, 2023",
-        "image": "../../assets/images/agency/blogs/blog-image-one.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "5 Key Branding Strategies to Elevate Your Business",
         "content": "Learn the top strategies to build a strong brand identity and effectively communicate your value to customers in a competitive market.",
         "link": "/",
@@ -119,7 +119,7 @@
       },
       {
         "date": "July 22, 2023",
-        "image": "../../assets/images/agency/blogs/blog-image-two.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "How Digital Transformation Can Boost Healthcare",
         "content": "Explore how healthcare providers are leveraging digital solutions to improve patient care and streamline operations.",
         "link": "/",
@@ -127,7 +127,7 @@
       },
       {
         "date": "June 10, 2023",
-        "image": "../../assets/images/agency/blogs/blog-image-three.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "The Power of UX: How to Design for User Engagement",
         "content": "Discover best practices in UX design to keep users engaged and convert website visits into meaningful interactions.",
         "link": "/",
@@ -135,7 +135,7 @@
       },
       {
         "date": "May 30, 2023",
-        "image": "../../assets/images/agency/blogs/blog-image-four.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "Content Marketing Trends to Watch in 2024",
         "content": "Stay ahead of the curve with the latest content marketing trends that will shape digital strategies in the coming year.",
         "link": "/",
@@ -143,7 +143,7 @@
       },
       {
         "date": "April 18, 2023",
-        "image": "../../assets/images/agency/blogs/blog-image-five.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "SEO Best Practices: How to Improve Your Search Ranking",
         "content": "Master the essential SEO techniques to enhance your website’s visibility and attract more organic traffic.",
         "link": "/",
@@ -151,7 +151,7 @@
       },
       {
         "date": "March 12, 2020",
-        "image": "../../assets/images/agency/blogs/blog-image-six.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "title": "Why Building Trust is Crucial in Customer Decision-Making",
         "content": "Understand why customers value affirmation and trust during the buying process, and how to create confidence in your brand.",
         "link": "/",
@@ -190,7 +190,7 @@
         "content": "The website development services provided were exceptional. Our site is now more user-friendly and visually appealing, thanks to their expertise.",
         "name": "Jessica Miller",
         "designation": "CEO, Tech Innovators",
-        "img": "../../assets/images/agency/what-clients-say/port-1.webp",
+        "img": "../../assets/images/placeholder-square.webp",
         "alt": "Jessica Miller, CEO of Tech Innovators"
       },
       {
@@ -198,7 +198,7 @@
         "content": "The team delivered a top-notch website that exceeded our expectations. Their attention to detail and commitment to quality are truly impressive.",
         "name": "Michael Brown",
         "designation": "CTO, Future Solutions",
-        "img": "../../assets/images/agency/what-clients-say/port-2.webp",
+        "img": "../../assets/images/placeholder-square.webp",
         "alt": "Michael Brown, CTO of Future Solutions"
       },
       {
@@ -206,7 +206,7 @@
         "content": "Working with this agency has been a game-changer for our online presence. They transformed our ideas into a stunning and functional website.",
         "name": "Sarah Johnson",
         "designation": "Marketing Director, BrightTech",
-        "img": "../../assets/images/agency/what-clients-say/port-3.webp",
+        "img": "../../assets/images/placeholder-square.webp",
         "alt": "Sarah Johnson, Marketing Director of BrightTech"
       }
     ],
@@ -284,7 +284,7 @@
     "agencyExpandableImages": [
       {
         "name": "Daniel Green",
-        "image": "../../assets/images/agency/expandable/team-one.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "isExpanded": true,
         "content": "Daniel Green is our lead developer with a passion for crafting seamless and dynamic web experiences. With expertise in both front-end and back-end technologies, he ensures that every project is both visually appealing and highly functional.",
         "links": [
@@ -313,7 +313,7 @@
       },
       {
         "name": "Emily Carter",
-        "image": "../../assets/images/agency/expandable/team-two.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "isExpanded": false,
         "content": "Emily Carter is our UX/UI designer who specializes in creating intuitive and engaging user interfaces. Her focus is on understanding user behavior and designing experiences that not only meet but exceed client expectations.",
         "links": [
@@ -342,7 +342,7 @@
       },
       {
         "name": "Liam Roberts",
-        "image": "../../assets/images/agency/expandable/team-three.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "isExpanded": false,
         "content": "Liam Roberts is our digital marketing strategist. He excels in developing effective marketing campaigns that drive traffic and engagement. His expertise in SEO, social media, and content strategy helps our clients reach their target audiences effectively.",
         "links": [
@@ -371,7 +371,7 @@
       },
       {
         "name": "Sophia Martinez",
-        "image": "../../assets/images/agency/expandable/team-four.webp",
+        "image": "../../assets/images/placeholder-portrait.webp",
         "isExpanded": false,
         "content": "Sophia Martinez is our front-end developer who brings designs to life with clean, efficient code. Her skills in JavaScript, React, and responsive design ensure that our websites not only look great but also function flawlessly across all devices.",
         "links": [
@@ -404,57 +404,48 @@
         "semiTitle": "Innovative Web Solutions",
         "title": "Custom Web Design <br/><span>& </span>Development",
         "content": "Transform your online presence with our tailored web design and development services, crafted to meet your unique business needs.</br> Experience cutting-edge technology and creative design.",
-        "image": "../../assets/images/agency/slider/slider-image-one.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "alt": "Banner showcasing custom web design and development services"
       },
       {
         "semiTitle": "Strategic Digital Growth",
         "title": "Digital Strategy <br/><span>& </span>Consulting",
         "content": "Gain a competitive edge with our expert digital strategy consulting. We provide insights and solutions to enhance your online visibility and drive business growth.</br> Let us guide you to success.",
-        "image": "../../assets/images/agency/slider/slider-image-two.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "alt": "Banner highlighting digital strategy and consulting services"
       },
       {
         "semiTitle": "Maximize Your Reach",
         "title": "SEO & Online Marketing <br/><span>& </span>Services",
         "content": "Boost your website's ranking and attract more visitors with our comprehensive SEO and online marketing services. We tailor strategies to meet your goals and grow your brand.</br> Achieve measurable results with us.",
-        "image": "../../assets/images/agency/slider/slider-image-three.webp",
+        "image": "../../assets/images/placeholder-landscape.webp",
         "alt": "Banner promoting SEO and online marketing services"
       }
     ],
     "agencyCaseStudy": [
       {
-        "tags": [
-          "Branding",
-          "Web Design"
-        ],
+        "tags": ["Branding", "Web Design"],
         "title": "Worldwide Reach for Innovators",
         "content": "Service: Web Development, Branding. Client: HealthPlus. Industry: Healthcare. We helped HealthPlus rebrand and launch a new, responsive website, driving 30% more engagement and boosting patient signups through optimized user experiences.",
         "buttonText": "View Case Study",
         "link": "/",
-        "image": "../../assets/images/agency/case-study/cause-image-one.webp"
+        "image": "../../assets/images/placeholder-landscape.webp"
       },
       {
-        "tags": [
-          "Marketing",
-          "Strategy"
-        ],
+        "tags": ["Marketing", "Strategy"],
         "title": "Global Expansion for Tech Innovators",
         "content": "Service: Market Expansion, Digital Strategy. Client: TechWave. Industry: Technology. We assisted TechWave in expanding into new markets across Europe, providing a tailored digital marketing strategy that increased their revenue by 25% within six months.",
         "buttonText": "View Case Study",
         "link": "/",
-        "image": "../../assets/images/agency/case-study/cause-image-two.webp"
+        "image": "../../assets/images/placeholder-landscape.webp"
       },
       {
-        "tags": [
-          "Digital Art",
-          "Illustrations"
-        ],
+        "tags": ["Digital Art", "Illustrations"],
         "title": "The Blade's Illusion",
         "content": "Service: Branding, Marketing. Client: Umbrella Corp. Industry: Pharmaceuticals. We delivered a bold and creative branding campaign for Umbrella Corp., integrating digital art with a fresh visual identity that captured the market's attention.",
         "buttonText": "View Case Study",
         "link": "/",
-        "image": "../../assets/images/agency/case-study/cause-image-three.webp"
+        "image": "../../assets/images/placeholder-landscape.webp"
       }
     ]
   }
